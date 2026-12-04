@@ -41,6 +41,10 @@
   نشر, Delivered تسليم, Transferred نقل, Converted تحويل, Revoked إلغاء, Out of
   Order خارج عن السيطرة, Complete had the typo أكمال, plus the To Bill / To
   Receive / Partially… family.
+- **77 more strings the released versions use but no POT contains**: Frappe's
+  form templates (Save as Template), the Print Designer migration page, the
+  background tasks panel and new validation messages, plus a few ERPNext stock
+  entry and HRMS profile strings.
 - **Employee CTC Break-up**: the period cards (Monthly CTC, Monthly Gross Pay,
   Monthly Net Pay, and the other payroll frequencies) are built at runtime and
   are now translated. The row labels, the appraisal chart legend and the

@@ -76551,6 +76551,58 @@ msgctxt "Driver"
 msgid "Left"
 msgstr "ترك العمل"
 
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Cannot cancel: {0} {1} would then supply {2} less of Item {3} than its receipts "
+"already consumed and its returns took back."
+msgstr ""
+"لا يمكن الإلغاء: سيورّد {0} {1} حينها كمية أقل بمقدار {2} من الصنف {3} مما استهلكته "
+"إيصالاته بالفعل وما استرجعته مرتجعاته."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Cannot cancel: {0} {1} would then supply {2} less of Batch {3} of Item {4} than its "
+"receipts already consumed."
+msgstr ""
+"لا يمكن الإلغاء: سيورّد {0} {1} حينها كمية أقل بمقدار {2} من الدفعة {3} للصنف {4} مما"
+" استهلكته إيصالاته بالفعل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Cannot cancel: receipts of {0} {1} already consumed the stock this entry reserved at "
+"the supplier. Cancel those receipts first."
+msgstr ""
+"لا يمكن الإلغاء: استهلكت إيصالات {0} {1} بالفعل المخزون الذي حجزه هذا القيد لدى "
+"المورّد. ألغِ تلك الإيصالات أولًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Expected End Date cannot be before the Expected End Date of child tasks {0}."
+msgstr "لا يمكن أن يكون تاريخ الانتهاء المتوقع قبل تاريخ الانتهاء المتوقع للمهام الفرعية {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Item Template {1} cannot be planned."
+msgstr "الصف #{0}: لا يمكن تخطيط قالب الصنف {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Please set {0} in Company {1}"
+msgstr "يرجى تعيين {0} في الشركة {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Splitting {0} units of {1}"
+msgstr "جارٍ تقسيم {0} وحدة من {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Starting a background job to create {0} {1}"
+msgstr "جارٍ بدء مهمة في الخلفية لإنشاء {0} {1}"
+
 #~ msgid " Reserve Stock"
 #~ msgstr " حجز المخزون"
 

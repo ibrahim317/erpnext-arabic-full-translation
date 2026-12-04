@@ -20863,3 +20863,11 @@ msgctxt "Asset Request"
 msgid "Open"
 msgstr "مفتوح"
 
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Birthday"
+msgstr "تاريخ الميلاد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "section"
+msgstr "القسم"
+

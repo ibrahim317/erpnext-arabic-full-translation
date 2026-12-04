@@ -3575,6 +3575,11 @@ msgid ""
 "line."
 msgstr "جزء من نشاطك تتابع إيراداته ومصروفاته، مثل فرع أو خط منتجات."
 
+#. source: frappe
+#, python-brace-format
+msgid "A pending rename involving {0} is still being applied. Please try again later."
+msgstr "لا تزال عملية إعادة تسمية معلّقة تخص {0} قيد التطبيق. يرجى المحاولة لاحقًا."
+
 #. source: erpnext
 msgid "A periodic check of how a quality goal is going."
 msgstr "مراجعة دورية لسير هدف جودة."
@@ -7116,8 +7121,40 @@ msgid "Administrator accessed {0} on {1} via IP Address {2}."
 msgstr "المسؤول ولج {0} بتاريخ {1} عبر العنوان {2}."
 
 #. source: frappe
+#, python-brace-format
+msgid ""
+"Administrator can still sign in with the authenticator app, but resetting "
+"Administrator's two-factor authentication needs a real email address. Set one, such "
+"as {0}."
+msgstr ""
+"لا يزال بإمكان المسؤول تسجيل الدخول بتطبيق المصادقة، لكن إعادة تعيين المصادقة "
+"الثنائية للمسؤول تتطلب بريدًا إلكترونيًا حقيقيًا. عيّن واحدًا، مثل {0}."
+
+#. source: frappe
 msgid "Administrator can't follow"
 msgstr "لا يمكن للمسؤول المتابعة"
+
+#. source: frappe
+msgid "Administrator won't get mail until it has a real address."
+msgstr "لن يتلقى المسؤول أي بريد حتى يكون له عنوان حقيقي."
+
+#. source: frappe
+#, python-brace-format
+msgid ""
+"Administrator's email changed from {0} to {1}, because another user has the same "
+"email."
+msgstr "تم تغيير البريد الإلكتروني للمسؤول من {0} إلى {1}، لأن مستخدمًا آخر لديه البريد نفسه."
+
+#. source: frappe
+#, python-brace-format
+msgid ""
+"Administrator's two-factor authentication codes are sent by email, so Administrator "
+"can't sign in until it has a real email address. Sign in as Administrator without 2FA"
+" (e.g. {0}) and set one, such as {1}."
+msgstr ""
+"تُرسل رموز المصادقة الثنائية للمسؤول عبر البريد الإلكتروني، لذا لا يمكن للمسؤول تسجيل"
+" الدخول حتى يكون له بريد حقيقي. سجّل الدخول كمسؤول دون المصادقة الثنائية (مثل {0}) "
+"وعيّن بريدًا، مثل {1}."
 
 #. source: hrms
 msgid "Advance"
@@ -7338,6 +7375,10 @@ msgstr "بعد الإرسال"
 #. source: frappe
 msgid "After Submit"
 msgstr "بعد الترحيل"
+
+#. source: frappe
+msgid "After converting"
+msgstr "بعد التحويل"
 
 #. source: erpnext
 msgid "After save, please refresh the page to apply the changes."
@@ -9611,6 +9652,11 @@ msgstr ""
 "ملف أيقونة بصيغة ico. يجب أن تكون 16 × 16 بكسل. تم إنشاؤها باستخدام مولد أيقونات. "
 "[favicon-generator.org]"
 
+#. source: frappe
+#, python-brace-format
+msgid "An icon named {0} already ships with the desk, and it takes precedence."
+msgstr "توجد أيقونة باسم {0} مُضمَّنة بالفعل في سطح المكتب، ولها الأولوية."
+
 #. source: hrms
 msgid ""
 "An interview round with the applicant and the people interviewing them. See "
@@ -10420,6 +10466,11 @@ msgstr "التقديم في عطلة نهاية الأسبوع"
 #. source: erpnext
 msgid "Apply restriction on dimension values"
 msgstr "تطبيق قيود على قيم الأبعاد"
+
+#. source: frappe
+#, python-brace-format
+msgid "Apply template <strong>{0}</strong>? This will modify the current document."
+msgstr "تطبيق القالب <strong>{0}</strong>؟ سيؤدي ذلك إلى تعديل المستند الحالي."
 
 #. source: frappe
 msgid "Apply this rule if the User is the Owner"
@@ -14140,6 +14191,10 @@ msgid "Background Task"
 msgstr "مهمة خلفية"
 
 #. source: frappe
+msgid "Background Tasks"
+msgstr "المهام في الخلفية"
+
+#. source: frappe
 msgid "Background Workers"
 msgstr "مُعالجات الخلفية (Background Workers)"
 
@@ -15548,6 +15603,10 @@ msgstr "التكنولوجيا الحيوية"
 
 #. source: frappe
 msgid "Birth Date"
+msgstr "تاريخ الميلاد"
+
+#. source: hrms
+msgid "Birthday"
 msgstr "تاريخ الميلاد"
 
 #. source: hrms
@@ -17394,6 +17453,10 @@ msgstr "إلغاء الاشتراك"
 msgid "Cancel Subscription After Grace Period"
 msgstr "إلغاء الاشتراك بعد فترة السماح"
 
+#. source: frappe
+msgid "Cancel Task"
+msgstr "إلغاء المهمة"
+
 #. source: hrms
 msgid "Cancel change"
 msgstr "إلغاء التغيير"
@@ -17786,11 +17849,38 @@ msgstr "لا يمكن إلغاء {0}."
 #. source: erpnext
 #, python-brace-format
 msgid ""
+"Cannot cancel: receipts of {0} {1} already consumed the stock this entry reserved at "
+"the supplier. Cancel those receipts first."
+msgstr ""
+"لا يمكن الإلغاء: استهلكت إيصالات {0} {1} بالفعل المخزون الذي حجزه هذا القيد لدى "
+"المورّد. ألغِ تلك الإيصالات أولًا."
+
+#. source: erpnext
+#, python-brace-format
+msgid ""
 "Cannot cancel: receipts of {0} {1} already consumed {2} of Item {3} (row {4}), more "
 "than the {5} it would still have supplied."
 msgstr ""
 "لا يمكن الإلغاء: استهلكت إشعارات استلام {0} {1} بالفعل {2} من الصنف {3} (الصف {4})، "
 "وهو أكثر من {5} الذي كانت ستوفره."
+
+#. source: erpnext
+#, python-brace-format
+msgid ""
+"Cannot cancel: {0} {1} would then supply {2} less of Batch {3} of Item {4} than its "
+"receipts already consumed."
+msgstr ""
+"لا يمكن الإلغاء: سيورّد {0} {1} حينها كمية أقل بمقدار {2} من الدفعة {3} للصنف {4} مما"
+" استهلكته إيصالاته بالفعل."
+
+#. source: erpnext
+#, python-brace-format
+msgid ""
+"Cannot cancel: {0} {1} would then supply {2} less of Item {3} than its receipts "
+"already consumed and its returns took back."
+msgstr ""
+"لا يمكن الإلغاء: سيورّد {0} {1} حينها كمية أقل بمقدار {2} من الصنف {3} مما استهلكته "
+"إيصالاته بالفعل وما استرجعته مرتجعاته."
 
 #. source: erpnext
 #, python-brace-format
@@ -22958,6 +23048,10 @@ msgid "Content must be a JSON object"
 msgstr "يجب أن يكون المحتوى كائن JSON"
 
 #. source: frappe
+msgid "Content must be a single <svg> element"
+msgstr "يجب أن يكون المحتوى عنصر <svg> واحدًا"
+
+#. source: frappe
 msgid "Content must be valid JSON"
 msgstr "يجب أن يكون المحتوى JSON صالحًا"
 
@@ -23181,6 +23275,14 @@ msgstr "معدل التحويل هو 1.00، ولكن عملة المستند ت�
 msgid "Conversion rate must be 1.00 if document currency is same as company currency"
 msgstr "يجب أن يكون معدل التحويل 1.00 إذا كانت عملة المستند هي نفسها عملة الشركة"
 
+#. source: frappe
+msgid "Convert"
+msgstr "تحويل"
+
+#. source: frappe
+msgid "Convert All"
+msgstr "تحويل الكل"
+
 #. source: erpnext
 msgid "Convert Item Description to Clean HTML in Transactions"
 msgstr "تحويل وصف الصنف إلى HTML نظيف في المعاملات"
@@ -23196,6 +23298,10 @@ msgstr "التحويل بسعر الصرف في تاريخ التقرير"
 #. source: erpnext
 msgid "Convert company currency amounts to account currency at the exchange rate on To Date"
 msgstr "تحويل مبالغ عملة الشركة إلى عملة الحساب بسعر الصرف في تاريخ النهاية"
+
+#. source: frappe
+msgid "Convert every Print Designer format on this list?"
+msgstr "تحويل جميع تنسيقات مصمم الطباعة في هذه القائمة؟"
 
 #. source: erpnext
 msgid "Convert to Group"
@@ -23231,13 +23337,50 @@ msgstr "تحويل إلى تجميع فرعي"
 msgid "Convert to new builder"
 msgstr "التحويل إلى المنشئ الجديد"
 
+#. source: frappe
+#, python-brace-format
+msgid "Convert {0}"
+msgstr "تحويل {0}"
+
 #. source: erpnext
 msgid "Converted"
 msgstr "محوَّل"
 
 #. source: frappe
+msgid "Converted 1 format"
+msgstr "تم تحويل تنسيق واحد"
+
+#. source: frappe
 msgid "Converted from the old Print Format Builder"
 msgstr "محوَّل من منشئ تنسيق الطباعة القديم"
+
+#. source: frappe
+#, python-brace-format
+msgid "Converted to {0}"
+msgstr "تم التحويل إلى {0}"
+
+#. source: frappe
+msgid "Converted with changes"
+msgstr "تم التحويل مع تغييرات"
+
+#. source: frappe
+#, python-brace-format
+msgid "Converted {0}"
+msgstr "تم تحويل {0}"
+
+#. source: frappe
+#, python-brace-format
+msgid "Converted {0} formats"
+msgstr "تم تحويل {0} من التنسيقات"
+
+#. source: frappe
+msgid ""
+"Converting turns a Print Designer format into a print format editor format with the "
+"same name, so everything that prints with it keeps working. Convert shows both side "
+"by side first."
+msgstr ""
+"يحوّل التحويلُ تنسيقَ مصمم الطباعة إلى تنسيق في محرر تنسيقات الطباعة بالاسم نفسه، "
+"فيستمر عمل كل ما يُطبع به. يعرض زر التحويل الاثنين جنبًا إلى جنب أولًا."
 
 #. source: frappe
 msgid "Copied"
@@ -23925,6 +24068,10 @@ msgstr "تعذّر الوصول إلى Frappe Cloud. يرجى المحاولة �
 #. source: frappe
 msgid "Could not reach the daemon."
 msgstr "تعذّر الوصول إلى الخدمة الخلفية."
+
+#. source: frappe
+msgid "Could not reach the server. Please try again."
+msgstr "تعذّر الوصول إلى الخادم. يرجى المحاولة مرة أخرى."
 
 #. source: frappe
 #, python-brace-format
@@ -28399,6 +28546,10 @@ msgstr "حذف البيانات"
 msgid "Delete Demo Data"
 msgstr "حذف البيانات التجريبية"
 
+#. source: frappe
+msgid "Delete Design"
+msgstr "حذف التصميم"
+
 #. source: erpnext
 msgid "Delete Dimension"
 msgstr "حذف البعد"
@@ -28564,9 +28715,23 @@ msgid "Delete tab"
 msgstr "حذف علامة التبويب"
 
 #. source: frappe
+msgid "Delete template"
+msgstr "حذف القالب"
+
+#. source: frappe
+#, python-brace-format
+msgid "Delete template <strong>{0}</strong>?"
+msgstr "حذف القالب <strong>{0}</strong>؟"
+
+#. source: frappe
 #, python-brace-format
 msgid "Delete the <b>{0}</b> workspace? This cannot be undone."
 msgstr "حذف مساحة العمل <b>{0}</b>؟ لا يمكن التراجع عن ذلك."
+
+#. source: frappe
+#, python-brace-format
+msgid "Delete the Print Designer design of <b>{0}</b>?"
+msgstr "حذف تصميم مصمم الطباعة لـ <b>{0}</b>؟"
 
 #. source: frappe
 #, python-brace-format
@@ -28666,6 +28831,11 @@ msgstr "تم حذف الحقول المخصصة المتعلقة بالبُعد 
 #. source: frappe
 msgid "Deleted records"
 msgstr "السجلات المحذوفة"
+
+#. source: frappe
+#, python-brace-format
+msgid "Deleted the Print Designer design of {0}"
+msgstr "تم حذف تصميم مصمم الطباعة لـ {0}"
 
 #. source: frappe
 #, python-brace-format
@@ -36378,6 +36548,11 @@ msgstr "يجب أن يكون تاريخ التسليم المتوقع بعد ت�
 #. source: erpnext
 msgid "Expected End Date"
 msgstr "تاريخ الانتهاء المتوقع"
+
+#. source: erpnext
+#, python-brace-format
+msgid "Expected End Date cannot be before the Expected End Date of child tasks {0}."
+msgstr "لا يمكن أن يكون تاريخ الانتهاء المتوقع قبل تاريخ الانتهاء المتوقع للمهام الفرعية {0}."
 
 #. source: erpnext
 #, python-brace-format
@@ -44422,6 +44597,10 @@ msgid "Icon Image"
 msgstr "صورة الأيقونة"
 
 #. source: frappe
+msgid "Icon Name can only contain letters, numbers, hyphens and underscores"
+msgstr "لا يمكن أن يحتوي اسم الأيقونة إلا على أحرف وأرقام وشرطات وشرطات سفلية"
+
+#. source: frappe
 msgid "Icon Style"
 msgstr "نمط الأيقونة"
 
@@ -48282,6 +48461,10 @@ msgid "Invalid Extra Params"
 msgstr "معاملات إضافية غير صالحة"
 
 #. source: frappe
+msgid "Invalid Field"
+msgstr "حقل غير صالح"
+
+#. source: frappe
 msgid "Invalid Field Type"
 msgstr "نوع حقل غير صالح"
 
@@ -48393,6 +48576,10 @@ msgstr "صيغة JSON غير صالحة: {0}"
 #, python-brace-format
 msgid "Invalid Jinja template: {0}"
 msgstr "قالب Jinja غير صالح: {0}"
+
+#. source: frappe
+msgid "Invalid Key"
+msgstr "مفتاح غير صالح"
 
 #. source: frappe
 msgid "Invalid Knowledge Base"
@@ -48856,6 +49043,10 @@ msgstr "سر Webhook غير صالح"
 #. source: frappe
 msgid "Invalid Website Theme Name"
 msgstr "اسم سمة الموقع غير صالح"
+
+#. source: frappe
+msgid "Invalid YouTube video ID"
+msgstr "معرّف فيديو يوتيوب غير صالح"
 
 #. source: frappe
 msgid "Invalid action"
@@ -55226,6 +55417,10 @@ msgid "Look at your workforce"
 msgstr "إلقاء نظرة على القوى العاملة"
 
 #. source: frappe
+msgid "Looks like there are no background tasks running or completed recently."
+msgstr "يبدو أنه لا توجد مهام في الخلفية قيد التشغيل أو مكتملة مؤخرًا."
+
+#. source: frappe
 msgid "Looks like you didn't change the value"
 msgstr "يبدو أنك لم تغير القيمة"
 
@@ -57599,6 +57794,10 @@ msgstr "الاسم الأوسط"
 #. source: frappe
 msgid "Middle Name (Optional)"
 msgstr "الاسم الأوسط (اختياري)"
+
+#. source: frappe
+msgid "Migrate Print Designer Formats"
+msgstr "ترحيل تنسيقات مصمم الطباعة"
 
 #. source: erpnext
 msgid "Mile"
@@ -60868,6 +61067,10 @@ msgstr "لا توجد عناصر أصل متاحة"
 msgid "No available quantity to reserve for item {0} in warehouse {1}"
 msgstr "لا توجد كمية متاحة للحجز للصنف {0} في المستودع {1}"
 
+#. source: frappe
+msgid "No background tasks"
+msgstr "لا توجد مهام في الخلفية"
+
 #. source: erpnext
 msgid "No bank accounts found"
 msgstr "لم يتم العثور على حسابات بنكية"
@@ -61051,6 +61254,14 @@ msgstr "لا توجد بيانات للتصدير"
 #. source: frappe
 msgid "No data to perform this action"
 msgstr "لا توجد بيانات لتنفيذ هذا الإجراء"
+
+#. source: frappe
+msgid "No data to save. Change at least one field before saving."
+msgstr "لا توجد بيانات للحفظ. غيّر حقلًا واحدًا على الأقل قبل الحفظ."
+
+#. source: frappe
+msgid "No data to save. Change at least one field first."
+msgstr "لا توجد بيانات للحفظ. غيّر حقلًا واحدًا على الأقل أولًا."
 
 #. source: frappe
 msgid "No data yet"
@@ -61978,6 +62189,10 @@ msgstr "لا توجد أوامر بيع من هذا الزبون بعد."
 #. source: frappe
 msgid "No saved layouts yet"
 msgstr "لا توجد تخطيطات محفوظة بعد"
+
+#. source: frappe
+msgid "No saved templates. Try saving the current form as a template."
+msgstr "لا توجد قوالب محفوظة. جرّب حفظ النموذج الحالي كقالب."
 
 #. source: frappe
 msgid "No search row (short lists)"
@@ -63126,6 +63341,10 @@ msgstr "لا شيء للتغيير"
 #. source: erpnext
 msgid "Nothing to deliver"
 msgstr "لا شيء للتسليم"
+
+#. source: frappe
+msgid "Nothing to migrate"
+msgstr "لا يوجد ما يُرحَّل"
 
 #. source: erpnext
 msgid "Nothing to order from the selected rows"
@@ -65564,6 +65783,10 @@ msgstr "أوامر الشراء المفتوحة + طلبات المواد"
 #. source: frappe
 msgid "Open reference document"
 msgstr "فتح المستند المرجعي"
+
+#. source: frappe
+msgid "Open template"
+msgstr "فتح القالب"
 
 #. source: frappe
 msgid "Open the Desk"
@@ -71802,6 +72025,10 @@ msgid "Please enter a quantity or amount for at least one item."
 msgstr "يرجى إدخال كمية أو مبلغ لصنف واحد على الأقل."
 
 #. source: frappe
+msgid "Please enter a template name"
+msgstr "يرجى إدخال اسم القالب"
+
+#. source: frappe
 msgid "Please enter a valid URL"
 msgstr "يُرجى إدخال رابط صالح"
 
@@ -73272,6 +73499,11 @@ msgstr "يرجى تعيين {0} في منشئ قائمة المواد {1}"
 
 #. source: erpnext
 #, python-brace-format
+msgid "Please set {0} in Company {1}"
+msgstr "يرجى تعيين {0} في الشركة {1}"
+
+#. source: erpnext
+#, python-brace-format
 msgid "Please set {0} in Company {1} or in the Item Defaults of Item {2}"
 msgstr "يرجى ضبط {0} في الشركة {1} أو في الإعدادات الافتراضية للصنف {2}"
 
@@ -74452,6 +74684,10 @@ msgstr "طباعة"
 #. source: hrms
 msgid "Print & Email"
 msgstr "الطباعة والبريد الإلكتروني"
+
+#. source: frappe
+msgid "Print Designer"
+msgstr "مصمم الطباعة"
 
 #. source: frappe
 msgid "Print Documents"
@@ -79876,6 +80112,13 @@ msgid "Replace for them"
 msgstr "الاستبدال نيابةً عنه"
 
 #. source: frappe
+#, python-brace-format
+msgid ""
+"Replace template <strong>{0}</strong> with the current form values? This cannot be "
+"undone."
+msgstr "استبدال القالب <strong>{0}</strong> بقيم النموذج الحالية؟ لا يمكن التراجع عن ذلك."
+
+#. source: frappe
 msgid "Replace the default prompt"
 msgstr "استبدال الموجّه الافتراضي"
 
@@ -79886,6 +80129,10 @@ msgid ""
 msgstr ""
 "استبدال نص الرسالة بنص بديل بعد إرسال البريد الإلكتروني، حتى لا يُحتفظ بالمحتوى "
 "الحساس مثل روابط إعادة تعيين كلمة المرور في قائمة الانتظار."
+
+#. source: frappe
+msgid "Replace with current form values"
+msgstr "استبدال بقيم النموذج الحالية"
 
 #. source: frappe
 #, python-brace-format
@@ -81517,6 +81764,10 @@ msgstr "إعادة محاولة الإرسال"
 #. source: hrms
 msgid "Retry Successful"
 msgstr "نجحت إعادة المحاولة"
+
+#. source: frappe
+msgid "Retry Task"
+msgstr "إعادة محاولة المهمة"
 
 #. source: frappe
 #, python-brace-format
@@ -83252,6 +83503,11 @@ msgstr "الصف رقم {0}: حقلا وقت البدء ووقت الانتها�
 #, python-brace-format
 msgid "Row #{0}: Installation can only be recorded against a submitted Delivery Note"
 msgstr "الصف #{0}: لا يمكن تسجيل التركيب إلا مقابل إشعار تسليم مُرحَّل"
+
+#. source: erpnext
+#, python-brace-format
+msgid "Row #{0}: Item Template {1} cannot be planned."
+msgstr "الصف #{0}: لا يمكن تخطيط قالب الصنف {1}."
 
 #. source: erpnext
 #, python-brace-format
@@ -87072,6 +87328,10 @@ msgid "Save as Draft"
 msgstr "حفظ كمسودة"
 
 #. source: frappe
+msgid "Save as Template"
+msgstr "حفظ كقالب"
+
+#. source: frappe
 msgid "Save as snippet"
 msgstr "حفظ كمقتطف"
 
@@ -89196,6 +89456,10 @@ msgstr "قائمة الأسعار المختارة يجب أن يكون لديه
 msgid "Selected Print Format does not exist."
 msgstr "تنسيق الطباعة المحدد غير موجود."
 
+#. source: frappe
+msgid "Selected Print Format is invalid for this Report."
+msgstr "تنسيق الطباعة المحدد غير صالح لهذا التقرير."
+
 #. source: erpnext
 msgid "Selected Qty Does Not Match Picked Qty"
 msgstr "الكمية المحددة لا تطابق الكمية المنتقاة"
@@ -90796,6 +91060,10 @@ msgstr "تعيين أذونات"
 #. source: erpnext
 msgid "Set Posting Date"
 msgstr "حدد تاريخ النشر"
+
+#. source: frappe
+msgid "Set Print Defaults"
+msgstr "تعيين إعدادات الطباعة الافتراضية"
 
 #. source: erpnext
 msgid "Set Process Loss Item Quantity"
@@ -93813,6 +94081,10 @@ msgid "Some entries were recalculated"
 msgstr "أُعيد احتساب بعض القيود"
 
 #. source: frappe
+msgid "Some formats were not converted"
+msgstr "لم يتم تحويل بعض التنسيقات"
+
+#. source: frappe
 msgid "Some mailboxes require a different Sent Folder Name e.g. \"INBOX.Sent\""
 msgstr "تتطلب بعض صناديق البريد اسم مجلد مرسل مختلفًا على سبيل المثال \"INBOX.Sent\""
 
@@ -94354,6 +94626,11 @@ msgstr "عرض مقسوم في التقارير"
 #. source: erpnext
 msgid "Splits one cost center's amounts across others by percentage."
 msgstr "يوزّع مبالغ مركز تكلفة على مراكز أخرى بالنسب المئوية."
+
+#. source: erpnext
+#, python-brace-format
+msgid "Splitting {0} units of {1}"
+msgstr "جارٍ تقسيم {0} وحدة من {1}"
 
 #. source: erpnext
 #, python-brace-format
@@ -94970,6 +95247,11 @@ msgstr "بدأ {0}"
 msgid "Starting Frappe ..."
 msgstr "جارٍ بدء Frappe..."
 
+#. source: erpnext
+#, python-brace-format
+msgid "Starting a background job to create {0} {1}"
+msgstr "جارٍ بدء مهمة في الخلفية لإنشاء {0} {1}"
+
 #. source: frappe
 msgid "Starting from the default layout instead."
 msgstr "البدء من التخطيط الافتراضي بدلًا من ذلك."
@@ -95230,6 +95512,11 @@ msgstr "ثابت"
 #. source: erpnext
 msgid "Still Open"
 msgstr "لا يزال مفتوحًا"
+
+#. source: frappe
+#, python-brace-format
+msgid "Still used: {0}"
+msgstr "لا يزال مستخدمًا: {0}"
 
 #. source: erpnext
 msgid "Stock"
@@ -99261,6 +99548,26 @@ msgid "Template"
 msgstr "قالب"
 
 #. source: frappe
+#, python-brace-format
+msgid "Template <strong>{0}</strong> applied"
+msgstr "تم تطبيق القالب <strong>{0}</strong>"
+
+#. source: frappe
+#, python-brace-format
+msgid "Template <strong>{0}</strong> deleted"
+msgstr "تم حذف القالب <strong>{0}</strong>"
+
+#. source: frappe
+#, python-brace-format
+msgid "Template <strong>{0}</strong> saved"
+msgstr "تم حفظ القالب <strong>{0}</strong>"
+
+#. source: frappe
+#, python-brace-format
+msgid "Template <strong>{0}</strong> updated"
+msgstr "تم تحديث القالب <strong>{0}</strong>"
+
+#. source: frappe
 msgid "Template Error"
 msgstr "خطأ في القالب"
 
@@ -99299,6 +99606,14 @@ msgstr "نوع القالب"
 #. source: frappe
 msgid "Template Warnings"
 msgstr "تحذيرات القالب"
+
+#. source: frappe
+msgid "Template applied"
+msgstr "تم تطبيق القالب"
+
+#. source: frappe
+msgid "Template not found"
+msgstr "القالب غير موجود"
 
 #. source: frappe
 msgid "Templates"
@@ -102682,6 +102997,15 @@ msgid "These settings are required if 'Custom' LDAP Directory is used"
 msgstr "هذه الإعدادات مطلوبة إذا تم استخدام دليل LDAP 'مخصص'"
 
 #. source: frappe
+#, python-brace-format
+msgid ""
+"These users would share an email: {0}. Change their emails so that each one is "
+"unique, then run migrate again."
+msgstr ""
+"سيشترك هؤلاء المستخدمون في بريد إلكتروني واحد: {0}. غيّر بريدهم الإلكتروني ليكون لكل "
+"منهم بريد فريد، ثم شغّل الترحيل (migrate) مرة أخرى."
+
+#. source: frappe
 msgid ""
 "These values will be automatically updated in transactions and also will be useful to"
 " restrict permissions for this user on transactions containing these values."
@@ -103838,6 +104162,10 @@ msgid ""
 "This sidebar was changed for everyone after you opened it. Reload it and make your "
 "change again."
 msgstr "تغيّر هذا الشريط الجانبي للجميع بعد أن فتحته. أعد تحميله وأجرِ تغييرك مرة أخرى."
+
+#. source: frappe
+msgid "This site has no Print Designer formats."
+msgstr "لا يحتوي هذا الموقع على تنسيقات مصمم الطباعة."
 
 #. source: frappe
 msgid ""
@@ -109484,6 +109812,10 @@ msgstr "استخدام مركز تكلفة التقريب الافتراضي ل�
 msgid "Use Company default Cost Center for Round off"
 msgstr "استخدام مركز تكلفة الشركة الافتراضي للتقريب"
 
+#. source: frappe
+msgid "Use Copy"
+msgstr "استخدام نسخة"
+
 #. source: erpnext
 msgid "Use Default Warehouse"
 msgstr "استخدام المستودع الافتراضي"
@@ -111269,6 +111601,10 @@ msgid "View All Prices"
 msgstr "عرض جميع الأسعار"
 
 #. source: frappe
+msgid "View All Tasks"
+msgstr "عرض جميع المهام"
+
+#. source: frappe
 msgid "View Audit Trail"
 msgstr "عرض سجل التدقيق"
 
@@ -111821,6 +112157,10 @@ msgstr "انتُظر {0} {1} (محاكاة)"
 #. source: frappe
 msgid "Waiting"
 msgstr "بانتظار"
+
+#. source: frappe
+msgid "Waiting for a worker to pick up this task..."
+msgstr "بانتظار أن يتسلّم أحد العمّال هذه المهمة..."
 
 #. source: erpnext
 msgid "Waiting for payment..."
@@ -115952,6 +116292,10 @@ msgid "You need to be Workspace Manager to edit this document"
 msgstr "يجب أن تكون مدير مساحة العمل لتعديل هذا المستند"
 
 #. source: frappe
+msgid "You need to be Workspace Manager to move this layer to another user."
+msgstr "يجب أن تكون مدير مساحة العمل لنقل هذه الطبقة إلى مستخدم آخر."
+
+#. source: frappe
 msgid "You need to be Workspace Manager to reset a workspace."
 msgstr "يجب أن تكون مدير مساحة عمل لإعادة تعيين مساحة عمل."
 
@@ -117905,6 +118249,10 @@ msgstr "مجدول"
 #. source: frappe
 msgid "scope must be 'agent' or 'user'."
 msgstr "يجب أن تكون قيمة scope هي 'agent' أو 'user'."
+
+#. source: hrms
+msgid "section"
+msgstr "القسم"
 
 #. source: frappe
 msgid "select"
@@ -120405,6 +120753,11 @@ msgstr "{0} ليس شرطًا صالحًا: {1}"
 
 #. source: frappe
 #, python-brace-format
+msgid "{0} is not a valid email address."
+msgstr "{0} ليس عنوان بريد إلكتروني صالحًا."
+
+#. source: frappe
+#, python-brace-format
 msgid "{0} is not a valid field of {1}"
 msgstr "{0} ليس حقلاً صالحاً في {1}"
 
@@ -120681,6 +121034,15 @@ msgstr "يُعيَّن {0} من المستندات المرتبطة بالزبو
 #, python-brace-format
 msgid "{0} is set from the opportunity's quotations"
 msgstr "يُعيَّن {0} من عروض الأسعار الخاصة بالفرصة"
+
+#. source: frappe
+#, python-brace-format
+msgid ""
+"{0} is shipped by an app and can only be edited in developer mode. An app adds a kind"
+" of sidebar item by shipping this record with the code that draws it."
+msgstr ""
+"{0} مُضمَّن في أحد التطبيقات ولا يمكن تعديله إلا في وضع المطوّر. يضيف التطبيق نوعًا "
+"من عناصر الشريط الجانبي بتضمين هذا السجل مع الشيفرة التي ترسمه."
 
 #. source: frappe
 #, python-brace-format
@@ -121190,6 +121552,11 @@ msgstr "لم يعد لـ {0} شريط؛ أُزيل شريط الإرساء ال�
 
 #. source: frappe
 #, python-brace-format
+msgid "{0} now prints with {1}"
+msgstr "يُطبع {0} الآن باستخدام {1}"
+
+#. source: frappe
+#, python-brace-format
 msgid "{0} of 1 record"
 msgstr "{0} من سجل واحد"
 
@@ -121489,6 +121856,11 @@ msgstr "يتم استلام {0} كمية من الصنف {1} في المستود
 
 #. source: frappe
 #, python-brace-format
+msgid "{0} queued"
+msgstr "{0} في قائمة الانتظار"
+
+#. source: frappe
+#, python-brace-format
 msgid "{0} queued for {1}"
 msgstr "أُضيف {0} إلى قائمة الانتظار لـ {1}"
 
@@ -121784,6 +122156,11 @@ msgstr "حجم {0} تجاوز الحد الأقصى المسموح."
 #, python-brace-format
 msgid "{0} skipped"
 msgstr "متخطى: {0}"
+
+#. source: frappe
+#, python-brace-format
+msgid "{0} started"
+msgstr "بدأ {0}"
 
 #. source: erpnext
 #, python-brace-format
@@ -122774,6 +123151,11 @@ msgstr "{0}."
 #, python-brace-format
 msgid "{0}. Check error log for more details."
 msgstr "{0}. راجع سجل الأخطاء لمزيد من التفاصيل."
+
+#. source: frappe
+#, python-brace-format
+msgid "{0}. The details are in the Error Log."
+msgstr "{0}. التفاصيل في سجل الأخطاء."
 
 #. source: erpnext
 #, python-brace-format

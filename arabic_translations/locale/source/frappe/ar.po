@@ -52458,3 +52458,325 @@ msgctxt "Scheduled Job Log"
 msgid "Complete"
 msgstr "مكتمل"
 
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Could not reach the server. Please try again."
+msgstr "تعذّر الوصول إلى الخادم. يرجى المحاولة مرة أخرى."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Invalid YouTube video ID"
+msgstr "معرّف فيديو يوتيوب غير صالح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Background Tasks"
+msgstr "المهام في الخلفية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} queued"
+msgstr "{0} في قائمة الانتظار"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} started"
+msgstr "بدأ {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No background tasks"
+msgstr "لا توجد مهام في الخلفية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Looks like there are no background tasks running or completed recently."
+msgstr "يبدو أنه لا توجد مهام في الخلفية قيد التشغيل أو مكتملة مؤخرًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "View All Tasks"
+msgstr "عرض جميع المهام"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Save as Template"
+msgstr "حفظ كقالب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Apply template <strong>{0}</strong>? This will modify the current document."
+msgstr "تطبيق القالب <strong>{0}</strong>؟ سيؤدي ذلك إلى تعديل المستند الحالي."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Replace template <strong>{0}</strong> with the current form values? This cannot be "
+"undone."
+msgstr "استبدال القالب <strong>{0}</strong> بقيم النموذج الحالية؟ لا يمكن التراجع عن ذلك."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No data to save. Change at least one field first."
+msgstr "لا توجد بيانات للحفظ. غيّر حقلًا واحدًا على الأقل أولًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Template <strong>{0}</strong> updated"
+msgstr "تم تحديث القالب <strong>{0}</strong>"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Delete template <strong>{0}</strong>?"
+msgstr "حذف القالب <strong>{0}</strong>؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Template <strong>{0}</strong> deleted"
+msgstr "تم حذف القالب <strong>{0}</strong>"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Please enter a template name"
+msgstr "يرجى إدخال اسم القالب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No data to save. Change at least one field before saving."
+msgstr "لا توجد بيانات للحفظ. غيّر حقلًا واحدًا على الأقل قبل الحفظ."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Template <strong>{0}</strong> saved"
+msgstr "تم حفظ القالب <strong>{0}</strong>"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No saved templates. Try saving the current form as a template."
+msgstr "لا توجد قوالب محفوظة. جرّب حفظ النموذج الحالي كقالب."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Replace with current form values"
+msgstr "استبدال بقيم النموذج الحالية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Open template"
+msgstr "فتح القالب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Delete template"
+msgstr "حذف القالب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Template not found"
+msgstr "القالب غير موجود"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Template <strong>{0}</strong> applied"
+msgstr "تم تطبيق القالب <strong>{0}</strong>"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Template applied"
+msgstr "تم تطبيق القالب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Migrate Print Designer Formats"
+msgstr "ترحيل تنسيقات مصمم الطباعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Convert All"
+msgstr "تحويل الكل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Converting turns a Print Designer format into a print format editor format with the "
+"same name, so everything that prints with it keeps working. Convert shows both side "
+"by side first."
+msgstr ""
+"يحوّل التحويلُ تنسيقَ مصمم الطباعة إلى تنسيق في محرر تنسيقات الطباعة بالاسم نفسه، "
+"فيستمر عمل كل ما يُطبع به. يعرض زر التحويل الاثنين جنبًا إلى جنب أولًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Nothing to migrate"
+msgstr "لا يوجد ما يُرحَّل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "This site has no Print Designer formats."
+msgstr "لا يحتوي هذا الموقع على تنسيقات مصمم الطباعة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Converted to {0}"
+msgstr "تم التحويل إلى {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Still used: {0}"
+msgstr "لا يزال مستخدمًا: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Use Copy"
+msgstr "استخدام نسخة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Delete Design"
+msgstr "حذف التصميم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Convert"
+msgstr "تحويل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Convert {0}"
+msgstr "تحويل {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Print Designer"
+msgstr "مصمم الطباعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "After converting"
+msgstr "بعد التحويل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Converted {0}"
+msgstr "تم تحويل {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} now prints with {1}"
+msgstr "يُطبع {0} الآن باستخدام {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Delete the Print Designer design of <b>{0}</b>?"
+msgstr "حذف تصميم مصمم الطباعة لـ <b>{0}</b>؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Deleted the Print Designer design of {0}"
+msgstr "تم حذف تصميم مصمم الطباعة لـ {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Converted with changes"
+msgstr "تم التحويل مع تغييرات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Convert every Print Designer format on this list?"
+msgstr "تحويل جميع تنسيقات مصمم الطباعة في هذه القائمة؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Converted 1 format"
+msgstr "تم تحويل تنسيق واحد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Converted {0} formats"
+msgstr "تم تحويل {0} من التنسيقات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Some formats were not converted"
+msgstr "لم يتم تحويل بعض التنسيقات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0}. The details are in the Error Log."
+msgstr "{0}. التفاصيل في سجل الأخطاء."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"These users would share an email: {0}. Change their emails so that each one is "
+"unique, then run migrate again."
+msgstr ""
+"سيشترك هؤلاء المستخدمون في بريد إلكتروني واحد: {0}. غيّر بريدهم الإلكتروني ليكون لكل "
+"منهم بريد فريد، ثم شغّل الترحيل (migrate) مرة أخرى."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Administrator's email changed from {0} to {1}, because another user has the same "
+"email."
+msgstr "تم تغيير البريد الإلكتروني للمسؤول من {0} إلى {1}، لأن مستخدمًا آخر لديه البريد نفسه."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Administrator won't get mail until it has a real address."
+msgstr "لن يتلقى المسؤول أي بريد حتى يكون له عنوان حقيقي."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Administrator can still sign in with the authenticator app, but resetting "
+"Administrator's two-factor authentication needs a real email address. Set one, such "
+"as {0}."
+msgstr ""
+"لا يزال بإمكان المسؤول تسجيل الدخول بتطبيق المصادقة، لكن إعادة تعيين المصادقة "
+"الثنائية للمسؤول تتطلب بريدًا إلكترونيًا حقيقيًا. عيّن واحدًا، مثل {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Administrator's two-factor authentication codes are sent by email, so Administrator "
+"can't sign in until it has a real email address. Sign in as Administrator without 2FA"
+" (e.g. {0}) and set one, such as {1}."
+msgstr ""
+"تُرسل رموز المصادقة الثنائية للمسؤول عبر البريد الإلكتروني، لذا لا يمكن للمسؤول تسجيل"
+" الدخول حتى يكون له بريد حقيقي. سجّل الدخول كمسؤول دون المصادقة الثنائية (مثل {0}) "
+"وعيّن بريدًا، مثل {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "You need to be Workspace Manager to move this layer to another user."
+msgstr "يجب أن تكون مدير مساحة العمل لنقل هذه الطبقة إلى مستخدم آخر."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"{0} is shipped by an app and can only be edited in developer mode. An app adds a kind"
+" of sidebar item by shipping this record with the code that draws it."
+msgstr ""
+"{0} مُضمَّن في أحد التطبيقات ولا يمكن تعديله إلا في وضع المطوّر. يضيف التطبيق نوعًا "
+"من عناصر الشريط الجانبي بتضمين هذا السجل مع الشيفرة التي ترسمه."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Invalid Key"
+msgstr "مفتاح غير صالح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Invalid Field"
+msgstr "حقل غير صالح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "A pending rename involving {0} is still being applied. Please try again later."
+msgstr "لا تزال عملية إعادة تسمية معلّقة تخص {0} قيد التطبيق. يرجى المحاولة لاحقًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is not a valid email address."
+msgstr "{0} ليس عنوان بريد إلكتروني صالحًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Selected Print Format is invalid for this Report."
+msgstr "تنسيق الطباعة المحدد غير صالح لهذا التقرير."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Set Print Defaults"
+msgstr "تعيين إعدادات الطباعة الافتراضية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Icon Name can only contain letters, numbers, hyphens and underscores"
+msgstr "لا يمكن أن يحتوي اسم الأيقونة إلا على أحرف وأرقام وشرطات وشرطات سفلية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Content must be a single <svg> element"
+msgstr "يجب أن يكون المحتوى عنصر <svg> واحدًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "An icon named {0} already ships with the desk, and it takes precedence."
+msgstr "توجد أيقونة باسم {0} مُضمَّنة بالفعل في سطح المكتب، ولها الأولوية."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Retry Task"
+msgstr "إعادة محاولة المهمة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Waiting for a worker to pick up this task..."
+msgstr "بانتظار أن يتسلّم أحد العمّال هذه المهمة..."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Cancel Task"
+msgstr "إلغاء المهمة"
+
