@@ -296,7 +296,7 @@ msgstr "الجداول الفرعية التي سيتم حذفها أيضاً"
 #: erpnext/accounts/doctype/bank_clearance/bank_clearance.py:171
 #, python-brace-format
 msgid "Clearance date changed from {0} to {1} via Bank Clearance Tool"
-msgstr "تم تغيير تاريخ المقاصة من {0} إلى {1} عبر أداة المقاصة البنكية"
+msgstr "تم تغيير تاريخ المقاصة من {0} إلى {1} عبر أداة المقاصة المصرفية"
 
 #. Description of the 'Reset Raw Materials Table' (Button) field in DocType
 #. 'Subcontracting Receipt'
@@ -2446,7 +2446,7 @@ msgstr "<div class=\"columnHeading\">تفاصيل أخرى</div>"
 #. Reconciliation Tool'
 #: erpnext/accounts/doctype/bank_reconciliation_tool/bank_reconciliation_tool.json
 msgid "<div class=\"text-muted text-center\">No Matching Bank Transactions Found</div>"
-msgstr "<div class=\"text-muted text-center\">لم يتم العثور على معاملات بنكية مطابقة</div>"
+msgstr "<div class=\"text-muted text-center\">لم يتم العثور على معاملات مصرفية مطابقة</div>"
 
 #: erpnext/public/js/bank_reconciliation_tool/dialog_manager.js:262
 #, python-brace-format
@@ -6580,7 +6580,7 @@ msgstr "تفقيط المبلغ"
 #. Request'
 #: erpnext/accounts/doctype/payment_request/payment_request.json
 msgid "Amount in party's bank account currency"
-msgstr "المبلغ بعملة الحساب البنكي للطرف"
+msgstr "المبلغ بعملة الحساب المصرفي للطرف"
 
 #. Description of the 'Amount' (Currency) field in DocType 'Payment Request'
 #: erpnext/accounts/doctype/payment_request/payment_request.json
@@ -8179,7 +8179,7 @@ msgstr "إغلاق تلقائي للفرصة التي تم الرد عليها �
 #. DocType 'Accounts Settings'
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
 msgid "Auto match and set the Party in Bank Transactions"
-msgstr "مطابقة وتعيين الطرف تلقائيًا في المعاملات البنكية"
+msgstr "مطابقة وتعيين الطرف تلقائيًا في المعاملات المصرفية"
 
 #. Label of the reorder_section (Section Break) field in DocType 'Item'
 #: erpnext/stock/doctype/item/item.json
@@ -8988,18 +8988,18 @@ msgstr "يجب أن يكون الرصيد"
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.py:99
 #: erpnext/setup/doctype/employee/employee.json
 msgid "Bank"
-msgstr "بنك"
+msgstr "مصرف"
 
 #. Label of the bank_cash_account (Link) field in DocType 'Payment
 #. Reconciliation'
 #: erpnext/accounts/doctype/payment_reconciliation/payment_reconciliation.json
 msgid "Bank / Cash Account"
-msgstr "حساب البنك / النقدية"
+msgstr "حساب المصرف / النقدية"
 
 #. Label of the bank_ac_no (Data) field in DocType 'Employee'
 #: erpnext/setup/doctype/employee/employee.json
 msgid "Bank A/C No."
-msgstr "رقم الحساب البنكي."
+msgstr "رقم الحساب المصرفي."
 
 #. Name of a DocType
 #. Label of the bank_account (Link) field in DocType 'Bank Clearance'
@@ -9027,7 +9027,7 @@ msgstr "رقم الحساب البنكي."
 #: erpnext/accounts/report/cheques_and_deposits_incorrectly_cleared/cheques_and_deposits_incorrectly_cleared.js:16
 #: erpnext/accounts/workspace/invoicing/invoicing.json
 msgid "Bank Account"
-msgstr "حساب بنكي"
+msgstr "حساب مصرفي"
 
 #. Label of the bank_account_details (Section Break) field in DocType 'Payment
 #. Order Reference'
@@ -9035,13 +9035,13 @@ msgstr "حساب بنكي"
 #: erpnext/accounts/doctype/payment_order_reference/payment_order_reference.json
 #: erpnext/accounts/doctype/payment_request/payment_request.json
 msgid "Bank Account Details"
-msgstr "تفاصيل الحساب البنكي"
+msgstr "تفاصيل الحساب المصرفي"
 
 #. Label of the bank_account_info (Section Break) field in DocType 'Bank
 #. Guarantee'
 #: erpnext/accounts/doctype/bank_guarantee/bank_guarantee.json
 msgid "Bank Account Info"
-msgstr "معلومات الحساب البنكي"
+msgstr "معلومات الحساب المصرفي"
 
 #. Label of the bank_account_no (Data) field in DocType 'Bank Account'
 #. Label of the bank_account_no (Data) field in DocType 'Bank Guarantee'
@@ -9052,67 +9052,67 @@ msgstr "معلومات الحساب البنكي"
 #: erpnext/accounts/doctype/payment_entry/payment_entry.json
 #: erpnext/accounts/doctype/payment_request/payment_request.json
 msgid "Bank Account No"
-msgstr "رقم الحساب البنكي"
+msgstr "رقم الحساب المصرفي"
 
 #. Name of a DocType
 #: erpnext/accounts/doctype/bank_account_subtype/bank_account_subtype.json
 msgid "Bank Account Subtype"
-msgstr "نوع فرعي لحساب بنكي"
+msgstr "نوع فرعي لحساب مصرفي"
 
 #. Name of a DocType
 #: erpnext/accounts/doctype/bank_account_type/bank_account_type.json
 msgid "Bank Account Type"
-msgstr "نوع حساب بنكي"
+msgstr "نوع حساب مصرفي"
 
 #: erpnext/accounts/doctype/bank_transaction/bank_transaction.py:379
 #, python-brace-format
 msgid "Bank Account {} in Bank Transaction {} is not matching with Bank Account {}"
-msgstr "الحساب البنكي {} في المعاملة البنكية {} لا يتطابق مع الحساب البنكي {}"
+msgstr "الحساب المصرفي {} في المعاملة المصرفية {} لا يتطابق مع الحساب المصرفي {}"
 
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts.py:15
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts_with_account_number.py:20
 msgid "Bank Accounts"
-msgstr "حسابات بنكية"
+msgstr "حسابات مصرفية"
 
 #. Label of the bank_balance (Check) field in DocType 'Email Digest'
 #: erpnext/setup/doctype/email_digest/email_digest.json
 msgid "Bank Balance"
-msgstr "الرصيد البنكي"
+msgstr "الرصيد المصرفي"
 
 #. Label of the bank_charges (Currency) field in DocType 'Invoice Discounting'
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts.py:133
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts_with_account_number.py:219
 #: erpnext/accounts/doctype/invoice_discounting/invoice_discounting.json
 msgid "Bank Charges"
-msgstr "الرسوم البنكية"
+msgstr "الرسوم المصرفية"
 
 #. Label of the bank_charges_account (Link) field in DocType 'Invoice
 #. Discounting'
 #: erpnext/accounts/doctype/invoice_discounting/invoice_discounting.json
 msgid "Bank Charges Account"
-msgstr "حساب الرسوم البنكية"
+msgstr "حساب الرسوم المصرفية"
 
 #. Name of a DocType
 #. Label of a Link in the Invoicing Workspace
 #: erpnext/accounts/doctype/bank_clearance/bank_clearance.json
 #: erpnext/accounts/workspace/invoicing/invoicing.json
 msgid "Bank Clearance"
-msgstr "مقاصة بنكية"
+msgstr "مقاصة مصرفية"
 
 #. Name of a DocType
 #: erpnext/accounts/doctype/bank_clearance_detail/bank_clearance_detail.json
 msgid "Bank Clearance Detail"
-msgstr "تفاصيل المقاصة البنكية"
+msgstr "تفاصيل المقاصة المصرفية"
 
 #. Name of a report
 #: erpnext/accounts/report/bank_clearance_summary/bank_clearance_summary.json
 msgid "Bank Clearance Summary"
-msgstr "ملخص المقاصة البنكية"
+msgstr "ملخص المقاصة المصرفية"
 
 #. Label of the credit_balance (Check) field in DocType 'Email Digest'
 #: erpnext/setup/doctype/email_digest/email_digest.json
 msgid "Bank Credit Balance"
-msgstr "الرصيد الدائن للبنك"
+msgstr "الرصيد الدائن للمصرف"
 
 #. Label of the bank_details_section (Section Break) field in DocType 'Bank'
 #. Label of the bank_details_section (Section Break) field in DocType
@@ -9121,11 +9121,11 @@ msgstr "الرصيد الدائن للبنك"
 #: erpnext/accounts/doctype/bank/bank_dashboard.py:7
 #: erpnext/setup/doctype/employee/employee.json
 msgid "Bank Details"
-msgstr "تفاصيل البنك"
+msgstr "تفاصيل المصرف"
 
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:260
 msgid "Bank Draft"
-msgstr "حوالة بنكية"
+msgstr "حوالة مصرفية"
 
 #. Option for the 'Entry Type' (Select) field in DocType 'Journal Entry'
 #. Option for the 'Journal Entry Type' (Select) field in DocType 'Journal Entry
@@ -9133,22 +9133,22 @@ msgstr "حوالة بنكية"
 #: erpnext/accounts/doctype/journal_entry/journal_entry.json
 #: erpnext/accounts/doctype/journal_entry_template/journal_entry_template.json
 msgid "Bank Entry"
-msgstr "قيد بنكي"
+msgstr "قيد مصرفي"
 
 #. Name of a DocType
 #: erpnext/accounts/doctype/bank_guarantee/bank_guarantee.json
 msgid "Bank Guarantee"
-msgstr "ضمان بنكي"
+msgstr "ضمان مصرفي"
 
 #. Label of the bank_guarantee_number (Data) field in DocType 'Bank Guarantee'
 #: erpnext/accounts/doctype/bank_guarantee/bank_guarantee.json
 msgid "Bank Guarantee Number"
-msgstr "رقم ضمان البنك"
+msgstr "رقم ضمان المصرف"
 
 #. Label of the bg_type (Select) field in DocType 'Bank Guarantee'
 #: erpnext/accounts/doctype/bank_guarantee/bank_guarantee.json
 msgid "Bank Guarantee Type"
-msgstr "نوع الضمان البنكي"
+msgstr "نوع الضمان المصرفي"
 
 #. Label of the bank_name (Data) field in DocType 'Bank'
 #. Label of the bank_name (Data) field in DocType 'Cheque Print Template'
@@ -9157,7 +9157,7 @@ msgstr "نوع الضمان البنكي"
 #: erpnext/accounts/doctype/cheque_print_template/cheque_print_template.json
 #: erpnext/setup/doctype/employee/employee.json
 msgid "Bank Name"
-msgstr "اسم البنك"
+msgstr "اسم المصرف"
 
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts.py:179
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts_with_account_number.py:309
@@ -9170,95 +9170,95 @@ msgstr "حساب السحب على المكشوف"
 #: erpnext/accounts/report/bank_reconciliation_statement/bank_reconciliation_statement.json
 #: erpnext/accounts/workspace/invoicing/invoicing.json
 msgid "Bank Reconciliation Statement"
-msgstr "بيان تسوية حساب بنكية"
+msgstr "بيان تسوية حساب مصرفية"
 
 #. Name of a DocType
 #. Label of a Link in the Invoicing Workspace
 #: erpnext/accounts/doctype/bank_reconciliation_tool/bank_reconciliation_tool.json
 #: erpnext/accounts/workspace/invoicing/invoicing.json
 msgid "Bank Reconciliation Tool"
-msgstr "أداة تسوية بنكية"
+msgstr "أداة تسوية مصرفية"
 
 #. Name of a DocType
 #: erpnext/accounts/doctype/bank_statement_import/bank_statement_import.json
 msgid "Bank Statement Import"
-msgstr "استيراد كشف حساب بنكي"
+msgstr "استيراد كشف حساب مصرفي"
 
 #: erpnext/accounts/report/bank_reconciliation_statement/bank_reconciliation_statement.py:40
 msgid "Bank Statement balance as per General Ledger"
-msgstr "كشف رصيد الحساب البنكي وفقا لدفتر الأستاذ العام"
+msgstr "كشف رصيد الحساب المصرفي وفقا لدفتر الأستاذ العام"
 
 #. Name of a DocType
 #: erpnext/accounts/doctype/bank_transaction/bank_transaction.json
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.js:32
 msgid "Bank Transaction"
-msgstr "معاملة بنكية"
+msgstr "معاملة مصرفية"
 
 #. Label of the bank_transaction_mapping (Table) field in DocType 'Bank'
 #. Name of a DocType
 #: erpnext/accounts/doctype/bank/bank.json
 #: erpnext/accounts/doctype/bank_transaction_mapping/bank_transaction_mapping.json
 msgid "Bank Transaction Mapping"
-msgstr "رسم المعاملات البنكية"
+msgstr "رسم المعاملات المصرفية"
 
 #. Name of a DocType
 #: erpnext/accounts/doctype/bank_transaction_payments/bank_transaction_payments.json
 msgid "Bank Transaction Payments"
-msgstr "مدفوعات المعاملات البنكية"
+msgstr "مدفوعات المعاملات المصرفية"
 
 #: erpnext/public/js/bank_reconciliation_tool/dialog_manager.js:508
 #, python-brace-format
 msgid "Bank Transaction {0} Matched"
-msgstr "تمت مطابقة المعاملة البنكية {0}"
+msgstr "تمت مطابقة المعاملة المصرفية {0}"
 
 #: erpnext/public/js/bank_reconciliation_tool/dialog_manager.js:557
 #, python-brace-format
 msgid "Bank Transaction {0} added as Journal Entry"
-msgstr "تمت إضافة المعاملة البنكية {0} كقيد يومية"
+msgstr "تمت إضافة المعاملة المصرفية {0} كقيد يومية"
 
 #: erpnext/public/js/bank_reconciliation_tool/dialog_manager.js:532
 #, python-brace-format
 msgid "Bank Transaction {0} added as Payment Entry"
-msgstr "تمت إضافة المعاملة البنكية {0} كقيد دفع"
+msgstr "تمت إضافة المعاملة المصرفية {0} كقيد دفع"
 
 #: erpnext/accounts/doctype/bank_transaction/bank_transaction.py:150
 #, python-brace-format
 msgid "Bank Transaction {0} is already fully reconciled"
-msgstr "المعاملة البنكية {0} مسواة بالكامل بالفعل"
+msgstr "المعاملة المصرفية {0} مسواة بالكامل بالفعل"
 
 #: erpnext/public/js/bank_reconciliation_tool/dialog_manager.js:577
 #, python-brace-format
 msgid "Bank Transaction {0} updated"
-msgstr "تم تحديث المعاملة البنكية {0}"
+msgstr "تم تحديث المعاملة المصرفية {0}"
 
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:575
 #, python-brace-format
 msgid "Bank account cannot be named as {0}"
-msgstr "لا يمكن تسمية الحساب البنكي باسم {0}"
+msgstr "لا يمكن تسمية الحساب المصرفي باسم {0}"
 
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.py:146
 #, python-brace-format
 msgid "Bank account {0} already exists and could not be created again"
-msgstr "الحساب البنكي {0} موجود بالفعل ولا يمكن إنشاؤه مرة أخرى"
+msgstr "الحساب المصرفي {0} موجود بالفعل ولا يمكن إنشاؤه مرة أخرى"
 
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.js:158
 msgid "Bank accounts added"
-msgstr "الحسابات البنكية المضافة"
+msgstr "الحسابات المصرفية المضافة"
 
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.py:311
 msgid "Bank transaction creation error"
-msgstr "خطأ في إنشاء معاملة البنك"
+msgstr "خطأ في إنشاء معاملة المصرف"
 
 #. Label of the bank_cash_account (Link) field in DocType 'Process Payment
 #. Reconciliation'
 #: erpnext/accounts/doctype/process_payment_reconciliation/process_payment_reconciliation.json
 msgid "Bank/Cash Account"
-msgstr "حساب البنك/النقدية"
+msgstr "حساب المصرف/النقدية"
 
 #: erpnext/accounts/doctype/process_payment_reconciliation/process_payment_reconciliation.py:60
 #, python-brace-format
 msgid "Bank/Cash Account {0} doesn't belong to company {1}"
-msgstr "حساب البنك/النقدية {0} لا ينتمي إلى الشركة {1}"
+msgstr "حساب المصرف/النقدية {0} لا ينتمي إلى الشركة {1}"
 
 #. Label of the banking_section (Section Break) field in DocType 'Accounts
 #. Settings'
@@ -9267,7 +9267,7 @@ msgstr "حساب البنك/النقدية {0} لا ينتمي إلى الشرك
 #: erpnext/accounts/workspace/invoicing/invoicing.json
 #: erpnext/setup/setup_wizard/data/industry_type.txt:8
 msgid "Banking"
-msgstr "خدمات بنكية"
+msgstr "خدمات مصرفية"
 
 #. Label of the barcode_type (Select) field in DocType 'Item Barcode'
 #: erpnext/stock/doctype/item_barcode/item_barcode.json
@@ -10658,7 +10658,7 @@ msgstr "المبلغ المحتسب"
 
 #: erpnext/accounts/report/bank_reconciliation_statement/bank_reconciliation_statement.py:53
 msgid "Calculated Bank Statement balance"
-msgstr "حساب رصيد الحساب البنكي"
+msgstr "حساب رصيد الحساب المصرفي"
 
 #. Name of a report
 #: erpnext/accounts/report/calculated_discount_mismatch/calculated_discount_mismatch.json
@@ -11423,7 +11423,7 @@ msgstr "النقدية الحاضرة"
 
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.py:322
 msgid "Cash or Bank Account is mandatory for making payment entry"
-msgstr "الحساب النقدي أو البنكي مطلوب لعمل مدخل بيع"
+msgstr "الحساب النقدي أو المصرفي مطلوب لعمل مدخل بيع"
 
 #. Label of the cash_bank_account (Link) field in DocType 'POS Invoice'
 #. Label of the cash_bank_account (Link) field in DocType 'Purchase Invoice'
@@ -11432,7 +11432,7 @@ msgstr "الحساب النقدي أو البنكي مطلوب لعمل مدخل
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.json
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.json
 msgid "Cash/Bank Account"
-msgstr "حساب النقد / البنك"
+msgstr "حساب النقد / المصرف"
 
 #. Label of the user (Link) field in DocType 'POS Closing Entry'
 #. Label of the user (Link) field in DocType 'POS Opening Entry'
@@ -12118,7 +12118,7 @@ msgstr "الرصيد الختامي"
 
 #: erpnext/public/js/bank_reconciliation_tool/number_card.js:18
 msgid "Closing Balance as per Bank Statement"
-msgstr "رصيد الإقفال حسب كشف الحساب البنكي"
+msgstr "رصيد الإقفال حسب كشف الحساب المصرفي"
 
 #: erpnext/public/js/bank_reconciliation_tool/number_card.js:24
 msgid "Closing Balance as per ERP"
@@ -12186,7 +12186,7 @@ msgstr "اللون"
 #. Label of the file_field (Data) field in DocType 'Bank Transaction Mapping'
 #: erpnext/accounts/doctype/bank_transaction_mapping/bank_transaction_mapping.json
 msgid "Column in Bank File"
-msgstr "العمود في ملف البنك"
+msgstr "العمود في ملف المصرف"
 
 #: erpnext/accounts/doctype/chart_of_accounts_importer/chart_of_accounts_importer.py:52
 msgid ""
@@ -12797,7 +12797,7 @@ msgstr "اسم عنوان الشركة"
 #: erpnext/accounts/doctype/payment_entry/payment_entry.json
 #: erpnext/accounts/doctype/payment_order/payment_order.json
 msgid "Company Bank Account"
-msgstr "حساب بنك الشركة"
+msgstr "حساب مصرف الشركة"
 
 #. Label of the company_billing_address_section (Section Break) field in
 #. DocType 'Purchase Invoice'
@@ -14178,7 +14178,7 @@ msgstr ""
 
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.py:353
 msgid "Could not detect the Company for updating Bank Accounts"
-msgstr "تعذر اكتشاف الشركة لتحديث الحسابات البنكية"
+msgstr "تعذر اكتشاف الشركة لتحديث الحسابات المصرفية"
 
 #: erpnext/assets/doctype/asset_shift_allocation/asset_shift_allocation.py:128
 #, python-brace-format
@@ -16413,7 +16413,7 @@ msgstr "لم يتم العثور على قائمة المواد الافتراض
 #. Label of the default_bank_account (Link) field in DocType 'Company'
 #: erpnext/setup/doctype/company/company.json
 msgid "Default Bank Account"
-msgstr "حساب البنك الافتراضي"
+msgstr "حساب المصرف الافتراضي"
 
 #. Label of the billing_rate (Currency) field in DocType 'Activity Type'
 #: erpnext/projects/doctype/activity_type/activity_type.json
@@ -16463,7 +16463,7 @@ msgstr "الشركة الافتراضية"
 #: erpnext/buying/doctype/supplier/supplier.json
 #: erpnext/selling/doctype/customer/customer.json
 msgid "Default Company Bank Account"
-msgstr "الحساب البنكي الافتراضي للشركة"
+msgstr "الحساب المصرفي الافتراضي للشركة"
 
 #. Label of the cost_center (Link) field in DocType 'Project'
 #. Label of the cost_center (Link) field in DocType 'Company'
@@ -17336,7 +17336,7 @@ msgstr "كمية الطلب"
 
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:542
 msgid "Demo Bank Account"
-msgstr "حساب بنكي تجريبي"
+msgstr "حساب مصرفي تجريبي"
 
 #. Label of the demo_company (Link) field in DocType 'Global Defaults'
 #: erpnext/setup/doctype/global_defaults/global_defaults.json
@@ -19690,7 +19690,7 @@ msgstr "أدخل كل رقم تسلسلي في سطر جديد"
 
 #: erpnext/accounts/doctype/bank_guarantee/bank_guarantee.py:51
 msgid "Enter the Bank Guarantee Number before submitting."
-msgstr "أدخل رقم الضمان البنكي قبل الترحيل."
+msgstr "أدخل رقم الضمان المصرفي قبل الترحيل."
 
 #: erpnext/manufacturing/doctype/routing/routing.js:93
 msgid ""
@@ -19712,7 +19712,7 @@ msgstr "أدخل اسم المستفيد قبل الترحيل."
 
 #: erpnext/accounts/doctype/bank_guarantee/bank_guarantee.py:55
 msgid "Enter the name of the bank or lending institution before submitting."
-msgstr "أدخل اسم البنك أو المؤسسة المقرضة قبل الترحيل."
+msgstr "أدخل اسم المصرف أو المؤسسة المقرضة قبل الترحيل."
 
 #: erpnext/stock/doctype/item/item.js:1067
 msgid "Enter the opening stock units."
@@ -19801,7 +19801,7 @@ msgstr "حدث خطأ أثناء تقييم صيغة المعايير"
 #: erpnext/accounts/doctype/bank_transaction/bank_transaction.py:310
 #, python-brace-format
 msgid "Error in party matching for Bank Transaction {0}"
-msgstr "خطأ في مطابقة الطرف للمعاملة البنكية {0}"
+msgstr "خطأ في مطابقة الطرف للمعاملة المصرفية {0}"
 
 #: erpnext/assets/doctype/asset/depreciation.py:319
 msgid "Error while posting depreciation entries"
@@ -20402,7 +20402,7 @@ msgstr "تصدير الفواتير الإلكترونية"
 #. DocType 'Bank Transaction'
 #: erpnext/accounts/doctype/bank_transaction/bank_transaction.json
 msgid "Extended Bank Statement"
-msgstr "كشف حساب بنكي موسع"
+msgstr "كشف حساب مصرفي موسع"
 
 #. Label of the external_work_history (Table) field in DocType 'Employee'
 #: erpnext/setup/doctype/employee/employee.json
@@ -20646,7 +20646,7 @@ msgstr "ربط الحقول"
 #. Transaction Mapping'
 #: erpnext/accounts/doctype/bank_transaction_mapping/bank_transaction_mapping.json
 msgid "Field in Bank Transaction"
-msgstr "الحقل في المعاملات البنكية"
+msgstr "الحقل في المعاملات المصرفية"
 
 #. Description of the 'Do not update variants on save' (Check) field in DocType
 #. 'Item Variant Settings'
@@ -23430,7 +23430,7 @@ msgstr "ط - ك"
 #: erpnext/accounts/doctype/payment_request/payment_request.json
 #: erpnext/setup/doctype/employee/employee.json
 msgid "IBAN"
-msgstr "رقم الحساب البنكي"
+msgstr "رقم الحساب المصرفي"
 
 #: erpnext/setup/doctype/transaction_deletion_record/transaction_deletion_record.js:93
 msgid "IMPORTANT: Create a backup before proceeding!"
@@ -28791,7 +28791,7 @@ msgstr "خيارات الارتباط"
 
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.js:15
 msgid "Link a new bank account"
-msgstr "ربط حساب بنكي جديد"
+msgstr "ربط حساب مصرفي جديد"
 
 #. Description of the 'Sub Procedure' (Link) field in DocType 'Quality
 #. Procedure Process'
@@ -31182,7 +31182,7 @@ msgid ""
 "Must be a publicly accessible Google Sheets URL and adding Bank Account column is "
 "necessary for importing via Google Sheets"
 msgstr ""
-"يجب أن يكون عنوان URL لـ Google Sheets متاحًا للعامة، كما أن إضافة عمود حساب البنك "
+"يجب أن يكون عنوان URL لـ Google Sheets متاحًا للعامة، كما أن إضافة عمود حساب المصرف "
 "ضروري للاستيراد عبر Google Sheets"
 
 #. Label of the mute_email (Check) field in DocType 'Payment Request'
@@ -31869,7 +31869,7 @@ msgstr "لا توجد أصناف مع جدول المواد."
 
 #: erpnext/accounts/doctype/bank_reconciliation_tool/bank_reconciliation_tool.js:15
 msgid "No Matching Bank Transactions Found"
-msgstr "لم يتم العثور على معاملات بنكية مطابقة"
+msgstr "لم يتم العثور على معاملات مصرفية مطابقة"
 
 #: erpnext/public/js/templates/crm_notes.html:46
 msgid "No Notes"
@@ -32378,7 +32378,7 @@ msgstr "ملاحظة: تمت إضافة الصنف {0} عدة مرات"
 
 #: erpnext/controllers/accounts_controller.py:708
 msgid "Note: Payment Entry will not be created since 'Cash or Bank Account' was not specified"
-msgstr "ملاحظة: لن يتم إنشاء قيد الدفع نظرا لأن \" حساب النقد أو البنك\" لم يتم تحديده"
+msgstr "ملاحظة: لن يتم إنشاء قيد الدفع نظرا لأن \" حساب النقد أو المصرف\" لم يتم تحديده"
 
 #: erpnext/accounts/doctype/cost_center/cost_center.js:30
 msgid "Note: This Cost Center is a Group. Cannot make accounting entries against groups."
@@ -34973,7 +34973,7 @@ msgstr "عملة حساب الطرف"
 #. Transaction'
 #: erpnext/accounts/doctype/bank_transaction/bank_transaction.json
 msgid "Party Account No. (Bank Statement)"
-msgstr "رقم حساب الطرف (كشف حساب بنكي)"
+msgstr "رقم حساب الطرف (كشف حساب مصرفي)"
 
 #: erpnext/controllers/accounts_controller.py:2452
 #, python-brace-format
@@ -34983,7 +34983,7 @@ msgstr "يجب أن تكون عملة حساب الطرف {0} ({1}) وعملة �
 #. Label of the party_bank_account (Link) field in DocType 'Payment Entry'
 #: erpnext/accounts/doctype/payment_entry/payment_entry.json
 msgid "Party Bank Account"
-msgstr "حساب بنك الحزب"
+msgstr "حساب مصرف الحزب"
 
 #. Label of the section_break_11 (Section Break) field in DocType 'Bank
 #. Account'
@@ -35002,7 +35002,7 @@ msgstr "الاسم الكامل للحزب"
 #. Label of the bank_party_iban (Data) field in DocType 'Bank Transaction'
 #: erpnext/accounts/doctype/bank_transaction/bank_transaction.json
 msgid "Party IBAN (Bank Statement)"
-msgstr "رقم IBAN للطرف (كشف حساب بنكي)"
+msgstr "رقم IBAN للطرف (كشف حساب مصرفي)"
 
 #. Label of the section_break_7 (Section Break) field in DocType 'Pricing Rule'
 #. Label of the section_break_8 (Section Break) field in DocType 'Promotional
@@ -35043,7 +35043,7 @@ msgstr "اسم الطرف"
 #. Label of the bank_party_name (Data) field in DocType 'Bank Transaction'
 #: erpnext/accounts/doctype/bank_transaction/bank_transaction.json
 msgid "Party Name/Account Holder (Bank Statement)"
-msgstr "اسم الطرف/صاحب الحساب (كشف حساب بنكي)"
+msgstr "اسم الطرف/صاحب الحساب (كشف حساب مصرفي)"
 
 #. Label of the party_not_required (Check) field in DocType 'Journal Entry'
 #: erpnext/accounts/doctype/journal_entry/journal_entry.json
@@ -36660,7 +36660,7 @@ msgstr "يرجى إضافة رقم تسلسلي / رقم دفعة واحد عل�
 
 #: erpnext/accounts/doctype/bank_statement_import/bank_statement_import.py:84
 msgid "Please add the Bank Account column"
-msgstr "يرجى إضافة عمود حساب البنك"
+msgstr "يرجى إضافة عمود حساب المصرف"
 
 #: erpnext/accounts/doctype/account/account_tree.js:244
 #, python-brace-format
@@ -37122,7 +37122,7 @@ msgstr "يرجى التصحيح والمحاولة مرة أخرى."
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.py:251
 #, python-brace-format
 msgid "Please refresh or reset the Plaid linking of the Bank {}."
-msgstr "يرجى تحديث أو إعادة تعيين ربط Plaid للبنك {}."
+msgstr "يرجى تحديث أو إعادة تعيين ربط Plaid للمصرف {}."
 
 #: erpnext/accounts/doctype/process_statement_of_accounts/process_statement_of_accounts.js:12
 #: erpnext/accounts/doctype/process_statement_of_accounts/process_statement_of_accounts.js:28
@@ -37159,7 +37159,7 @@ msgstr "يرجى تحديد قائمة المواد في الحقل (قائمة 
 
 #: erpnext/accounts/doctype/bank_reconciliation_tool/bank_reconciliation_tool.js:68
 msgid "Please select Bank Account"
-msgstr "يرجى تحديد حساب البنك"
+msgstr "يرجى تحديد حساب المصرف"
 
 #: erpnext/accounts/doctype/purchase_taxes_and_charges_template/purchase_taxes_and_charges_template.js:13
 msgid "Please select Category first"
@@ -37633,21 +37633,21 @@ msgstr "يرجى تعيين كل من رقم التعريف الضريبي وا�
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:2418
 #, python-brace-format
 msgid "Please set default Cash or Bank account in Mode of Payment {0}"
-msgstr "يرجى تعيين حساب النقد أو البنك الافتراضي في طريقة الدفع {0}"
+msgstr "يرجى تعيين حساب النقد أو المصرف الافتراضي في طريقة الدفع {0}"
 
 #: erpnext/accounts/doctype/pos_opening_entry/pos_opening_entry.py:94
 #: erpnext/accounts/doctype/pos_profile/pos_profile.py:198
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:3024
 #, python-brace-format
 msgid "Please set default Cash or Bank account in Mode of Payment {}"
-msgstr "الرجاء تعيين حساب نقدي أو بنكي افتراضي في طريقة الدفع {}"
+msgstr "الرجاء تعيين حساب نقدي أو مصرفي افتراضي في طريقة الدفع {}"
 
 #: erpnext/accounts/doctype/pos_opening_entry/pos_opening_entry.py:96
 #: erpnext/accounts/doctype/pos_profile/pos_profile.py:200
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:3026
 #, python-brace-format
 msgid "Please set default Cash or Bank account in Mode of Payments {}"
-msgstr "الرجاء تعيين حساب نقدي أو بنكي افتراضي في طريقة الدفع {}"
+msgstr "الرجاء تعيين حساب نقدي أو مصرفي افتراضي في طريقة الدفع {}"
 
 #: erpnext/accounts/utils.py:2452
 #, python-brace-format
@@ -42092,7 +42092,7 @@ msgstr "التسوية في تاريخ الدفعة المقدمة"
 
 #: erpnext/public/js/bank_reconciliation_tool/dialog_manager.js:221
 msgid "Reconcile the Bank Transaction"
-msgstr "تسوية المعاملة البنكية"
+msgstr "تسوية المعاملة المصرفية"
 
 #. Option for the 'Status' (Select) field in DocType 'Bank Transaction'
 #. Label of the reconciled (Check) field in DocType 'Process Payment
@@ -42292,7 +42292,7 @@ msgstr "رقم المرجع وتاريخه مطلوبان ل {0}"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:1209
 msgid "Reference No and Reference Date is mandatory for Bank transaction"
-msgstr "رقم المرجع و تاريخ المرجع إلزامي للمعاملة البنكية"
+msgstr "رقم المرجع و تاريخ المرجع إلزامي للمعاملة المصرفية"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:644
 msgid "Reference No is mandatory if you entered Reference Date"
@@ -47253,7 +47253,7 @@ msgstr "حدد صنف القالب"
 #. Description of the 'Bank Account' (Link) field in DocType 'Bank Clearance'
 #: erpnext/accounts/doctype/bank_clearance/bank_clearance.json
 msgid "Select the Bank Account to reconcile."
-msgstr "حدد الحساب البنكي للتوفيق."
+msgstr "حدد الحساب المصرفي للتوفيق."
 
 #: erpnext/manufacturing/doctype/operation/operation.js:25
 msgid ""
@@ -48607,7 +48607,7 @@ msgstr "تعيين الإعدادات الافتراضية"
 #. Account'
 #: erpnext/accounts/doctype/bank_account/bank_account.json
 msgid "Setting the account as a Company Account is necessary for Bank Reconciliation"
-msgstr "يعد تعيين الحساب كحساب شركة ضروريًا لتسوية البنك"
+msgstr "يعد تعيين الحساب كحساب شركة ضروريًا لتسوية المصرف"
 
 #: erpnext/setup/setup_wizard/setup_wizard.py:29
 msgid "Setting up company"
@@ -53730,7 +53730,7 @@ msgstr "يجب أن يكون هناك منتج نهائي واحد على الأ
 
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.py:153
 msgid "There was an error creating Bank Account while linking with Plaid."
-msgstr "حدث خطأ أثناء إنشاء حساب بنكي أثناء الربط بـ Plaid."
+msgstr "حدث خطأ أثناء إنشاء حساب مصرفي أثناء الربط بـ Plaid."
 
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.py:250
 msgid "There was an error syncing transactions."
@@ -53739,7 +53739,7 @@ msgstr "حدث خطأ أثناء مزامنة المعاملات."
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.py:175
 #, python-brace-format
 msgid "There was an error updating Bank Account {} while linking with Plaid."
-msgstr "حدث خطأ أثناء تحديث الحساب البنكي {} أثناء الربط بـ Plaid."
+msgstr "حدث خطأ أثناء تحديث الحساب المصرفي {} أثناء الربط بـ Plaid."
 
 #: erpnext/accounts/doctype/bank/bank.js:112
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.js:119
@@ -53801,7 +53801,7 @@ msgid ""
 "with your bank accounts. It cannot be undone. Are you certain ?"
 msgstr ""
 "سيؤدي هذا الإجراء إلى إلغاء ربط هذا الحساب بأي خدمة خارجية تدمج ERPNext مع حساباتك "
-"البنكية. لا يمكن التراجع. هل أنت متأكد؟"
+"المصرفية. لا يمكن التراجع. هل أنت متأكد؟"
 
 #: erpnext/assets/doctype/asset/asset.py:431
 msgid ""
@@ -55683,7 +55683,7 @@ msgstr "يجب أن تكون العملة المعاملة نفس العملة �
 #: erpnext/accounts/doctype/bank_transaction/bank_transaction.py:71
 #, python-brace-format
 msgid "Transaction currency: {0} cannot be different from Bank Account({1}) currency: {2}"
-msgstr "عملة المعاملة: {0} لا يمكن أن تكون مختلفة عن عملة الحساب البنكي ({1}): {2}"
+msgstr "عملة المعاملة: {0} لا يمكن أن تكون مختلفة عن عملة الحساب المصرفي ({1}): {2}"
 
 #: erpnext/assets/doctype/asset_movement/asset_movement.py:65
 msgid "Transaction date can't be earlier than previous movement date"
@@ -56822,7 +56822,7 @@ msgstr "جارٍ تحديث التفاصيل."
 
 #: erpnext/accounts/doctype/bank_reconciliation_tool/bank_reconciliation_tool.js:48
 msgid "Upload Bank Statement"
-msgstr "تحميل كشف حساب بنكي"
+msgstr "تحميل كشف حساب مصرفي"
 
 #. Label of the upload_xml_invoices_section (Section Break) field in DocType
 #. 'Import Supplier Invoice'
@@ -59959,7 +59959,7 @@ msgstr "{0} إلزامي. ربما لم يتم إنشاء سجل سعر صرف �
 #: erpnext/selling/doctype/customer/customer.py:234
 #, python-brace-format
 msgid "{0} is not a company bank account"
-msgstr "{0} ليس حسابًا بنكيًا للشركة"
+msgstr "{0} ليس حسابًا مصرفيًا للشركة"
 
 #: erpnext/accounts/doctype/cost_center/cost_center.py:53
 #, python-brace-format
@@ -60184,7 +60184,7 @@ msgstr "{0} {1} لم يتم ترحيلها، ولذلك لا يمكن إكمال
 #: erpnext/accounts/doctype/bank_transaction/bank_transaction.py:99
 #, python-brace-format
 msgid "{0} {1} is allocated twice in this Bank Transaction"
-msgstr "تم تخصيص {0} {1} مرتين في هذه المعاملة البنكية"
+msgstr "تم تخصيص {0} {1} مرتين في هذه المعاملة المصرفية"
 
 #: erpnext/edi/doctype/common_code/common_code.py:52
 #, python-brace-format
@@ -60475,7 +60475,7 @@ msgstr "{} {} مرتبط بالفعل بـ {} {}"
 #: erpnext/accounts/doctype/bank_transaction/bank_transaction.py:388
 #, python-brace-format
 msgid "{} {} is not affecting bank account {}"
-msgstr "{} {} لا يؤثر على الحساب البنكي {}"
+msgstr "{} {} لا يؤثر على الحساب المصرفي {}"
 
 #, python-brace-format
 msgid ""
@@ -60831,7 +60831,7 @@ msgid "Any"
 msgstr "أي"
 
 msgid "Any debit transaction with the keyword 'Bank Fee'."
-msgstr "أي معاملة مدينة تحمل الكلمة المفتاحية 'رسوم بنكية'."
+msgstr "أي معاملة مدينة تحمل الكلمة المفتاحية 'رسوم مصرفية'."
 
 msgid "Applicable on POS Invoice"
 msgstr "ينطبق على فاتورة نقطة البيع"
@@ -61010,61 +61010,61 @@ msgstr "تتطلب الميزانية العمومية مزامنة {0} مع Duc
 #, python-brace-format
 msgctxt "Do MMM YYYY"
 msgid "Balances as per bank statement before {0}"
-msgstr "الأرصدة حسب كشف الحساب البنكي قبل {0}"
+msgstr "الأرصدة حسب كشف الحساب المصرفي قبل {0}"
 
 msgid "Bank Account Balance"
-msgstr "رصيد الحساب البنكي"
+msgstr "رصيد الحساب المصرفي"
 
 msgid "Bank Charges, Salary, etc."
-msgstr "رسوم بنكية، رواتب، إلخ."
+msgstr "رسوم مصرفية، رواتب، إلخ."
 
 msgid "Bank Entries Created"
-msgstr "تم إنشاء القيود البنكية"
+msgstr "تم إنشاء القيود المصرفية"
 
 msgid "Bank Entry Created"
-msgstr "تم إنشاء القيد البنكي"
+msgstr "تم إنشاء القيد المصرفي"
 
 msgid "Bank Entry Type"
-msgstr "نوع القيد البنكي"
+msgstr "نوع القيد المصرفي"
 
 msgid "Bank Fee, Salary, etc."
-msgstr "رسوم بنكية، رواتب، إلخ."
+msgstr "رسوم مصرفية، رواتب، إلخ."
 
 msgid "Bank Reconciliation"
-msgstr "التسوية البنكية"
+msgstr "التسوية المصرفية"
 
 msgid "Bank Statement"
-msgstr "كشف الحساب البنكي"
+msgstr "كشف الحساب المصرفي"
 
 msgid "Bank Statement Balance as per General Ledger"
-msgstr "رصيد كشف الحساب البنكي حسب دفتر الأستاذ العام"
+msgstr "رصيد كشف الحساب المصرفي حسب دفتر الأستاذ العام"
 
 msgid "Bank Statement Import Log"
-msgstr "سجل استيراد كشف الحساب البنكي"
+msgstr "سجل استيراد كشف الحساب المصرفي"
 
 msgid "Bank Statement Import Log Column Map"
-msgstr "خريطة أعمدة سجل استيراد كشف الحساب البنكي"
+msgstr "خريطة أعمدة سجل استيراد كشف الحساب المصرفي"
 
 msgid "Bank Transaction Rule"
-msgstr "قاعدة معاملات بنكية"
+msgstr "قاعدة معاملات مصرفية"
 
 msgid "Bank Transaction Rule Accounts"
-msgstr "حسابات قاعدة المعاملات البنكية"
+msgstr "حسابات قاعدة المعاملات المصرفية"
 
 msgid "Bank Transaction Rule Description Conditions"
-msgstr "شروط وصف قاعدة المعاملات البنكية"
+msgstr "شروط وصف قاعدة المعاملات المصرفية"
 
 msgid "Bank Transactions"
-msgstr "معاملات بنكية"
+msgstr "معاملات مصرفية"
 
 msgid "Bank account credit for withdrawal"
-msgstr "قيد الحساب البنكي دائنًا للسحب"
+msgstr "قيد الحساب المصرفي دائنًا للسحب"
 
 msgid "Bank account debit for deposit"
-msgstr "قيد الحساب البنكي مدينًا للإيداع"
+msgstr "قيد الحساب المصرفي مدينًا للإيداع"
 
 msgid "Bank statement imported."
-msgstr "تم استيراد كشف الحساب البنكي."
+msgstr "تم استيراد كشف الحساب المصرفي."
 
 msgid "Base Cost (Company Currency)"
 msgstr "التكلفة الأساسية (بعملة الشركة)"
@@ -61097,21 +61097,21 @@ msgstr ""
 msgid ""
 "Below is a list of all accounting entries posted against the bank account {0} between"
 " {1} and {2}."
-msgstr "فيما يلي قائمة بجميع القيود المحاسبية المرحّلة مقابل الحساب البنكي {0} بين {1} و {2}."
+msgstr "فيما يلي قائمة بجميع القيود المحاسبية المرحّلة مقابل الحساب المصرفي {0} بين {1} و {2}."
 
 #, python-brace-format
 msgid ""
 "Below is a list of all bank transactions imported in the system for the bank account "
 "{0} between {1} and {2}."
 msgstr ""
-"فيما يلي قائمة بجميع المعاملات البنكية المستوردة في النظام للحساب البنكي {0} بين {1} "
-"و {2}."
+"فيما يلي قائمة بجميع المعاملات المصرفية المستوردة في النظام للحساب المصرفي {0} بين "
+"{1} و {2}."
 
 #, python-brace-format
 msgid ""
 "Below is a list of all entries posted against the bank account {0} which have not "
 "been cleared till {1}."
-msgstr "فيما يلي قائمة بجميع القيود المرحّلة مقابل الحساب البنكي {0} التي لم تُسوَّ حتى {1}."
+msgstr "فيما يلي قائمة بجميع القيود المرحّلة مقابل الحساب المصرفي {0} التي لم تُسوَّ حتى {1}."
 
 msgid "Bill for rejected quantity in Purchase Invoice"
 msgstr "الفوترة عن الكمية المرفوضة في فاتورة الشراء"
@@ -61159,7 +61159,7 @@ msgid "Budget cannot be assigned against {0}, as its Root Type is not of Income 
 msgstr "لا يمكن إسناد ميزانية مقابل {0} لأن نوعه الجذري ليس إيرادًا أو مصروفًا"
 
 msgid "Bulk Bank Entry"
-msgstr "قيد بنكي مجمع"
+msgstr "قيد مصرفي مجمع"
 
 msgid "Bulk Payment"
 msgstr "دفع مجمع"
@@ -61186,7 +61186,7 @@ msgid "Calculate Product Bundle price based on child Item's rates"
 msgstr "احتساب سعر حزمة المنتجات بناءً على أسعار الأصناف الفرعية"
 
 msgid "Calculated Bank Statement Balance"
-msgstr "رصيد كشف الحساب البنكي المحتسب"
+msgstr "رصيد كشف الحساب المصرفي المحتسب"
 
 msgid "Cancelled Job Card cannot be processed."
 msgstr "لا يمكن معالجة بطاقة عمل ملغاة."
@@ -61319,7 +61319,7 @@ msgstr "الرصيد الختامي إلزامي."
 #, python-brace-format
 msgctxt "Do MMM YYYY"
 msgid "Closing balance on bank statement as of {0}"
-msgstr "الرصيد الختامي في كشف الحساب البنكي كما في {0}"
+msgstr "الرصيد الختامي في كشف الحساب المصرفي كما في {0}"
 
 msgid "Closing balance set."
 msgstr "تم تعيين الرصيد الختامي."
@@ -61358,10 +61358,10 @@ msgid "Configure Accounts"
 msgstr "تهيئة الحسابات"
 
 msgid "Configure Accounts for Bank Entry"
-msgstr "تهيئة الحسابات للقيد البنكي"
+msgstr "تهيئة الحسابات للقيد المصرفي"
 
 msgid "Configure Bank Accounts"
-msgstr "تهيئة الحسابات البنكية"
+msgstr "تهيئة الحسابات المصرفية"
 
 msgid "Configure Chart of Accounts"
 msgstr "تهيئة دليل الحسابات"
@@ -61376,7 +61376,7 @@ msgid "Configure rules to save time when reconciling transactions."
 msgstr "تهيئة القواعد لتوفير الوقت عند تسوية المعاملات."
 
 msgid "Configure settings for the banking module"
-msgstr "تهيئة إعدادات الوحدة البنكية"
+msgstr "تهيئة إعدادات الوحدة المصرفية"
 
 msgid "Conflicting Transactions"
 msgstr "معاملات متعارضة"
@@ -61460,7 +61460,7 @@ msgid "Create Asset Location"
 msgstr "إنشاء موقع أصل"
 
 msgid "Create Bank Entry against"
-msgstr "إنشاء قيد بنكي مقابل"
+msgstr "إنشاء قيد مصرفي مقابل"
 
 msgid "Create Bill of Materials"
 msgstr "إنشاء قائمة المواد"
@@ -61706,7 +61706,7 @@ msgid "Disable last purchase rate"
 msgstr "تعطيل سعر آخر عملية شراء"
 
 msgid "Disabled Bank Account"
-msgstr "حساب بنكي معطّل"
+msgstr "حساب مصرفي معطّل"
 
 msgid "Disabled items cannot be selected in any transaction."
 msgstr "لا يمكن اختيار الأصناف المعطّلة في أي معاملة."
@@ -61942,7 +61942,7 @@ msgstr "أدخل رمز الصنف الذي يستخدمه هذا الزبون �
 #, python-brace-format
 msgctxt "Do MMM YYYY"
 msgid "Enter the closing balance you see in your bank statement for {0} as of the {1}"
-msgstr "أدخل الرصيد الختامي الظاهر في كشف حسابك البنكي لـ {0} كما في {1}"
+msgstr "أدخل الرصيد الختامي الظاهر في كشف حسابك المصرفي لـ {0} كما في {1}"
 
 #, python-brace-format
 msgid "Entries below have a posting date after {0} but the clearance date is before {1}."
@@ -61962,7 +61962,7 @@ msgid "Excess Material Transfer"
 msgstr "تحويل مواد زائد"
 
 msgid "Existing transactions in the system belonging to the same bank account and date range"
-msgstr "المعاملات القائمة في النظام التي تخص الحساب البنكي والنطاق الزمني نفسه"
+msgstr "المعاملات القائمة في النظام التي تخص الحساب المصرفي والنطاق الزمني نفسه"
 
 msgid ""
 "Expense for this item will be recognized over a period of months. Eg: prepaid "
@@ -62053,8 +62053,8 @@ msgid ""
 msgstr ""
 "بالنسبة لكشوف الحساب بصيغة PDF، نكتشف الجداول تلقائياً في كل صفحة. يمكنك بعد ذلك "
 "تأكيد كل جدول مكتشف، ومطابقة أعمدته، واستبعاد أي شيء ليس معاملات (مثل الإعلانات أو "
-"الملخصات). ملفات PDF المحمية بكلمة مرور مدعومة - وتُحفظ كلمة المرور على الحساب البنكي"
-" ويُعاد استخدامها."
+"الملخصات). ملفات PDF المحمية بكلمة مرور مدعومة - وتُحفظ كلمة المرور على الحساب "
+"المصرفي ويُعاد استخدامها."
 
 msgid ""
 "For example, if set to 4, the system will try to find matching transactions in other "
@@ -62063,7 +62063,7 @@ msgid ""
 msgstr ""
 "على سبيل المثال، إذا تم التعيين إلى 4، سيحاول النظام العثور على معاملات مطابقة في "
 "بنوك أخرى قبل تاريخ المعاملة بأربعة أيام وبعده. ويرجع ذلك إلى أن المعاملات قد تُسوَّى"
-" في أيام مختلفة على حسابات بنكية مختلفة."
+" في أيام مختلفة على حسابات مصرفية مختلفة."
 
 msgid ""
 "For example, if set to 4, the system will try to find matching transfer transactions "
@@ -62072,7 +62072,7 @@ msgid ""
 msgstr ""
 "على سبيل المثال، إذا تم التعيين إلى 4، سيحاول النظام العثور على معاملات تحويل مطابقة "
 "في بنوك أخرى قبل تاريخ المعاملة بأربعة أيام وبعده. ويرجع ذلك إلى أن المعاملات قد "
-"تُسوَّى في أيام مختلفة على حسابات بنكية مختلفة."
+"تُسوَّى في أيام مختلفة على حسابات مصرفية مختلفة."
 
 msgid ""
 "For legacy serial nos, do not fetch incoming rate from serial no and calculate it "
@@ -62150,7 +62150,7 @@ msgid ""
 "underline;'>Bank Statement Importer</a> in the Banking module to use this importer."
 msgstr ""
 "انتقل إلى <a href='/banking/statement-importer' target='_blank' style='text-"
-"decoration: underline;'>مستورد كشوف الحساب البنكي</a> في وحدة الأعمال البنكية "
+"decoration: underline;'>مستورد كشوف الحساب المصرفي</a> في وحدة الأعمال المصرفية "
 "لاستخدام هذا المستورد."
 
 msgid "Go to Desktop"
@@ -62161,7 +62161,7 @@ msgid ""
 "underline;'>Banking module</a> to setup this rule."
 msgstr ""
 "انتقل إلى <a href='/banking' target='_blank' style='text-decoration: underline;'>وحدة"
-" الأعمال البنكية</a> لإعداد هذه القاعدة."
+" الأعمال المصرفية</a> لإعداد هذه القاعدة."
 
 msgid "Grand Total (Company Currency"
 msgstr "الإجمالي الكلي (عملة الشركة"
@@ -62205,7 +62205,7 @@ msgid ""
 "If checked, journal entries made using bank reconciliation will be of type \"Credit "
 "Card Entry\""
 msgstr ""
-"عند التحديد، ستكون قيود اليومية المُنشأة عبر التسوية البنكية من نوع \"قيد بطاقة "
+"عند التحديد، ستكون قيود اليومية المُنشأة عبر التسوية المصرفية من نوع \"قيد بطاقة "
 "ائتمان\""
 
 msgid ""
@@ -62321,14 +62321,14 @@ msgid ""
 "If your bank statement shows a different closing balance, it is because all "
 "transactions have not reconciled yet."
 msgstr ""
-"إذا كان كشف حسابك البنكي يُظهر رصيداً ختامياً مختلفاً، فذلك لأن جميع المعاملات لم "
+"إذا كان كشف حسابك المصرفي يُظهر رصيداً ختامياً مختلفاً، فذلك لأن جميع المعاملات لم "
 "تُسوَّ بعد."
 
 msgid "Ignore Account closing balance"
 msgstr "تجاهل الرصيد الختامي للحساب"
 
 msgid "Import Bank Statement"
-msgstr "استيراد كشف الحساب البنكي"
+msgstr "استيراد كشف الحساب المصرفي"
 
 msgid "Import Employees"
 msgstr "استيراد الموظفين"
@@ -62337,7 +62337,7 @@ msgid "Import template should be of type .csv, .xlsx, .xls or .pdf"
 msgstr "يجب أن يكون قالب الاستيراد من نوع.csv أو.xlsx أو.xls أو.pdf"
 
 msgid "Import your bank statement to get started."
-msgstr "استورد كشف حسابك البنكي للبدء."
+msgstr "استورد كشف حسابك المصرفي للبدء."
 
 #, python-brace-format
 msgid "Import {0} transactions"
@@ -62411,7 +62411,7 @@ msgid "Invalid Attribute Values"
 msgstr "قيم خصائص غير صالحة"
 
 msgid "Invalid Bank Account"
-msgstr "حساب بنكي غير صالح"
+msgstr "حساب مصرفي غير صالح"
 
 msgid "Invalid Customer Group"
 msgstr "مجموعة زبائن غير صالحة"
@@ -62573,7 +62573,7 @@ msgid ""
 "Leave blank to use the password already saved for this bank account (if any). It is "
 "stored encrypted and reused for future statements."
 msgstr ""
-"اتركه فارغاً لاستخدام كلمة المرور المحفوظة مسبقاً لهذا الحساب البنكي (إن وُجدت). "
+"اتركه فارغاً لاستخدام كلمة المرور المحفوظة مسبقاً لهذا الحساب المصرفي (إن وُجدت). "
 "تُخزَّن مشفَّرة ويُعاد استخدامها لكشوف الحساب المستقبلية."
 
 msgid "Ledgers Posted"
@@ -62762,13 +62762,13 @@ msgid "No availability of slots are found. Please add on Appointment Booking Set
 msgstr "لا توجد أوقات متاحة. يرجى الإضافة في إعدادات حجز المواعيد."
 
 msgid "No bank accounts found"
-msgstr "لم يتم العثور على حسابات بنكية"
+msgstr "لم يتم العثور على حسابات مصرفية"
 
 msgid "No bank statements imported yet"
-msgstr "لم تُستورد كشوف حساب بنكية بعد"
+msgstr "لم تُستورد كشوف حساب مصرفية بعد"
 
 msgid "No bank transactions found"
-msgstr "لم يتم العثور على معاملات بنكية"
+msgstr "لم يتم العثور على معاملات مصرفية"
 
 msgid "No company found."
 msgstr "لم يتم العثور على شركة."
@@ -62841,7 +62841,7 @@ msgid "Number of Transactions"
 msgstr "عدد المعاملات"
 
 msgid "Number of days to consider for matching transfers across bank accounts"
-msgstr "عدد الأيام التي تؤخذ في الاعتبار لمطابقة التحويلات بين الحسابات البنكية"
+msgstr "عدد الأيام التي تؤخذ في الاعتبار لمطابقة التحويلات بين الحسابات المصرفية"
 
 msgid "Number of days to match transfers"
 msgstr "عدد أيام مطابقة التحويلات"
@@ -63037,7 +63037,7 @@ msgid ""
 "mapping). Edited via the banking app."
 msgstr ""
 "بيانات الاستخراج لكل جدول لكشوف الحساب بصيغة PDF (السجلات، الإطار المحيط، صورة "
-"الصفحة، مطابقة الأعمدة). تُعدَّل عبر تطبيق الأعمال البنكية."
+"الصفحة، مطابقة الأعمدة). تُعدَّل عبر تطبيق الأعمال المصرفية."
 
 msgid ""
 "Percentage by which over-billing is allowed against a Sales/Purchase Order for this "
@@ -63070,7 +63070,7 @@ msgid "Please add a valid Holiday List on Appointment Booking Settings."
 msgstr "يرجى إضافة قائمة عطلات صالحة في إعدادات حجز المواعيد."
 
 msgid "Please add an account for the Bank Entry rule."
-msgstr "يرجى إضافة حساب لقاعدة القيد البنكي."
+msgstr "يرجى إضافة حساب لقاعدة القيد المصرفي."
 
 msgid ""
 "Please add atleast one user on Allowed Users to allow Data Synchronization from "
@@ -63094,7 +63094,7 @@ msgid "Please complete the job first before entering Pending Quantity"
 msgstr "يرجى إكمال العمل أولاً قبل إدخال الكمية المعلّقة"
 
 msgid "Please configure accounts for the Bank Entry rule."
-msgstr "يرجى تهيئة الحسابات لقاعدة القيد البنكي."
+msgstr "يرجى تهيئة الحسابات لقاعدة القيد المصرفي."
 
 msgid "Please enter a valid Write Off Account"
 msgstr "يرجى إدخال حساب شطب صالح"
@@ -63126,13 +63126,13 @@ msgid "Please select a Holiday List to enable Appointment Scheduling."
 msgstr "يرجى اختيار قائمة عطلات لتفعيل جدولة المواعيد."
 
 msgid "Please select a bank account to view the bank clearance summary."
-msgstr "يرجى اختيار حساب بنكي لعرض ملخص التسوية البنكية."
+msgstr "يرجى اختيار حساب مصرفي لعرض ملخص التسوية المصرفية."
 
 msgid "Please select a bank account to view the bank reconciliation statement."
-msgstr "يرجى اختيار حساب بنكي لعرض كشف التسوية البنكية."
+msgstr "يرجى اختيار حساب مصرفي لعرض كشف التسوية المصرفية."
 
 msgid "Please select a bank and set the date range"
-msgstr "يرجى اختيار بنك وتحديد النطاق الزمني"
+msgstr "يرجى اختيار مصرف وتحديد النطاق الزمني"
 
 msgid "Please select a company."
 msgstr "يرجى اختيار شركة."
@@ -63147,10 +63147,10 @@ msgid "Please select at least one schedule."
 msgstr "يرجى اختيار جدول واحد على الأقل."
 
 msgid "Please select dates to view the bank clearance summary."
-msgstr "يرجى اختيار التواريخ لعرض ملخص التسوية البنكية."
+msgstr "يرجى اختيار التواريخ لعرض ملخص التسوية المصرفية."
 
 msgid "Please select dates to view the bank reconciliation statement."
-msgstr "يرجى اختيار التواريخ لعرض كشف التسوية البنكية."
+msgstr "يرجى اختيار التواريخ لعرض كشف التسوية المصرفية."
 
 msgid "Please select the document type first."
 msgstr "يرجى اختيار نوع المستند أولاً."
@@ -63323,7 +63323,7 @@ msgid "Record Payment"
 msgstr "تسجيل الدفع"
 
 msgid "Record a bank journal entry for expenses, income or split transactions"
-msgstr "تسجيل قيد يومية بنكي للمصروفات أو الإيرادات أو المعاملات المقسّمة"
+msgstr "تسجيل قيد يومية مصرفي للمصروفات أو الإيرادات أو المعاملات المقسّمة"
 
 msgid "Record a journal entry for expenses, income or split transactions"
 msgstr "تسجيل قيد يومية للمصروفات أو الإيرادات أو المعاملات المقسّمة"
@@ -63338,13 +63338,13 @@ msgid "Record a payment entry against a customer or supplier"
 msgstr "تسجيل قيد دفع مقابل زبون أو مورّد"
 
 msgid "Record a transfer between two bank accounts"
-msgstr "تسجيل تحويل بين حسابين بنكيين"
+msgstr "تسجيل تحويل بين حسابين مصرفيين"
 
 msgid "Record an internal transfer to another bank/credit card/cash account"
-msgstr "تسجيل تحويل داخلي إلى حساب بنكي/بطاقة ائتمان/نقدية آخر"
+msgstr "تسجيل تحويل داخلي إلى حساب مصرفي/بطاقة ائتمان/نقدية آخر"
 
 msgid "Record an internal transfer to another bank/credit card/cash account."
-msgstr "تسجيل تحويل داخلي إلى حساب بنكي/بطاقة ائتمان/نقدية آخر."
+msgstr "تسجيل تحويل داخلي إلى حساب مصرفي/بطاقة ائتمان/نقدية آخر."
 
 msgid "Ref"
 msgstr "مرجع"
@@ -63729,7 +63729,7 @@ msgid "Select Payment Schedule"
 msgstr "اختيار جدول الدفع"
 
 msgid "Select a bank account to reconcile"
-msgstr "اختر حساباً بنكياً للتسوية"
+msgstr "اختر حساباً مصرفياً للتسوية"
 
 msgid "Select a transaction to match and reconcile with vouchers"
 msgstr "اختر معاملة لمطابقتها وتسويتها مع السندات"
@@ -63785,13 +63785,13 @@ msgid "Set Operating Cost / Secondary Items From Sub-assemblies"
 msgstr "تعيين تكلفة التشغيل/الأصناف الثانوية من التجميعات الفرعية"
 
 msgid "Set closing balance as per bank statement"
-msgstr "تعيين الرصيد الختامي وفقاً لكشف الحساب البنكي"
+msgstr "تعيين الرصيد الختامي وفقاً لكشف الحساب المصرفي"
 
 msgid "Set incoming rate as zero for expired Batch"
 msgstr "تعيين سعر الوارد بصفر للدفعة منتهية الصلاحية"
 
 msgid "Set the clearance date for this voucher without reconciling with a bank transaction."
-msgstr "تعيين تاريخ التسوية لهذا السند دون تسويته مع معاملة بنكية."
+msgstr "تعيين تاريخ التسوية لهذا السند دون تسويته مع معاملة مصرفية."
 
 msgid "Set this value to 0 to disable the feature."
 msgstr "عيّن هذه القيمة إلى 0 لتعطيل الخاصية."
@@ -64037,10 +64037,10 @@ msgid ""
 msgstr "صيغة المبلغ المكتشفة في ملف كشف الحساب. تُستخدم لتحليل قيم الإيداع والسحب من كل سجل."
 
 msgid "The bank account is disabled. Please enable it"
-msgstr "الحساب البنكي معطّل. يرجى تفعيله"
+msgstr "الحساب المصرفي معطّل. يرجى تفعيله"
 
 msgid "The bank account is not a company account. Please select a company account"
-msgstr "الحساب البنكي ليس حساباً للشركة. يرجى اختيار حساب للشركة"
+msgstr "الحساب المصرفي ليس حساباً للشركة. يرجى اختيار حساب للشركة"
 
 #, python-brace-format
 msgid ""
@@ -64083,7 +64083,7 @@ msgid ""
 "upload most bank statements as is without changing the columns."
 msgstr ""
 "يجب أن يحتوي الملف على الأعمدة التالية مع صف ترويسة مميز. يمكنك رفع معظم كشوف "
-"الحسابات البنكية كما هي دون تغيير الأعمدة."
+"الحسابات المصرفية كما هي دون تغيير الأعمدة."
 
 msgid "The final item that will be produced using this BOM."
 msgstr "الصنف النهائي الذي سيُنتج باستخدام قائمة المواد هذه."
@@ -64120,7 +64120,7 @@ msgstr "يجب ألا يحتوي صف الحساب الأخير على أي مب
 msgid ""
 "The opening balance might not match your bank statement. Would you like to reconcile "
 "them?"
-msgstr "قد لا يطابق الرصيد الافتتاحي كشف حسابك البنكي. هل ترغب في تسويتهما؟"
+msgstr "قد لا يطابق الرصيد الافتتاحي كشف حسابك المصرفي. هل ترغب في تسويتهما؟"
 
 msgid ""
 "The percentage by which you are allowed to order more on a Purchase Order than the "
@@ -64150,7 +64150,7 @@ msgstr "عثر النظام على معاملة مطابقة ({0}) في حساب
 msgid ""
 "The system will attempt to automatically match a party to a bank transaction based on"
 " account number or IBAN."
-msgstr "سيحاول النظام مطابقة طرف بمعاملة بنكية تلقائياً بناءً على رقم الحساب أو الآيبان."
+msgstr "سيحاول النظام مطابقة طرف بمعاملة مصرفية تلقائياً بناءً على رقم الحساب أو الآيبان."
 
 msgid "The uploaded file could not be parsed as a genericode XML document."
 msgstr "تعذّر تحليل الملف المرفوع كمستند genericode XML."
@@ -64176,7 +64176,7 @@ msgstr "لا توجد قيود في النظام يكون فيها تاريخ ا
 msgid ""
 "There are no transactions in the system for the selected bank account and dates that "
 "match the filters."
-msgstr "لا توجد معاملات في النظام للحساب البنكي والتواريخ المحددة تطابق عوامل التصفية."
+msgstr "لا توجد معاملات في النظام للحساب المصرفي والتواريخ المحددة تطابق عوامل التصفية."
 
 #, python-brace-format
 msgid "There are {0} unreconciled transactions before {1}."
@@ -64187,7 +64187,7 @@ msgid "There is one unreconciled transaction before {0}."
 msgstr "توجد معاملة واحدة غير مسوّاة قبل {0}."
 
 msgid "There was an error while importing the bank statement."
-msgstr "حدث خطأ أثناء استيراد كشف الحساب البنكي."
+msgstr "حدث خطأ أثناء استيراد كشف الحساب المصرفي."
 
 msgid "There was an error while performing the action."
 msgstr "حدث خطأ أثناء تنفيذ الإجراء."
@@ -64202,8 +64202,8 @@ msgid ""
 "This PDF is password protected. Please set the correct statement password on the Bank"
 " Account and try again."
 msgstr ""
-"ملف PDF هذا محمي بكلمة مرور. يرجى تعيين كلمة مرور كشف الحساب الصحيحة في الحساب البنكي"
-" والمحاولة مرة أخرى."
+"ملف PDF هذا محمي بكلمة مرور. يرجى تعيين كلمة مرور كشف الحساب الصحيحة في الحساب "
+"المصرفي والمحاولة مرة أخرى."
 
 #, python-brace-format
 msgid ""
@@ -64247,21 +64247,21 @@ msgid "This is required"
 msgstr "هذا مطلوب"
 
 msgid "This is the bank account entry. You cannot edit it."
-msgstr "هذا هو قيد الحساب البنكي. لا يمكنك تعديله."
+msgstr "هذا هو قيد الحساب المصرفي. لا يمكنك تعديله."
 
 msgid "This is the header row. Click to mark the table as having no header."
 msgstr "هذا هو صف الترويسة. اضغط لوضع علامة على الجدول بأنه بلا ترويسة."
 
 msgid "This is the last row. It will be auto populated based on the bank transaction."
-msgstr "هذا هو الصف الأخير. سيُعبَّأ تلقائياً بناءً على المعاملة البنكية."
+msgstr "هذا هو الصف الأخير. سيُعبَّأ تلقائياً بناءً على المعاملة المصرفية."
 
 msgid ""
 "This is the row for the bank account. It will be auto populated based on the bank "
 "transaction."
-msgstr "هذا هو صف الحساب البنكي. سيُعبَّأ تلقائياً بناءً على المعاملة البنكية."
+msgstr "هذا هو صف الحساب المصرفي. سيُعبَّأ تلقائياً بناءً على المعاملة المصرفية."
 
 msgid "This is what the system expects the closing balance to be in your bank statement."
-msgstr "هذا ما يتوقع النظام أن يكون عليه الرصيد الختامي في كشف حسابك البنكي."
+msgstr "هذا ما يتوقع النظام أن يكون عليه الرصيد الختامي في كشف حسابك المصرفي."
 
 #, python-brace-format
 msgid "This link is valid for {0} minutes"
@@ -64497,7 +64497,7 @@ msgstr "جارٍ التحديث..."
 msgid ""
 "Upload your bank statement file to start the import process. We support CSV, XLSX and"
 " PDF files."
-msgstr "ارفع ملف كشف حسابك البنكي لبدء عملية الاستيراد. ندعم ملفات CSV و XLSX و PDF."
+msgstr "ارفع ملف كشف حسابك المصرفي لبدء عملية الاستيراد. ندعم ملفات CSV و XLSX و PDF."
 
 msgid "Uploading..."
 msgstr "جارٍ الرفع..."
@@ -64774,10 +64774,10 @@ msgid "You do not have enough permission to access {0}: {1}"
 msgstr "لا تملك صلاحية كافية للوصول إلى {0}: {1}"
 
 msgid "You do not have permission to import and submit bank transactions"
-msgstr "لا تملك صلاحية استيراد المعاملات البنكية وترحيلها"
+msgstr "لا تملك صلاحية استيراد المعاملات المصرفية وترحيلها"
 
 msgid "You do not have permission to import bank transactions"
-msgstr "لا تملك صلاحية استيراد المعاملات البنكية"
+msgstr "لا تملك صلاحية استيراد المعاملات المصرفية"
 
 msgid ""
 "You don't have permission to create a Company Address. Please contact your System "
@@ -64797,7 +64797,7 @@ msgid "You don't have permission to update this document. Please contact your Sy
 msgstr "لا تملك صلاحية تحديث هذا المستند. يرجى التواصل مع مدير النظام."
 
 msgid "You have not added any bank accounts to your company."
-msgstr "لم تضف أي حسابات بنكية إلى شركتك."
+msgstr "لم تضف أي حسابات مصرفية إلى شركتك."
 
 msgid "You have not performed any reconciliations in this session yet."
 msgstr "لم تنفّذ أي عمليات تسوية في هذه الجلسة بعد."
@@ -64814,7 +64814,7 @@ msgid "as of {0}"
 msgstr "كما في {0}"
 
 msgid "e.g. Bank Charges"
-msgstr "مثل الرسوم البنكية"
+msgstr "مثل الرسوم المصرفية"
 
 msgid "frankfurter.dev - v2"
 msgstr "frankfurter.dev - v2"
@@ -65801,13 +65801,13 @@ msgid "A band of scores, and what happens to suppliers in it."
 msgstr "نطاق من الدرجات، وما يترتب على الموردين الواقعين فيه."
 
 msgid "A bank account of yours or of a customer or supplier."
-msgstr "حساب بنكي لك أو لزبون أو مورد."
+msgstr "حساب مصرفي لك أو لزبون أو مورد."
 
 msgid "A bank you or your customers and suppliers hold accounts with."
-msgstr "بنك تحتفظ فيه أنت أو زبائنك ومورّدوك بحسابات."
+msgstr "مصرف تحتفظ فيه أنت أو زبائنك ومورّدوك بحسابات."
 
 msgid "A batch of payments to send to your bank."
-msgstr "دفعة من المدفوعات لإرسالها إلى بنكك."
+msgstr "دفعة من المدفوعات لإرسالها إلى مصرفك."
 
 msgid "A bill from a supplier for what you bought."
 msgstr "فاتورة من مورد عمّا اشتريته."
@@ -65881,7 +65881,7 @@ msgid "A distributor, dealer or reseller who sells for you on commission."
 msgstr "موزّع أو وكيل أو بائع يبيع لحسابك مقابل عمولة."
 
 msgid "A finer grouping of bank accounts, like savings or current."
-msgstr "تصنيف أدق للحسابات البنكية، مثل حساب التوفير أو الحساب الجاري."
+msgstr "تصنيف أدق للحسابات المصرفية، مثل حساب التوفير أو الحساب الجاري."
 
 msgid "A group of tax withholding categories that apply together."
 msgstr "مجموعة من فئات استقطاع الضريبة تُطبَّق معًا."
@@ -65890,7 +65890,7 @@ msgid "A group of units of an item made or received together."
 msgstr "مجموعة من وحدات صنف صُنعت أو استُلمت معًا."
 
 msgid "A grouping of bank accounts, like checking or credit card."
-msgstr "تصنيف للحسابات البنكية، مثل الحساب الجاري أو بطاقة الائتمان."
+msgstr "تصنيف للحسابات المصرفية، مثل الحساب الجاري أو بطاقة الائتمان."
 
 msgid "A grouping of calls, like sales or support."
 msgstr "تصنيف للمكالمات، مثل المبيعات أو الدعم."
@@ -65914,7 +65914,7 @@ msgid "A grouping of warehouses, like transit or store."
 msgstr "تصنيف للمستودعات، مثل مستودع العبور أو المخزن."
 
 msgid "A guarantee a bank gives on your behalf, or on a customer's or supplier's."
-msgstr "ضمان يصدره بنك نيابةً عنك، أو عن زبون أو مورد."
+msgstr "ضمان يصدره مصرف نيابةً عنك، أو عن زبون أو مورد."
 
 msgid "A job title, like manager or accountant."
 msgstr "مسمى وظيفي، مثل مدير أو محاسب."
@@ -65935,7 +65935,7 @@ msgid "A legal entity with its own books, like your business or a subsidiary."
 msgstr "كيان قانوني له دفاتره الخاصة، مثل نشاطك التجاري أو شركة تابعة."
 
 msgid "A line from your bank statement, ready to be matched with a payment."
-msgstr "سطر من كشف حسابك البنكي، جاهز لمطابقته مع دفعة."
+msgstr "سطر من كشف حسابك المصرفي، جاهز لمطابقته مع دفعة."
 
 msgid "A machine or place where operations are done."
 msgstr "آلة أو مكان تُنفَّذ فيه العمليات."
@@ -66080,7 +66080,7 @@ msgid "A visit to service or repair what a customer bought."
 msgstr "زيارة لخدمة أو إصلاح ما اشتراه زبون."
 
 msgid "A way you pay or get paid, like cash, bank transfer or card."
-msgstr "طريقة تدفع بها أو تقبض، مثل النقد أو التحويل البنكي أو البطاقة."
+msgstr "طريقة تدفع بها أو تقبض، مثل النقد أو التحويل المصرفي أو البطاقة."
 
 msgid "Accepted Stock Value Difference"
 msgstr "فرق قيمة المخزون المقبول"
@@ -66096,7 +66096,7 @@ msgid "Add Asset"
 msgstr "إضافة أصل"
 
 msgid "Add Bank Account"
-msgstr "إضافة حساب بنكي"
+msgstr "إضافة حساب مصرفي"
 
 msgid "Add Customer"
 msgstr "إضافة زبون"
@@ -66147,7 +66147,7 @@ msgid "Add demo data so you can explore"
 msgstr "إضافة بيانات تجريبية لتستكشف النظام"
 
 msgid "Add the bank account you use"
-msgstr "أضف الحساب البنكي الذي تستخدمه"
+msgstr "أضف الحساب المصرفي الذي تستخدمه"
 
 msgid "Add the people you work with and choose what they can see."
 msgstr "أضف الأشخاص الذين تعمل معهم واختر ما يمكنهم رؤيته."
@@ -66289,14 +66289,14 @@ msgid "Backflush Materials from WIP Warehouse"
 msgstr "صرف المواد تلقائيًا من مستودع الإنتاج تحت التشغيل"
 
 msgid "Bank Reconciliation (old)"
-msgstr "تسوية بنكية (قديمة)"
+msgstr "تسوية مصرفية (قديمة)"
 
 #, python-brace-format
 msgid "Bank Transaction {0} added as {1}"
-msgstr "أُضيفت المعاملة البنكية {0} بصفة {1}"
+msgstr "أُضيفت المعاملة المصرفية {0} بصفة {1}"
 
 msgid "Bank and Cash"
-msgstr "البنك والنقدية"
+msgstr "المصرف والنقدية"
 
 msgid "Batch Tracked"
 msgstr "متتبَّع بالدفعات"
@@ -66330,7 +66330,7 @@ msgid "Break it into tasks"
 msgstr "قسّمه إلى مهام"
 
 msgid "Bring in a bank statement to match its lines against your books."
-msgstr "استورد كشف حساب بنكي لمطابقة سطوره مع دفاترك."
+msgstr "استورد كشف حساب مصرفي لمطابقة سطوره مع دفاترك."
 
 msgid "Bring in your chart of accounts from a spreadsheet."
 msgstr "استورد دليل حساباتك من جدول بيانات."
@@ -66364,7 +66364,7 @@ msgstr "لا يمكن إنشاء أوامر عمل من طلب مواد متوق
 
 #, python-brace-format
 msgid "Cannot create {0} from a Bank Transaction"
-msgstr "لا يمكن إنشاء {0} من معاملة بنكية"
+msgstr "لا يمكن إنشاء {0} من معاملة مصرفية"
 
 msgid ""
 "Cannot disable Serial and Batch No for Item, as there are items with serial / batch "
@@ -66405,7 +66405,7 @@ msgid "Check what you owe"
 msgstr "راجع ما عليك من مستحقات"
 
 msgid "Check your chart of accounts and taxes, and add the bank account you use."
-msgstr "راجع دليل الحسابات والضرائب، وأضف الحساب البنكي الذي تستخدمه."
+msgstr "راجع دليل الحسابات والضرائب، وأضف الحساب المصرفي الذي تستخدمه."
 
 msgid "Check your profit"
 msgstr "راجع أرباحك"
@@ -66421,11 +66421,11 @@ msgid ""
 "Choose a bank account in this chart's filters, or set a default bank account on {0}, "
 "to see its balance."
 msgstr ""
-"اختر حسابًا بنكيًا في عوامل تصفية هذا المخطط، أو عيّن حسابًا بنكيًا افتراضيًا في {0}،"
-" لعرض رصيده."
+"اختر حسابًا مصرفيًا في عوامل تصفية هذا المخطط، أو عيّن حسابًا مصرفيًا افتراضيًا في "
+"{0}، لعرض رصيده."
 
 msgid "Choose a company in this chart's filters to see its bank balance."
-msgstr "اختر شركة في عوامل تصفية هذا المخطط لعرض رصيدها البنكي."
+msgstr "اختر شركة في عوامل تصفية هذا المخطط لعرض رصيدها المصرفي."
 
 msgid "Clearance Summary"
 msgstr "ملخص المقاصة"
@@ -66924,8 +66924,8 @@ msgid ""
 "agree with it. See [Bank "
 "Reconciliation](https://docs.frappe.io/erpnext/user/manual/en/bank-reconciliation)."
 msgstr ""
-"استورد كشفًا من بنكك وطابق كل سطر مع دفعة، لتتفق دفاترك معه. راجع [التسوية "
-"البنكية](https://docs.frappe.io/erpnext/user/manual/en/bank-reconciliation)."
+"استورد كشفًا من مصرفك وطابق كل سطر مع دفعة، لتتفق دفاترك معه. راجع [التسوية "
+"المصرفية](https://docs.frappe.io/erpnext/user/manual/en/bank-reconciliation)."
 
 msgid "Importing 1 transaction"
 msgstr "جارٍ استيراد معاملة واحدة"
@@ -67031,7 +67031,7 @@ msgid ""
 "It clears their bill and takes the money out of your bank or cash account. See "
 "[Payment Entry](https://docs.frappe.io/erpnext/user/manual/en/payment-entry)."
 msgstr ""
-"يسدّد فاتورته ويخصم المبلغ من حسابك البنكي أو النقدي. راجع [قيد "
+"يسدّد فاتورته ويخصم المبلغ من حسابك المصرفي أو النقدي. راجع [قيد "
 "الدفع](https://docs.frappe.io/erpnext/user/manual/en/payment-entry)."
 
 msgid "It has no stock transactions by then."
@@ -67150,7 +67150,7 @@ msgid "Mapping saved"
 msgstr "حُفظ الربط"
 
 msgid "Match your bank statement"
-msgstr "طابق كشف حسابك البنكي"
+msgstr "طابق كشف حسابك المصرفي"
 
 msgid "Matched date"
 msgstr "تاريخ المطابقة"
@@ -67275,7 +67275,7 @@ msgid "Open Balance Sheet"
 msgstr "فتح المركز المالي"
 
 msgid "Open Banking"
-msgstr "فتح الخدمات البنكية"
+msgstr "فتح الخدمات المصرفية"
 
 msgid "Open Buying"
 msgstr "فتح المشتريات"
@@ -68117,7 +68117,7 @@ msgid ""
 "/bank-account)."
 msgstr ""
 "الحساب الذي يدفع إليه زبائنك وتدفع منه، مربوطًا بحسابه في دليل الحسابات. راجع [الحساب"
-" البنكي](https://docs.frappe.io/erpnext/user/manual/en/bank-account)."
+" المصرفي](https://docs.frappe.io/erpnext/user/manual/en/bank-account)."
 
 msgid ""
 "The bill your supplier sent, so you know what you owe and when it is due. See "
@@ -68496,7 +68496,7 @@ msgstr ""
 " [قيد الدفع](https://docs.frappe.io/erpnext/user/manual/en/payment-entry)."
 
 msgid "Where each detail goes when you print on your bank's cheque."
-msgstr "موضع كل بيان عند الطباعة على شيك بنكك."
+msgstr "موضع كل بيان عند الطباعة على شيك مصرفك."
 
 msgid "Which warehouse received items go to."
 msgstr "المستودع الذي تذهب إليه الأصناف المستلمة."
@@ -68583,11 +68583,11 @@ msgstr "{0} (الفترة المحاسبية {1})"
 
 #, python-brace-format
 msgid "{0} cannot be cleared against a bank statement"
-msgstr "لا يمكن إجراء مقاصة {0} مقابل كشف حساب بنكي"
+msgstr "لا يمكن إجراء مقاصة {0} مقابل كشف حساب مصرفي"
 
 #, python-brace-format
 msgid "{0} cannot be reconciled against a Bank Transaction"
-msgstr "لا يمكن تسوية {0} مقابل معاملة بنكية"
+msgstr "لا يمكن تسوية {0} مقابل معاملة مصرفية"
 
 #, python-brace-format
 msgid "{0} converted"
@@ -68658,8 +68658,8 @@ msgid ""
 "{0} {1} was submitted but could not be reconciled against Bank Transaction {2}. Match"
 " it manually from the Bank Reconciliation Tool."
 msgstr ""
-"رُحِّل {0} {1} لكن تعذّرت تسويته مقابل المعاملة البنكية {2}. طابقه يدويًا من أداة "
-"تسوية البنك."
+"رُحِّل {0} {1} لكن تعذّرت تسويته مقابل المعاملة المصرفية {2}. طابقه يدويًا من أداة "
+"تسوية المصرف."
 
 msgid "% of Lost Quotations"
 msgstr "% من عروض الأسعار الخاسرة"
@@ -68669,7 +68669,7 @@ msgstr "يجب أن تكون «الأيام منذ آخر طلب» أكبر من
 
 #, python-brace-format
 msgid "Account {0} must be a non-group account of type Bank"
-msgstr "يجب أن يكون الحساب {0} حسابًا فرعيًا من نوع بنك"
+msgstr "يجب أن يكون الحساب {0} حسابًا فرعيًا من نوع مصرف"
 
 msgid "Additional Discount per Stock Unit"
 msgstr "الخصم الإضافي لكل وحدة مخزون"
@@ -69169,7 +69169,7 @@ msgstr "أوامر البيع التي لا تزال بانتظار التسلي
 
 #. Site label with no POT entry
 msgid "How much money sits in your bank accounts, month by month."
-msgstr "الأموال في حساباتك البنكية، شهرًا بشهر."
+msgstr "الأموال في حساباتك المصرفية، شهرًا بشهر."
 
 #. Site label with no POT entry
 msgid "Operations completed on your work orders each quarter."
@@ -69413,7 +69413,7 @@ msgstr "لا يمكن إرسال فاتورة مبدئية ملغاة بالبر
 
 #, python-brace-format
 msgid "A closing balance already exists for Bank Account {0} on {1}."
-msgstr "يوجد بالفعل رصيد إقفال للحساب البنكي {0} بتاريخ {1}."
+msgstr "يوجد بالفعل رصيد إقفال للحساب المصرفي {0} بتاريخ {1}."
 
 #, python-brace-format
 msgid "A design with the status {0} cannot be changed. Make a new revision to change it."
@@ -69672,19 +69672,19 @@ msgstr "تم إنشاء قوائم المواد من هذا التصميم با�
 
 #, python-brace-format
 msgid "Bank Account {0} does not belong to Company {1}"
-msgstr "الحساب البنكي {0} لا ينتمي إلى الشركة {1}"
+msgstr "الحساب المصرفي {0} لا ينتمي إلى الشركة {1}"
 
 #, python-brace-format
 msgid "Bank Account {0} does not belong to {1} {2}"
-msgstr "الحساب البنكي {0} لا ينتمي إلى {1} {2}"
+msgstr "الحساب المصرفي {0} لا ينتمي إلى {1} {2}"
 
 #, python-brace-format
 msgid "Bank Account {0} is missing or disabled"
-msgstr "الحساب البنكي {0} مفقود أو معطّل"
+msgstr "الحساب المصرفي {0} مفقود أو معطّل"
 
 #, python-brace-format
 msgid "Bank Account {0} must be a company account belonging to {1}"
-msgstr "يجب أن يكون الحساب البنكي {0} حساب شركة يتبع {1}"
+msgstr "يجب أن يكون الحساب المصرفي {0} حساب شركة يتبع {1}"
 
 msgid "Batch Size cannot be negative."
 msgstr "لا يمكن أن يكون حجم الدفعة سالبًا."
@@ -69898,7 +69898,7 @@ msgid "Closing Account {0} is disabled"
 msgstr "حساب الإقفال {0} معطّل"
 
 msgid "Closing balances can only be recorded for company bank accounts."
-msgstr "لا يمكن تسجيل أرصدة الإقفال إلا للحسابات البنكية للشركة."
+msgstr "لا يمكن تسجيل أرصدة الإقفال إلا للحسابات المصرفية للشركة."
 
 msgid "Comma separated email addresses"
 msgstr "عناوين بريد إلكتروني مفصولة بفواصل"
@@ -71605,7 +71605,7 @@ msgstr "الصف {0}: الحساب {1} معطّل."
 
 #, python-brace-format
 msgid "Row {0}: Account {1} must be a ledger account of type Bank, Cash or Receivable."
-msgstr "الصف {0}: يجب أن يكون الحساب {1} حساب دفتر أستاذ من نوع بنك أو نقد أو مستحق."
+msgstr "الصف {0}: يجب أن يكون الحساب {1} حساب دفتر أستاذ من نوع مصرف أو نقد أو مستحق."
 
 #, python-brace-format
 msgid "Row {0}: Applicable Charges for Item {1} cannot be negative"
@@ -72536,7 +72536,7 @@ msgstr "{0}: لا يمكن مقاصة إلا السندات المُرحَّلة
 msgid ""
 "{0}: Unreconcile the voucher from its Bank Transaction before changing the clearance "
 "date."
-msgstr "{0}: ألغِ تسوية السند من معاملته البنكية قبل تغيير تاريخ المقاصة."
+msgstr "{0}: ألغِ تسوية السند من معاملته المصرفية قبل تغيير تاريخ المقاصة."
 
 #, python-brace-format
 msgid "{0}: add raw materials or operations."
@@ -72729,7 +72729,7 @@ msgstr "شكرًا لتعاملك معنا!"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Banking Setup"
-msgstr "إعداد الخدمات البنكية"
+msgstr "إعداد الخدمات المصرفية"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Enter the Full Name of the Supplier"
@@ -73023,7 +73023,7 @@ msgstr "القيد بتاريخ سابق غير مسموح"
 
 #, python-brace-format
 msgid "Bank {0} is not linked with Plaid"
-msgstr "البنك {0} غير مرتبط بـ Plaid"
+msgstr "المصرف {0} غير مرتبط بـ Plaid"
 
 #, python-brace-format
 msgid "Batch Nos {0} does not belong to Item {1}"
@@ -76684,17 +76684,17 @@ msgstr "حساب المجموعة غير مسموح"
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgid "{0} cannot be reconciled against a bank transaction"
-msgstr "لا يمكن تسوية {0} مقابل معاملة بنكية"
+msgstr "لا يمكن تسوية {0} مقابل معاملة مصرفية"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgid "Bank Account {0} in Bank Transaction {1} is not matching with Bank Account {2}"
-msgstr "الحساب البنكي {0} في المعاملة البنكية {1} لا يطابق الحساب البنكي {2}"
+msgstr "الحساب المصرفي {0} في المعاملة المصرفية {1} لا يطابق الحساب المصرفي {2}"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgid "{0} {1} is not affecting bank account {2}"
-msgstr "{0} {1} لا يؤثر على الحساب البنكي {2}"
+msgstr "{0} {1} لا يؤثر على الحساب المصرفي {2}"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
@@ -77065,7 +77065,7 @@ msgstr "ملاحظات مخصصة"
 msgid ""
 "Reduce this if the bank deducted a fee. The difference is added under Deductions or "
 "Loss on save."
-msgstr "قلّل هذا إذا خصم البنك رسومًا. يُضاف الفرق ضمن الخصومات أو الخسارة عند الحفظ."
+msgstr "قلّل هذا إذا خصم المصرف رسومًا. يُضاف الفرق ضمن الخصومات أو الخسارة عند الحفظ."
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
@@ -77088,11 +77088,11 @@ msgstr "حساب الطرف."
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Bank or cash account the money is received into."
-msgstr "الحساب البنكي أو النقدي الذي يُستلم فيه المال."
+msgstr "الحساب المصرفي أو النقدي الذي يُستلم فيه المال."
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Bank or cash account the money is paid from."
-msgstr "الحساب البنكي أو النقدي الذي يُدفع منه المال."
+msgstr "الحساب المصرفي أو النقدي الذي يُدفع منه المال."
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Account the money is transferred from."
@@ -77212,7 +77212,7 @@ msgstr "لقد دفعنا لك {0}. إشعار الدفع مرفق."
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgid "Select a bank or cash account of {0}."
-msgstr "اختر حسابًا بنكيًا أو نقديًا لـ {0}."
+msgstr "اختر حسابًا مصرفيًا أو نقديًا لـ {0}."
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Enter an amount greater than zero."
@@ -77534,7 +77534,7 @@ msgstr "لإلغاء فاتورة المبيعات هذه يجب إلغاء قي
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgid "Please set default Cash or Bank account in Mode of Payments {0}"
-msgstr "يرجى تعيين الحساب النقدي أو البنكي الافتراضي في طريقة الدفع {0}"
+msgstr "يرجى تعيين الحساب النقدي أو المصرفي الافتراضي في طريقة الدفع {0}"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid ""
@@ -78011,7 +78011,7 @@ msgstr ""
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgid "There was an error updating Bank Account {0} while linking with Plaid."
-msgstr "حدث خطأ أثناء تحديث الحساب البنكي {0} عند ربطه بـ Plaid."
+msgstr "حدث خطأ أثناء تحديث الحساب المصرفي {0} عند ربطه بـ Plaid."
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
@@ -80059,7 +80059,7 @@ msgstr "الإيداع في"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Bank Charges and Tax Withheld"
-msgstr "الرسوم البنكية والضريبة المستقطعة"
+msgstr "الرسوم المصرفية والضريبة المستقطعة"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Tax Withheld"

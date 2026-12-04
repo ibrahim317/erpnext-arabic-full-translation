@@ -1885,39 +1885,39 @@ msgstr "طلبات الإجازة بأثر رجعي مقيدة. يرجى تعي�
 
 #: hrms/payroll/report/salary_payments_via_ecs/salary_payments_via_ecs.py:55
 msgid "Bank"
-msgstr "بنك"
+msgstr "مصرف"
 
 #. Label of the bank_account (Link) field in DocType 'Payroll Entry'
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.json
 msgid "Bank Account"
-msgstr "حساب بنكي"
+msgstr "حساب مصرفي"
 
 #. Label of the bank_account_no (Data) field in DocType 'Salary Slip'
 #: hrms/payroll/doctype/salary_slip/salary_slip.json
 msgid "Bank Account No"
-msgstr "رقم الحساب البنكي"
+msgstr "رقم الحساب المصرفي"
 
 #. Label of the section_break_75 (Tab Break) field in DocType 'Salary Slip'
 #: hrms/payroll/doctype/salary_slip/salary_slip.json
 msgid "Bank Details"
-msgstr "تفاصيل البنك"
+msgstr "تفاصيل المصرف"
 
 #: hrms/hr/doctype/expense_claim/expense_claim.js:155
 msgid "Bank Entries"
-msgstr "القيود البنكية"
+msgstr "القيود المصرفية"
 
 #. Label of the bank_name (Data) field in DocType 'Salary Slip'
 #: hrms/payroll/doctype/salary_slip/salary_slip.json
 #: hrms/payroll/report/bank_remittance/bank_remittance.py:38
 msgid "Bank Name"
-msgstr "اسم البنك"
+msgstr "اسم المصرف"
 
 #. Name of a report
 #. Label of a Link in the Salary Payout Workspace
 #: hrms/payroll/report/bank_remittance/bank_remittance.json
 #: hrms/payroll/workspace/salary_payout/salary_payout.json
 msgid "Bank Remittance"
-msgstr "التحويلات البنكية"
+msgstr "التحويلات المصرفية"
 
 #. Label of the base (Currency) field in DocType 'Salary Structure Assignment'
 #: hrms/payroll/doctype/bulk_salary_structure_assignment/bulk_salary_structure_assignment.js:180
@@ -3426,7 +3426,7 @@ msgid ""
 "Default Bank / Cash account will be automatically updated in Salary Journal Entry "
 "when this mode is selected."
 msgstr ""
-"حساب الخزنة / البنك المعتاد سوف يعدل تلقائيا في قيد اليومية للمرتب عند اختيار هذا "
+"حساب الخزنة / المصرف المعتاد سوف يعدل تلقائيا في قيد اليومية للمرتب عند اختيار هذا "
 "الوضع."
 
 #. Label of the default_base_pay (Currency) field in DocType 'Employee Grade'
@@ -8602,7 +8602,7 @@ msgstr "إنشاء"
 
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.js:163
 msgid "Make Bank Entry"
-msgstr "إنشاء قيد بنكي"
+msgstr "إنشاء قيد مصرفي"
 
 #: hrms/hr/doctype/employee_attendance_tool/employee_attendance_tool.js:189
 #: hrms/hr/doctype/employee_attendance_tool/employee_attendance_tool.js:196
@@ -16163,7 +16163,7 @@ msgstr "كلمتا المرور الجديدتان غير متطابقتين"
 
 #, python-brace-format
 msgid "No Bank/Cash Account found for currency {0}. Please create one under company {1}."
-msgstr "لم يتم العثور على حساب بنك/نقد للعملة {0}. يرجى إنشاء واحد ضمن الشركة {1}."
+msgstr "لم يتم العثور على حساب مصرف/نقد للعملة {0}. يرجى إنشاء واحد ضمن الشركة {1}."
 
 #, python-brace-format
 msgid ""
@@ -17106,10 +17106,10 @@ msgid "Back to Login"
 msgstr "العودة إلى تسجيل الدخول"
 
 msgid "Bank/Cash Account Not Set"
-msgstr "الحساب البنكي/النقدي غير معيّن"
+msgstr "الحساب المصرفي/النقدي غير معيّن"
 
 msgid "Bank/Cash Account Required"
-msgstr "الحساب البنكي/النقدي مطلوب"
+msgstr "الحساب المصرفي/النقدي مطلوب"
 
 msgid "Base and Variable"
 msgstr "الأساسي والمتغيّر"
@@ -17273,7 +17273,7 @@ msgid ""
 "the Accounting Entries below, or set a Default Cash Account in the {0} to avoid this "
 "next time."
 msgstr ""
-"تعذّر اختيار حساب بنكي/نقدي تلقائيًا لهذا الإرجاع. يرجى تعيين حساب في القيود "
+"تعذّر اختيار حساب مصرفي/نقدي تلقائيًا لهذا الإرجاع. يرجى تعيين حساب في القيود "
 "المحاسبية أدناه، أو تعيين حساب نقدي افتراضي في {0} لتجنّب ذلك في المرة القادمة."
 
 msgid "Create Appointment Letter"
@@ -17888,11 +17888,11 @@ msgstr "يرجى تعيين المخول بالموافقة على الإجاز�
 
 #, python-brace-format
 msgid "Please set a Default Bank/Cash Account in the Company {0}"
-msgstr "يرجى تعيين حساب بنكي/نقدي افتراضي في الشركة {0}"
+msgstr "يرجى تعيين حساب مصرفي/نقدي افتراضي في الشركة {0}"
 
 #, python-brace-format
 msgid "Please set a {0} on this document, or a Default Bank/Cash Account in the Company {1}"
-msgstr "يرجى تعيين {0} في هذا المستند، أو حساب بنكي/نقدي افتراضي في الشركة {1}"
+msgstr "يرجى تعيين {0} في هذا المستند، أو حساب مصرفي/نقدي افتراضي في الشركة {1}"
 
 #, python-brace-format
 msgid "Please set expense and liability accounts in Salary Component {0}"
@@ -17980,7 +17980,7 @@ msgid "Run your first payroll"
 msgstr "شغّل أول دورة رواتب"
 
 msgid "Salary and bank"
-msgstr "الراتب والبنك"
+msgstr "الراتب والمصرف"
 
 msgid ""
 "Salary slips, attendance, leaves and expense claims for this employee will show up "
@@ -18475,10 +18475,10 @@ msgid "1 year today"
 msgstr "يُتم اليوم سنة واحدة"
 
 msgid "A cancelled cheque or a bank statement of the new account"
-msgstr "شيك ملغى أو كشف حساب بنكي للحساب الجديد"
+msgstr "شيك ملغى أو كشف حساب مصرفي للحساب الجديد"
 
 msgid "A cancelled cheque or a bank statement of this account"
-msgstr "شيك ملغى أو كشف حساب بنكي لهذا الحساب"
+msgstr "شيك ملغى أو كشف حساب مصرفي لهذا الحساب"
 
 msgid "A document can only be verified or rejected"
 msgstr "لا يمكن إلا التحقق من المستند أو رفضه"
@@ -18506,7 +18506,7 @@ msgid "Add a topic"
 msgstr "إضافة موضوع"
 
 msgid "Add bank details"
-msgstr "إضافة البيانات البنكية"
+msgstr "إضافة البيانات المصرفية"
 
 msgid "Add link"
 msgstr "إضافة رابط"
@@ -18569,17 +18569,17 @@ msgid "Back {0}"
 msgstr "يعود {0}"
 
 msgid "Bank Details Change Request"
-msgstr "طلب تغيير البيانات البنكية"
+msgstr "طلب تغيير البيانات المصرفية"
 
 msgid "Bank account"
-msgstr "الحساب البنكي"
+msgstr "الحساب المصرفي"
 
 msgid "Bank details must be a set of fields"
-msgstr "يجب أن تكون البيانات البنكية مجموعة من الحقول"
+msgstr "يجب أن تكون البيانات المصرفية مجموعة من الحقول"
 
 #, python-brace-format
 msgid "Bank/Cash Account {0} must be a {1} Bank or Cash account of company {2}"
-msgstr "يجب أن يكون حساب البنك/النقدية {0} حساب {1} بنكيًا أو نقديًا للشركة {2}"
+msgstr "يجب أن يكون حساب المصرف/النقدية {0} حساب {1} مصرفيًا أو نقديًا للشركة {2}"
 
 msgid "Birthday today"
 msgstr "عيد ميلاده اليوم"
@@ -18880,13 +18880,13 @@ msgid "Needed by"
 msgstr "مطلوب بحلول"
 
 msgid "New Bank Details"
-msgstr "البيانات البنكية الجديدة"
+msgstr "البيانات المصرفية الجديدة"
 
 msgid "New account"
 msgstr "الحساب الجديد"
 
 msgid "New bank"
-msgstr "البنك الجديد"
+msgstr "المصرف الجديد"
 
 msgid "New joiner"
 msgstr "موظف جديد"
@@ -18920,7 +18920,7 @@ msgid "None assigned"
 msgstr "لا شيء مخصص"
 
 msgid "Not permitted to see this bank account"
-msgstr "غير مسموح لك برؤية هذا الحساب البنكي"
+msgstr "غير مسموح لك برؤية هذا الحساب المصرفي"
 
 msgid "Not the Custodian"
 msgstr "لست أمين العهدة"
@@ -18947,16 +18947,16 @@ msgid "One line about you, at the top of your profile"
 msgstr "سطر واحد عنك، في أعلى ملفك الشخصي"
 
 msgid "Only HR can approve or reject a Bank Details Change Request"
-msgstr "لا يمكن إلا للموارد البشرية الموافقة على طلب تغيير البيانات البنكية أو رفضه"
+msgstr "لا يمكن إلا للموارد البشرية الموافقة على طلب تغيير البيانات المصرفية أو رفضه"
 
 msgid "Only HR can approve or reject an Asset Request"
 msgstr "لا يمكن إلا للموارد البشرية الموافقة على طلب الأصل أو رفضه"
 
 msgid "Only bank details and asset requests can be approved or rejected here"
-msgstr "لا يمكن هنا الموافقة أو الرفض إلا على طلبات البيانات البنكية والأصول"
+msgstr "لا يمكن هنا الموافقة أو الرفض إلا على طلبات البيانات المصرفية والأصول"
 
 msgid "Only bank details and asset requests can be withdrawn here"
-msgstr "لا يمكن هنا سحب سوى طلبات البيانات البنكية والأصول"
+msgstr "لا يمكن هنا سحب سوى طلبات البيانات المصرفية والأصول"
 
 msgid "Only you and HR"
 msgstr "أنت والموارد البشرية فقط"
@@ -19218,7 +19218,7 @@ msgid "The chart could not be exported. Try again, or with fewer teams open."
 msgstr "تعذّر تصدير الهيكل. حاول مرة أخرى، أو مع فتح عدد أقل من الفرق."
 
 msgid "The employee can send their bank details again."
-msgstr "يمكن للموظف إرسال بياناته البنكية مرة أخرى."
+msgstr "يمكن للموظف إرسال بياناته المصرفية مرة أخرى."
 
 msgid "The employee sees this"
 msgstr "يرى الموظف هذا"
@@ -19287,7 +19287,7 @@ msgid "You"
 msgstr "أنت"
 
 msgid "You can add your bank details again later."
-msgstr "يمكنك إضافة بياناتك البنكية مرة أخرى لاحقًا."
+msgstr "يمكنك إضافة بياناتك المصرفية مرة أخرى لاحقًا."
 
 msgid "You cannot approve or reject your own request"
 msgstr "لا يمكنك الموافقة على طلبك أو رفضه"

@@ -17,7 +17,8 @@
   - One term each: Role = دور (Permission = إذن / أذونات), Depreciation =
     إهلاك, Warehouse = مستودع, Filter = عامل تصفية, Valuation Rate = سعر
     التقييم, Purchase Receipt = إشعار استلام المشتريات, Receivable / Payable =
-    ذمم مدينة / دائنة, Budget = ميزانية, Bank = بنكي, document assignment =
+    ذمم مدينة / دائنة, Budget = ميزانية, Bank = مصرف / مصرفي (the Arabic word
+    rather than the loanword بنك), document assignment =
     إسناد (structures and shifts keep تعيين), accounting submit = ترحيل,
     `%` instead of `٪`, and Latin column letters (A), (B)… so they match the
     formulas that reference them.
