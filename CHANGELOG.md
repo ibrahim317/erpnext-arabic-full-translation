@@ -1,5 +1,31 @@
 # Changelog
 
+## Unreleased
+
+- **3,087 new strings translated** against frappe v16.63.1, erpnext v16.62.0
+  and hrms v16.60.2 (1,900 Frappe, 885 ERPNext, 302 HRMS). Frappe's share is
+  mostly Flow, the new AI agent framework (agents, skills, knowledge bases,
+  model providers), plus the email account setup and Studio. ERPNext adds the
+  project overview and costing dashboards, the valuation rate breakdown and
+  Standard Cost. HRMS adds the employee profile, the org chart directory, and
+  asset and bank-details requests.
+- **About 410 strings the code already uses but no POT contains yet**: the
+  Vue islands, which the extractor skips entirely (the HRMS onboarding
+  checklist, ERPNext's BOM browser and project overview), the Frappe
+  automation builder and data import wizard, and strings added after the POTs
+  were last regenerated.
+- **HRMS no longer says ترحيل for submit.** ترحيل is the accounting
+  sense (posting). HR documents are sent: leave applications, salary slips,
+  promotions, transfers, appraisals and job offers now use إرسال (65
+  entries). Declarations and proofs keep تقديم. The bare "Submit" button and
+  the "Submitted" status stay ترحيل / مُرحَّل, because HRMS wins in the overlay
+  and would otherwise relabel ERPNext's Sales Invoice button too.
+- **Screenshot fixes**: the employee overview period picker (Current Fiscal
+  Year, Last 12 Months), the employee profile page, the Leave Control Panel
+  filters (Add filter, Clear all, Where), the project overview cards and task
+  dialog. Condition was الحالة (status) and is now الشرط; Priority is
+  الأولوية, the Working task status is قيد العمل and Overdue is متأخر.
+
 ## 0.3.5
 
 - **1,333 new strings translated** against frappe v16.55.2, erpnext v16.53.0 and

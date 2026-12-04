@@ -4,22 +4,23 @@ Complete Arabic translations for **Frappe Framework**, **ERPNext**, and **HRMS**
 
 ## Coverage
 
-Measured against the upstream `version-16` POT templates as of November 2026
-(frappe v16.55.2, erpnext v16.53.0, hrms v16.53.1). HRMS's published
+Measured against the upstream `version-16` POT templates as of December 2026
+(frappe v16.63.1, erpnext v16.62.0, hrms v16.60.2). HRMS's published
 `version-16` POT was last regenerated in June 2026 and misses strings the code
 already uses, so the HRMS row is measured against it merged with the `develop` POT:
 
 | App | Translated | Untranslated | Fuzzy (excluded at runtime) |
 |---|---|---|---|
-| Frappe | 7,987 (100%) | 2 | 0 |
-| ERPNext | 11,580 (100%) | 1 | 0 |
-| HRMS | 2,669 (100%) | 0 | 0 |
+| Frappe | 9,848 (100%) | 2 | 0 |
+| ERPNext | 12,424 (100%) | 1 | 0 |
+| HRMS | 2,989 (100%) | 0 | 0 |
 
 The open entries (`setup_wizard_text`, `title`, `account_type`) are dict keys that
 upstream passes through `_()`, not text anyone sees. The overlay catalog additionally
-carries strings that upstream removed after v16 but that remain live on v15, plus site
-labels no POT contains — 23,762 unique messages in total. Untranslated strings fall
-back to English; nothing breaks.
+carries strings that upstream removed after v16 but that remain live on v15, site
+labels no POT contains, and strings the current code already uses but the POTs have
+not picked up yet (the Vue islands are not extracted at all) — 27,219 unique messages
+in total. Untranslated strings fall back to English; nothing breaks.
 
 ## How it works
 

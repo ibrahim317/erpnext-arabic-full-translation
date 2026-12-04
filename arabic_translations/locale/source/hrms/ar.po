@@ -571,7 +571,7 @@ msgstr "إجراء"
 
 #: hrms/hr/doctype/attendance_request/attendance_warnings.html:8
 msgid "Action on Submission"
-msgstr "الإجراء عند الترحيل"
+msgstr "الإجراء عند الإرسال"
 
 #: frontend/src/components/WorkflowActionSheet.vue:19
 #: hrms/hr/doctype/interview/interview.js:36
@@ -836,7 +836,7 @@ msgstr "جميع الوظائف"
 
 #: hrms/hr/doctype/full_and_final_statement/full_and_final_statement.py:66
 msgid "All allocated assets should be returned before submission"
-msgstr "يجب إرجاع جميع الأصول المخصصة قبل الترحيل"
+msgstr "يجب إرجاع جميع الأصول المخصصة قبل الإرسال"
 
 #: hrms/hr/doctype/employee_onboarding/employee_onboarding.py:48
 msgid "All the mandatory tasks for employee creation are not completed yet."
@@ -1738,7 +1738,7 @@ msgstr "تم وضع علامة على الحضور للموظف {0} للتوار
 
 #: hrms/hr/doctype/attendance_request/attendance_warnings.html:2
 msgid "Attendance for the following dates will be skipped/overwritten on submission"
-msgstr "سيتم تخطي/كتابة الحضور للتواريخ التالية عند الترحيل"
+msgstr "سيتم تخطي الحضور في التواريخ التالية أو استبداله عند الإرسال"
 
 #: hrms/hr/doctype/attendance/attendance_list.js:95
 #, python-brace-format
@@ -1769,12 +1769,12 @@ msgstr "تم تسجيل الحضور بنجاح"
 #: hrms/hr/doctype/attendance_request/attendance_request.py:132
 #, python-brace-format
 msgid "Attendance not submitted for {0} as it is a Holiday."
-msgstr "لم يتم ترحيل الحضور إلى {0} لأنه عطلة."
+msgstr "لم يُرسَل الحضور ليوم {0} لأنه عطلة."
 
 #: hrms/hr/doctype/attendance_request/attendance_request.py:141
 #, python-brace-format
 msgid "Attendance not submitted for {0} as {1} is on leave."
-msgstr "لم يتم ترحيل الحضور لـ {0} لأن {1} في إجازة."
+msgstr "لم يُرسَل الحضور ليوم {0} لأن {1} في إجازة."
 
 #. Description of the 'Process Attendance After' (Date) field in DocType
 #. 'Shift
@@ -2240,12 +2240,12 @@ msgstr "لا يمكن تسجيل الحضور لموظف غير نشط {0}"
 
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.py:62
 msgid "Cannot submit. Attendance is not marked for some employees."
-msgstr "لا يمكن الترحيل. لم يتم تسجيل الحضور لبعض الموظفين."
+msgstr "لا يمكن الإرسال. لم يُسجَّل الحضور لبعض الموظفين."
 
 #: hrms/hr/doctype/leave_allocation/leave_allocation.py:140
 #, python-brace-format
 msgid "Cannot update allocation for {0} after submission"
-msgstr "لا يمكن تحديث التخصيص لـ {0} بعد الترحيل"
+msgstr "لا يمكن تحديث التخصيص لـ {0} بعد الإرسال"
 
 #: hrms/hr/doctype/goal/goal_list.js:101
 msgid "Cannot update status of Goal groups"
@@ -2699,7 +2699,7 @@ msgstr "خصائص المكونات والمراجع "
 #: hrms/payroll/doctype/salary_detail/salary_detail.json
 #: hrms/payroll/doctype/taxable_salary_slab/taxable_salary_slab.json
 msgid "Condition"
-msgstr "الحالة"
+msgstr "الشرط"
 
 #. Label of the configure_component_tab (Tab Break) field in DocType 'Salary
 #. Component'
@@ -2863,7 +2863,7 @@ msgstr "تفاصيل التكلفة"
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.py:1489
 #, python-brace-format
 msgid "Could not submit some Salary Slips: {}"
-msgstr "تعذر ترحيل بعض قسائم الرواتب: {}"
+msgstr "تعذّر إرسال بعض قسائم الرواتب: {}"
 
 #: hrms/hr/doctype/goal/goal_tree.js:292
 msgid "Could not update Goal"
@@ -3375,7 +3375,7 @@ msgstr "اقتطاع الضريبة عن مزايا الموظفين غير ال
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.json
 #: hrms/payroll/doctype/salary_slip/salary_slip.json
 msgid "Deduct Tax For Unsubmitted Tax Exemption Proof"
-msgstr "اقتطاع الضريبة عن إثبات الإعفاء الضريبي غير المُرحَّل"
+msgstr "اقتطاع الضريبة عن إثبات الإعفاء الضريبي غير المقدَّم"
 
 #. Option for the 'Type' (Select) field in DocType 'Salary Component'
 #: hrms/payroll/doctype/salary_component/salary_component.json
@@ -3898,7 +3898,7 @@ msgstr "حالة المستند"
 #: frontend/src/components/RequestActionSheet.vue:292
 #, python-brace-format
 msgid "Document {0} failed!"
-msgstr "فشل المستند {0}!"
+msgstr "فشل {0} المستند!"
 
 #. Option for the 'Travel Type' (Select) field in DocType 'Travel Request'
 #: hrms/hr/doctype/travel_request/travel_request.json
@@ -4768,7 +4768,7 @@ msgstr "تفاصيل ترقية الموظف"
 
 #: hrms/hr/doctype/employee_promotion/employee_promotion.py:20
 msgid "Employee Promotion cannot be submitted before Promotion Date"
-msgstr "لا يمكن ترحيل ترقية الموظف قبل تاريخ الترقية"
+msgstr "لا يمكن إرسال ترقية الموظف قبل تاريخ الترقية"
 
 #. Name of a DocType
 #: hrms/hr/doctype/employee_property_history/employee_property_history.json
@@ -4917,7 +4917,7 @@ msgstr "تفاصيل نقل الموظف"
 
 #: hrms/hr/doctype/employee_transfer/employee_transfer.py:17
 msgid "Employee Transfer cannot be submitted before Transfer Date"
-msgstr "لا يمكن ترحيل نقل الموظف قبل تاريخ النقل"
+msgstr "لا يمكن إرسال نقل الموظف قبل تاريخ النقل"
 
 #: hrms/hr/doctype/hr_settings/hr_settings.js:27
 msgid ""
@@ -5736,7 +5736,7 @@ msgstr "فشل"
 #: hrms/hr/utils.py:843
 #, python-brace-format
 msgid "Failed to create/submit {0} for employees:"
-msgstr "فشل في إنشاء/ترحيل {0} للموظفين:"
+msgstr "تعذّر إنشاء {0} أو إرساله للموظفين:"
 
 #: hrms/overrides/company.py:36
 #, python-brace-format
@@ -5760,7 +5760,7 @@ msgstr "فشل في إعداد الإعدادات الافتراضية للبل�
 
 #: hrms/hr/doctype/leave_policy_assignment/leave_policy_assignment.py:332
 msgid "Failed to submit some leave policy assignments:"
-msgstr "فشل في ترحيل بعض تعيينات سياسة الإجازات:"
+msgstr "تعذّر إرسال بعض تعيينات سياسة الإجازات:"
 
 #: hrms/hr/doctype/interview/interview.py:205
 msgid "Failed to update the Job Applicant status"
@@ -6937,8 +6937,8 @@ msgid ""
 "If checked, the full amount will be deducted from taxable income before calculating "
 "income tax without any declaration or proof submission."
 msgstr ""
-"إذا تم تحديده، فسيتم خصم المبلغ بالكامل من الدخل الخاضع للضريبة قبل حساب ضريبة الدخل "
-"دون ترحيل أي إعلان أو إثبات."
+"إذا تم تحديده، فسيُخصم المبلغ بالكامل من الدخل الخاضع للضريبة قبل حساب ضريبة الدخل "
+"دون تقديم أي إقرار أو إثبات."
 
 #. Description of the 'Allow Tax Exemption' (Check) field in DocType 'Income
 #. Tax Slab'
@@ -9368,8 +9368,8 @@ msgid ""
 "No salary slip found to submit for the above selected criteria OR salary slip already"
 " submitted"
 msgstr ""
-"لم يتم العثور على قسيمة راتب لترحيلها وفق المعايير المحددة أعلاه، أو أن قسيمة الراتب "
-"مُرحّلة بالفعل"
+"لم يتم العثور على قسيمة راتب لإرسالها وفق المعايير المحددة أعلاه، أو أن قسيمة الراتب "
+"أُرسلت بالفعل"
 
 #: frontend/src/views/salary_slip/Dashboard.vue:50
 msgid "No salary slips found"
@@ -9638,12 +9638,12 @@ msgstr "لا يمكن الموافقة على هذا الطلب إلا للمخ�
 
 #: hrms/hr/doctype/exit_interview/exit_interview.py:45
 msgid "Only Completed documents can be submitted"
-msgstr "لا يمكن ترحيل سوى المستندات المكتملة"
+msgstr "لا يمكن إرسال سوى المستندات المكتملة"
 
 #: hrms/hr/doctype/employee_grievance/employee_grievance.py:13
 #, python-brace-format
 msgid "Only Employee Grievance with status {0} or {1} can be submitted"
-msgstr "لا يمكن ترحيل سوى شكوى الموظف التي حالتها {0} أو {1}"
+msgstr "لا يمكن إرسال شكوى الموظف إلا إذا كانت حالتها {0} أو {1}"
 
 #: hrms/hr/doctype/interview/interview.py:322
 msgid "Only Interviewer Are allowed to submit Interview Feedback"
@@ -9651,15 +9651,15 @@ msgstr "لا يُسمح بإرسال ملاحظات المقابلة إلا لل
 
 #: hrms/hr/doctype/interview/interview.py:26
 msgid "Only Interviews with Cleared or Rejected status can be submitted."
-msgstr "لا يمكن ترحيل سوى المقابلات ذات الحالة 'مقبولة' أو 'مرفوضة'."
+msgstr "لا يمكن إرسال المقابلة إلا إذا كانت حالتها 'مقبولة' أو 'مرفوضة'."
 
 #: hrms/hr/doctype/leave_application/leave_application.py:103
 msgid "Only Leave Applications with status 'Approved' and 'Rejected' can be submitted"
-msgstr "يمكن اعتماد الطلبات التي حالتها 'معتمدة' و 'مرفوضة' فقط"
+msgstr "لا يمكن إرسال طلب الإجازة إلا إذا كانت حالته 'معتمدة' أو 'مرفوضة'"
 
 #: hrms/hr/doctype/shift_request/shift_request.py:36
 msgid "Only Shift Request with status 'Approved' and 'Rejected' can be submitted"
-msgstr "لا يمكن ترحيل طلب الوردية إلا بالحالة \"موافق عليه\" أو \"مرفوض\""
+msgstr "لا يمكن إرسال طلب الوردية إلا إذا كانت حالته 'معتمدة' أو 'مرفوضة'"
 
 #. Label of the only_tax_impact (Check) field in DocType 'Salary Component'
 #: hrms/payroll/doctype/salary_component/salary_component.json
@@ -9996,7 +9996,7 @@ msgstr "حساب الدائنين"
 
 #: hrms/hr/doctype/expense_claim/expense_claim.py:110
 msgid "Payable Account is mandatory to submit an Expense Claim"
-msgstr "حساب الدائن إلزامي لترحيل مطالبة المصروفات"
+msgstr "حساب الدائنين إلزامي لإرسال مطالبة المصروفات"
 
 #. Label of the section_break_8 (Section Break) field in DocType 'Full and
 #. Final Statement'
@@ -10288,7 +10288,7 @@ msgstr "إلغاء {0} بشكل دائم"
 #: frontend/src/components/FormView.vue:255
 #, python-brace-format
 msgid "Permanently submit {0}"
-msgstr "ترحيل {0} بشكل دائم"
+msgstr "إرسال {0} نهائيًا"
 
 #. Label of the phone_number (Data) field in DocType 'Job Applicant'
 #: hrms/hr/doctype/job_applicant/job_applicant.json
@@ -10588,7 +10588,7 @@ msgstr "يرجى تحديد {0} و{1} (إن وجد)، لحساب الضريبة 
 #: hrms/hr/doctype/appraisal_cycle/appraisal_cycle.py:157
 #, python-brace-format
 msgid "Please submit the {0} before marking the cycle as Completed"
-msgstr "يرجى ترحيل {0} قبل تحديد الدورة على أنها مكتملة"
+msgstr "يرجى إرسال {0} قبل تحديد الدورة على أنها مكتملة"
 
 #: hrms/templates/emails/training_event.html:13
 msgid "Please update your status for this training event"
@@ -11847,7 +11847,7 @@ msgstr "تم إنشاء قسيمة راتب الموظف {0} بالفعل لسج
 
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.py:296
 msgid "Salary Slip submission is queued. It may take a few minutes"
-msgstr "تم وضع ترحيل قسيمة الراتب في قائمة الانتظار. قد يستغرق الأمر بضع دقائق"
+msgstr "أُضيف إرسال قسائم الرواتب إلى قائمة الانتظار. قد يستغرق ذلك بضع دقائق"
 
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.py:1414
 #, python-brace-format
@@ -11872,7 +11872,7 @@ msgstr "تم إنشاء قسائم الرواتب"
 #. Entry'
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.json
 msgid "Salary Slips Submitted"
-msgstr "قسائم الرواتب المرحّلة"
+msgstr "تم إرسال قسائم الرواتب"
 
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.py:1456
 #, python-brace-format
@@ -11884,7 +11884,7 @@ msgstr "قسائم الرواتب موجودة بالفعل للموظفين {}�
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.py:1481
 #, python-brace-format
 msgid "Salary Slips submitted for period from {0} to {1}"
-msgstr "تم ترحيل قسائم الرواتب للفترة من {0} إلى {1}"
+msgstr "تم إرسال قسائم الرواتب للفترة من {0} إلى {1}"
 
 #. Label of the salary_structure (Link) field in DocType 'Bulk Salary
 #. Structure
@@ -11925,7 +11925,7 @@ msgstr "هيكل الراتب مفقود"
 #: hrms/regional/india/utils.py:29
 #, python-brace-format
 msgid "Salary Structure must be submitted before submission of {0}"
-msgstr "يجب ترحيل هيكل الراتب قبل ترحيل {0}"
+msgstr "يجب إرسال هيكل الراتب قبل إرسال {0}"
 
 #: hrms/payroll/doctype/employee_benefit_application/employee_benefit_application.py:350
 #, python-brace-format
@@ -12405,7 +12405,7 @@ msgstr "تعيين تكرار تذكيرات العطلات"
 msgid ""
 "Set the properties that should be updated in the Employee master on promotion "
 "submission"
-msgstr "تعيين الخصائص التي يجب تحديثها في ملف الموظف الرئيسي عند ترحيل الترقية"
+msgstr "حدد الخصائص التي يجب تحديثها في سجل الموظف عند إرسال الترقية"
 
 #: hrms/hr/doctype/appraisal_cycle/appraisal_cycle.py:205
 #, python-brace-format
@@ -12436,7 +12436,7 @@ msgstr "تسوية مقابل السلف"
 
 #: hrms/hr/doctype/full_and_final_statement/full_and_final_statement.py:51
 msgid "Settle all Payables and Receivables before submission"
-msgstr "تسوية جميع المستحقات والمدفوعات قبل الترحيل"
+msgstr "سوِّ جميع الذمم الدائنة والمدينة قبل الإرسال"
 
 #. Option for the 'Status' (Select) field in DocType 'Full and Final
 #. Outstanding Statement'
@@ -12453,7 +12453,7 @@ msgstr "الإعدادات"
 #: hrms/hr/utils.py:685
 #, python-brace-format
 msgid "Shared with the user {0} with 'submit' permisions"
-msgstr "تمت مشاركته مع المستخدم {0} مع صلاحيات 'الترحيل'"
+msgstr "تمت مشاركته مع المستخدم {0} بصلاحية 'الإرسال'"
 
 #. Label of the shift (Link) field in DocType 'Attendance'
 #. Label of the shift (Link) field in DocType 'Attendance Request'
@@ -13016,16 +13016,16 @@ msgstr "الموضوع"
 #. Proof Submission'
 #: hrms/payroll/doctype/employee_tax_exemption_proof_submission/employee_tax_exemption_proof_submission.json
 msgid "Submission Date"
-msgstr "تاريخ الترحيل"
+msgstr "تاريخ الإرسال"
 
 #: hrms/hr/doctype/leave_policy_assignment/leave_policy_assignment.py:343
 msgid "Submission Failed"
-msgstr "فشل الترحيل"
+msgstr "فشل الإرسال"
 
 #: hrms/hr/doctype/interview_feedback/interview_feedback.py:39
 #, python-brace-format
 msgid "Submission of {0} before {1} is not allowed"
-msgstr "لا يُسمح بترحيل {0} قبل {1}"
+msgstr "لا يُسمح بإرسال {0} قبل {1}"
 
 #: frontend/src/components/RequestActionSheet.vue:126
 #: hrms/hr/doctype/job_requisition/job_requisition.js:75
@@ -13040,7 +13040,7 @@ msgstr "إرسال الملاحظات"
 
 #: hrms/hr/doctype/exit_interview/exit_questionnaire_notification_template.html:15
 msgid "Submit Now"
-msgstr "رحّل الآن"
+msgstr "إرسال الآن"
 
 #: hrms/payroll/doctype/employee_tax_exemption_declaration/employee_tax_exemption_declaration.js:43
 msgid "Submit Proof"
@@ -13048,15 +13048,15 @@ msgstr "تقديم الإثبات"
 
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.js:150
 msgid "Submit Salary Slip"
-msgstr "ترحيل قسيمة الراتب"
+msgstr "إرسال قسيمة الراتب"
 
 #: hrms/hr/doctype/leave_application/leave_application.js:108
 msgid "Submit this Leave Application to confirm."
-msgstr "رحّل طلب الإجازة هذا للتأكيد."
+msgstr "أرسل طلب الإجازة هذا لتأكيده."
 
 #: hrms/hr/doctype/employee_onboarding/employee_onboarding.py:39
 msgid "Submit this to create the Employee record"
-msgstr "ترحيل هذا لإنشاء سجل الموظف"
+msgstr "أرسله لإنشاء سجل الموظف"
 
 #. Option for the 'Status' (Select) field in DocType 'Expense Claim'
 #. Option for the 'Status' (Select) field in DocType 'Leave Encashment'
@@ -13073,11 +13073,11 @@ msgstr "مُرحَّل"
 
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.js:409
 msgid "Submitting Salary Slips and creating Journal Entry..."
-msgstr "جارٍ ترحيل قسائم الرواتب وإنشاء قيد اليومية..."
+msgstr "جارٍ إرسال قسائم الرواتب وإنشاء قيد اليومية..."
 
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.py:1536
 msgid "Submitting Salary Slips..."
-msgstr "جارٍ ترحيل قسائم الرواتب..."
+msgstr "جارٍ إرسال قسائم الرواتب..."
 
 #: hrms/hr/doctype/staffing_plan/staffing_plan.py:162
 #, python-brace-format
@@ -13552,7 +13552,7 @@ msgstr ""
 msgid ""
 "This will submit Salary Slips and create accrual Journal Entry. Do you want to "
 "proceed?"
-msgstr "سيؤدي هذا إلى ترحيل قسائم الرواتب وإنشاء قيد اليومية للاستحقاق. هل تريد المتابعة؟"
+msgstr "سيؤدي هذا إلى إرسال قسائم الرواتب وإنشاء قيد يومية للاستحقاق. هل تريد المتابعة؟"
 
 #: frontend/src/components/AttendanceCalendar.vue:116
 #: hrms/hr/doctype/leave_block_list/leave_block_list.js:52
@@ -14448,7 +14448,7 @@ msgstr "معاملات غير مسوّاة"
 
 #: hrms/hr/doctype/appraisal_cycle/appraisal_cycle.py:158
 msgid "Unsubmitted Appraisals"
-msgstr "تقييمات غير مُرحَّلة"
+msgstr "تقييمات غير مُرسَلة"
 
 #: hrms/hr/report/employee_hours_utilization_based_on_timesheet/employee_hours_utilization_based_on_timesheet.py:251
 msgid "Untracked Hours"
@@ -14811,9 +14811,7 @@ msgstr "عند التعيين على 'غير نشط'، لن يتم استبعا�
 msgid ""
 "Whereas allocation for Compensatory Leaves is automatically created or updated on "
 "submission of Compensatory Leave Request."
-msgstr ""
-"في حين يتم إنشاء أو تحديث تخصيص الإجازات التعويضية تلقائيًا عند ترحيل طلب إجازة "
-"تعويضية."
+msgstr "في حين يُنشأ تخصيص الإجازات التعويضية أو يُحدَّث تلقائيًا عند إرسال طلب إجازة تعويضية."
 
 #. Label of the qualification_reason (Text Editor) field in DocType 'Employee
 #. Referral'
@@ -15016,7 +15014,7 @@ msgstr ""
 
 #: hrms/hr/doctype/leave_encashment/leave_encashment.py:43
 msgid "You can only submit Leave Encashment for a valid encashment amount"
-msgstr "لا يمكنك ترحيل صرف بدل الإجازة إلا لمبلغ بدل صالح"
+msgstr "لا يمكنك إرسال صرف بدل الإجازة إلا بمبلغ بدل صالح"
 
 #: hrms/api/__init__.py:683
 msgid "You can only upload JPG, PNG, PDF, TXT or Microsoft documents."
@@ -15052,7 +15050,7 @@ msgstr "ليس لديك ورديات قادمة"
 
 #: hrms/overrides/employee_master.py:83
 msgid "You may add additional details, if any, and submit the offer."
-msgstr "يمكنك إضافة تفاصيل إضافية، إن وجدت، وترحيل العرض."
+msgstr "يمكنك إضافة تفاصيل أخرى إن وجدت، ثم إرسال العرض."
 
 #: hrms/hr/doctype/employee_checkin/employee_checkin.py:125
 #, python-brace-format
@@ -15098,7 +15096,7 @@ msgstr "تم تغيير الحالة من {0} إلى {1} عبر طلب الحض�
 
 #: hrms/public/js/utils/index.js:131
 msgid "create/submit"
-msgstr "إنشاء/ترحيل"
+msgstr "إنشاء/إرسال"
 
 #: hrms/public/js/utils/index.js:132
 msgid "created"
@@ -15145,7 +15143,7 @@ msgstr "مراجعات"
 
 #: frontend/src/components/RequestActionSheet.vue:283
 msgid "submitted"
-msgstr "مُرحَّل"
+msgstr "مُرسَل"
 
 #: hrms/payroll/doctype/salary_component/salary_component.py:95
 msgid "via Salary Component sync"
@@ -15170,7 +15168,7 @@ msgstr "{0} <br> قد يكون هذا الخطأ بسبب حقل مفقود أو
 #: hrms/hr/doctype/appraisal_cycle/appraisal_cycle.py:155
 #, python-brace-format
 msgid "{0} Appraisal(s) are not submitted yet"
-msgstr "{0} تقييم (تقييمات) لم يتم ترحيله بعد"
+msgstr "لم يُرسَل {0} من التقييمات بعد"
 
 #: hrms/public/js/utils/index.js:229
 #, python-brace-format
@@ -15303,7 +15301,7 @@ msgstr "تم تخصيص {0} إجازات يدويًا بواسطة {1} في {2}"
 #: hrms/hr/doctype/training_result/training_result.py:16
 #, python-brace-format
 msgid "{0} must be submitted"
-msgstr "يجب ترحيل {0}"
+msgstr "يجب إرسال {0}"
 
 #: hrms/hr/doctype/goal/goal.py:194
 #, python-brace-format
@@ -15529,7 +15527,7 @@ msgstr "حساب السلفة مطلوب"
 msgid ""
 "Advance Account is mandatory. Please set the {0} in the Company {1} and submit this "
 "document."
-msgstr "حساب السلفة إلزامي. يرجى تعيين {0} في الشركة {1} ثم ترحيل هذا المستند."
+msgstr "حساب السلفة إلزامي. يرجى تعيين {0} في الشركة {1} ثم إرسال هذا المستند."
 
 #, python-brace-format
 msgid ""
@@ -16262,13 +16260,13 @@ msgstr "خطوة قسيمة العمل الإضافي"
 
 #, python-brace-format
 msgid "Overtime Slip Submission Error for {0}"
-msgstr "خطأ في ترحيل قسيمة العمل الإضافي لـ {0}"
+msgstr "خطأ في إرسال قسيمة العمل الإضافي لـ {0}"
 
 msgid "Overtime Slip Submission Failed"
-msgstr "فشل ترحيل قسيمة العمل الإضافي"
+msgstr "فشل إرسال قسيمة العمل الإضافي"
 
 msgid "Overtime Slip Submitted"
-msgstr "تم ترحيل قسيمة العمل الإضافي"
+msgstr "تم إرسال قسيمة العمل الإضافي"
 
 #, python-brace-format
 msgid "Overtime Slip created for {0} employee(s)"
@@ -16278,7 +16276,7 @@ msgid "Overtime Slip creation is queued. It may take a few minutes"
 msgstr "تم وضع إنشاء قسيمة العمل الإضافي في قائمة الانتظار. قد يستغرق بضع دقائق"
 
 msgid "Overtime Slip submission is queued. It may take a few minutes"
-msgstr "تم وضع ترحيل قسيمة العمل الإضافي في قائمة الانتظار. قد يستغرق بضع دقائق"
+msgstr "أُضيف إرسال قسائم العمل الإضافي إلى قائمة الانتظار. قد يستغرق ذلك بضع دقائق"
 
 #, python-brace-format
 msgid "Overtime Slip:{0} has been created between {1} and {2}"
@@ -16289,7 +16287,7 @@ msgstr "تم إنشاء قسائم العمل الإضافي"
 
 #, python-brace-format
 msgid "Overtime Slips submitted for {0} employee(s)"
-msgstr "تم ترحيل قسائم العمل الإضافي لعدد {0} من الموظفين"
+msgstr "تم إرسال قسائم العمل الإضافي لـ {0} من الموظفين"
 
 msgid "Overtime Type"
 msgstr "نوع العمل الإضافي"
@@ -16497,7 +16495,7 @@ msgstr "نسخة المرسِل"
 
 #, python-brace-format
 msgid "Shared document with the user {0} with 'Submit' permission"
-msgstr "تمت مشاركة المستند مع المستخدم {0} بصلاحية 'ترحيل'"
+msgstr "تمت مشاركة المستند مع المستخدم {0} بصلاحية 'الإرسال'"
 
 #, python-brace-format
 msgid "Shift Assignments created for the schedule between {0} and {1} via background job"
@@ -16530,10 +16528,10 @@ msgid "Start date cannot be greater than end date."
 msgstr "لا يمكن أن يكون تاريخ البداية أكبر من تاريخ النهاية."
 
 msgid "Submit Overtime Slips"
-msgstr "ترحيل قسائم العمل الإضافي"
+msgstr "إرسال قسائم العمل الإضافي"
 
 msgid "Submitted via Payroll Entry"
-msgstr "مُرحَّل عبر قيد الرواتب"
+msgstr "أُرسلت عبر قيد الرواتب"
 
 #, python-brace-format
 msgid "Sum of benefit amounts {0} exceeds maximum limit of {1}"
@@ -16823,7 +16821,7 @@ msgid "Total Applicants (This Month)"
 msgstr "إجمالي المتقدمين (هذا الشهر)"
 
 msgid "Total Declaration Submitted"
-msgstr "إجمالي الإقرارات المرحّلة"
+msgstr "إجمالي الإقرارات المقدَّمة"
 
 msgid "Total Incentive Given(Last month)"
 msgstr "إجمالي الحوافز الممنوحة (الشهر الماضي)"
@@ -17008,13 +17006,13 @@ msgid ""
 "submits it. See [Expense Claim](https://docs.frappe.io/hr/expense-claim)."
 msgstr ""
 "مطالبة الموظف بمبالغ أنفقها على العمل. يوافق عليها المخول بالموافقة على المصروفات "
-"ويرحّلها. راجع [مطالبة المصروفات](https://docs.frappe.io/hr/expense-claim)."
+"ويرسلها. راجع [مطالبة المصروفات](https://docs.frappe.io/hr/expense-claim)."
 
 msgid ""
 "An employee's request for time off. Their leave approver approves and submits it. See"
 " [Leave Application](https://docs.frappe.io/hr/leave-application)."
 msgstr ""
-"طلب الموظف لإجازة. يوافق عليه المخول بالموافقة على إجازاته ويرحّله. راجع [طلب "
+"طلب الموظف لإجازة. يوافق عليه المخول بالموافقة على إجازاته ويرسله. راجع [طلب "
 "الإجازة](https://docs.frappe.io/hr/leave-application)."
 
 msgid ""
@@ -17540,7 +17538,7 @@ msgid "Goals In Progress"
 msgstr "أهداف قيد التنفيذ"
 
 msgid "Gross and net pay from submitted salary slips"
-msgstr "إجمالي الراتب وصافيه من قسائم الرواتب المُرحَّلة"
+msgstr "إجمالي الراتب وصافيه من قسائم الرواتب المُرسَلة"
 
 msgid ""
 "Gross earnings for one payroll cycle, before deductions. Shown as a row in the break-"
@@ -18185,7 +18183,7 @@ msgid ""
 "The terms you offer the applicant. Submit it once they accept. See [Job "
 "Offer](https://docs.frappe.io/hr/job-offer)."
 msgstr ""
-"الشروط التي تعرضها على المتقدم. رحّله بعد أن يقبل. راجع [عرض "
+"الشروط التي تعرضها على المتقدم. أرسله بعد أن يقبل. راجع [عرض "
 "العمل](https://docs.frappe.io/hr/job-offer)."
 
 msgid ""
@@ -18233,14 +18231,14 @@ msgid ""
 "Tracks the exit tasks when an employee leaves. Submit it once they are done. See "
 "[Employee Separation](https://docs.frappe.io/hr/employee-separation)."
 msgstr ""
-"يتابع مهام إنهاء الخدمة عند مغادرة موظف. رحّله بعد إنجازها. راجع [إنهاء خدمة "
+"يتابع مهام إنهاء الخدمة عند مغادرة موظف. أرسله بعد إنجازها. راجع [إنهاء خدمة "
 "الموظف](https://docs.frappe.io/hr/employee-separation)."
 
 msgid ""
 "Tracks the joining tasks for one new employee. Submit it once they are done. See "
 "[Employee Onboarding](https://docs.frappe.io/hr/employee-onboarding)."
 msgstr ""
-"يتابع مهام الالتحاق لموظف جديد واحد. رحّله بعد إنجازها. راجع [تأهيل "
+"يتابع مهام الالتحاق لموظف جديد واحد. أرسله بعد إنجازها. راجع [تأهيل "
 "الموظف](https://docs.frappe.io/hr/employee-onboarding)."
 
 #, python-brace-format
@@ -18318,7 +18316,7 @@ msgid "You are not permitted to update another employee's goal."
 msgstr "غير مسموح لك بتحديث هدف موظف آخر."
 
 msgid "You can email this offer letter to the applicant once the job offer is submitted."
-msgstr "يمكنك إرسال خطاب العرض هذا إلى المتقدم بالبريد الإلكتروني بعد ترحيل عرض العمل."
+msgstr "يمكنك إرسال خطاب العرض هذا إلى المتقدم بالبريد الإلكتروني بعد إرسال عرض العمل."
 
 #, python-brace-format
 msgid "You do not have access to Employee {0}"
@@ -18452,4 +18450,1433 @@ msgstr "ملخص العمل اليومي مهمل وستتم إزالته في �
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Excemption Submission Proof"
 msgstr "إثبات تقديم الإعفاء"
+
+msgid "1 direct report"
+msgstr "مرؤوس مباشر واحد"
+
+#, python-brace-format
+msgid "1 month at {0}"
+msgstr "شهر واحد في {0}"
+
+msgid "1 open request"
+msgstr "طلب مفتوح واحد"
+
+msgid "1 person"
+msgstr "شخص واحد"
+
+msgid "1 report"
+msgstr "مرؤوس واحد"
+
+#, python-brace-format
+msgid "1 year at {0}"
+msgstr "سنة واحدة في {0}"
+
+msgid "1 year today"
+msgstr "يُتم اليوم سنة واحدة"
+
+msgid "A cancelled cheque or a bank statement of the new account"
+msgstr "شيك ملغى أو كشف حساب مصرفي للحساب الجديد"
+
+msgid "A cancelled cheque or a bank statement of this account"
+msgstr "شيك ملغى أو كشف حساب مصرفي لهذا الحساب"
+
+msgid "A document can only be verified or rejected"
+msgstr "لا يمكن إلا التحقق من المستند أو رفضه"
+
+#, python-brace-format
+msgid "A profile can have at most {0} sections"
+msgstr "يمكن أن يحتوي الملف الشخصي على {0} أقسام كحد أقصى"
+
+msgid "About me"
+msgstr "نبذة عني"
+
+msgid "Account change"
+msgstr "تغيير الحساب"
+
+msgid "Account number"
+msgstr "رقم الحساب"
+
+msgid "Add a document"
+msgstr "إضافة مستند"
+
+msgid "Add a line about you"
+msgstr "أضف سطرًا عنك"
+
+msgid "Add a topic"
+msgstr "إضافة موضوع"
+
+msgid "Add bank details"
+msgstr "إضافة البيانات المصرفية"
+
+msgid "Add link"
+msgstr "إضافة رابط"
+
+msgid "Add photo"
+msgstr "إضافة صورة"
+
+msgid "All departments"
+msgstr "جميع الأقسام"
+
+msgid "All offices"
+msgstr "جميع المكاتب"
+
+msgid "Approve or reject the request before submitting it"
+msgstr "وافق على الطلب أو ارفضه قبل إرساله"
+
+msgid "Approve this change?"
+msgstr "الموافقة على هذا التغيير؟"
+
+#, python-brace-format
+msgid "Approved by {0}"
+msgstr "وافق عليه {0}"
+
+msgid "Ask for a document"
+msgstr "طلب مستند"
+
+msgid "Ask for it again"
+msgstr "اطلبه مرة أخرى"
+
+#, python-brace-format
+msgid "Ask for {0}"
+msgstr "طلب {0}"
+
+msgid "Ask me about"
+msgstr "اسألني عن"
+
+#, python-brace-format
+msgid "Asked on {0}"
+msgstr "طُلب في {0}"
+
+#, python-brace-format
+msgid "Asks for {0}"
+msgstr "يطلب {0}"
+
+msgid "Asset Request"
+msgstr "طلب أصل"
+
+msgid "Asset request must be a set of fields"
+msgstr "يجب أن يكون طلب الأصل مجموعة من الحقول"
+
+#, python-brace-format
+msgid "Asset {0} already has an open return request {1}"
+msgstr "الأصل {0} لديه بالفعل طلب إرجاع مفتوح {1}"
+
+msgid "Assign asset"
+msgstr "تخصيص أصل"
+
+#, python-brace-format
+msgid "Back {0}"
+msgstr "يعود {0}"
+
+msgid "Bank Details Change Request"
+msgstr "طلب تغيير البيانات المصرفية"
+
+msgid "Bank account"
+msgstr "الحساب المصرفي"
+
+msgid "Bank details must be a set of fields"
+msgstr "يجب أن تكون البيانات المصرفية مجموعة من الحقول"
+
+#, python-brace-format
+msgid "Bank/Cash Account {0} must be a {1} Bank or Cash account of company {2}"
+msgstr "يجب أن يكون حساب البنك/النقدية {0} حساب {1} مصرفيًا أو نقديًا للشركة {2}"
+
+msgid "Birthday today"
+msgstr "عيد ميلاده اليوم"
+
+msgid "Blood group"
+msgstr "فصيلة الدم"
+
+msgid "Cancel change"
+msgstr "إلغاء التغيير"
+
+msgid "Cancel this change?"
+msgstr "إلغاء هذا التغيير؟"
+
+msgid "Caption"
+msgstr "التسمية التوضيحية"
+
+msgid "Celebrating"
+msgstr "مناسبات"
+
+msgid "Change cover"
+msgstr "تغيير صورة الغلاف"
+
+msgid "Change request"
+msgstr "طلب تغيير"
+
+msgid "Change requested"
+msgstr "طُلب التغيير"
+
+msgid "Check back later, or ask HR directly."
+msgstr "عُد لاحقًا، أو اسأل الموارد البشرية مباشرة."
+
+msgid "Choose whether to request or return an asset"
+msgstr "اختر ما إذا كنت تطلب أصلًا أو تُرجعه"
+
+msgid "Contact and emergency"
+msgstr "الاتصال والطوارئ"
+
+msgid "Copy email"
+msgstr "نسخ البريد الإلكتروني"
+
+msgid "Cover"
+msgstr "صورة الغلاف"
+
+msgid "Creating your holiday list"
+msgstr "جارٍ إنشاء قائمة العطلات الخاصة بك"
+
+msgid "Current address"
+msgstr "العنوان الحالي"
+
+msgid "Currently"
+msgstr "حاليًا"
+
+msgid "Date of birth"
+msgstr "تاريخ الميلاد"
+
+#, python-brace-format
+msgid "Department {0} is not in {1}"
+msgstr "القسم {0} ليس ضمن {1}"
+
+msgid "Details must be a set of fields"
+msgstr "يجب أن تكون التفاصيل مجموعة من الحقول"
+
+msgid "Directory"
+msgstr "الدليل"
+
+msgid "Document Number"
+msgstr "رقم المستند"
+
+#, python-brace-format
+msgid "Due {0}"
+msgstr "مستحق {0}"
+
+msgid "Edit bio"
+msgstr "تعديل النبذة"
+
+#, python-brace-format
+msgid "Edit request for {0}"
+msgstr "تعديل طلب {0}"
+
+#, python-brace-format
+msgid "Edit return of {0}"
+msgstr "تعديل إرجاع {0}"
+
+msgid "Email Appointment Letter"
+msgstr "إرسال خطاب التعيين بالبريد الإلكتروني"
+
+msgid "Email copied"
+msgstr "تم نسخ البريد الإلكتروني"
+
+#, python-brace-format
+msgid "Email {0}"
+msgstr "مراسلة {0} بالبريد الإلكتروني"
+
+msgid "Employee Document"
+msgstr "مستند الموظف"
+
+msgid "Employee Document Type"
+msgstr "نوع مستند الموظف"
+
+msgid "Employee Profile Section"
+msgstr "قسم الملف الشخصي للموظف"
+
+msgid "Employment"
+msgstr "التوظيف"
+
+msgid "Enter a phone number of 7 to 15 digits"
+msgstr "أدخل رقم هاتف من 7 إلى 15 خانة"
+
+msgid "Enter a whole number"
+msgstr "أدخل عددًا صحيحًا"
+
+#, python-brace-format
+msgid "Everyone at {0}"
+msgstr "الجميع في {0}"
+
+#, python-brace-format
+msgid "Everyone at {0} sees this"
+msgstr "يراه الجميع في {0}"
+
+msgid "Expires on"
+msgstr "تاريخ الانتهاء"
+
+#, python-brace-format
+msgid "Expires {0}"
+msgstr "ينتهي {0}"
+
+msgid "Export as image"
+msgstr "تصدير كصورة"
+
+msgid "Failed to create your holiday list"
+msgstr "تعذّر إنشاء قائمة العطلات الخاصة بك"
+
+msgid "Files must be uploaded from your profile"
+msgstr "يجب رفع الملفات من ملفك الشخصي"
+
+msgid "Find a person"
+msgstr "ابحث عن شخص"
+
+msgid "Find me"
+msgstr "اعثر عليّ"
+
+msgid "Fit to screen"
+msgstr "ملاءمة للشاشة"
+
+msgid "Fix what HR asked for and request the change again."
+msgstr "صحّح ما طلبته الموارد البشرية واطلب التغيير مرة أخرى."
+
+msgid "Focus hours, how you prefer feedback, the best way to reach you."
+msgstr "ساعات التركيز، وكيف تفضّل تلقي الملاحظات، وأفضل طريقة للتواصل معك."
+
+msgid "From the first payroll after HR approves"
+msgstr "اعتبارًا من أول مسير رواتب بعد موافقة الموارد البشرية"
+
+#, python-brace-format
+msgid "From the first payroll after {0}"
+msgstr "اعتبارًا من أول مسير رواتب بعد {0}"
+
+#, python-brace-format
+msgid "Give a rejection reason, so {0} knows what to do next"
+msgstr "اذكر سبب الرفض ليعرف {0} ما يجب فعله بعد ذلك"
+
+msgid "HR checks the proof before approving"
+msgstr "تتحقق الموارد البشرية من الإثبات قبل الموافقة"
+
+msgid "HR hands it over next"
+msgstr "ستسلّمه الموارد البشرية لاحقًا"
+
+#, python-brace-format
+msgid "HR has verified {0}. Ask HR to remove it."
+msgstr "تحققت الموارد البشرية من {0}. اطلب من الموارد البشرية إزالته."
+
+msgid "HR rejected the change"
+msgstr "رفضت الموارد البشرية التغيير"
+
+msgid "HR verified the new account"
+msgstr "تحققت الموارد البشرية من الحساب الجديد"
+
+msgid "HR verifies the new account"
+msgstr "تتحقق الموارد البشرية من الحساب الجديد"
+
+msgid "Half day"
+msgstr "نصف يوم"
+
+msgid "Hand it back to HR"
+msgstr "أعِده إلى الموارد البشرية"
+
+msgid "Hand over"
+msgstr "تسليم"
+
+msgid "Has a Number"
+msgstr "له رقم"
+
+msgid "Has an Expiry Date"
+msgstr "له تاريخ انتهاء"
+
+msgid "Headline"
+msgstr "العنوان التعريفي"
+
+msgid "Hide mobile"
+msgstr "إخفاء الجوال"
+
+msgid "Hide team"
+msgstr "إخفاء الفريق"
+
+#, python-brace-format
+msgid "Hide the team of {0}"
+msgstr "إخفاء فريق {0}"
+
+#, python-brace-format
+msgid "Hide {0}"
+msgstr "إخفاء {0}"
+
+msgid "Holiday list"
+msgstr "قائمة العطلات"
+
+msgid "How I like to work"
+msgstr "طريقتي في العمل"
+
+msgid "Ideas for your profile"
+msgstr "أفكار لملفك الشخصي"
+
+msgid "In review"
+msgstr "قيد المراجعة"
+
+msgid "Invalid Shift"
+msgstr "وردية غير صالحة"
+
+msgid "It comes off their record, with the file they gave."
+msgstr "سيُزال من سجله مع الملف الذي قدّمه."
+
+msgid "Job details"
+msgstr "تفاصيل الوظيفة"
+
+msgid "Joined"
+msgstr "تاريخ الالتحاق"
+
+#, python-brace-format
+msgid "Joined {0} recently"
+msgstr "التحق بـ {0} مؤخرًا"
+
+msgid "Keep"
+msgstr "إبقاء"
+
+msgid "Keep request"
+msgstr "إبقاء الطلب"
+
+msgid "Kept by HR. To change something here, talk to your manager or HR."
+msgstr "تحتفظ بها الموارد البشرية. لتغيير شيء هنا، تحدّث إلى مديرك أو إلى الموارد البشرية."
+
+#, python-brace-format
+msgid "Leave empty to keep {0}"
+msgstr "اتركه فارغًا للإبقاء على {0}"
+
+msgid "Left to right"
+msgstr "من اليسار إلى اليمين"
+
+msgid "Letter Body"
+msgstr "نص الخطاب"
+
+msgid "Letter Date"
+msgstr "تاريخ الخطاب"
+
+#, python-brace-format
+msgid "Letter of Appointment - {0}"
+msgstr "خطاب التعيين - {0}"
+
+#, python-brace-format
+msgid "Link {0} URL"
+msgstr "رابط URL لـ {0}"
+
+#, python-brace-format
+msgid "Link {0} title"
+msgstr "عنوان رابط {0}"
+
+msgid "Links must start with http:// or https://"
+msgstr "يجب أن تبدأ الروابط بـ http:// أو https://"
+
+msgid "Manages"
+msgstr "يدير"
+
+msgid "Marital status"
+msgstr "الحالة الاجتماعية"
+
+#, python-brace-format
+msgid "More for {0}"
+msgstr "المزيد لـ {0}"
+
+msgid "Move down"
+msgstr "نقل لأسفل"
+
+msgid "Move up"
+msgstr "نقل لأعلى"
+
+msgid "My team"
+msgstr "فريقي"
+
+msgid "Needed by"
+msgstr "مطلوب بحلول"
+
+msgid "New Bank Details"
+msgstr "البيانات المصرفية الجديدة"
+
+msgid "New account"
+msgstr "الحساب الجديد"
+
+msgid "New bank"
+msgstr "البنك الجديد"
+
+msgid "New joiner"
+msgstr "موظف جديد"
+
+msgid "New joiners"
+msgstr "الموظفون الجدد"
+
+#, python-brace-format
+msgid "No active employees in {0}"
+msgstr "لا يوجد موظفون نشطون في {0}"
+
+msgid "No assets assigned"
+msgstr "لا توجد أصول مخصصة"
+
+msgid "No company found"
+msgstr "لم يتم العثور على شركة"
+
+msgid "No department"
+msgstr "بلا قسم"
+
+msgid "No documents yet"
+msgstr "لا توجد مستندات بعد"
+
+msgid "No emergency contact yet"
+msgstr "لا توجد جهة اتصال للطوارئ بعد"
+
+msgid "No one found"
+msgstr "لم يتم العثور على أحد"
+
+msgid "None assigned"
+msgstr "لا شيء مخصص"
+
+msgid "Not permitted to see this bank account"
+msgstr "غير مسموح لك برؤية هذا الحساب المصرفي"
+
+msgid "Not the Custodian"
+msgstr "لست أمين العهدة"
+
+msgid "Not yet"
+msgstr "ليس بعد"
+
+msgid "Nothing due"
+msgstr "لا شيء مستحق"
+
+msgid "Notice period"
+msgstr "فترة الإشعار"
+
+msgid "On file"
+msgstr "في الملف"
+
+msgid "On leave"
+msgstr "في إجازة"
+
+msgid "On submission, attendance will be marked under this shift."
+msgstr "عند الإرسال، سيُسجَّل الحضور ضمن هذه الوردية."
+
+msgid "One line about you, at the top of your profile"
+msgstr "سطر واحد عنك، في أعلى ملفك الشخصي"
+
+msgid "Only HR can approve or reject a Bank Details Change Request"
+msgstr "لا يمكن إلا للموارد البشرية الموافقة على طلب تغيير البيانات المصرفية أو رفضه"
+
+msgid "Only HR can approve or reject an Asset Request"
+msgstr "لا يمكن إلا للموارد البشرية الموافقة على طلب الأصل أو رفضه"
+
+msgid "Only bank details and asset requests can be approved or rejected here"
+msgstr "لا يمكن هنا الموافقة أو الرفض إلا على طلبات البيانات المصرفية والأصول"
+
+msgid "Only bank details and asset requests can be withdrawn here"
+msgstr "لا يمكن هنا سحب سوى طلبات البيانات المصرفية والأصول"
+
+msgid "Only you and HR"
+msgstr "أنت والموارد البشرية فقط"
+
+msgid "Only you and HR see this"
+msgstr "لا يراه إلا أنت والموارد البشرية"
+
+msgid "Only your own open requests can be changed"
+msgstr "لا يمكن تغيير إلا طلباتك المفتوحة"
+
+#, python-brace-format
+msgid "Only {0} and HR"
+msgstr "{0} والموارد البشرية فقط"
+
+#, python-brace-format
+msgid "Only {0} and HR see this"
+msgstr "لا يراه إلا {0} والموارد البشرية"
+
+msgid "Open Employee record"
+msgstr "فتح سجل الموظف"
+
+msgid "Open Request Exists"
+msgstr "يوجد طلب مفتوح"
+
+msgid "Open profile"
+msgstr "فتح الملف الشخصي"
+
+msgid "Org chart"
+msgstr "الهيكل التنظيمي"
+
+msgid "Org chart. Drag to move, plus and minus to zoom, 0 to fit."
+msgstr "الهيكل التنظيمي. اسحب للتحريك، واستخدم زائد وناقص للتكبير والتصغير، و0 للملاءمة."
+
+msgid "PDF or image. A document you upload for them counts as on file at once."
+msgstr "PDF أو صورة. المستند الذي ترفعه نيابةً عنه يُحتسب في الملف فورًا."
+
+msgid "PDF or image. HR checks each upload before it counts as on file."
+msgstr "PDF أو صورة. تتحقق الموارد البشرية من كل ملف مرفوع قبل أن يُحتسب في الملف."
+
+msgid "Permanent address"
+msgstr "العنوان الدائم"
+
+msgid "Personal details"
+msgstr "البيانات الشخصية"
+
+msgid "Personal email"
+msgstr "البريد الإلكتروني الشخصي"
+
+msgid "Photos"
+msgstr "الصور"
+
+msgid "Picking a template replaces the letter body with the template's text."
+msgstr "اختيار قالب يستبدل نص الخطاب بنص القالب."
+
+#, python-brace-format
+msgid ""
+"Please find attached your letter of appointment with {0}, which sets out the terms "
+"and conditions of your employment."
+msgstr "تجد مرفقًا خطاب تعيينك لدى {0}، والذي يحدد شروط توظيفك وأحكامه."
+
+#, python-brace-format
+msgid "Please select {0}."
+msgstr "يرجى تحديد {0}."
+
+msgid "Please sign and return a copy of the letter as a token of your acceptance."
+msgstr "يرجى توقيع نسخة من الخطاب وإعادتها دليلًا على قبولك."
+
+msgid "Profile Sections"
+msgstr "أقسام الملف الشخصي"
+
+msgid "Profile sections"
+msgstr "أقسام الملف الشخصي"
+
+msgid "Profile sections must be a list"
+msgstr "يجب أن تكون أقسام الملف الشخصي قائمة"
+
+msgid "Proof"
+msgstr "الإثبات"
+
+msgid "Proof added"
+msgstr "تمت إضافة الإثبات"
+
+msgid "Public profile"
+msgstr "الملف الشخصي العام"
+
+msgid "Read more"
+msgstr "اقرأ المزيد"
+
+msgid "Reject this change?"
+msgstr "رفض هذا التغيير؟"
+
+#, python-brace-format
+msgid "Rejected by {0}: {1}"
+msgstr "رفضه {0}: {1}"
+
+#, python-brace-format
+msgid "Rejected on {0}"
+msgstr "رُفض في {0}"
+
+msgid "Rejection Reason"
+msgstr "سبب الرفض"
+
+msgid "Rejection Reason Missing"
+msgstr "سبب الرفض مفقود"
+
+msgid "Remove cover"
+msgstr "إزالة صورة الغلاف"
+
+msgid "Remove link"
+msgstr "إزالة الرابط"
+
+msgid "Remove photo"
+msgstr "إزالة الصورة"
+
+#, python-brace-format
+msgid "Remove {0}?"
+msgstr "إزالة {0}؟"
+
+msgid "Replace for them"
+msgstr "الاستبدال نيابةً عنه"
+
+#, python-brace-format
+msgid "Replaces {0}"
+msgstr "يحل محل {0}"
+
+msgid "Request"
+msgstr "طلب"
+
+msgid "Request Closed"
+msgstr "الطلب مغلق"
+
+msgid "Request an asset"
+msgstr "طلب أصل"
+
+msgid "Request asset"
+msgstr "طلب أصل"
+
+msgid "Request change"
+msgstr "طلب تغيير"
+
+msgid "Required from Every Employee"
+msgstr "مطلوب من كل موظف"
+
+msgid "Reset to 100%"
+msgstr "إعادة الضبط إلى 100%"
+
+msgid "Return approved"
+msgstr "تمت الموافقة على الإرجاع"
+
+msgid "Return rejected"
+msgstr "رُفض الإرجاع"
+
+msgid "Return requested"
+msgstr "طُلب الإرجاع"
+
+#, python-brace-format
+msgid "Return {0}"
+msgstr "إرجاع {0}"
+
+#, python-brace-format
+msgid "Returns {0}"
+msgstr "يُرجع {0}"
+
+msgid "Review asset request"
+msgstr "مراجعة طلب الأصل"
+
+msgid "Review return request"
+msgstr "مراجعة طلب الإرجاع"
+
+#, python-brace-format
+msgid "Review {0}"
+msgstr "مراجعة {0}"
+
+msgid "Right to left"
+msgstr "من اليمين إلى اليسار"
+
+msgid "Role, pay, leave, probation and notice print from this offer."
+msgstr "تُطبع المسمى الوظيفي والراتب والإجازات وفترة التجربة وفترة الإشعار من هذا العرض."
+
+msgid "Salary account"
+msgstr "حساب الراتب"
+
+#, python-brace-format
+msgid "Salary goes to {0} from the next payroll."
+msgstr "سيُحوَّل الراتب إلى {0} اعتبارًا من مسير الرواتب التالي."
+
+msgid "Salary is paid into this account."
+msgstr "يُدفع الراتب إلى هذا الحساب."
+
+#, python-brace-format
+msgid "Salary keeps going to {0}."
+msgstr "يستمر تحويل الراتب إلى {0}."
+
+msgid "Salary moves to the new account"
+msgstr "يُحوَّل الراتب إلى الحساب الجديد"
+
+msgid "Same as current address"
+msgstr "مثل العنوان الحالي"
+
+msgid "Say what is wrong, so they can fix it"
+msgstr "اذكر ما الخطأ فيه ليتمكنوا من تصحيحه"
+
+#, python-brace-format
+msgid "Say why the request is rejected, so {0} knows"
+msgstr "اذكر سبب رفض الطلب ليعرف {0}"
+
+msgid "Say why, so they know what to do next"
+msgstr "اذكر السبب ليعرفوا ما يجب فعله بعد ذلك"
+
+msgid "Search name, role or office"
+msgstr "ابحث بالاسم أو المسمى الوظيفي أو المكتب"
+
+msgid "Section Type"
+msgstr "نوع القسم"
+
+msgid "Send to HR"
+msgstr "إرسال إلى الموارد البشرية"
+
+msgid "Set the status to Open, or discard the request to cancel it"
+msgstr "اضبط الحالة على مفتوح، أو تجاهل الطلب لإلغائه"
+
+msgid "Shift Not Assigned"
+msgstr "الوردية غير معيّنة"
+
+#, python-brace-format
+msgid "Shift {0} is not assigned to Employee {1} for this period."
+msgstr "الوردية {0} غير معيّنة للموظف {1} في هذه الفترة."
+
+msgid "Show Organizational Chart to All Employees"
+msgstr "إظهار الهيكل التنظيمي لجميع الموظفين"
+
+msgid "Show mobile"
+msgstr "إظهار الجوال"
+
+msgid "Show team"
+msgstr "إظهار الفريق"
+
+#, python-brace-format
+msgid "Show the team of {0}"
+msgstr "إظهار فريق {0}"
+
+msgid "Sign to show on appointment letter"
+msgstr "التوقيع الذي يظهر على خطاب التعيين"
+
+#, python-brace-format
+msgid "Since {0}"
+msgstr "منذ {0}"
+
+msgid "Standard Appointment Letter"
+msgstr "خطاب التعيين القياسي"
+
+msgid "Take back"
+msgstr "استرجاع"
+
+msgid "Terms of Appointment"
+msgstr "شروط التعيين"
+
+msgid "The chart could not be exported. Try again, or with fewer teams open."
+msgstr "تعذّر تصدير الهيكل. حاول مرة أخرى، أو مع فتح عدد أقل من الفرق."
+
+msgid "The employee can send their bank details again."
+msgstr "يمكن للموظف إرسال بياناته المصرفية مرة أخرى."
+
+msgid "The employee sees this"
+msgstr "يرى الموظف هذا"
+
+msgid "Things I wrote"
+msgstr "أشياء كتبتها"
+
+msgid "This person is not in this chart"
+msgstr "هذا الشخص ليس ضمن هذا الهيكل"
+
+msgid "Too Many Employees"
+msgstr "عدد كبير جدًا من الموظفين"
+
+msgid "Top to bottom"
+msgstr "من الأعلى إلى الأسفل"
+
+msgid "Total Cost to Company (CTC)* (Includes Statutory Contributions)"
+msgstr "إجمالي التكلفة على الشركة (CTC)* (تشمل المساهمات النظامية)"
+
+msgid "Type a name"
+msgstr "اكتب اسمًا"
+
+msgid "Unknown profile section"
+msgstr "قسم ملف شخصي غير معروف"
+
+msgid "Upload for them"
+msgstr "الرفع نيابةً عنه"
+
+msgid "Use placeholders like {{ ctc }} or {{ appointment_date }}."
+msgstr "استخدم عناصر نائبة مثل {{ ctc }} أو {{ appointment_date }}."
+
+msgid ""
+"Use placeholders like {{ ctc }} or {{ appointment_date }}. The Print & Email preview "
+"shows the real values."
+msgstr ""
+"استخدم عناصر نائبة مثل {{ ctc }} أو {{ appointment_date }}. تعرض معاينة الطباعة "
+"والبريد الإلكتروني القيم الفعلية."
+
+msgid "Verified On"
+msgstr "تاريخ التحقق"
+
+msgid "What is wrong with it?"
+msgstr "ما الخطأ فيه؟"
+
+msgid "What you are working on, reading or learning."
+msgstr "ما تعمل عليه أو تقرؤه أو تتعلمه."
+
+msgid "When HR last accepted this document"
+msgstr "آخر مرة قبلت فيها الموارد البشرية هذا المستند"
+
+msgid "When unchecked, only users who can read all employees, such as HR, see the chart"
+msgstr ""
+"عند إلغاء التحديد، لا يرى الهيكل إلا المستخدمون الذين يمكنهم قراءة جميع الموظفين، مثل"
+" الموارد البشرية"
+
+msgid "Where you worked before, what you care about, life outside work."
+msgstr "أين عملت سابقًا، وما يهمك، وحياتك خارج العمل."
+
+msgid "Why is it rejected?"
+msgstr "لماذا رُفض؟"
+
+msgid "Withdraw"
+msgstr "سحب"
+
+msgid "You"
+msgstr "أنت"
+
+msgid "You can add your bank details again later."
+msgstr "يمكنك إضافة بياناتك المصرفية مرة أخرى لاحقًا."
+
+msgid "You cannot approve or reject your own request"
+msgstr "لا يمكنك الموافقة على طلبك أو رفضه"
+
+msgid "You cannot change this employee's details"
+msgstr "لا يمكنك تغيير بيانات هذا الموظف"
+
+#, python-brace-format
+msgid "You cannot change {0} here"
+msgstr "لا يمكنك تغيير {0} هنا"
+
+msgid "You cannot verify your own documents"
+msgstr "لا يمكنك التحقق من مستنداتك"
+
+msgid "You do not have access to employee profiles"
+msgstr "ليست لديك صلاحية الوصول إلى الملفات الشخصية للموظفين"
+
+msgid "You do not have access to the Organizational Chart"
+msgstr "ليست لديك صلاحية الوصول إلى الهيكل التنظيمي"
+
+#, python-brace-format
+msgid "You do not have access to the Organizational Chart of {0}"
+msgstr "ليست لديك صلاحية الوصول إلى الهيكل التنظيمي لـ {0}"
+
+msgid "You do not have access to this profile"
+msgstr "ليست لديك صلاحية الوصول إلى هذا الملف الشخصي"
+
+msgid "You do not have an employee record"
+msgstr "ليس لديك سجل موظف"
+
+msgid "Your HR team has not set up any assets to request yet."
+msgstr "لم يُعِدّ فريق الموارد البشرية أي أصول يمكن طلبها بعد."
+
+msgid "Your HR team has not shared the Organizational Chart with employees"
+msgstr "لم يشارك فريق الموارد البشرية الهيكل التنظيمي مع الموظفين"
+
+msgid "Your salary is paid into this account. A change needs HR's approval."
+msgstr "يُدفع راتبك إلى هذا الحساب. يحتاج أي تغيير إلى موافقة الموارد البشرية."
+
+msgid "Your upload is taken back before HR checks it."
+msgstr "يُسترجع ملفك المرفوع قبل أن تتحقق منه الموارد البشرية."
+
+msgid "e.g. payroll, Figma, chess"
+msgstr "مثال: الرواتب، Figma، الشطرنج"
+
+msgid "one (1) day"
+msgstr "يوم واحد (1)"
+
+msgid "one (1) month"
+msgstr "شهر واحد (1)"
+
+#, python-brace-format
+msgid "{0} ({1}) days"
+msgstr "{0} ({1}) يومًا"
+
+#, python-brace-format
+msgid "{0} ({1}) months"
+msgstr "{0} ({1}) شهرًا"
+
+#, python-brace-format
+msgid "{0} already has an open request {1}"
+msgstr "{0} لديه بالفعل طلب مفتوح {1}"
+
+#, python-brace-format
+msgid "{0} asked to change their salary account"
+msgstr "طلب {0} تغيير حساب راتبه"
+
+#, python-brace-format
+msgid "{0} assigned"
+msgstr "مخصص: {0}"
+
+#, python-brace-format
+msgid "{0} days of {1}"
+msgstr "{0} يومًا من {1}"
+
+#, python-brace-format
+msgid "{0} direct reports"
+msgstr "المرؤوسون المباشرون: {0}"
+
+#, python-brace-format
+msgid "{0} does not hold asset {1}"
+msgstr "{0} لا يحتفظ بالأصل {1}"
+
+#, python-brace-format
+msgid "{0} due"
+msgstr "مستحق: {0}"
+
+#, python-brace-format
+msgid ""
+"{0} has more than {1} active employees, too many to open at once. Find a person, or "
+"open teams one at a time."
+msgstr ""
+"في {0} أكثر من {1} موظفًا نشطًا، وهو عدد أكبر من أن يُفتح دفعة واحدة. ابحث عن شخص، أو"
+" افتح الفرق واحدًا تلو الآخر."
+
+#, python-brace-format
+msgid "{0} has not uploaded {1}"
+msgstr "لم يرفع {0} {1}"
+
+#, python-brace-format
+msgid "{0} has not written anything here yet."
+msgstr "لم يكتب {0} أي شيء هنا بعد."
+
+#, python-brace-format
+msgid "{0} is no longer open"
+msgstr "{0} لم يعد مفتوحًا"
+
+#, python-brace-format
+msgid "{0} is not a request of {1}"
+msgstr "{0} ليس طلبًا لـ {1}"
+
+#, python-brace-format
+msgid "{0} is not a valid {1}"
+msgstr "{0} ليس {1} صالحًا"
+
+#, python-brace-format
+msgid "{0} is not on the record"
+msgstr "{0} غير موجود في السجل"
+
+#, python-brace-format
+msgid "{0} months at {1}"
+msgstr "{0} أشهر في {1}"
+
+#, python-brace-format
+msgid "{0} must be a whole number"
+msgstr "يجب أن يكون {0} عددًا صحيحًا"
+
+#, python-brace-format
+msgid "{0} must have 7 to 15 digits"
+msgstr "يجب أن يتكون {0} من 7 إلى 15 خانة"
+
+#, python-brace-format
+msgid "{0} people"
+msgstr "الأشخاص: {0}"
+
+#, python-brace-format
+msgid "{0} raised an asset request"
+msgstr "قدّم {0} طلب أصل"
+
+#, python-brace-format
+msgid "{0} replaces {1}"
+msgstr "{0} يحل محل {1}"
+
+#, python-brace-format
+msgid "{0} reports"
+msgstr "المرؤوسون: {0}"
+
+#, python-brace-format
+msgid "{0} years at {1}"
+msgstr "{0} سنوات في {1}"
+
+#, python-brace-format
+msgid "{0} years today"
+msgstr "يُتم اليوم {0} سنوات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Current Fiscal Year"
+msgstr "السنة المالية الحالية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Last 12 Months"
+msgstr "آخر 12 شهرًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Set status"
+msgstr "تعيين الحالة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Set assignee"
+msgstr "تعيين المُسند إليه"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Due date"
+msgstr "تاريخ الاستحقاق"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Set due date"
+msgstr "تعيين تاريخ الاستحقاق"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No date"
+msgstr "بلا تاريخ"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Stuck"
+msgstr "متعثر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Clear status"
+msgstr "مسح الحالة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Add item"
+msgstr "إضافة بند"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} of {1} done, {2} skipped"
+msgstr "أُنجز {0} من {1}، وتُخطي {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} of {1} done"
+msgstr "أُنجز {0} من {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Assign By"
+msgstr "الإسناد حسب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Search roles"
+msgstr "البحث في الأدوار"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Only users who can edit users can change roles"
+msgstr "لا يمكن تغيير الأدوار إلا للمستخدمين الذين يمكنهم تعديل المستخدمين"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Role profiles replace all of the user's roles"
+msgstr "ملفات الصلاحيات تستبدل جميع أدوار المستخدم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Keep Current Roles"
+msgstr "الإبقاء على الأدوار الحالية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Setting roles"
+msgstr "جارٍ تعيين الأدوار"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Pick a role profile, or keep the current roles"
+msgstr "اختر ملف صلاحيات، أو أبقِ على الأدوار الحالية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Could not save the document"
+msgstr "تعذّر حفظ المستند"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Awaiting employee details"
+msgstr "بانتظار بيانات الموظف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Details submitted"
+msgstr "تم إرسال البيانات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Sent on {0}"
+msgstr "أُرسل في {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Default roles"
+msgstr "الأدوار الافتراضية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Draft {0} to submit"
+msgstr "مسودة {0} بانتظار الإرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Open Draft"
+msgstr "فتح المسودة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Mark Done"
+msgstr "تحديد كمنجز"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Create User Login"
+msgstr "إنشاء حساب دخول للمستخدم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Create User For"
+msgstr "إنشاء مستخدم لـ"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "User linked"
+msgstr "تم ربط المستخدم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is already this employee's login, so no email was sent."
+msgstr "{0} هو بالفعل حساب دخول هذا الموظف، لذا لم يُرسل أي بريد إلكتروني."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "We sent a welcome email to {0} to set their password."
+msgstr "أرسلنا بريدًا ترحيبيًا إلى {0} لتعيين كلمة المرور."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"We sent a welcome email to {0} with a link to the preboarding page where they submit "
+"their details and upload required documents."
+msgstr ""
+"أرسلنا بريدًا ترحيبيًا إلى {0} يتضمن رابطًا إلى صفحة ما قبل الالتحاق، حيث يرسل "
+"بياناته ويرفع المستندات المطلوبة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "No assignment is available for {0}"
+msgstr "لا يوجد تعيين متاح لـ {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Onboarding Checklist"
+msgstr "قائمة مهام التأهيل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Add activity"
+msgstr "إضافة نشاط"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Document submission required"
+msgstr "يلزم تقديم مستندات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Submit the onboarding to start its activities"
+msgstr "أرسل التأهيل لبدء أنشطته"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Needs: {0}"
+msgstr "يحتاج إلى: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Documents are collected after Create User Login."
+msgstr "تُجمع المستندات بعد إنشاء حساب الدخول للمستخدم."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No documents requested"
+msgstr "لم تُطلب مستندات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The onboarding template asks for no documents."
+msgstr "قالب التأهيل لا يطلب أي مستندات."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Not uploaded"
+msgstr "لم يُرفع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"{0} Rows {1}: Salary Component {2} is added more than once. Set a condition on each "
+"row, or combine them into one row."
+msgstr ""
+"{0} الصفوف {1}: مكوّن الراتب {2} مضاف أكثر من مرة. عيّن شرطًا لكل صف، أو ادمجها في صف"
+" واحد."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Repeated Salary Component"
+msgstr "مكوّن راتب مكرر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Exchange Rate must be greater than zero"
+msgstr "يجب أن يكون سعر الصرف أكبر من الصفر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Upload failed"
+msgstr "فشل الرفع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The file could not be uploaded"
+msgstr "تعذّر رفع الملف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Your salary keeps going to {0}. You can request a change again later."
+msgstr "يستمر تحويل راتبك إلى {0}. يمكنك طلب التغيير مرة أخرى لاحقًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Asked on {0}, needed by {1}"
+msgstr "طُلب في {0}، ومطلوب بحلول {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Create Employee Onboarding"
+msgstr "إنشاء تأهيل موظف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Creating the onboarding"
+msgstr "جارٍ إنشاء التأهيل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Expense Approver is mandatory"
+msgstr "المخول بالموافقة على المصروفات إلزامي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Allocated amount {0} against Employee Advance {1} cannot be greater than {2}, as {3} "
+"is already scheduled for return via Additional Salary."
+msgstr ""
+"لا يمكن أن يكون المبلغ المخصص {0} مقابل سلفة الموظف {1} أكبر من {2}، لأن {3} مجدول "
+"بالفعل للإرجاع عبر الراتب الإضافي."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Advance Scheduled for Return"
+msgstr "سلفة مجدولة للإرجاع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Upload {0} before submitting"
+msgstr "ارفع {0} قبل الإرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Documents missing"
+msgstr "مستندات ناقصة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Only HR can change the requested documents"
+msgstr "لا يمكن تغيير المستندات المطلوبة إلا للموارد البشرية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Upload {0} again to attach it to this request"
+msgstr "ارفع {0} مرة أخرى لإرفاقه بهذا الطلب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} from {1}'s Employee Request"
+msgstr "{0} من طلب الموظف الخاص بـ {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} submitted their details and documents"
+msgstr "أرسل {0} بياناته ومستنداته"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Review them while creating the employee: {0}"
+msgstr "راجعها أثناء إنشاء الموظف: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Filled 1 empty field"
+msgstr "تمت تعبئة حقل فارغ واحد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Filled {0} empty fields"
+msgstr "تمت تعبئة {0} من الحقول الفارغة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "attached 1 document"
+msgstr "أرفق مستندًا واحدًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "attached {0} documents"
+msgstr "أرفق {0} من المستندات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "this onboarding"
+msgstr "هذا التأهيل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Complete or skip {0} on onboarding {1} before creating the employee"
+msgstr "أكمل {0} أو تخطَّه في التأهيل {1} قبل إنشاء الموظف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Onboarding Activities Pending"
+msgstr "أنشطة تأهيل معلّقة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Unknown activity {0}"
+msgstr "نشاط غير معروف {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is already finished"
+msgstr "{0} منتهٍ بالفعل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Only activities added on this onboarding can be removed; skip the others"
+msgstr "لا يمكن إزالة إلا الأنشطة المضافة في هذا التأهيل؛ تخطَّ الأنشطة الأخرى"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Pass every activity of this onboarding once to reorder them"
+msgstr "مرّر كل نشاط في هذا التأهيل مرة واحدة لإعادة ترتيبها"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Enter a name for the activity"
+msgstr "أدخل اسمًا للنشاط"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Keep the activity name within {0} characters"
+msgstr "اجعل اسم النشاط في حدود {0} حرفًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is already on the checklist"
+msgstr "{0} موجود بالفعل في قائمة المهام"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Activities can only be planned while the onboarding is a draft"
+msgstr "لا يمكن تخطيط الأنشطة إلا والتأهيل في حالة مسودة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The onboarding is cancelled"
+msgstr "التأهيل ملغى"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is completed by its own record"
+msgstr "يكتمل {0} من خلال سجله الخاص"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Status must be In Progress or Stuck"
+msgstr "يجب أن تكون الحالة قيد التنفيذ أو متعثر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: {1} is already on {2}"
+msgstr "الصف #{0}: {1} موجود بالفعل في {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: {1} cannot be required for creating the employee"
+msgstr "الصف #{0}: لا يمكن أن يكون {1} شرطًا لإنشاء الموظف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: {1} needs the employee, so it cannot be required for creating the employee"
+msgstr "الصف #{0}: يحتاج {1} إلى الموظف، لذا لا يمكن أن يكون شرطًا لإنشائه"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "User {0} is already linked"
+msgstr "المستخدم {0} مرتبط بالفعل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Set the {0} to create a user"
+msgstr "عيّن {0} لإنشاء مستخدم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Create the user and the employee before setting roles"
+msgstr "أنشئ المستخدم والموظف قبل تعيين الأدوار"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Set your password before you log in:"
+msgstr "عيّن كلمة مرورك قبل تسجيل الدخول:"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Select at least one role profile"
+msgstr "حدد ملف صلاحيات واحدًا على الأقل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "this template"
+msgstr "هذا القالب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Default Onboarding"
+msgstr "التأهيل الافتراضي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is required for a half day request"
+msgstr "{0} مطلوب لطلب نصف يوم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Document {0} successfully!"
+msgstr "المستند {0} بنجاح!"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} submitted successfully!"
+msgstr "تم إرسال {0} بنجاح!"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Error submitting {0}"
+msgstr "خطأ في إرسال {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} cancelled successfully!"
+msgstr "تم إلغاء {0} بنجاح!"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Error cancelling {0}"
+msgstr "خطأ في إلغاء {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "submission"
+msgstr "إرسال"
 

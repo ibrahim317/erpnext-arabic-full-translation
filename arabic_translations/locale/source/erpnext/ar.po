@@ -12157,7 +12157,7 @@ msgstr "تحصيل المبلغ المستحق"
 #. Label of the collect_progress (Check) field in DocType 'Project'
 #: erpnext/projects/doctype/project/project.json
 msgid "Collect Progress"
-msgstr "اجمع التقدم"
+msgstr "جمع التقدم"
 
 #. Label of the collection_factor (Currency) field in DocType 'Loyalty Program
 #. Collection'
@@ -20207,7 +20207,7 @@ msgstr "الساعات المتوقعة"
 #: erpnext/projects/report/delayed_tasks_summary/delayed_tasks_summary.py:120
 #: erpnext/projects/web_form/tasks/tasks.json erpnext/templates/pages/task_info.html:59
 msgid "Expected Start Date"
-msgstr "تاريخ البدأ المتوقع"
+msgstr "تاريخ البدء المتوقع"
 
 #: erpnext/stock/report/incorrect_stock_value_report/incorrect_stock_value_report.py:129
 msgid "Expected Stock Value"
@@ -21622,7 +21622,7 @@ msgstr "رسوم الشحن"
 #. Label of the frequency (Select) field in DocType 'Project'
 #: erpnext/projects/doctype/project/project.json
 msgid "Frequency To Collect Progress"
-msgstr "تردد لتجميع التقدم"
+msgstr "تكرار جمع التقدم"
 
 #. Label of the frequency_of_depreciation (Int) field in DocType 'Asset'
 #. Label of the frequency_of_depreciation (Int) field in DocType 'Asset
@@ -32959,7 +32959,7 @@ msgstr "فتح المهمة"
 
 #: erpnext/public/js/templates/crm_activities.html:21
 msgid "Open Tasks"
-msgstr "فتح المهام"
+msgstr "المهام المفتوحة"
 
 #. Label of the todo_list (Check) field in DocType 'Email Digest'
 #: erpnext/setup/doctype/email_digest/email_digest.json
@@ -33932,7 +33932,7 @@ msgstr "تم تجاهل الفوترة الزائدة لـ {} لأن لديك د
 #: erpnext/selling/doctype/sales_order/sales_order_list.js:30
 #: erpnext/templates/pages/task_info.html:75
 msgid "Overdue"
-msgstr "تأخير"
+msgstr "متأخر"
 
 #. Label of the overdue_days (Data) field in DocType 'Overdue Payment'
 #: erpnext/accounts/doctype/overdue_payment/overdue_payment.json
@@ -58809,7 +58809,7 @@ msgstr "تم تكرار يوم العمل {0}."
 #: erpnext/projects/doctype/task/task.json erpnext/projects/web_form/tasks/tasks.json
 #: erpnext/templates/pages/task_info.html:73
 msgid "Working"
-msgstr "عامل"
+msgstr "قيد العمل"
 
 #. Label of the working_hours_section (Tab Break) field in DocType
 #. 'Workstation'
@@ -72765,6 +72765,3681 @@ msgstr "لاستخدام ميزة الرقم التسلسلي / الدفعة، �
 #, python-brace-format
 msgid "Item Search Index needs SQLite {0} or later. This server has SQLite {1}."
 msgstr "يحتاج فهرس البحث عن الأصناف إلى SQLite {0} أو أحدث. هذا الخادم يستخدم SQLite {1}."
+
+msgid "0–30 days"
+msgstr "0–30 يومًا"
+
+msgid "1 batch that shares one value"
+msgstr "دفعة واحدة تشترك في قيمة واحدة"
+
+msgid "1 bill"
+msgstr "فاتورة واحدة"
+
+msgid "1 day"
+msgstr "يوم واحد"
+
+msgid "1 day early"
+msgstr "قبل الموعد بيوم واحد"
+
+msgid "1 day late"
+msgstr "متأخر يومًا واحدًا"
+
+msgid "1 day to pay"
+msgstr "يوم واحد للسداد"
+
+msgid "1 entry"
+msgstr "قيد واحد"
+
+msgid "1 entry below was recalculated because of it."
+msgstr "أُعيد احتساب قيد واحد أدناه بسبب ذلك."
+
+msgid "1 entry has figures that don't add up"
+msgstr "قيد واحد أرقامه غير متطابقة"
+
+msgid "1 entry was posted with an earlier date"
+msgstr "رُحّل قيد واحد بتاريخ سابق"
+
+msgid "1 item"
+msgstr "صنف واحد"
+
+msgid "1 notice"
+msgstr "إشعار واحد"
+
+msgid "1 order"
+msgstr "أمر واحد"
+
+msgid "1 quotation"
+msgstr "عرض سعر واحد"
+
+msgid "1 serial number"
+msgstr "رقم تسلسلي واحد"
+
+msgid "1 task finished late"
+msgstr "مهمة واحدة انتهت متأخرة"
+
+msgid "31–60 days"
+msgstr "31–60 يومًا"
+
+msgid "61–90 days"
+msgstr "61–90 يومًا"
+
+msgid "90+ days"
+msgstr "أكثر من 90 يومًا"
+
+#, python-brace-format
+msgid ""
+"<strong>Total qty</strong> of the rows (<strong>{0}</strong>) does not match the "
+"<strong>Item Qty</strong> (<strong>{1}</strong>). Qty of the item will be changed to "
+"<strong>{0}</strong>. Are you sure want to proceed?"
+msgstr ""
+"<strong>إجمالي الكمية</strong> في الصفوف (<strong>{0}</strong>) لا يطابق <strong>كمية"
+" الصنف</strong> (<strong>{1}</strong>). ستتغير كمية الصنف إلى <strong>{0}</strong>. "
+"هل أنت متأكد من أنك تريد المتابعة؟"
+
+#, python-brace-format
+msgid "A Customer exists with the same name: {0}"
+msgstr "يوجد زبون بالاسم نفسه: {0}"
+
+msgid ""
+"A batch valued batch by batch keeps its own value per unit, and stock leaves it at "
+"that value."
+msgstr ""
+"الدفعة المقيَّمة دفعةً بدفعة تحتفظ بقيمتها الخاصة لكل وحدة، ويخرج المخزون منها بتلك "
+"القيمة."
+
+msgid "A conversion factor already exists between these UOMs."
+msgstr "يوجد معامل تحويل بالفعل بين وحدتي القياس هاتين."
+
+msgid "A customer or supplier is required"
+msgstr "الزبون أو المورد مطلوب"
+
+#, python-brace-format
+msgid "A later entry against {0} moved the stock this entry reserved. Cancel it first."
+msgstr "قيد لاحق على {0} حرّك المخزون الذي حجزه هذا القيد. ألغِه أولًا."
+
+msgid "A purchase return goes out at the rate on the receipt it reverses."
+msgstr "مرتجع المشتريات يخرج بالسعر الوارد في إشعار الاستلام الذي يعكسه."
+
+msgid ""
+"A recalculation is queued for this item and warehouse. The rates below may change "
+"once it finishes."
+msgstr ""
+"إعادة احتساب في قائمة الانتظار لهذا الصنف والمستودع. قد تتغير الأسعار أدناه عند "
+"انتهائها."
+
+msgid "A repost is already queued for this item and warehouse."
+msgstr "توجد إعادة ترحيل في قائمة الانتظار بالفعل لهذا الصنف والمستودع."
+
+#, python-brace-format
+msgid ""
+"A return goes out at the rate on the document it reverses, {0}. Taking out a value "
+"different from the average changes the average of the stock left. If stock values are"
+" recalculated later, for example after a backdated entry or a Landed Cost Voucher, "
+"this return is valued at the average instead."
+msgstr ""
+"المرتجع يخرج بالسعر الوارد في المستند الذي يعكسه، {0}. إخراج قيمة مختلفة عن المتوسط "
+"يغيّر متوسط المخزون المتبقي. وإذا أُعيد احتساب قيم المخزون لاحقًا، مثلًا بعد قيد "
+"بتاريخ سابق أو سند تكاليف شحن، يُقيَّم هذا المرتجع بالمتوسط بدلًا من ذلك."
+
+msgid "A return takes the lot that came in at the same rate"
+msgstr "المرتجع يأخذ الطبقة التي دخلت بالسعر نفسه"
+
+msgid ""
+"A task shared by several people counts for each of them. Group tasks are left out, as"
+" their subtasks carry the work."
+msgstr ""
+"المهمة المشتركة بين عدة أشخاص تُحتسب لكل واحد منهم. تُستبعد المهام الجماعية لأن "
+"مهامها الفرعية هي التي تحمل العمل."
+
+msgid "Across 1 purchase order"
+msgstr "عبر أمر شراء واحد"
+
+#, python-brace-format
+msgid "Across {0} purchase orders"
+msgstr "عبر {0} من أوامر الشراء"
+
+msgid "Actual End date (via Timesheet)"
+msgstr "تاريخ الانتهاء الفعلي (عبر سجل الدوام)"
+
+msgid "Actual Start date (via Timesheet)"
+msgstr "تاريخ البدء الفعلي (عبر سجل الدوام)"
+
+msgid "Actual Time in hours (via Timesheet)"
+msgstr "الوقت الفعلي بالساعات (عبر سجل الدوام)"
+
+msgid "Add Customer Specific Item"
+msgstr "إضافة صنف خاص بالزبون"
+
+msgid "Add Supplier Specific Item"
+msgstr "إضافة صنف خاص بالمورد"
+
+msgid "Add Task"
+msgstr "إضافة مهمة"
+
+msgid "Add budget"
+msgstr "إضافة ميزانية"
+
+msgid "Adds up to"
+msgstr "المجموع"
+
+msgid "Advances Paid"
+msgstr "الدفعات المقدمة المدفوعة"
+
+msgctxt "Valuation Rate Breakdown"
+msgid "After"
+msgstr "بعد"
+
+msgid "After this, only items in Customer Specific Items can be sold to this customer."
+msgstr "بعد ذلك، لا يمكن أن يُباع لهذا الزبون إلا الأصناف الواردة في الأصناف الخاصة بالزبون."
+
+msgid "After this, only items in Supplier Specific Items can be bought from this supplier."
+msgstr ""
+"بعد ذلك، لا يمكن أن يُشترى من هذا المورد إلا الأصناف الواردة في الأصناف الخاصة "
+"بالمورد."
+
+msgid "All batches share one value per unit."
+msgstr "تشترك جميع الدفعات في قيمة واحدة لكل وحدة."
+
+msgid "All batches together"
+msgstr "جميع الدفعات معًا"
+
+msgid "All billable time invoiced"
+msgstr "تمت فوترة كل الوقت القابل للفوترة"
+
+msgid "All milestones met"
+msgstr "تم تحقيق جميع المعالم"
+
+#, python-brace-format
+msgid "All rejected qty of {0} {1} is already returned."
+msgstr "تم إرجاع كل الكمية المرفوضة من {0} {1} بالفعل."
+
+msgid "All serial numbers together"
+msgstr "جميع الأرقام التسلسلية معًا"
+
+msgid "All tasks completed"
+msgstr "اكتملت جميع المهام"
+
+msgid "All tasks were cancelled"
+msgstr "أُلغيت جميع المهام"
+
+msgid "All units share one average rate."
+msgstr "تشترك جميع الوحدات في سعر متوسط واحد."
+
+msgid "All without a budget"
+msgstr "جميع ما ليس له ميزانية"
+
+msgid "Allows operations in a BOM. Work Orders make Job Cards for these operations."
+msgstr "يسمح بالعمليات في قائمة المواد. تُنشئ أوامر العمل بطاقات عمل لهذه العمليات."
+
+msgid "Already Paused"
+msgstr "متوقف مؤقتًا بالفعل"
+
+msgid "Already Started"
+msgstr "بدأ بالفعل"
+
+msgid "Ambiguous Company Field"
+msgstr "حقل الشركة ملتبس"
+
+msgid "Amount per period"
+msgstr "المبلغ لكل فترة"
+
+#, python-brace-format
+msgid "Applies to {0}. Set to 0 to use the Customer Group or Company credit limit, if set."
+msgstr ""
+"ينطبق على {0}. اضبطه على 0 لاستخدام الحد الائتماني لمجموعة الزبائن أو للشركة، إن كان "
+"محددًا."
+
+msgid "Ask a Stock Manager to repost from this entry."
+msgstr "اطلب من مدير المخزون إعادة الترحيل بدءًا من هذا القيد."
+
+msgid "Assigned to"
+msgstr "مُسند إلى"
+
+#, python-brace-format
+msgid "At most {0} pts behind, on {1}"
+msgstr "متأخر {0} نقطة كحد أقصى، في {1}"
+
+msgid "Average per unit"
+msgstr "المتوسط لكل وحدة"
+
+#, python-brace-format
+msgid "Avg {0}"
+msgstr "المتوسط {0}"
+
+msgid "Backdated"
+msgstr "بتاريخ سابق"
+
+msgid "Backdated Entries Will Be Blocked"
+msgstr "سيتم منع القيود ذات التاريخ السابق"
+
+msgid "Backdated Entry Not Allowed"
+msgstr "القيد بتاريخ سابق غير مسموح"
+
+#, python-brace-format
+msgid "Bank {0} is not linked with Plaid"
+msgstr "البنك {0} غير مرتبط بـ Plaid"
+
+#, python-brace-format
+msgid "Batch Nos {0} does not belong to Item {1}"
+msgstr "أرقام الدفعات {0} لا تنتمي إلى الصنف {1}"
+
+msgid "Batch value"
+msgstr "قيمة الدفعة"
+
+#, python-brace-format
+msgid "Batch {0} has no stock left in {1}."
+msgstr "لم يتبقَّ مخزون من الدفعة {0} في {1}."
+
+#, python-brace-format
+msgid "Batch {0} in {1} holds {2} worth {3}, so each unit is valued at {4}."
+msgstr "الدفعة {0} في {1} تحتوي على {2} بقيمة {3}، لذا تُقيَّم كل وحدة بـ {4}."
+
+#, python-brace-format
+msgid "Batch {0} is not available in the selected warehouse {1}"
+msgstr "الدفعة {0} غير متوفرة في المستودع المحدد {1}"
+
+#, python-brace-format
+msgid "Batch {0} went out at {1}, not its own {2}."
+msgstr "خرجت الدفعة {0} بسعر {1}، وليس بسعرها الخاص {2}."
+
+msgid "Batches Exists In Future Transaction(s)"
+msgstr "توجد دفعات في معاملات مستقبلية"
+
+msgid ""
+"Batches not valued batch by batch share one value per unit, and stock leaves them at "
+"that shared value."
+msgstr ""
+"الدفعات غير المقيَّمة دفعةً بدفعة تشترك في قيمة واحدة لكل وحدة، ويخرج المخزون منها "
+"بتلك القيمة المشتركة."
+
+msgid "Batches share one value"
+msgstr "تشترك الدفعات في قيمة واحدة"
+
+msgctxt "Valuation Rate Breakdown"
+msgid "Before"
+msgstr "قبل"
+
+msgid "Billable time not invoiced"
+msgstr "وقت قابل للفوترة لم تصدر فاتورته"
+
+msgid ""
+"Billed is the amount on Sales Invoices for this project. Cost is the time logged at "
+"costing rates, plus purchases and consumed material. Gross margin is Billed less "
+"Cost."
+msgstr ""
+"المُفوتَر هو مبلغ فواتير المبيعات لهذا المشروع. التكلفة هي الوقت المسجل بأسعار "
+"التكلفة، مضافًا إليه المشتريات والمواد المستهلكة. هامش الربح الإجمالي هو المُفوتَر "
+"ناقص التكلفة."
+
+msgid "Billed − cost"
+msgstr "المُفوتَر − التكلفة"
+
+msgid "Billed − cost incurred"
+msgstr "المُفوتَر − التكلفة المتكبدة"
+
+msgid "Billed − cost · Planned: sales orders − estimated cost"
+msgstr "المُفوتَر − التكلفة · المخطط: أوامر البيع − التكلفة التقديرية"
+
+msgid "Blocked"
+msgstr "محجوب"
+
+msgid "Booking the expense"
+msgstr "قيد المصروف"
+
+#, python-brace-format
+msgid "Bought once, on {0}"
+msgstr "اشتُري مرة واحدة، في {0}"
+
+#, python-brace-format
+msgid "Bought {0} times, last on {1}"
+msgstr "اشتُري {0} مرات، آخرها في {1}"
+
+msgid "Budget added"
+msgstr "تمت إضافة الميزانية"
+
+msgid "Budget left"
+msgstr "المتبقي من الميزانية"
+
+msgid "Budget records"
+msgstr "سجلات الميزانية"
+
+msgid "Budget to date"
+msgstr "الميزانية حتى تاريخه"
+
+msgid "Budget vs spend by account"
+msgstr "الميزانية مقابل الإنفاق حسب الحساب"
+
+msgid "Budget − spent − committed"
+msgstr "الميزانية − المنفق − الملتزم به"
+
+msgid "By month"
+msgstr "حسب الشهر"
+
+#, python-brace-format
+msgid "Came back through {0} {1} on {2} at {3}"
+msgstr "عاد عبر {0} {1} في {2} بسعر {3}"
+
+#, python-brace-format
+msgid "Came back through {0} {1} on {2} at {3}, but went out at {4}"
+msgstr "عاد عبر {0} {1} في {2} بسعر {3}، لكنه خرج بسعر {4}"
+
+#, python-brace-format
+msgid "Came in through {0} {1} on {2} at {3}"
+msgstr "دخل عبر {0} {1} في {2} بسعر {3}"
+
+#, python-brace-format
+msgid "Came in through {0} {1} on {2} at {3}, but went out at {4}"
+msgstr "دخل عبر {0} {1} في {2} بسعر {3}، لكنه خرج بسعر {4}"
+
+#, python-brace-format
+msgid ""
+"Cancel or delete the deferred revenue entries for Sales Invoice {0} before cancelling"
+" this credit note."
+msgstr ""
+"ألغِ قيود الإيرادات المؤجلة لفاتورة المبيعات {0} أو احذفها قبل إلغاء هذا الإشعار "
+"الدائن."
+
+#, python-brace-format
+msgid "Cancel task {0}?"
+msgstr "إلغاء المهمة {0}؟"
+
+msgid "Cannot Cancel Timesheet"
+msgstr "لا يمكن إلغاء سجل الدوام"
+
+msgid "Cannot Retry Deletion"
+msgstr "لا يمكن إعادة محاولة الحذف"
+
+msgid "Cannot assign a disabled Department"
+msgstr "لا يمكن تعيين قسم معطّل"
+
+#, python-brace-format
+msgid ""
+"Cannot cancel: receipts of {0} {1} already consumed {2} of Item {3} (row {4}), more "
+"than the {5} it would still have supplied."
+msgstr ""
+"لا يمكن الإلغاء: استهلكت إشعارات استلام {0} {1} بالفعل {2} من الصنف {3} (الصف {4})، "
+"وهو أكثر من {5} الذي كانت ستوفره."
+
+#, python-brace-format
+msgid ""
+"Cannot create Intercompany Sales Invoice. Purchase Invoice {0} already has Sales "
+"Invoice {1}."
+msgstr ""
+"لا يمكن إنشاء فاتورة مبيعات بين الشركات. فاتورة المشتريات {0} لديها بالفعل فاتورة "
+"المبيعات {1}."
+
+#, python-brace-format
+msgid "Cannot create Intercompany {0}. {1} {2} was created from {0} {3}."
+msgstr "لا يمكن إنشاء {0} بين الشركات. أُنشئ {1} {2} من {0} {3}."
+
+#, python-brace-format
+msgid "Cannot deactivate or cancel BOM as it is used in the active Subcontracting BOM {0}"
+msgstr ""
+"لا يمكن تعطيل قائمة المواد أو إلغاؤها لأنها مستخدمة في قائمة مواد التعاقد من الباطن "
+"النشطة {0}"
+
+#, python-brace-format
+msgid "Cannot delete {0} while {1} records exist"
+msgstr "لا يمكن حذف {0} مع وجود سجلات {1}"
+
+#, python-brace-format
+msgid "Cannot determine the owning company field for {0}"
+msgstr "لا يمكن تحديد حقل الشركة المالكة لـ {0}"
+
+#, python-brace-format
+msgid "Cannot disable {0}, as there are BOMs with operations."
+msgstr "لا يمكن تعطيل {0}، لوجود قوائم مواد تحتوي على عمليات."
+
+#, python-brace-format
+msgid "Cannot distribute Additional Costs based on {0}, as the finished goods have zero {0}."
+msgstr "لا يمكن توزيع التكاليف الإضافية على أساس {0}، لأن قيمة {0} للمنتجات التامة صفر."
+
+#, python-brace-format
+msgid "Cannot make Customer Group {0} a group while it has customers"
+msgstr "لا يمكن جعل مجموعة الزبائن {0} مجموعةً ما دامت تضم زبائن"
+
+#, python-brace-format
+msgid "Cannot merge Unit of Measure {0} into {1} because Item {2} uses both."
+msgstr "لا يمكن دمج وحدة القياس {0} في {1} لأن الصنف {2} يستخدم كلتيهما."
+
+#, python-brace-format
+msgid ""
+"Cannot post Standard Cost item {0} on {1}: it is before {2}, the effective date of "
+"its latest Standard Valuation Rate {3}."
+msgstr ""
+"لا يمكن ترحيل صنف التكلفة المعيارية {0} في {1}: فهو قبل {2}، تاريخ سريان آخر سعر "
+"تقييم معياري له {3}."
+
+msgid "Cannot select a Group type Supplier Group. Please select a non-group Supplier Group."
+msgstr "لا يمكن تحديد مجموعة موردين من نوع مجموعة. يرجى تحديد مجموعة موردين ليست مجموعة."
+
+#, python-brace-format
+msgid "Cannot use {0} as {1} is disabled in {2}"
+msgstr "لا يمكن استخدام {0} لأن {1} معطّل في {2}"
+
+msgctxt "Valuation Rate Breakdown"
+msgid "Change"
+msgstr "التغيير"
+
+msgid "Check from"
+msgstr "التحقق من"
+
+msgid "Choose an item and a warehouse"
+msgstr "اختر صنفًا ومستودعًا"
+
+msgid "Choose what happens when spending goes over, and where it is checked"
+msgstr "اختر ما يحدث عند تجاوز الإنفاق، وأين يتم التحقق منه"
+
+msgid "Company Field Required"
+msgstr "حقل الشركة مطلوب"
+
+msgid "Company must be text"
+msgstr "يجب أن تكون الشركة نصًا"
+
+#, python-brace-format
+msgid "Company {0} does not match the company of Maintenance Schedule {1}"
+msgstr "الشركة {0} لا تطابق شركة جدول الصيانة {1}"
+
+msgid "Complete in Job Card"
+msgstr "الإكمال في بطاقة العمل"
+
+msgid "Completed by Assignee"
+msgstr "المكتملة حسب المُسند إليه"
+
+msgid "Completed by Completed On"
+msgstr "المكتملة حسب المُنجِز"
+
+msgid "Completed over Time"
+msgstr "المكتملة عبر الزمن"
+
+#, python-brace-format
+msgid "Completed {0}"
+msgstr "مكتملة {0}"
+
+msgid "Components Returned"
+msgstr "المكونات المرتجعة"
+
+#, python-brace-format
+msgid ""
+"Components can be returned only against a draft Job Card, or after Work Order {0} is "
+"Completed or Closed"
+msgstr ""
+"لا يمكن إرجاع المكونات إلا مقابل بطاقة عمل في حالة مسودة، أو بعد اكتمال أمر العمل {0}"
+" أو إغلاقه"
+
+#, python-brace-format
+msgid "Computer-generated document · Printed on {0}"
+msgstr "مستند مُنشأ بالحاسوب · طُبع في {0}"
+
+msgid "Contra"
+msgstr "قيد مقابل"
+
+msgid "Convert at Reporting Date Exchange Rate"
+msgstr "التحويل بسعر الصرف في تاريخ التقرير"
+
+msgid "Convert company currency amounts to account currency at the exchange rate on To Date"
+msgstr "تحويل مبالغ عملة الشركة إلى عملة الحساب بسعر الصرف في تاريخ النهاية"
+
+msgid "Cost by month"
+msgstr "التكلفة حسب الشهر"
+
+msgid "Cost by source"
+msgstr "التكلفة حسب المصدر"
+
+msgid "Cost incurred"
+msgstr "التكلفة المتكبدة"
+
+msgid "Cost over time"
+msgstr "التكلفة عبر الزمن"
+
+msgid "Cost to date"
+msgstr "التكلفة حتى تاريخه"
+
+msgid "Costing Dashboard"
+msgstr "لوحة التكاليف"
+
+msgid "Could not get directions from Google Maps. Please check the Error Log."
+msgstr "تعذّر الحصول على الاتجاهات من خرائط Google. يرجى مراجعة سجل الأخطاء."
+
+msgid "Could not load older entries"
+msgstr "تعذّر تحميل القيود الأقدم"
+
+msgid "Could not load payables"
+msgstr "تعذّر تحميل الذمم الدائنة"
+
+msgid "Could not load purchases"
+msgstr "تعذّر تحميل المشتريات"
+
+msgid "Could not load receivables"
+msgstr "تعذّر تحميل الذمم المدينة"
+
+msgid "Could not load sales"
+msgstr "تعذّر تحميل المبيعات"
+
+msgid "Could not load tasks"
+msgstr "تعذّر تحميل المهام"
+
+msgid "Could not load the accounts"
+msgstr "تعذّر تحميل الحسابات"
+
+msgid "Could not load the breakdown"
+msgstr "تعذّر تحميل التفصيل"
+
+msgid "Could not load the costing"
+msgstr "تعذّر تحميل التكاليف"
+
+msgid "Could not load the overview. Project details are still on the other tabs."
+msgstr "تعذّر تحميل النظرة العامة. لا تزال تفاصيل المشروع متاحة في علامات التبويب الأخرى."
+
+msgid "Could not work out what the stock is made of. Reload the page to try again."
+msgstr "تعذّر تحديد مكونات المخزون. أعد تحميل الصفحة للمحاولة مرة أخرى."
+
+msgctxt "Valuation Rate Breakdown"
+msgid "Count"
+msgstr "العدد"
+
+msgid "Covers"
+msgstr "يشمل"
+
+msgid "Covers every item in this group and its sub-groups."
+msgstr "يشمل كل صنف في هذه المجموعة ومجموعاتها الفرعية."
+
+msgid "Covers every item of this brand."
+msgstr "يشمل كل صنف من هذه العلامة التجارية."
+
+msgid "Create invoice"
+msgstr "إنشاء فاتورة"
+
+msgid "Create sales order"
+msgstr "إنشاء أمر بيع"
+
+msgid "Created by Scheduler"
+msgstr "أنشأه المجدول"
+
+msgid "Credit balance, no invoices to apply it to"
+msgstr "رصيد دائن، ولا توجد فواتير لتطبيقه عليها"
+
+msgid "Credit limit updated"
+msgstr "تم تحديث الحد الائتماني"
+
+msgid "Credit usage is unavailable with your permissions."
+msgstr "استخدام الائتمان غير متاح بصلاحياتك."
+
+msgid "Cumulative"
+msgstr "تراكمي"
+
+msgid "Cumulative % of task progress"
+msgstr "النسبة التراكمية لتقدم المهام"
+
+msgid "Cumulative % of task weight"
+msgstr "النسبة التراكمية لوزن المهام"
+
+msgid "Cumulative % of tasks closed"
+msgstr "النسبة التراكمية للمهام المغلقة"
+
+msgid "Customer Specific Items"
+msgstr "الأصناف الخاصة بالزبون"
+
+msgid "Daily time to send"
+msgstr "وقت الإرسال اليومي"
+
+msgid "Day Book"
+msgstr "دفتر اليومية"
+
+msgid "Debit balance, no bills to apply it to"
+msgstr "رصيد مدين، ولا توجد فواتير لتطبيقه عليها"
+
+msgid "Default Manufacturing Variance Account"
+msgstr "حساب انحراف التصنيع الافتراضي"
+
+msgid "Default Purchase Price Variance Account"
+msgstr "حساب انحراف سعر الشراء الافتراضي"
+
+msgid "Delayed By"
+msgstr "متأخر بمقدار"
+
+msgid "Delete Leads, Addresses and Contacts"
+msgstr "حذف الزبائن المحتملين والعناوين وجهات الاتصال"
+
+#, python-brace-format
+msgid "Deleted custom fields related to the dimension {0}"
+msgstr "تم حذف الحقول المخصصة المتعلقة بالبُعد {0}"
+
+#, python-brace-format
+msgid "Delivered {0}"
+msgstr "تم التسليم {0}"
+
+msgid "Delivery Performance"
+msgstr "أداء التسليم"
+
+msgid "Department company cannot be changed"
+msgstr "لا يمكن تغيير شركة القسم"
+
+#, python-brace-format
+msgid "Detached attachments are retained in {0} for review."
+msgstr "يُحتفظ بالمرفقات المفصولة في {0} لمراجعتها."
+
+msgid "Detailed"
+msgstr "تفصيلي"
+
+msgid "Distribute equally"
+msgstr "توزيع بالتساوي"
+
+msgid "Distribution frequency"
+msgstr "تكرار التوزيع"
+
+msgctxt "Cancelled"
+msgid "Draft"
+msgstr "مسودة"
+
+msgid "Drag to reorder"
+msgstr "اسحب لإعادة الترتيب"
+
+msgid "Due Soon"
+msgstr "يستحق قريبًا"
+
+msgid "Duplicate Additional Cost"
+msgstr "تكلفة إضافية مكررة"
+
+msgid "Each batch keeps its own value per unit, so the stock value is the sum of the batches."
+msgstr "تحتفظ كل دفعة بقيمتها الخاصة لكل وحدة، لذا فإن قيمة المخزون هي مجموع الدفعات."
+
+msgid "Each batch keeps its own value per unit."
+msgstr "تحتفظ كل دفعة بقيمتها الخاصة لكل وحدة."
+
+msgid ""
+"Each serial number keeps the value it came in at, so the stock value is the sum of "
+"those values."
+msgstr "يحتفظ كل رقم تسلسلي بالقيمة التي دخل بها، لذا فإن قيمة المخزون هي مجموع تلك القيم."
+
+msgid "Each serial number keeps the value it came in at."
+msgstr "يحتفظ كل رقم تسلسلي بالقيمة التي دخل بها."
+
+msgid "Earlier lots are replaced by this one lot."
+msgstr "تحل هذه الطبقة الواحدة محل الطبقات السابقة."
+
+msgid "Edit credit limit"
+msgstr "تعديل الحد الائتماني"
+
+msgid "Effective Date"
+msgstr "تاريخ السريان"
+
+msgid "Effective Date cannot be a future date."
+msgstr "لا يمكن أن يكون تاريخ السريان تاريخًا مستقبليًا."
+
+#, python-brace-format
+msgid "Effective Date cannot be before the last stock transaction date {0}."
+msgstr "لا يمكن أن يكون تاريخ السريان قبل تاريخ آخر معاملة مخزون {0}."
+
+#, python-brace-format
+msgid "Effective Date must be after {0} (the last Standard Cost {1})."
+msgstr "يجب أن يكون تاريخ السريان بعد {0} (آخر تكلفة معيارية {1})."
+
+msgid "Email users for progress updates"
+msgstr "مراسلة المستخدمين بالبريد الإلكتروني لتحديثات التقدم"
+
+msgid ""
+"Emails the users in Portal users on the schedule below, asking for a status update. "
+"Needs email accounts set up for sending and receiving."
+msgstr ""
+"يرسل بريدًا إلكترونيًا إلى المستخدمين في مستخدمي البوابة وفق الجدول أدناه، يطلب فيه "
+"تحديثًا للحالة. يتطلب إعداد حسابات بريد إلكتروني للإرسال والاستقبال."
+
+msgid "Enable Operations & Job Cards"
+msgstr "تفعيل العمليات وبطاقات العمل"
+
+msgid "Enter a valid http or https URL"
+msgstr "أدخل رابط http أو https صالحًا"
+
+msgid "Enter an amount above zero."
+msgstr "أدخل مبلغًا أكبر من الصفر."
+
+#, python-brace-format
+msgid "Enter an amount for each of the {0} periods"
+msgstr "أدخل مبلغًا لكل فترة من الفترات الـ {0}"
+
+#, python-brace-format
+msgid "Entered on {0}, after {1} with a later date. {2}"
+msgstr "أُدخل في {0}، بعد {1} ذي التاريخ اللاحق. {2}"
+
+#, python-brace-format
+msgid "Entered on {0}. Changed later by: {1}."
+msgstr "أُدخل في {0}. وغيّره لاحقًا: {1}."
+
+#, python-brace-format
+msgid ""
+"Entered on {0}. Until the recalculation runs, the figures above are not final. It "
+"will take these into account: {1}."
+msgstr ""
+"أُدخل في {0}. الأرقام أعلاه ليست نهائية حتى تتم إعادة الاحتساب، التي ستأخذ في "
+"الحسبان: {1}."
+
+#, python-brace-format
+msgid "Entries added or cancelled with an earlier date changed {0} below."
+msgstr "القيود المضافة أو الملغاة بتاريخ سابق غيّرت {0} أدناه."
+
+msgid "Entries with an earlier date were added later, but this rate did not change"
+msgstr "أُضيفت لاحقًا قيود بتاريخ سابق، لكن هذا السعر لم يتغير"
+
+#, python-brace-format
+msgid "Estimate {0}"
+msgstr "التقدير {0}"
+
+msgid "Estimated Cost field on the Details tab"
+msgstr "حقل التكلفة التقديرية في علامة تبويب التفاصيل"
+
+msgid "Estimated cost"
+msgstr "التكلفة التقديرية"
+
+#, python-brace-format
+msgid "Estimated cost used · {0}"
+msgstr "استُخدمت التكلفة التقديرية · {0}"
+
+msgid "Every receipt is kept as its own lot, with its own rate."
+msgstr "يُحتفظ بكل إشعار استلام كطبقة مستقلة بسعرها الخاص."
+
+msgid "Every task finished on time"
+msgstr "انتهت كل المهام في موعدها"
+
+msgid "Every unit is valued at one fixed standard cost."
+msgstr "تُقيَّم كل وحدة بتكلفة معيارية ثابتة واحدة."
+
+msgid "Expected End date"
+msgstr "تاريخ الانتهاء المتوقع"
+
+msgid "Expected Start date"
+msgstr "تاريخ البدء المتوقع"
+
+msgid "Expected end"
+msgstr "الانتهاء المتوقع"
+
+msgid "Expected hours"
+msgstr "الساعات المتوقعة"
+
+msgid "Expected start"
+msgstr "البدء المتوقع"
+
+msgid "Final cost"
+msgstr "التكلفة النهائية"
+
+msgid "Final cost − estimated cost"
+msgstr "التكلفة النهائية − التكلفة التقديرية"
+
+msgid "Final gross margin"
+msgstr "هامش الربح الإجمالي النهائي"
+
+msgid "Final variance"
+msgstr "الانحراف النهائي"
+
+msgid ""
+"Financial digests are sent only to enabled System Users with read access to the "
+"company and all records behind the enabled financial sections."
+msgstr ""
+"تُرسل الملخصات المالية فقط إلى مستخدمي النظام المفعّلين الذين لديهم صلاحية قراءة "
+"الشركة وجميع السجلات التي تستند إليها الأقسام المالية المفعّلة."
+
+msgid "Finished 1 day after plan"
+msgstr "انتهى بعد الخطة بيوم واحد"
+
+msgid "Finished 1 day ahead of plan"
+msgstr "انتهى قبل الخطة بيوم واحد"
+
+msgid "Finished on plan"
+msgstr "انتهى وفق الخطة"
+
+#, python-brace-format
+msgid "Finished {0}"
+msgstr "انتهى {0}"
+
+#, python-brace-format
+msgid "Finished {0} days after plan"
+msgstr "انتهى بعد الخطة بـ {0} أيام"
+
+#, python-brace-format
+msgid "Finished {0} days ahead of plan"
+msgstr "انتهى قبل الخطة بـ {0} أيام"
+
+msgid "First email"
+msgstr "البريد الإلكتروني الأول"
+
+msgid "First in, first out. The oldest lot is used first."
+msgstr "الوارد أولًا يُصرف أولًا. تُستخدم الطبقة الأقدم أولًا."
+
+msgid "Fiscal year"
+msgstr "السنة المالية"
+
+#, python-brace-format
+msgid ""
+"For Quantity ({0}) cannot be more than {1}, the qty transferred to Work Order {2} "
+"that is not yet produced."
+msgstr ""
+"لا يمكن أن تكون الكمية ({0}) أكبر من {1}، وهي الكمية المحوّلة إلى أمر العمل {2} التي "
+"لم تُنتج بعد."
+
+msgid ""
+"For Standard Cost items: the Manufacture/Repack consumed cost vs standard rate "
+"difference is booked here."
+msgstr ""
+"لأصناف التكلفة المعيارية: يُقيَّد هنا الفرق بين التكلفة المستهلكة في التصنيع/إعادة "
+"التعبئة والسعر المعياري."
+
+msgid ""
+"For Standard Cost items: the Manufacture/Repack consumed cost vs standard rate "
+"difference is booked here. Falls back to the Company's Default Manufacturing Variance"
+" Account."
+msgstr ""
+"لأصناف التكلفة المعيارية: يُقيَّد هنا الفرق بين التكلفة المستهلكة في التصنيع/إعادة "
+"التعبئة والسعر المعياري. وإن لم يُحدَّد، يُستخدم حساب انحراف التصنيع الافتراضي "
+"للشركة."
+
+msgid ""
+"For Standard Cost items: the purchase price vs standard rate difference is booked "
+"here. Falls back to the Company's Default Purchase Price Variance Account."
+msgstr ""
+"لأصناف التكلفة المعيارية: يُقيَّد هنا الفرق بين سعر الشراء والسعر المعياري. وإن لم "
+"يُحدَّد، يُستخدم حساب انحراف سعر الشراء الافتراضي للشركة."
+
+msgid "Forecast: cost to date ÷ % complete, drawn to the expected end date"
+msgstr "التوقع: التكلفة حتى تاريخه ÷ نسبة الإنجاز، ممتدة حتى تاريخ الانتهاء المتوقع"
+
+msgid "Frequency to collect progress"
+msgstr "تكرار جمع التقدم"
+
+msgid "Frequently Bought"
+msgstr "يُشترى كثيرًا"
+
+msgid "Frequently Bought HTML"
+msgstr "HTML الأصناف التي تُشترى كثيرًا"
+
+msgid "From UOM and To UOM must be different."
+msgstr "يجب أن تختلف وحدة القياس المصدر عن وحدة القياس الهدف."
+
+msgid "From fiscal year"
+msgstr "من السنة المالية"
+
+msgid "From time"
+msgstr "من الوقت"
+
+#, python-brace-format
+msgid "From {0}"
+msgstr "من {0}"
+
+msgid "GSTIN"
+msgstr "GSTIN"
+
+msgid "Google Maps directions request failed"
+msgstr "فشل طلب الاتجاهات من خرائط Google"
+
+#, python-brace-format
+msgid "Gross Margin {0}%"
+msgstr "هامش الربح الإجمالي {0}%"
+
+msgid "Gross margin"
+msgstr "هامش الربح الإجمالي"
+
+#, python-brace-format
+msgid "Hidden by your permissions: {0}."
+msgstr "مخفي بسبب صلاحياتك: {0}."
+
+msgid "Hide calculation"
+msgstr "إخفاء طريقة الحساب"
+
+msgid "Hours Logged"
+msgstr "الساعات المسجلة"
+
+msgid "Hours logged"
+msgstr "الساعات المسجلة"
+
+msgid "Hours on submitted timesheets"
+msgstr "الساعات في سجلات الدوام المُرحَّلة"
+
+msgid "Hours only: amounts need access to costing rates"
+msgstr "الساعات فقط: تتطلب المبالغ صلاحية الوصول إلى أسعار التكلفة"
+
+msgid "How it works:"
+msgstr "كيف يعمل:"
+
+msgid "How was this calculated?"
+msgstr "كيف تم حساب هذا؟"
+
+msgid "How we got here, newest first"
+msgstr "كيف وصلنا إلى هنا، الأحدث أولًا"
+
+msgid "If checked, the rejected quantity is billed anywhere in the purchase cycle."
+msgstr "إذا تم تحديده، تُفوتَر الكمية المرفوضة في أي مرحلة من دورة الشراء."
+
+msgid ""
+"If enabled, a weekly job checks the stock ledger entries of the current fiscal year. "
+"For each item and warehouse with an incorrect entry, it creates a Repost Item "
+"Valuation from that entry."
+msgstr ""
+"إذا تم تفعيله، تتحقق مهمة أسبوعية من قيود دفتر أستاذ المخزون للسنة المالية الحالية. "
+"ولكل صنف ومستودع فيه قيد غير صحيح، تُنشئ إعادة ترحيل تقييم الصنف بدءًا من ذلك القيد."
+
+msgid ""
+"If enabled, the system will generate an accounting entry for material rejected "
+"anywhere in the purchase cycle."
+msgstr ""
+"إذا تم تفعيله، سيُنشئ النظام قيدًا محاسبيًا للمواد المرفوضة في أي مرحلة من دورة "
+"الشراء."
+
+#, python-brace-format
+msgid "If you want auto pick batch bundle, then kindly set Batch Number Series in Item {0}"
+msgstr ""
+"إذا كنت تريد الاختيار التلقائي لحزمة الدفعات، فيرجى تعيين سلسلة أرقام الدفعات في "
+"الصنف {0}"
+
+#, python-brace-format
+msgid "If you want auto pick serial bundle, then kindly set Serial No Series in Item {0}"
+msgstr ""
+"إذا كنت تريد الاختيار التلقائي لحزمة الأرقام التسلسلية، فيرجى تعيين سلسلة الأرقام "
+"التسلسلية في الصنف {0}"
+
+msgid ""
+"If you want auto pick serial/batch bundle, then kindly enable 'Auto Create Serial and"
+" Batch Bundle' in Stock Settings."
+msgstr ""
+"إذا كنت تريد الاختيار التلقائي لحزمة الأرقام التسلسلية/الدفعات، فيرجى تفعيل 'إنشاء "
+"حزمة الأرقام التسلسلية والدفعات تلقائيًا' في إعدادات المخزون."
+
+msgctxt "Valuation Rate Breakdown"
+msgid "In"
+msgstr "وارد"
+
+msgid "Inter Company Purchase Invoice"
+msgstr "فاتورة مشتريات بين الشركات"
+
+msgid "Internal Purchase Invoice"
+msgstr "فاتورة مشتريات داخلية"
+
+msgid "Invalid Account Currency"
+msgstr "عملة حساب غير صالحة"
+
+msgid "Invalid Item Code"
+msgstr "رمز صنف غير صالح"
+
+msgid "Invalid Item Code or Item Group"
+msgstr "رمز صنف أو مجموعة أصناف غير صالح"
+
+msgid "Invalid Posting Date and Time"
+msgstr "تاريخ ووقت ترحيل غير صالحين"
+
+msgid "Invalid Supplier Group"
+msgstr "مجموعة موردين غير صالحة"
+
+msgid "Invalid Terms and Conditions query order"
+msgstr "ترتيب استعلام الشروط والأحكام غير صالح"
+
+msgid "Invalid company address filter"
+msgstr "عامل تصفية عنوان الشركة غير صالح"
+
+msgid "Invalid video URL"
+msgstr "رابط فيديو غير صالح"
+
+msgid "Invoiced and paid each month"
+msgstr "المُفوتَر والمدفوع كل شهر"
+
+#, python-brace-format
+msgid "Invoices · {0}"
+msgstr "الفواتير · {0}"
+
+#, python-brace-format
+msgid "Issued {0}"
+msgstr "صدر {0}"
+
+#, python-brace-format
+msgid "It is blended with the {0} already in stock."
+msgstr "يُدمج مع {0} الموجود بالفعل في المخزون."
+
+msgid "It is kept as a new lot."
+msgstr "يُحتفظ به كطبقة جديدة."
+
+#, python-brace-format
+msgid ""
+"It left {0} of value behind, because it went out at a different value than it came in"
+" at."
+msgstr "ترك وراءه قيمة {0}، لأنه خرج بقيمة مختلفة عن التي دخل بها."
+
+#, python-brace-format
+msgid "It went out at {0}."
+msgstr "خرج بسعر {0}."
+
+#, python-brace-format
+msgid "Item Price cannot be created for the template item {0}"
+msgstr "لا يمكن إنشاء سعر صنف للصنف النموذج {0}"
+
+msgid "Item Standard Cost"
+msgstr "التكلفة المعيارية للصنف"
+
+#, python-brace-format
+msgid ""
+"Item Standard Cost cannot be cancelled because stock transactions exist for Item {0} "
+"on or after the Effective Date {1}. Cancel those transactions first."
+msgstr ""
+"لا يمكن إلغاء التكلفة المعيارية للصنف لوجود معاملات مخزون للصنف {0} في تاريخ السريان "
+"{1} أو بعده. ألغِ تلك المعاملات أولًا."
+
+#, python-brace-format
+msgid ""
+"Item Standard Cost {0} was created by Stock Reconciliation {1}. Cancel the Stock "
+"Reconciliation instead."
+msgstr ""
+"أُنشئت التكلفة المعيارية للصنف {0} بواسطة جرد المخزون {1}. ألغِ جرد المخزون بدلًا من "
+"ذلك."
+
+#, python-brace-format
+msgid "Item row {0} does not belong to {1} {2}."
+msgstr "صف الصنف {0} لا ينتمي إلى {1} {2}."
+
+#, python-brace-format
+msgid ""
+"Item {0} has negative stock in {1}. Bring the stock to zero or above before setting a"
+" new Standard Valuation Rate."
+msgstr ""
+"للصنف {0} مخزون سالب في {1}. أعِد المخزون إلى الصفر أو أكثر قبل تعيين سعر تقييم "
+"معياري جديد."
+
+#, python-brace-format
+msgid "Item {0} is not a batch or serial no item"
+msgstr "الصنف {0} ليس صنفًا بدفعات أو بأرقام تسلسلية"
+
+#, python-brace-format
+msgid "Item {0} must be a stock Item"
+msgstr "يجب أن يكون الصنف {0} صنف مخزون"
+
+#, python-brace-format
+msgid "Item {0} not found"
+msgstr "الصنف {0} غير موجود"
+
+#, python-brace-format
+msgid "Item {0}: cannot return {1} to the store, {2} {3} has only {4} of it left unconsumed."
+msgstr ""
+"الصنف {0}: لا يمكن إرجاع {1} إلى المخزن، إذ لم يتبقَّ في {2} {3} منه سوى {4} غير "
+"مستهلك."
+
+msgid "Items bought most often from this supplier are listed first."
+msgstr "تُعرض أولًا الأصناف الأكثر شراءً من هذا المورد."
+
+#, python-brace-format
+msgid ""
+"Items of this Stock Entry come from Job Card {0}. Use Record Output on the Job Card "
+"instead of Get Items."
+msgstr ""
+"أصناف قيد المخزون هذا مصدرها بطاقة العمل {0}. استخدم تسجيل الناتج في بطاقة العمل "
+"بدلًا من جلب الأصناف."
+
+msgid "Items this customer orders most often are listed first."
+msgstr "تُعرض أولًا الأصناف التي يطلبها هذا الزبون أكثر من غيرها."
+
+msgid "Its batches share one value per unit."
+msgstr "تشترك دفعاته في قيمة واحدة لكل وحدة."
+
+#, python-brace-format
+msgid ""
+"Job Card {0} has more components returned than transferred. Cancel its return entries"
+" first."
+msgstr ""
+"بطاقة العمل {0} فيها مكونات مرتجعة أكثر من المحوّلة. ألغِ قيود الإرجاع الخاصة بها "
+"أولًا."
+
+#, python-brace-format
+msgid "Job Card {0} is already paused."
+msgstr "بطاقة العمل {0} متوقفة مؤقتًا بالفعل."
+
+#, python-brace-format
+msgid "Job Card {0} is already started for {1}."
+msgstr "بدأت بطاقة العمل {0} بالفعل لـ {1}."
+
+#, python-brace-format
+msgid "Job Card {0} is not paused."
+msgstr "بطاقة العمل {0} غير متوقفة مؤقتًا."
+
+#, python-brace-format
+msgid ""
+"Job Card {0}: Completed Qty and Process Loss of operation {1} add up to {2}, but the "
+"previous operation {3} completed only {4}. Reduce {5} to {6}."
+msgstr ""
+"بطاقة العمل {0}: الكمية المكتملة وفاقد العملية للعملية {1} مجموعهما {2}، لكن العملية "
+"السابقة {3} لم تُكمل سوى {4}. خفّض {5} إلى {6}."
+
+msgid "Journal"
+msgstr "اليومية"
+
+msgid "Keeps its own value per unit"
+msgstr "يحتفظ بقيمته الخاصة لكل وحدة"
+
+msgid "Labour"
+msgstr "العمالة"
+
+msgid "Last Ordered"
+msgstr "آخر طلب"
+
+msgid "Last in, first out. The newest lot is used first."
+msgstr "الوارد أخيرًا يُصرف أولًا. تُستخدم الطبقة الأحدث أولًا."
+
+msgid "Late"
+msgstr "متأخر"
+
+msgid "Ledger entries"
+msgstr "قيود دفتر الأستاذ"
+
+msgid "Ledger expense this fiscal year; timesheets don't post here"
+msgstr "مصروفات دفتر الأستاذ في هذه السنة المالية؛ سجلات الدوام لا تُرحَّل هنا"
+
+msgid ""
+"Ledger expense this fiscal year; timesheets don't post here · Budget share counts the"
+" budget's whole period"
+msgstr ""
+"مصروفات دفتر الأستاذ في هذه السنة المالية؛ سجلات الدوام لا تُرحَّل هنا · حصة "
+"الميزانية تحتسب كامل فترة الميزانية"
+
+msgid "Ledger income this fiscal year; mostly sales invoices"
+msgstr "إيرادات دفتر الأستاذ في هذه السنة المالية؛ معظمها من فواتير المبيعات"
+
+msgid "Likely to go over"
+msgstr "يُرجَّح أن يتجاوز"
+
+msgid "Log time"
+msgstr "تسجيل الوقت"
+
+msgid "Loose Ends"
+msgstr "أمور معلّقة"
+
+msgid "Lots after"
+msgstr "الطبقات بعد"
+
+msgid "Lots before"
+msgstr "الطبقات قبل"
+
+#, python-brace-format
+msgid "Loyalty Points ({0}): {1}"
+msgstr "نقاط الولاء ({0}): {1}"
+
+msgid "Manufacturing Variance Account"
+msgstr "حساب انحراف التصنيع"
+
+#, python-brace-format
+msgid "Manufacturing Variance for {0}"
+msgstr "انحراف التصنيع لـ {0}"
+
+msgid "Material request"
+msgstr "طلب مواد"
+
+msgid "Missing Party"
+msgstr "الطرف مفقود"
+
+msgid "Monthly Sales Trend"
+msgstr "اتجاه المبيعات الشهري"
+
+msgid "Monthly, net of returns"
+msgstr "شهريًا، بعد خصم المرتجعات"
+
+msgid "Needs repost"
+msgstr "يحتاج إلى إعادة ترحيل"
+
+msgid "Net Purchases"
+msgstr "صافي المشتريات"
+
+msgid "Net Sales"
+msgstr "صافي المبيعات"
+
+msgid "Net result"
+msgstr "صافي النتيجة"
+
+msgid "Never behind plan"
+msgstr "لم يتأخر عن الخطة قط"
+
+msgid "New Customer"
+msgstr "زبون جديد"
+
+msgid "New Item"
+msgstr "صنف جديد"
+
+msgid "New Journal Entry"
+msgstr "قيد يومية جديد"
+
+msgid "New Payment Entry"
+msgstr "قيد دفع جديد"
+
+msgid "Next Milestone"
+msgstr "المعلم التالي"
+
+msgid "No Due Date"
+msgstr "بلا تاريخ استحقاق"
+
+msgid "No Expected End Dates to compare"
+msgstr "لا توجد تواريخ انتهاء متوقعة للمقارنة"
+
+msgid "No Expected Time to compare"
+msgstr "لا يوجد وقت متوقع للمقارنة"
+
+#, python-brace-format
+msgid ""
+"No Standard Valuation Rate found for Item {0} in Company {1} as on {2}. Please create"
+" an Item Standard Cost record."
+msgstr ""
+"لم يتم العثور على سعر تقييم معياري للصنف {0} في الشركة {1} بتاريخ {2}. يرجى إنشاء سجل"
+" تكلفة معيارية للصنف."
+
+msgid "No Tasks in this Project yet."
+msgstr "لا توجد مهام في هذا المشروع بعد."
+
+msgid "No activity type"
+msgstr "بلا نوع نشاط"
+
+msgid "No activity yet"
+msgstr "لا يوجد نشاط بعد"
+
+msgid "No bills in this period"
+msgstr "لا توجد فواتير في هذه الفترة"
+
+msgid "No budget"
+msgstr "لا توجد ميزانية"
+
+msgid "No budgets for this project"
+msgstr "لا توجد ميزانيات لهذا المشروع"
+
+msgid "No completed tasks"
+msgstr "لا توجد مهام مكتملة"
+
+msgid "No costs booked yet"
+msgstr "لم تُقيَّد أي تكاليف بعد"
+
+msgid "No costs yet"
+msgstr "لا توجد تكاليف بعد"
+
+msgid "No credit limit"
+msgstr "لا يوجد حد ائتماني"
+
+msgid "No employee"
+msgstr "لا يوجد موظف"
+
+msgid "No estimated cost"
+msgstr "لا توجد تكلفة تقديرية"
+
+#, python-brace-format
+msgid ""
+"No exchange rate was found for {0} to {1} on {2}. Please set the Exchange Rate, or "
+"create a Currency Exchange record for a rate of 1."
+msgstr ""
+"لم يتم العثور على سعر صرف من {0} إلى {1} في {2}. يرجى تعيين سعر الصرف، أو إنشاء سجل "
+"صرف عملات بسعر 1."
+
+msgid "No invoices in this period"
+msgstr "لا توجد فواتير في هذه الفترة"
+
+msgid "No items"
+msgstr "لا توجد أصناف"
+
+#, python-brace-format
+msgid "No ledger entries for this project in {0}"
+msgstr "لا توجد قيود في دفتر الأستاذ لهذا المشروع في {0}"
+
+msgid "No limits set. Every item can be bought from this supplier."
+msgstr "لا توجد قيود. يمكن شراء أي صنف من هذا المورد."
+
+msgid "No limits set. Every item can be sold to this customer."
+msgstr "لا توجد قيود. يمكن بيع أي صنف لهذا الزبون."
+
+msgid "No open tasks"
+msgstr "لا توجد مهام مفتوحة"
+
+#, python-brace-format
+msgid "No plan: {0} of {1} tasks have no Expected End Date"
+msgstr "لا توجد خطة: {0} من {1} مهام بلا تاريخ انتهاء متوقع"
+
+msgid "No purchase orders from this supplier yet."
+msgstr "لا توجد أوامر شراء من هذا المورد بعد."
+
+msgid "No sales orders from this customer yet."
+msgstr "لا توجد أوامر بيع من هذا الزبون بعد."
+
+#, python-brace-format
+msgid "No stock is left, so the stock value is {0}."
+msgstr "لم يتبقَّ مخزون، لذا فإن قيمة المخزون {0}."
+
+msgid "No stock movements"
+msgstr "لا توجد حركات مخزون"
+
+msgid "No tasks yet"
+msgstr "لا توجد مهام بعد"
+
+msgid "No transactions yet"
+msgstr "لا توجد معاملات بعد"
+
+msgid "No unapplied payments"
+msgstr "لا توجد دفعات غير مطبَّقة"
+
+#, python-brace-format
+msgid ""
+"No units are left, but {0} of value stayed behind, because it went out at a different"
+" value than it came in at."
+msgstr "لم تتبقَّ وحدات، لكن بقيت قيمة {0}، لأنها خرجت بقيمة مختلفة عن التي دخلت بها."
+
+#, python-brace-format
+msgid "No units moved, but the stock value changed by {0}."
+msgstr "لم تتحرك أي وحدات، لكن قيمة المخزون تغيرت بمقدار {0}."
+
+#, python-brace-format
+msgid "None due in the next {0} days"
+msgstr "لا شيء مستحق خلال الأيام الـ {0} القادمة"
+
+msgid "None open"
+msgstr "لا شيء مفتوح"
+
+msgid "Not Paused"
+msgstr "غير متوقف مؤقتًا"
+
+msgid "Not applied to 1 unpaid bill"
+msgstr "غير مطبَّقة على فاتورة واحدة غير مدفوعة"
+
+msgid "Not applied to 1 unpaid invoice"
+msgstr "غير مطبَّقة على فاتورة واحدة غير مدفوعة"
+
+#, python-brace-format
+msgid "Not applied to {0} unpaid bills"
+msgstr "غير مطبَّقة على {0} من الفواتير غير المدفوعة"
+
+#, python-brace-format
+msgid "Not applied to {0} unpaid invoices"
+msgstr "غير مطبَّقة على {0} من الفواتير غير المدفوعة"
+
+msgid "Not available"
+msgstr "غير متاح"
+
+msgid "Not available with your permissions"
+msgstr "غير متاح بصلاحياتك"
+
+msgid "Not billed yet"
+msgstr "لم تصدر فاتورته بعد"
+
+msgid "Not bought from this supplier yet"
+msgstr "لم يُشترَ من هذا المورد بعد"
+
+msgid "Not due"
+msgstr "غير مستحق"
+
+msgid "Not ordered by this customer yet"
+msgstr "لم يطلبه هذا الزبون بعد"
+
+#, python-brace-format
+msgid "Not permitted for company {0}"
+msgstr "غير مسموح للشركة {0}"
+
+msgid "Not permitted to query these fields in Terms and Conditions"
+msgstr "غير مسموح بالاستعلام عن هذه الحقول في الشروط والأحكام"
+
+msgid "Nothing billed or spent yet"
+msgstr "لم تصدر فواتير ولم يُنفق شيء بعد"
+
+msgid "Nothing billed yet"
+msgstr "لم تصدر فواتير بعد"
+
+msgid "Nothing in the accounts yet"
+msgstr "لا شيء في الحسابات بعد"
+
+msgid "Nothing overdue"
+msgstr "لا شيء متأخر"
+
+msgid "Nothing picked in this Pick List is left to deliver."
+msgstr "لم يتبقَّ شيء للتسليم مما انتُقي في قائمة الانتقاء هذه."
+
+msgid "Nothing to bill"
+msgstr "لا شيء للفوترة"
+
+msgid "Nothing to deliver"
+msgstr "لا شيء للتسليم"
+
+msgid "Nothing to receive"
+msgstr "لا شيء للاستلام"
+
+msgid "Nothing unpaid"
+msgstr "لا شيء غير مدفوع"
+
+msgid "Notices"
+msgstr "الإشعارات"
+
+#, python-brace-format
+msgid "Now {0} worth {1}"
+msgstr "الآن {0} بقيمة {1}"
+
+msgid "Older entries are not shown. The explanation picks up from here."
+msgstr "لا تظهر القيود الأقدم. يستكمل الشرح من هنا."
+
+#, python-brace-format
+msgid "Oldest {0}"
+msgstr "الأقدم {0}"
+
+msgid "On Time"
+msgstr "في الموعد"
+
+msgid "On plan"
+msgstr "وفق الخطة"
+
+#, python-brace-format
+msgid ""
+"On submission, stock transactions for Item {0} cannot be posted with a date before "
+"{1} — backdated entries will be blocked."
+msgstr ""
+"عند الترحيل، لا يمكن ترحيل معاملات مخزون للصنف {0} بتاريخ قبل {1} — سيتم منع القيود "
+"ذات التاريخ السابق."
+
+msgid "On time"
+msgstr "في الموعد"
+
+msgid "On track"
+msgstr "على المسار الصحيح"
+
+#, python-brace-format
+msgid "On {0}, {1} has {2} in stock, valued at {3}."
+msgstr "في {0}، لدى {1} مخزون قدره {2}، بقيمة {3}."
+
+#, python-brace-format
+msgid "On {0}, {1} holds {2} worth {3}, so each unit is valued at {4}."
+msgstr "في {0}، يحتوي {1} على {2} بقيمة {3}، لذا تُقيَّم كل وحدة بـ {4}."
+
+#, python-brace-format
+msgid "On {0}, {1} holds {2} worth {3}."
+msgstr "في {0}، يحتوي {1} على {2} بقيمة {3}."
+
+#, python-brace-format
+msgid ""
+"Once this Standard Cost is submitted, stock transactions for Item {0} in {1} cannot "
+"be posted with a date before the Effective Date {2}. Post any backdated entries "
+"before submitting."
+msgstr ""
+"بعد ترحيل هذه التكلفة المعيارية، لا يمكن ترحيل معاملات مخزون للصنف {0} في {1} بتاريخ "
+"قبل تاريخ السريان {2}. رحّل أي قيود بتاريخ سابق قبل الترحيل."
+
+msgid "One amount for all these years"
+msgstr "مبلغ واحد لكل هذه السنوات"
+
+msgid "Only a submitted Production Plan can be closed or re-opened"
+msgstr "لا يمكن إغلاق خطة الإنتاج أو إعادة فتحها إلا إذا كانت مُرحَّلة"
+
+#, python-brace-format
+msgid ""
+"Only a submitted deletion with status Failed can be retried. {0} is {1} with status "
+"{2}."
+msgstr "لا يمكن إعادة محاولة الحذف إلا لعملية حذف مُرحَّلة حالتها فشل. {0} هو {1} بالحالة {2}."
+
+#, python-brace-format
+msgid "Only the owning company field may be used for {0}"
+msgstr "لا يمكن استخدام سوى حقل الشركة المالكة لـ {0}"
+
+msgid "Open Costing"
+msgstr "فتح التكاليف"
+
+msgid "Open Pipeline"
+msgstr "المسار المفتوح"
+
+msgid "Open Supplier Quotations"
+msgstr "عروض أسعار الموردين المفتوحة"
+
+msgid "Open Task List"
+msgstr "فتح قائمة المهام"
+
+msgid "Open Tasks by Assignee"
+msgstr "المهام المفتوحة حسب المُسند إليه"
+
+msgid "Open ToDos"
+msgstr "المهام المطلوبة المفتوحة"
+
+msgid "Open full form"
+msgstr "فتح النموذج الكامل"
+
+msgid "Open purchase orders + material requests"
+msgstr "أوامر الشراء المفتوحة + طلبات المواد"
+
+#, python-brace-format
+msgid ""
+"Operation {0} has already completed or lost {1}, more than the {2} that operation {3}"
+" would have. Cancel the Job Cards of operation {0} first."
+msgstr ""
+"العملية {0} أكملت أو فقدت بالفعل {1}، وهو أكثر من {2} المتاح للعملية {3}. ألغِ بطاقات"
+" العمل للعملية {0} أولًا."
+
+msgid "Operations Not Enabled"
+msgstr "العمليات غير مفعّلة"
+
+msgid "Order lines received by their due date"
+msgstr "بنود الأوامر المستلمة في تاريخ استحقاقها"
+
+#, python-brace-format
+msgid "Ordered once, on {0}"
+msgstr "طُلب مرة واحدة، في {0}"
+
+#, python-brace-format
+msgid "Ordered {0} times, last on {1}"
+msgstr "طُلب {0} مرات، آخرها في {1}"
+
+msgid "Orders to Bill"
+msgstr "أوامر للفوترة"
+
+msgid "Orders to Deliver"
+msgstr "أوامر للتسليم"
+
+msgctxt "Valuation Rate Breakdown"
+msgid "Out"
+msgstr "صادر"
+
+msgid "Over budget"
+msgstr "تجاوز الميزانية"
+
+msgid "Over budget to date"
+msgstr "تجاوز الميزانية حتى تاريخه"
+
+msgid "Over by"
+msgstr "التجاوز بمقدار"
+
+#, python-brace-format
+msgid "Over credit limit by {0}"
+msgstr "تجاوز الحد الائتماني بمقدار {0}"
+
+msgid "Over estimate"
+msgstr "تجاوز التقدير"
+
+msgid "Overdue Deliveries"
+msgstr "تسليمات متأخرة"
+
+msgid "Overdue Sales Invoices"
+msgstr "فواتير مبيعات متأخرة"
+
+#, python-brace-format
+msgid "Overdue {0} · {1}% of unpaid bills"
+msgstr "متأخر {0} · {1}% من الفواتير غير المدفوعة"
+
+#, python-brace-format
+msgid "Overdue {0} · {1}% of unpaid invoices"
+msgstr "متأخر {0} · {1}% من الفواتير غير المدفوعة"
+
+#, python-brace-format
+msgid "Overdue, blocked, unassigned, or due in the next {0} days"
+msgstr "متأخرة أو معطّلة أو غير مُسندة أو مستحقة خلال الأيام الـ {0} القادمة"
+
+msgid "Overview Dashboard"
+msgstr "لوحة النظرة العامة"
+
+msgid "Overview HTML"
+msgstr "HTML النظرة العامة"
+
+#, python-brace-format
+msgid "Paid {0} of {1} invoiced · {2}%"
+msgstr "مدفوع {0} من {1} مُفوتَر · {2}%"
+
+msgid "Parent Department must be a group"
+msgstr "يجب أن يكون القسم الأصل مجموعة"
+
+msgid "Parent Department must belong to the same company"
+msgstr "يجب أن ينتمي القسم الأصل إلى الشركة نفسها"
+
+msgid "Party Specific Items HTML"
+msgstr "HTML الأصناف الخاصة بالطرف"
+
+msgid "Payables Ageing"
+msgstr "أعمار الذمم الدائنة"
+
+msgid "Payments Made"
+msgstr "المدفوعات الصادرة"
+
+msgid "Payments Received"
+msgstr "المدفوعات الواردة"
+
+msgid "Pending Billing"
+msgstr "بانتظار الفوترة"
+
+msgid "Pending Delivery"
+msgstr "بانتظار التسليم"
+
+msgid "Pending Receipt"
+msgstr "بانتظار الاستلام"
+
+msgid "Planned by Expected End Date"
+msgstr "المخطط حسب تاريخ الانتهاء المتوقع"
+
+msgid "Planned vs Completed"
+msgstr "المخطط مقابل المكتمل"
+
+#, python-brace-format
+msgid "Planned {0}"
+msgstr "المخطط {0}"
+
+#, python-brace-format
+msgid ""
+"Please make sure you really want to delete all the transactions for {0}. Your master "
+"data will remain as it is. Naming series counters will not be reset. This action "
+"cannot be undone."
+msgstr ""
+"يرجى التأكد من أنك تريد فعلًا حذف جميع معاملات {0}. ستبقى بياناتك الرئيسية كما هي، "
+"ولن تُعاد عدادات سلاسل التسمية إلى البداية. لا يمكن التراجع عن هذا الإجراء."
+
+#, python-brace-format
+msgid ""
+"Please set Serial No Series in the item {0} or create Serial and Batch Bundle "
+"manually."
+msgstr "يرجى تعيين سلسلة الأرقام التسلسلية في الصنف {0} أو إنشاء حزمة رقم تسلسلي ودفعة يدويًا."
+
+#, python-brace-format
+msgid ""
+"Please set a Manufacturing Variance Account for Item {0} or a Default Manufacturing "
+"Variance Account in Company {1}."
+msgstr ""
+"يرجى تعيين حساب انحراف التصنيع للصنف {0} أو حساب انحراف التصنيع الافتراضي في الشركة "
+"{1}."
+
+#, python-brace-format
+msgid ""
+"Please set a Purchase Price Variance Account for Item {0} or a Default Purchase Price"
+" Variance Account in Company {1}."
+msgstr ""
+"يرجى تعيين حساب انحراف سعر الشراء للصنف {0} أو حساب انحراف سعر الشراء الافتراضي في "
+"الشركة {1}."
+
+#, python-brace-format
+msgid "Post this entry after the revaluation on {0}."
+msgstr "رحّل هذا القيد بعد إعادة التقييم في {0}."
+
+#, python-brace-format
+msgid ""
+"Posting Date and Time {0} cannot be before {1}, when Stock Entry {2} manufactured "
+"this finished good."
+msgstr ""
+"لا يمكن أن يكون تاريخ ووقت الترحيل {0} قبل {1}، حين صنّع قيد المخزون {2} هذا المنتج "
+"التام."
+
+#, python-brace-format
+msgid ""
+"Posting Date and Time {0} cannot be before {1}, when Stock Entry {2} sent this "
+"material."
+msgstr "لا يمكن أن يكون تاريخ ووقت الترحيل {0} قبل {1}، حين أرسل قيد المخزون {2} هذه المواد."
+
+#, python-brace-format
+msgid "Posting Date and Time {0} cannot be before {1}, when {2} {3} sent this material."
+msgstr "لا يمكن أن يكون تاريخ ووقت الترحيل {0} قبل {1}، حين أرسل {2} {3} هذه المواد."
+
+#, python-brace-format
+msgid ""
+"Posting date and time must be on the same day as, and at or after, the start of POS "
+"Opening Entry {0}: {1}."
+msgstr ""
+"يجب أن يكون تاريخ ووقت الترحيل في يوم بدء قيد افتتاح نقطة البيع {0} نفسه، وفي وقت "
+"البدء أو بعده: {1}."
+
+msgid "Progress updates"
+msgstr "تحديثات التقدم"
+
+msgid ""
+"Progress, deadlines, workload and costs for this project will show up here once tasks"
+" are added."
+msgstr ""
+"سيظهر هنا التقدم والمواعيد النهائية وأعباء العمل والتكاليف لهذا المشروع بعد إضافة "
+"المهام."
+
+msgid "Project cost"
+msgstr "تكلفة المشروع"
+
+msgid "Purchase Period"
+msgstr "فترة الشراء"
+
+msgid "Purchase Price Variance Account"
+msgstr "حساب انحراف سعر الشراء"
+
+#, python-brace-format
+msgid "Purchase Price Variance for {0}"
+msgstr "انحراف سعر الشراء لـ {0}"
+
+msgid "Purchase order"
+msgstr "أمر شراء"
+
+msgid "Purchases Billed"
+msgstr "المشتريات المُفوتَرة"
+
+msgid "Purchases to Bill"
+msgstr "مشتريات للفوترة"
+
+msgid "Purchases to Receive"
+msgstr "مشتريات للاستلام"
+
+msgid "Purchases vs Payments"
+msgstr "المشتريات مقابل المدفوعات"
+
+msgid "Quotations, orders, bills and payments for this supplier will show up here."
+msgstr "ستظهر هنا عروض الأسعار والأوامر والفواتير والمدفوعات لهذا المورد."
+
+msgid "Quotations, orders, invoices and payments for this customer will show up here."
+msgstr "ستظهر هنا عروض الأسعار والأوامر والفواتير والمدفوعات لهذا الزبون."
+
+msgid "Rebuild Bins"
+msgstr "إعادة بناء أرصدة المخزون"
+
+msgid ""
+"Recalculate Valuation Rate is only allowed for a Purchase Receipt or a Purchase "
+"Invoice with Update Stock"
+msgstr ""
+"لا يُسمح بإعادة احتساب سعر التقييم إلا لإشعار استلام مشتريات أو لفاتورة مشتريات مع "
+"تحديث المخزون"
+
+msgid "Recalculated"
+msgstr "أُعيد احتسابه"
+
+msgid "Recalculating those entries failed."
+msgstr "فشلت إعادة احتساب تلك القيود."
+
+msgid "Receivables Ageing"
+msgstr "أعمار الذمم المدينة"
+
+msgid "Received late"
+msgstr "استُلم متأخرًا"
+
+#, python-brace-format
+msgid "Received {0}"
+msgstr "استُلم {0}"
+
+#, python-brace-format
+msgid "Received {0} at {1}."
+msgstr "استُلم {0} بسعر {1}."
+
+#, python-brace-format
+msgid "Received {0} back against {1}"
+msgstr "استُلم {0} مرتجعًا مقابل {1}"
+
+#, python-brace-format
+msgid "Received {0} back against {1} at {2}."
+msgstr "استُلم {0} مرتجعًا مقابل {1} بسعر {2}."
+
+msgid "Reconcile with 1 unpaid bill"
+msgstr "التسوية مع فاتورة واحدة غير مدفوعة"
+
+msgid "Reconcile with 1 unpaid invoice"
+msgstr "التسوية مع فاتورة واحدة غير مدفوعة"
+
+#, python-brace-format
+msgid "Reconcile with {0} unpaid bills"
+msgstr "التسوية مع {0} من الفواتير غير المدفوعة"
+
+#, python-brace-format
+msgid "Reconcile with {0} unpaid invoices"
+msgstr "التسوية مع {0} من الفواتير غير المدفوعة"
+
+msgid "Recovered before cancelling"
+msgstr "مُسترد قبل الإلغاء"
+
+#, python-brace-format
+msgid "Remove {0} from {1}?"
+msgstr "إزالة {0} من {1}؟"
+
+#, python-brace-format
+msgid "Removed {0} from {1}"
+msgstr "تمت إزالة {0} من {1}"
+
+msgid ""
+"Reports such as Stock Balance show this average, but a delivery or issue uses the "
+"value of the serial number it takes."
+msgstr ""
+"تعرض تقارير مثل رصيد المخزون هذا المتوسط، لكن التسليم أو الصرف يستخدم قيمة الرقم "
+"التسلسلي الذي يأخذه."
+
+msgid ""
+"Reports such as Stock Balance show this average, but a delivery or issue uses the "
+"value per unit of the batch it takes from."
+msgstr ""
+"تعرض تقارير مثل رصيد المخزون هذا المتوسط، لكن التسليم أو الصرف يستخدم قيمة الوحدة "
+"للدفعة التي يأخذ منها."
+
+msgid "Repost from this entry"
+msgstr "إعادة الترحيل بدءًا من هذا القيد"
+
+#, python-brace-format
+msgid "Repost from {0}"
+msgstr "إعادة الترحيل بدءًا من {0}"
+
+#, python-brace-format
+msgid "Repost {0} queued"
+msgstr "أُضيفت إعادة ترحيل {0} إلى قائمة الانتظار"
+
+#, python-brace-format
+msgid "Reposting from {0} recalculates it and every entry after it."
+msgstr "إعادة الترحيل بدءًا من {0} تعيد احتسابه واحتساب كل قيد بعده."
+
+msgid "Return Against Packed Item"
+msgstr "مرتجع مقابل صنف معبأ"
+
+msgid "Return Warehouse"
+msgstr "مستودع المرتجعات"
+
+#, python-brace-format
+msgid "Return quantity {0} is more than the quantity {1} transferred against Job Card {2}."
+msgstr "كمية المرتجع {0} أكبر من الكمية {1} المحوّلة مقابل بطاقة العمل {2}."
+
+#, python-brace-format
+msgid "Returned {0} against {1}"
+msgstr "أُرجع {0} مقابل {1}"
+
+#, python-brace-format
+msgid ""
+"Returns of {0} would take back more of raw material {1} than it consumed. Use Reset "
+"Raw Materials Table to pick the raw materials again."
+msgstr ""
+"مرتجعات {0} ستسترد من المادة الخام {1} أكثر مما استهلكت. استخدم إعادة تعيين جدول "
+"المواد الخام لاختيار المواد الخام من جديد."
+
+msgid "Revaluation"
+msgstr "إعادة التقييم"
+
+msgid "Revaluation Entry"
+msgstr "قيد إعادة التقييم"
+
+#, python-brace-format
+msgid "Route {0} is already used by another Sales Partner. Please choose another route."
+msgstr "المسار {0} يستخدمه بالفعل شريك مبيعات آخر. يرجى اختيار مسار آخر."
+
+#, python-brace-format
+msgid ""
+"Row #{0}: Additional Costs account {1} is not in the company currency {2}. Select an "
+"account in {2}."
+msgstr "الصف #{0}: حساب التكاليف الإضافية {1} ليس بعملة الشركة {2}. حدد حسابًا بعملة {2}."
+
+#, python-brace-format
+msgid "Row #{0}: Additional Costs row targets an item row that is not a finished good."
+msgstr "الصف #{0}: صف التكاليف الإضافية يستهدف صف صنف ليس منتجًا تامًا."
+
+#, python-brace-format
+msgid "Row #{0}: BOM is not specified for subcontracting item {1}"
+msgstr "الصف #{0}: لم تُحدَّد قائمة مواد لصنف التعاقد من الباطن {1}"
+
+#, python-brace-format
+msgid "Row #{0}: Cannot delete item {1} which is already ordered on {2} {3}."
+msgstr "الصف #{0}: لا يمكن حذف الصنف {1} المطلوب بالفعل في {2} {3}."
+
+#, python-brace-format
+msgid "Row #{0}: Commission Rate must be between 0 and 100"
+msgstr "الصف #{0}: يجب أن تكون نسبة العمولة بين 0 و100"
+
+#, python-brace-format
+msgid "Row #{0}: Contribution (%) must be between 0 and 100"
+msgstr "الصف #{0}: يجب أن تكون المساهمة (%) بين 0 و100"
+
+#, python-brace-format
+msgid "Row #{0}: Due Date must match the {1}."
+msgstr "الصف #{0}: يجب أن يطابق تاريخ الاستحقاق {1}."
+
+#, python-brace-format
+msgid "Row #{0}: Either Target Qty or Target Amount is mandatory"
+msgstr "الصف #{0}: الكمية المستهدفة أو المبلغ المستهدف إلزامي"
+
+#, python-brace-format
+msgid "Row #{0}: Enter a Valuation Rate for Item {1} to set up its opening Standard Cost."
+msgstr "الصف #{0}: أدخل سعر تقييم للصنف {1} لإعداد تكلفته المعيارية الافتتاحية."
+
+#, python-brace-format
+msgid "Row #{0}: Item {1} is not in Blanket Order {2}"
+msgstr "الصف #{0}: الصنف {1} غير موجود في أمر التوريد الشامل {2}"
+
+#, python-brace-format
+msgid "Row #{0}: Item {1} is not the item {2} picked in {3}."
+msgstr "الصف #{0}: الصنف {1} ليس الصنف {2} المنتقى في {3}."
+
+#, python-brace-format
+msgid "Row #{0}: Item {1} is transferred more than the {2} allowed in {3}."
+msgstr "الصف #{0}: حُوّل من الصنف {1} أكثر من {2} المسموح به في {3}."
+
+#, python-brace-format
+msgid ""
+"Row #{0}: Only {1} of Batch {2} delivered against Subcontracting Inward Order {3} is "
+"left to return."
+msgstr ""
+"الصف #{0}: لم يتبقَّ للإرجاع سوى {1} من الدفعة {2} المسلَّمة مقابل أمر التعاقد الوارد"
+" من الباطن {3}."
+
+#, python-brace-format
+msgid "Row #{0}: Only {1} of Item {2} can be returned against Subcontracting Order {3}"
+msgstr "الصف #{0}: لا يمكن إرجاع سوى {1} من الصنف {2} مقابل أمر التعاقد من الباطن {3}"
+
+#, python-brace-format
+msgid "Row #{0}: Rate must be same as {1}: {2}"
+msgstr "الصف #{0}: يجب أن يكون السعر مساويًا لـ {1}: {2}"
+
+#, python-brace-format
+msgid ""
+"Row #{0}: Serial and Batch Bundle {1} belongs to {2} {3}. Select or create another "
+"bundle."
+msgstr "الصف #{0}: حزمة الرقم التسلسلي والدفعة {1} تنتمي إلى {2} {3}. حدد حزمة أخرى أو أنشئها."
+
+#, python-brace-format
+msgid ""
+"Row #{0}: The Finished Good row of Secondary Item {1} is not on this receipt. Remove "
+"the Secondary Item row."
+msgstr ""
+"الصف #{0}: صف المنتج التام للصنف الثانوي {1} غير موجود في هذا الإشعار. أزل صف الصنف "
+"الثانوي."
+
+#, python-brace-format
+msgid ""
+"Row #{0}: The valuation rate of Item {1} rounds to 0 in the invoice currency. "
+"Increase the precision of Rate or enter the rate."
+msgstr ""
+"الصف #{0}: سعر تقييم الصنف {1} يُقرَّب إلى 0 بعملة الفاتورة. زِد دقة السعر أو أدخل "
+"السعر."
+
+#, python-brace-format
+msgid ""
+"Row #{0}: This Additional Costs row repeats a cost of the Subcontracting Order. "
+"Remove it."
+msgstr "الصف #{0}: صف التكاليف الإضافية هذا يكرر تكلفة من أمر التعاقد من الباطن. أزله."
+
+#, python-brace-format
+msgid ""
+"Row #{0}: UOM {1} has no conversion factor in Item {2}. Add it to the Item's UOMs "
+"table, or disable {3} in Stock Settings."
+msgstr ""
+"الصف #{0}: وحدة القياس {1} ليس لها معامل تحويل في الصنف {2}. أضفها إلى جدول وحدات "
+"القياس في الصنف، أو عطّل {3} في إعدادات المخزون."
+
+#, python-brace-format
+msgid ""
+"Row #{0}: Valuation Rate for Item {1} must be the same across all rows, as it is the "
+"item's company-wide Standard Cost."
+msgstr ""
+"الصف #{0}: يجب أن يكون سعر تقييم الصنف {1} هو نفسه في جميع الصفوف، لأنه التكلفة "
+"المعيارية للصنف على مستوى الشركة."
+
+#, python-brace-format
+msgid ""
+"Row #{0}: the selected serial / batch qty is {1} but the picked qty is {2}. Select "
+"only what was picked."
+msgstr ""
+"الصف #{0}: كمية الأرقام التسلسلية / الدفعات المحددة {1} لكن الكمية المنتقاة {2}. حدد "
+"ما انتُقي فقط."
+
+#, python-brace-format
+msgid ""
+"Row #{0}: {1} assets of {2} are linked to {3}, which keeps only {4} after this "
+"return. Cancel the extra submitted assets or delete the extra draft assets first."
+msgstr ""
+"الصف #{0}: {1} من أصول {2} مرتبطة بـ {3}، الذي لا يبقى فيه سوى {4} بعد هذا المرتجع. "
+"ألغِ الأصول المُرحَّلة الزائدة أو احذف الأصول الزائدة في حالة مسودة أولًا."
+
+#, python-brace-format
+msgid ""
+"Row #{0}: {1} does not hold enough of item {2} at the rate of {3}, at which {4} "
+"received it. Move the goods back to {5} and return them from there."
+msgstr ""
+"الصف #{0}: لا يحتوي {1} على ما يكفي من الصنف {2} بسعر {3}، وهو السعر الذي استلمه به "
+"{4}. أعِد البضاعة إلى {5} وأرجعها من هناك."
+
+#, python-brace-format
+msgid "Row #{0}: {1} is already included in this Dunning."
+msgstr "الصف #{0}: {1} مضمَّن بالفعل في إشعار المطالبة هذا."
+
+#, python-brace-format
+msgid "Row #{0}: {1} {2} is not allocated against {3} {4}"
+msgstr "الصف #{0}: {1} {2} غير مخصص مقابل {3} {4}"
+
+#, python-brace-format
+msgid "Row {0}: Account {1} is disabled"
+msgstr "الصف {0}: الحساب {1} معطّل"
+
+#, python-brace-format
+msgid "Row {0}: Finished Good {1} has no Service Item row."
+msgstr "الصف {0}: المنتج التام {1} ليس له صف صنف خدمة."
+
+#, python-brace-format
+msgid "Row {0}: Recipient {1} must be an enabled System User."
+msgstr "الصف {0}: يجب أن يكون المستلم {1} مستخدم نظام مفعّلًا."
+
+#, python-brace-format
+msgid "Row {0}: Subcontracted Item {1} is not a finished good of {2} {3}"
+msgstr "الصف {0}: صنف التعاقد من الباطن {1} ليس منتجًا تامًا لـ {2} {3}"
+
+msgid "Sales Invoiced"
+msgstr "المبيعات المُفوتَرة"
+
+msgid "Sales Period"
+msgstr "فترة المبيعات"
+
+#, python-brace-format
+msgid "Sales Person {0} cannot be disabled because {1} {2} is unfinished."
+msgstr "لا يمكن تعطيل مندوب المبيعات {0} لأن {1} {2} لم يكتمل."
+
+#, python-brace-format
+msgid "Sales Person {0} is a group."
+msgstr "مندوب المبيعات {0} مجموعة."
+
+#, python-brace-format
+msgid "Sales Person {0} is repeated in the sales team."
+msgstr "مندوب المبيعات {0} مكرر في فريق المبيعات."
+
+msgid "Sales invoice"
+msgstr "فاتورة مبيعات"
+
+msgid "Sales invoices, net of returns"
+msgstr "فواتير المبيعات، بعد خصم المرتجعات"
+
+msgid "Sales order"
+msgstr "أمر بيع"
+
+#, python-brace-format
+msgid "Sales orders · {0}"
+msgstr "أوامر البيع · {0}"
+
+msgid "Save or discard your other changes to this customer first."
+msgstr "احفظ تغييراتك الأخرى على هذا الزبون أو تجاهلها أولًا."
+
+msgid "Save the Project first to add and view its Tasks."
+msgstr "احفظ المشروع أولًا لإضافة مهامه وعرضها."
+
+msgid "Scorecard"
+msgstr "بطاقة الأداء"
+
+msgid "Second email"
+msgstr "البريد الإلكتروني الثاني"
+
+msgid "See how the stock value and the value per unit were worked out, one entry at a time."
+msgstr "اطّلع على كيفية حساب قيمة المخزون وقيمة الوحدة، قيدًا بعد قيد."
+
+#, python-brace-format
+msgid "Select a Company field for DocType {0}"
+msgstr "حدد حقل الشركة لنوع المستند {0}"
+
+msgid "Selected Qty Does Not Match Picked Qty"
+msgstr "الكمية المحددة لا تطابق الكمية المنتقاة"
+
+#, python-brace-format
+msgid "Serial No / Batch No are mandatory for Item {0}"
+msgstr "الرقم التسلسلي / رقم الدفعة إلزامي للصنف {0}"
+
+msgid "Serial No Exists In Future Transaction(s)"
+msgstr "يوجد رقم تسلسلي في معاملات مستقبلية"
+
+#, python-brace-format
+msgid "Serial No and Batch No are not allowed for Item {0}"
+msgstr "الرقم التسلسلي ورقم الدفعة غير مسموحين للصنف {0}"
+
+#, python-brace-format
+msgid "Serial No {0} does not belong to Batch No {1}"
+msgstr "الرقم التسلسلي {0} لا ينتمي إلى رقم الدفعة {1}"
+
+#, python-brace-format
+msgid "Serial No {0} is already present in the warehouse {1}."
+msgstr "الرقم التسلسلي {0} موجود بالفعل في المستودع {1}."
+
+#, python-brace-format
+msgid ""
+"Serial No {0} is in warehouse {1} but is reserved for {2} {3} via {4}. Please use an "
+"unreserved serial number or cancel the reservation."
+msgstr ""
+"الرقم التسلسلي {0} موجود في المستودع {1} لكنه محجوز لـ {2} {3} عبر {4}. يرجى استخدام "
+"رقم تسلسلي غير محجوز أو إلغاء الحجز."
+
+#, python-brace-format
+msgid "Serial No {0} is not present in the warehouse {1}."
+msgstr "الرقم التسلسلي {0} غير موجود في المستودع {1}."
+
+#, python-brace-format
+msgid "Serial Nos {0} does not belong to Item {1}"
+msgstr "الأرقام التسلسلية {0} لا تنتمي إلى الصنف {1}"
+
+#, python-brace-format
+msgid "Serial and Batch Bundle not set for item {0} in warehouse {1}"
+msgstr "لم تُعيَّن حزمة رقم تسلسلي ودفعة للصنف {0} في المستودع {1}"
+
+msgid ""
+"Serial and Batch Reservation cannot be updated as the Stock Reservation Entry has "
+"already been delivered, consumed or transferred."
+msgstr ""
+"لا يمكن تحديث حجز الأرقام التسلسلية والدفعات لأن قيد حجز المخزون قد سُلِّم أو استُهلك"
+" أو حُوِّل بالفعل."
+
+#, python-brace-format
+msgid "Serial number {0} is in {1}, valued at {2}. It keeps this value until it goes out."
+msgstr "الرقم التسلسلي {0} موجود في {1}، بقيمة {2}. ويحتفظ بهذه القيمة حتى يخرج."
+
+#, python-brace-format
+msgid "Serial number {0} is no longer in {1}."
+msgstr "الرقم التسلسلي {0} لم يعد في {1}."
+
+msgid "Set Credit Limit"
+msgstr "تعيين الحد الائتماني"
+
+msgid "Set estimate"
+msgstr "تعيين التقدير"
+
+#, python-brace-format
+msgid "Set one for {0} to check new orders and invoices against it."
+msgstr "عيّن حدًا لـ {0} للتحقق من الأوامر والفواتير الجديدة مقابله."
+
+#, python-brace-format
+msgid "Set up a Fiscal Year for {0} first"
+msgstr "أعِدّ سنة مالية لـ {0} أولًا"
+
+msgid "Shares one value with other batches"
+msgstr "يشترك في قيمة واحدة مع الدفعات الأخرى"
+
+#, python-brace-format
+msgid "Show all {0}"
+msgstr "عرض كل {0}"
+
+msgid "Show calculation"
+msgstr "عرض طريقة الحساب"
+
+msgid "Show fewer"
+msgstr "عرض أقل"
+
+msgid "Show older entries"
+msgstr "عرض القيود الأقدم"
+
+msgid ""
+"Since the stock reconciliation exists for future dates, cancel it first. For "
+"Serial/Batch, if you want to make a backdated transaction, avoid using stock "
+"reconciliation. For more details about the transaction, please refer to the list "
+"below."
+msgstr ""
+"بما أن جرد المخزون موجود لتواريخ مستقبلية، ألغِه أولًا. وبالنسبة للأرقام "
+"التسلسلية/الدفعات، إذا أردت إجراء معاملة بتاريخ سابق، فتجنّب استخدام جرد المخزون. "
+"لمزيد من التفاصيل حول المعاملة، يرجى الرجوع إلى القائمة أدناه."
+
+msgid "Skip Unchanged Entries"
+msgstr "تخطي القيود غير المتغيرة"
+
+msgid ""
+"Some batches keep their own value per unit and the rest share one, so the stock value"
+" is the sum of both."
+msgstr ""
+"بعض الدفعات تحتفظ بقيمتها الخاصة لكل وحدة والباقي يشترك في قيمة واحدة، لذا فإن قيمة "
+"المخزون هي مجموع الاثنين."
+
+msgid "Some batches keep their own value per unit, the rest share one."
+msgstr "بعض الدفعات تحتفظ بقيمتها الخاصة لكل وحدة، والباقي يشترك في قيمة واحدة."
+
+msgid "Some entries were recalculated"
+msgstr "أُعيد احتساب بعض القيود"
+
+msgid "Some sections could not be calculated. The error is in the Error Log."
+msgstr "تعذّر حساب بعض الأقسام. الخطأ موجود في سجل الأخطاء."
+
+msgid "Something went wrong while working out the rates."
+msgstr "حدث خطأ أثناء حساب الأسعار."
+
+msgid "Spend against budget"
+msgstr "الإنفاق مقابل الميزانية"
+
+msgid "Spend by account"
+msgstr "الإنفاق حسب الحساب"
+
+msgid "Spend over time"
+msgstr "الإنفاق عبر الزمن"
+
+msgid "Spend tracking"
+msgstr "تتبع الإنفاق"
+
+msgid "Spending blocked"
+msgstr "الإنفاق ممنوع"
+
+#, python-brace-format
+msgid "Standard Cost can only be set up for {0} in {1} before any stock transaction exists."
+msgstr "لا يمكن إعداد التكلفة المعيارية لـ {0} في {1} إلا قبل وجود أي معاملة مخزون."
+
+msgid "Standard Valuation Rate"
+msgstr "سعر التقييم المعياري"
+
+msgid "Standard Valuation Rate must be greater than zero."
+msgstr "يجب أن يكون سعر التقييم المعياري أكبر من الصفر."
+
+msgid "Start: no stock in this warehouse"
+msgstr "البداية: لا يوجد مخزون في هذا المستودع"
+
+#, python-brace-format
+msgid "Start: {0} had nothing in this warehouse"
+msgstr "البداية: لم يكن لدى {0} شيء في هذا المستودع"
+
+#, python-brace-format
+msgid "Start: {0} worth {1}"
+msgstr "البداية: {0} بقيمة {1}"
+
+#, python-brace-format
+msgid "Started {0}"
+msgstr "بدأ {0}"
+
+msgid "Still Open"
+msgstr "لا يزال مفتوحًا"
+
+#, python-brace-format
+msgid "Stock Ledger Entry {0} does not belong to this item and warehouse"
+msgstr "قيد دفتر أستاذ المخزون {0} لا ينتمي إلى هذا الصنف والمستودع"
+
+#, python-brace-format
+msgid "Stock Ledger Entry {0} does not exist"
+msgstr "قيد دفتر أستاذ المخزون {0} غير موجود"
+
+msgid ""
+"Stock Reconciliation that revalues on-hand stock to this standard rate: auto-created "
+"when the rate is changed here, or the reconciliation that captured this rate (opening"
+" entry or rate change)."
+msgstr ""
+"جرد المخزون الذي يعيد تقييم المخزون المتاح بهذا السعر المعياري: يُنشأ تلقائيًا عند "
+"تغيير السعر هنا، أو هو الجرد الذي سجّل هذا السعر (قيد افتتاحي أو تغيير سعر)."
+
+#, python-brace-format
+msgid ""
+"Stock Reservation Entry {0} is already used by {1} {2}. Close the {1} to release the "
+"unused stock."
+msgstr "قيد حجز المخزون {0} مستخدم بالفعل في {1} {2}. أغلق {1} لتحرير المخزون غير المستخدم."
+
+#, python-brace-format
+msgid "Stock cannot exist for Item {0} since it has variants"
+msgstr "لا يمكن أن يوجد مخزون للصنف {0} لأن له متغيرات"
+
+msgid "Stock count"
+msgstr "عدد المخزون"
+
+#, python-brace-format
+msgid "Stock is kept at the standard cost, {0} per unit."
+msgstr "يُحتفظ بالمخزون بالتكلفة المعيارية، {0} لكل وحدة."
+
+#, python-brace-format
+msgid "Stock is now below zero. It is valued at {0} per unit until new stock comes in."
+msgstr "المخزون الآن دون الصفر. ويُقيَّم بـ {0} لكل وحدة حتى يدخل مخزون جديد."
+
+msgid "Stock value"
+msgstr "قيمة المخزون"
+
+msgid "Stock values are being recalculated"
+msgstr "جارٍ إعادة احتساب قيم المخزون"
+
+msgid "Stock values could not be recalculated"
+msgstr "تعذّرت إعادة احتساب قيم المخزون"
+
+#, python-brace-format
+msgid ""
+"Stock values for {0} in {1} will be recalculated from {2} onward. Later entries and "
+"their accounting entries may change. The repost runs in the background."
+msgstr ""
+"ستُعاد قيم المخزون لـ {0} في {1} اعتبارًا من {2}. قد تتغير القيود اللاحقة وقيودها "
+"المحاسبية. تعمل إعادة الترحيل في الخلفية."
+
+msgid ""
+"Stock values were recalculated after this return, so it now goes out at the average. "
+"All units here share one average, so the stock left keeps the same average."
+msgstr ""
+"أُعيد احتساب قيم المخزون بعد هذا المرتجع، فأصبح يخرج الآن بالمتوسط. تشترك جميع "
+"الوحدات هنا في متوسط واحد، لذا يحتفظ المخزون المتبقي بالمتوسط نفسه."
+
+msgid "Stock was below zero, so this first covers the shortage."
+msgstr "كان المخزون دون الصفر، لذا يغطي هذا العجز أولًا."
+
+#, python-brace-format
+msgid "Stock was counted and set to {0} at {1} each."
+msgstr "جُرد المخزون وضُبط على {0} بسعر {1} للوحدة."
+
+msgid "Stop it"
+msgstr "إيقافه"
+
+msgid ""
+"Stop reposting an item and warehouse at a later Stock Reconciliation, or when its "
+"balance is the same as the saved ledger. Reposts made by stock transactions set this."
+msgstr ""
+"أوقف إعادة ترحيل الصنف والمستودع عند جرد مخزون لاحق، أو عندما يطابق رصيده دفتر "
+"الأستاذ المحفوظ. تضبط هذا الخيارَ عملياتُ إعادة الترحيل التي تُنشئها معاملات المخزون."
+
+msgid "Stops on expenses"
+msgstr "يمنع عند المصروفات"
+
+msgid "Stops on orders"
+msgstr "يمنع عند الأوامر"
+
+msgid "Stops on requests"
+msgstr "يمنع عند الطلبات"
+
+msgid "Stops on total spend"
+msgstr "يمنع عند إجمالي الإنفاق"
+
+msgid "Subcontracting Order Cost"
+msgstr "تكلفة أمر التعاقد من الباطن"
+
+msgid "Submitted purchase orders that include this item"
+msgstr "أوامر الشراء المُرحَّلة التي تتضمن هذا الصنف"
+
+msgid "Submitted sales orders that include this item"
+msgstr "أوامر البيع المُرحَّلة التي تتضمن هذا الصنف"
+
+msgid "Supplier Specific Items"
+msgstr "الأصناف الخاصة بالمورد"
+
+msgid "Task List"
+msgstr "قائمة المهام"
+
+msgid "Task updated"
+msgstr "تم تحديث المهمة"
+
+msgid "Tasks Delivered"
+msgstr "المهام المنجزة"
+
+msgid "Tasks by Outcome"
+msgstr "المهام حسب النتيجة"
+
+msgid "Tasks by Status"
+msgstr "المهام حسب الحالة"
+
+#, python-brace-format
+msgid "Tasks cannot be sorted by {0} {1}"
+msgstr "لا يمكن فرز المهام حسب {0} {1}"
+
+msgid "Tasks still open on this cancelled project"
+msgstr "مهام لا تزال مفتوحة في هذا المشروع الملغى"
+
+msgid "Tasks still open on this completed project"
+msgstr "مهام لا تزال مفتوحة في هذا المشروع المكتمل"
+
+msgid "Terms and Conditions queries require dictionary filters"
+msgstr "تتطلب استعلامات الشروط والأحكام عوامل تصفية على شكل قاموس"
+
+#, python-brace-format
+msgid "Terms and Conditions {0} could not be rendered due to missing permissions."
+msgstr "تعذّر عرض الشروط والأحكام {0} بسبب نقص الصلاحيات."
+
+#, python-brace-format
+msgid "Terms and Conditions {0} could not be rendered: {1}"
+msgstr "تعذّر عرض الشروط والأحكام {0}: {1}"
+
+#, python-brace-format
+msgid "Terms and Conditions {0} is disabled"
+msgstr "الشروط والأحكام {0} معطّلة"
+
+#, python-brace-format
+msgid "Terms and Conditions {0} is not applicable to {1}"
+msgstr "الشروط والأحكام {0} لا تنطبق على {1}"
+
+msgid "That is the same rate it went out at."
+msgstr "هذا هو السعر نفسه الذي خرج به."
+
+#, python-brace-format
+msgid "The STEP file has more than {0} parts."
+msgstr "يحتوي ملف STEP على أكثر من {0} جزءًا."
+
+#, python-brace-format
+msgid ""
+"The Serial and Batch Bundle {0} does not belong to Item {1} or Warehouse {2} or {3} "
+"no {4}"
+msgstr "حزمة الرقم التسلسلي والدفعة {0} لا تنتمي إلى الصنف {1} أو المستودع {2} أو {3} رقم {4}"
+
+#, python-brace-format
+msgid ""
+"The Standard Cost of Item {0} applies to the whole company. Add rows for warehouses "
+"{1} that hold its stock, or change the rate through Item Standard Cost."
+msgstr ""
+"التكلفة المعيارية للصنف {0} تنطبق على الشركة بأكملها. أضف صفوفًا للمستودعات {1} التي "
+"تحتفظ بمخزونه، أو غيّر السعر من خلال التكلفة المعيارية للصنف."
+
+msgid "The Subcontracting Order additional cost row this cost is a share of"
+msgstr "صف التكلفة الإضافية في أمر التعاقد من الباطن الذي تُعد هذه التكلفة حصة منه"
+
+msgid ""
+"The average per unit is the value of all batches divided by all units. Reports show "
+"this average, but stock goes out at a batch's own value or at the shared value."
+msgstr ""
+"المتوسط لكل وحدة هو قيمة جميع الدفعات مقسومة على جميع الوحدات. تعرض التقارير هذا "
+"المتوسط، لكن المخزون يخرج بالقيمة الخاصة بالدفعة أو بالقيمة المشتركة."
+
+msgid ""
+"The average per unit is the value of all batches divided by all units. Reports show "
+"this average, but stock never goes out at it."
+msgstr ""
+"المتوسط لكل وحدة هو قيمة جميع الدفعات مقسومة على جميع الوحدات. تعرض التقارير هذا "
+"المتوسط، لكن المخزون لا يخرج به أبدًا."
+
+msgid ""
+"The average per unit is the value of all serial numbers in stock divided by their "
+"count. Reports show this average, but stock never goes out at it."
+msgstr ""
+"المتوسط لكل وحدة هو قيمة جميع الأرقام التسلسلية في المخزون مقسومة على عددها. تعرض "
+"التقارير هذا المتوسط، لكن المخزون لا يخرج به أبدًا."
+
+msgid ""
+"The batch values recorded on each entry add up to a different total than the stock "
+"ledger."
+msgstr "قيم الدفعات المسجلة في كل قيد مجموعها مختلف عن دفتر أستاذ المخزون."
+
+msgid ""
+"The difference from the purchase rate is booked to the Purchase Price Variance "
+"account."
+msgstr "يُقيَّد الفرق عن سعر الشراء في حساب انحراف سعر الشراء."
+
+msgid "The explanation starts from the last time stock was zero or was counted."
+msgstr "يبدأ الشرح من آخر مرة كان فيها المخزون صفرًا أو جُرد."
+
+msgid "The finished good row that takes all of this cost"
+msgstr "صف المنتج التام الذي يتحمل كامل هذه التكلفة"
+
+msgid "The items ordered most often from this supplier."
+msgstr "الأصناف الأكثر طلبًا من هذا المورد."
+
+msgid "The items this customer orders most often."
+msgstr "الأصناف التي يطلبها هذا الزبون أكثر من غيرها."
+
+msgid ""
+"The last recalculation for this item and warehouse failed, so the rates below may be "
+"out of date."
+msgstr "فشلت آخر إعادة احتساب لهذا الصنف والمستودع، لذا قد تكون الأسعار أدناه قديمة."
+
+#, python-brace-format
+msgid "The lots add up to {0} worth {1}, not {2} worth {3}."
+msgstr "مجموع الطبقات {0} بقيمة {1}، وليس {2} بقيمة {3}."
+
+#, python-brace-format
+msgid "The other {0} comes from older entries this page cannot trace."
+msgstr "الـ {0} المتبقية مصدرها قيود أقدم لا تستطيع هذه الصفحة تتبعها."
+
+#, python-brace-format
+msgid "The periods add up to {0}, but the budget is {1}"
+msgstr "مجموع الفترات {0}، لكن الميزانية {1}"
+
+msgid "The planned cost of an item, to compare with what it actually cost."
+msgstr "التكلفة المخططة لصنف، لمقارنتها بتكلفته الفعلية."
+
+msgid "The project runs past the last fiscal year set up"
+msgstr "يمتد المشروع إلى ما بعد آخر سنة مالية معدّة"
+
+msgid ""
+"The purchase rate does not change the stock value. Each unit is kept at the standard "
+"cost."
+msgstr "سعر الشراء لا يغيّر قيمة المخزون. تُحفظ كل وحدة بالتكلفة المعيارية."
+
+#, python-brace-format
+msgid "The reference document {0} can not be an Inventory Dimension."
+msgstr "لا يمكن أن يكون المستند المرجعي {0} بُعد مخزون."
+
+#, python-brace-format
+msgid "The reference document {0} can not be child table."
+msgstr "لا يمكن أن يكون المستند المرجعي {0} جدولًا فرعيًا."
+
+#, python-brace-format
+msgid ""
+"The reposting data file {0} is corrupted. Resuming this repost without it would "
+"silently skip the affected transactions during GL reposting. Restart the repost to "
+"regenerate it."
+msgstr ""
+"ملف بيانات إعادة الترحيل {0} تالف. استئناف إعادة الترحيل هذه بدونه سيتخطى المعاملات "
+"المتأثرة بصمت أثناء إعادة ترحيل دفتر الأستاذ العام. أعد تشغيل إعادة الترحيل لإنشائه "
+"من جديد."
+
+#, python-brace-format
+msgid ""
+"The reposting data file {0} is missing. Resuming this repost without it would "
+"silently skip the affected transactions during GL reposting. Restart the repost to "
+"regenerate it."
+msgstr ""
+"ملف بيانات إعادة الترحيل {0} مفقود. استئناف إعادة الترحيل هذه بدونه سيتخطى المعاملات "
+"المتأثرة بصمت أثناء إعادة ترحيل دفتر الأستاذ العام. أعد تشغيل إعادة الترحيل لإنشائه "
+"من جديد."
+
+msgid ""
+"The same order can appear under Pending Receipt, Pending Billing and Overdue "
+"Deliveries."
+msgstr "قد يظهر الأمر نفسه في بانتظار الاستلام وبانتظار الفوترة والتسليمات المتأخرة."
+
+msgid "The same order can appear under both Pending Delivery and Pending Billing."
+msgstr "قد يظهر الأمر نفسه في كلٍّ من بانتظار التسليم وبانتظار الفوترة."
+
+#, python-brace-format
+msgid "The stock value is {0} less than its {1} add up to"
+msgstr "قيمة المخزون أقل بمقدار {0} من مجموع {1}"
+
+#, python-brace-format
+msgid "The stock value is {0} more than its {1} add up to"
+msgstr "قيمة المخزون أكثر بمقدار {0} من مجموع {1}"
+
+#, python-brace-format
+msgid ""
+"The type of transaction of Serial and Batch Bundle {0} is {1} but as per the Actual "
+"Qty {2} for the item {3} in the {4} {5} the type of transaction should be {6}"
+msgstr ""
+"نوع معاملة حزمة الرقم التسلسلي والدفعة {0} هو {1}، لكن وفقًا للكمية الفعلية {2} للصنف"
+" {3} في {4} {5} يجب أن يكون نوع المعاملة {6}"
+
+#, python-brace-format
+msgid ""
+"The user can not change value of the field {0} because stock transactions exists "
+"against the dimension {1}."
+msgstr "لا يمكن للمستخدم تغيير قيمة الحقل {0} لوجود معاملات مخزون مقابل البُعد {1}."
+
+msgid "The value per unit is the value of the lots left, divided by the units left."
+msgstr "قيمة الوحدة هي قيمة الطبقات المتبقية مقسومة على الوحدات المتبقية."
+
+#, python-brace-format
+msgid "The {0} # {1} does not exist"
+msgstr "{0} رقم {1} غير موجود"
+
+#, python-brace-format
+msgid "The {0} # {1} should be submitted first."
+msgstr "يجب ترحيل {0} رقم {1} أولًا."
+
+#, python-brace-format
+msgid "There are no stock entries for {0} in {1}."
+msgstr "لا توجد قيود مخزون لـ {0} في {1}."
+
+#, python-brace-format
+msgid "There was no stock before, so the value per unit is simply {0}."
+msgstr "لم يكن هناك مخزون من قبل، لذا فإن قيمة الوحدة ببساطة {0}."
+
+#, python-brace-format
+msgid "There was no stock left to take from, so it goes out at {0}."
+msgstr "لم يتبقَّ مخزون للأخذ منه، لذا يخرج بسعر {0}."
+
+msgid "These batches are not valued batch by batch, so they share one value per unit."
+msgstr "هذه الدفعات لا تُقيَّم دفعةً بدفعة، لذا تشترك في قيمة واحدة لكل وحدة."
+
+msgid "This happens when stock goes out at a different value than it came in at."
+msgstr "يحدث هذا عندما يخرج المخزون بقيمة مختلفة عن التي دخل بها."
+
+#, python-brace-format
+msgid "This is the whole history of {0} in this warehouse."
+msgstr "هذا هو السجل الكامل لـ {0} في هذا المستودع."
+
+msgid "This receipt has a zero rate, so it adds no value."
+msgstr "سعر هذا الاستلام صفر، لذا لا يضيف أي قيمة."
+
+#, python-brace-format
+msgid "This started earlier, on {0}. Reposting starts there."
+msgstr "بدأ هذا في وقت أبكر، في {0}. وتبدأ إعادة الترحيل من هناك."
+
+msgid "This was recalculated after earlier-dated entries changed"
+msgstr "أُعيد احتساب هذا بعد تغيّر قيود ذات تاريخ أسبق"
+
+msgid "Those entries are waiting to be recalculated."
+msgstr "تلك القيود بانتظار إعادة الاحتساب."
+
+msgid "Those entries were recalculated."
+msgstr "أُعيد احتساب تلك القيود."
+
+msgid "Time logs cannot be changed when a Timesheet is cancelled."
+msgstr "لا يمكن تغيير سجلات الوقت عند إلغاء سجل الدوام."
+
+msgid "Timesheets + purchases + materials"
+msgstr "سجلات الدوام + المشتريات + المواد"
+
+msgid "Timesheets + purchases + materials + expense claims"
+msgstr "سجلات الدوام + المشتريات + المواد + مطالبات المصروفات"
+
+msgid "To fiscal year"
+msgstr "إلى السنة المالية"
+
+msgid "To time"
+msgstr "إلى الوقت"
+
+#, python-brace-format
+msgid "To use operations, enable {0} in {1}."
+msgstr "لاستخدام العمليات، فعّل {0} في {1}."
+
+msgid "Top cost drivers"
+msgstr "أكبر مسببات التكلفة"
+
+msgid "Total Billable amount (via Timesheet)"
+msgstr "إجمالي المبلغ القابل للفوترة (عبر سجل الدوام)"
+
+msgid "Total Billed amount (via Sales Invoice)"
+msgstr "إجمالي المبلغ المُفوتَر (عبر فاتورة المبيعات)"
+
+msgid "Total Sales amount (via Sales Order)"
+msgstr "إجمالي مبلغ المبيعات (عبر أمر البيع)"
+
+msgid "Total cost"
+msgstr "إجمالي التكلفة"
+
+msgid "Total expense"
+msgstr "إجمالي المصروفات"
+
+#, python-brace-format
+msgid ""
+"Total qty {0} of Serial and Batch Bundle {1} is not equal to Actual Qty {2} in the "
+"{3} {4}"
+msgstr ""
+"إجمالي الكمية {0} في حزمة الرقم التسلسلي والدفعة {1} لا يساوي الكمية الفعلية {2} في "
+"{3} {4}"
+
+#, python-brace-format
+msgid ""
+"Total quantity {0} in the Serial and Batch Bundle {1} does not match with the "
+"quantity {2} for the Item {3} in the {4} # {5}"
+msgstr ""
+"إجمالي الكمية {0} في حزمة الرقم التسلسلي والدفعة {1} لا يطابق الكمية {2} للصنف {3} في"
+" {4} رقم {5}"
+
+msgid "Track only"
+msgstr "التتبع فقط"
+
+msgid "Tracks only"
+msgstr "يتتبع فقط"
+
+#, python-brace-format
+msgid "UOM {0} cannot be removed from the Item as Item Price {1} uses it."
+msgstr "لا يمكن إزالة وحدة القياس {0} من الصنف لأن سعر الصنف {1} يستخدمها."
+
+#, python-brace-format
+msgid "UOM {0} has no conversion factor in Item {1}."
+msgstr "وحدة القياس {0} ليس لها معامل تحويل في الصنف {1}."
+
+#, python-brace-format
+msgid "Unable to repost incorrect Stock Ledger Entry {0}"
+msgstr "تعذّرت إعادة ترحيل قيد دفتر أستاذ المخزون غير الصحيح {0}"
+
+msgid "Unbilled"
+msgstr "غير مُفوتَر"
+
+msgid "Unbilled orders"
+msgstr "أوامر غير مُفوتَرة"
+
+msgid "Under FIFO the oldest lot goes out first"
+msgstr "في طريقة FIFO تخرج الطبقة الأقدم أولًا"
+
+msgid "Under LIFO the newest lot goes out first"
+msgstr "في طريقة LIFO تخرج الطبقة الأحدث أولًا"
+
+#, python-brace-format
+msgid "Unit of Measure {0} is disabled."
+msgstr "وحدة القياس {0} معطّلة."
+
+#, python-brace-format
+msgid "Units don't add up: should be {0}, the ledger says {1}."
+msgstr "الوحدات غير متطابقة: يجب أن تكون {0}، ودفتر الأستاذ يقول {1}."
+
+msgid "Units in batch"
+msgstr "الوحدات في الدفعة"
+
+msgid "Units in stock"
+msgstr "الوحدات في المخزون"
+
+msgid "Unpaid Invoices"
+msgstr "الفواتير غير المدفوعة"
+
+msgid "Unpaid bills by due date"
+msgstr "الفواتير غير المدفوعة حسب تاريخ الاستحقاق"
+
+msgid "Unpaid invoices by due date"
+msgstr "الفواتير غير المدفوعة حسب تاريخ الاستحقاق"
+
+msgid "Unspent"
+msgstr "غير المنفق"
+
+#, python-brace-format
+msgid "Until {0}"
+msgstr "حتى {0}"
+
+msgid ""
+"Used for items valued at Standard Cost: the difference between the purchase price and"
+" the standard rate is booked here."
+msgstr ""
+"يُستخدم للأصناف المقيَّمة بالتكلفة المعيارية: يُقيَّد هنا الفرق بين سعر الشراء والسعر"
+" المعياري."
+
+#, python-brace-format
+msgid ""
+"Valuation Method cannot be changed to or from 'Standard Cost' for {0} because stock "
+"transactions already exist for it."
+msgstr ""
+"لا يمكن تغيير طريقة التقييم إلى 'التكلفة المعيارية' أو منها لـ {0} لوجود معاملات "
+"مخزون له بالفعل."
+
+#, python-brace-format
+msgid ""
+"Valuation Method for Item {0} must be Moving Average because Serial No Wise Valuation"
+" is disabled. Enable Serial No Wise Valuation to use FIFO, LIFO or Standard Cost."
+msgstr ""
+"يجب أن تكون طريقة التقييم للصنف {0} المتوسط المتحرك لأن التقييم حسب الرقم التسلسلي "
+"معطّل. فعّل التقييم حسب الرقم التسلسلي لاستخدام FIFO أو LIFO أو التكلفة المعيارية."
+
+#, python-brace-format
+msgid "Valuation Method of Item {0} must be set to 'Standard Cost'."
+msgstr "يجب ضبط طريقة التقييم للصنف {0} على 'التكلفة المعيارية'."
+
+msgid "Valuation Rate Breakdown"
+msgstr "تفصيل سعر التقييم"
+
+msgid "Value change"
+msgstr "تغيّر القيمة"
+
+#, python-brace-format
+msgid "Value doesn't add up: should be {0}, the ledger says {1}."
+msgstr "القيمة غير متطابقة: يجب أن تكون {0}، ودفتر الأستاذ يقول {1}."
+
+msgid "Value must be greater than zero."
+msgstr "يجب أن تكون القيمة أكبر من الصفر."
+
+msgid "Value per unit"
+msgstr "قيمة الوحدة"
+
+#, python-brace-format
+msgid "Value per unit × units gives {0}, but the ledger says {1}."
+msgstr "قيمة الوحدة × الوحدات تعطي {0}، لكن دفتر الأستاذ يقول {1}."
+
+msgid "Valued batch by batch"
+msgstr "مقيَّم دفعةً بدفعة"
+
+#, python-brace-format
+msgid "Valued by {0}"
+msgstr "مقيَّم حسب {0}"
+
+msgid "Valued per serial number"
+msgstr "مقيَّم حسب الرقم التسلسلي"
+
+msgid "View Repost Item Valuation"
+msgstr "عرض إعادة ترحيل تقييم الصنف"
+
+msgid "View Tasks"
+msgstr "عرض المهام"
+
+#, python-brace-format
+msgid "View all {0} sales invoices"
+msgstr "عرض جميع فواتير المبيعات ({0})"
+
+#, python-brace-format
+msgid "View all {0} sales orders"
+msgstr "عرض جميع أوامر البيع ({0})"
+
+msgid "View as table"
+msgstr "العرض كجدول"
+
+msgid "View by month"
+msgstr "العرض حسب الشهر"
+
+msgid "Waiting for recalculation after an earlier-dated entry"
+msgstr "بانتظار إعادة الاحتساب بعد قيد بتاريخ أسبق"
+
+msgid "Waiting for recalculation. These figures are not final yet."
+msgstr "بانتظار إعادة الاحتساب. هذه الأرقام ليست نهائية بعد."
+
+msgid "Warehouse Mismatch"
+msgstr "عدم تطابق المستودع"
+
+msgid "Warns on expenses"
+msgstr "ينبّه عند المصروفات"
+
+msgid "Warns on orders"
+msgstr "ينبّه عند الأوامر"
+
+msgid "Warns on requests"
+msgstr "ينبّه عند الطلبات"
+
+msgid "Warns on total spend"
+msgstr "ينبّه عند إجمالي الإنفاق"
+
+#, python-brace-format
+msgid "Warranty Claims {0} do not belong to Customer {1} and Company {2}"
+msgstr "مطالبات الضمان {0} لا تنتمي إلى الزبون {1} والشركة {2}"
+
+msgid "Weekly time to send"
+msgstr "وقت الإرسال الأسبوعي"
+
+#, python-brace-format
+msgid "Went out at {0} each, not the average {1}."
+msgstr "خرج بسعر {0} للوحدة، وليس بالمتوسط {1}."
+
+#, python-brace-format
+msgid "Went out at {0}, not the batch's own {1}."
+msgstr "خرج بسعر {0}، وليس بالسعر الخاص بالدفعة {1}."
+
+msgid "What the stock is made of"
+msgstr "مكونات المخزون"
+
+msgid "When a serial number comes in, it keeps the value it came in at."
+msgstr "عندما يدخل رقم تسلسلي، يحتفظ بالقيمة التي دخل بها."
+
+msgid "When buying from this supplier, only these items can be selected."
+msgstr "عند الشراء من هذا المورد، لا يمكن تحديد سوى هذه الأصناف."
+
+msgid "When it goes out, it leaves at that same value, whatever the average is."
+msgstr "وعندما يخرج، يخرج بالقيمة نفسها، أيًّا كان المتوسط."
+
+msgid "When over"
+msgstr "عند التجاوز"
+
+msgid "When selling to this customer, only these items can be selected."
+msgstr "عند البيع لهذا الزبون، لا يمكن تحديد سوى هذه الأصناف."
+
+msgid "When spending goes over"
+msgstr "عند تجاوز الإنفاق"
+
+msgid ""
+"When stock comes in, its value is added to what you already have, and the total is "
+"divided by the new quantity."
+msgstr "عندما يدخل المخزون، تُضاف قيمته إلى ما لديك، ويُقسم الإجمالي على الكمية الجديدة."
+
+msgid "When stock comes into a batch, its value is added to that batch only."
+msgstr "عندما يدخل المخزون إلى دفعة، تُضاف قيمته إلى تلك الدفعة فقط."
+
+msgid "When stock comes into any batch, its value is added to the shared value."
+msgstr "عندما يدخل المخزون إلى أي دفعة، تُضاف قيمته إلى القيمة المشتركة."
+
+msgid ""
+"When stock goes out of a batch, it leaves at that batch's value per unit: the batch's"
+" value divided by its units."
+msgstr ""
+"عندما يخرج المخزون من دفعة، يخرج بقيمة الوحدة لتلك الدفعة: قيمة الدفعة مقسومة على "
+"وحداتها."
+
+msgid ""
+"When stock goes out of any batch, it leaves at the shared value per unit, not at the "
+"rate that batch was bought at."
+msgstr ""
+"عندما يخرج المخزون من أي دفعة، يخرج بالقيمة المشتركة لكل وحدة، وليس بالسعر الذي "
+"اشتُريت به تلك الدفعة."
+
+msgid "When stock goes out, it also leaves at the standard cost."
+msgstr "وعندما يخرج المخزون، يخرج أيضًا بالتكلفة المعيارية."
+
+msgid "When stock goes out, it leaves at that average, so the average does not move."
+msgstr "عندما يخرج المخزون، يخرج بذلك المتوسط، لذا لا يتغير المتوسط."
+
+msgid "When stock goes out, units are taken from the newest lot first."
+msgstr "عندما يخرج المخزون، تؤخذ الوحدات من الطبقة الأحدث أولًا."
+
+msgid "When stock goes out, units are taken from the oldest lot first."
+msgstr "عندما يخرج المخزون، تؤخذ الوحدات من الطبقة الأقدم أولًا."
+
+#, python-brace-format
+msgid "When this was entered it went out at {0}. It is {1} now."
+msgstr "عند إدخال هذا خرج بسعر {0}. وهو الآن {1}."
+
+#, python-brace-format
+msgid "When this was entered the value per unit after it was {0}. It is {1} now."
+msgstr "عند إدخال هذا كانت قيمة الوحدة بعده {0}. وهي الآن {1}."
+
+#, python-brace-format
+msgid "Why {0} and not the average of {1}?"
+msgstr "لماذا {0} وليس المتوسط {1}؟"
+
+#, python-brace-format
+msgid "Why {0} and not the {1} on {2}?"
+msgstr "لماذا {0} وليس {1} في {2}؟"
+
+msgid "Within estimate"
+msgstr "ضمن التقدير"
+
+#, python-brace-format
+msgid "Work complete · {0}"
+msgstr "اكتمل العمل · {0}"
+
+msgid "You are not permitted to link an address to a Company"
+msgstr "غير مسموح لك بربط عنوان بشركة"
+
+#, python-brace-format
+msgid "You don't have access to the entries behind {0}"
+msgstr "ليست لديك صلاحية الوصول إلى القيود التي يستند إليها {0}"
+
+msgid "You opened this entry from the Stock Ledger"
+msgstr "فتحت هذا القيد من دفتر أستاذ المخزون"
+
+#, python-brace-format
+msgid "after {0} committed"
+msgstr "بعد التزام {0}"
+
+msgid "an operator"
+msgstr "مشغّل"
+
+msgid "batches"
+msgstr "الدفعات"
+
+msgid "by week"
+msgstr "أسبوعيًا"
+
+msgid "cost by item"
+msgstr "التكلفة حسب الصنف"
+
+msgid "cost by supplier"
+msgstr "التكلفة حسب المورد"
+
+msgid "credit limit"
+msgstr "الحد الائتماني"
+
+msgid "deliveries"
+msgstr "تسليمات"
+
+msgid "delivery"
+msgstr "تسليم"
+
+#, python-brace-format
+msgid "every {0} weeks"
+msgstr "كل {0} أسابيع"
+
+msgid "expense claims"
+msgstr "مطالبات المصروفات"
+
+#, python-brace-format
+msgid "in {0} days"
+msgstr "خلال {0} أيام"
+
+msgid "labour cost by person and activity"
+msgstr "تكلفة العمالة حسب الشخص والنشاط"
+
+#, python-brace-format
+msgid "next due {0}"
+msgstr "الاستحقاق التالي {0}"
+
+msgid "not fully billed"
+msgstr "غير مُفوتَر بالكامل"
+
+msgid "oldest 1 day late"
+msgstr "الأقدم متأخر يومًا واحدًا"
+
+#, python-brace-format
+msgid "oldest {0} days late"
+msgstr "الأقدم متأخر {0} أيام"
+
+#, python-brace-format
+msgid "planned {0}"
+msgstr "المخطط {0}"
+
+msgid "purchase invoices"
+msgstr "فواتير المشتريات"
+
+msgid "received, not billed"
+msgstr "مستلَم، غير مُفوتَر"
+
+msgid "sales invoices"
+msgstr "فواتير المبيعات"
+
+msgid "sales orders"
+msgstr "أوامر البيع"
+
+msgid "serial numbers"
+msgstr "الأرقام التسلسلية"
+
+msgid "stock consumption"
+msgstr "استهلاك المخزون"
+
+msgid "tasks"
+msgstr "المهام"
+
+msgid "timesheets"
+msgstr "سجلات الدوام"
+
+msgid "today"
+msgstr "اليوم"
+
+msgid "tomorrow"
+msgstr "غدًا"
+
+msgid "used"
+msgstr "مستخدَم"
+
+#, python-brace-format
+msgid ""
+"{0} As the full stock is reserved for other transactions, you're not allowed to "
+"consume the stock."
+msgstr "{0} نظرًا لأن المخزون بالكامل محجوز لمعاملات أخرى، لا يُسمح لك باستهلاك المخزون."
+
+#, python-brace-format
+msgid ""
+"{0} As {1} units are reserved for other sales orders, you are allowed to consume only"
+" {2} units."
+msgstr "{0} نظرًا لأن {1} وحدة محجوزة لأوامر بيع أخرى، لا يُسمح لك إلا باستهلاك {2} وحدة."
+
+#, python-brace-format
+msgid "{0} at the current value per unit, {1}."
+msgstr "{0} بقيمة الوحدة الحالية، {1}."
+
+#, python-brace-format
+msgid "{0} at the standard cost, {1}."
+msgstr "{0} بالتكلفة المعيارية، {1}."
+
+#, python-brace-format
+msgid "{0} at the value each serial number came in at, {1} in total."
+msgstr "{0} بالقيمة التي دخل بها كل رقم تسلسلي، بإجمالي {1}."
+
+#, python-brace-format
+msgid "{0} at {1}"
+msgstr "{0} بسعر {1}"
+
+#, python-brace-format
+msgid "{0} at {1} each, the value the serial number came in at."
+msgstr "{0} بسعر {1} للوحدة، وهي القيمة التي دخل بها الرقم التسلسلي."
+
+#, python-brace-format
+msgid "{0} at {1} each."
+msgstr "{0} بسعر {1} للوحدة."
+
+#, python-brace-format
+msgid "{0} at {1}, the rate it came in at."
+msgstr "{0} بسعر {1}، وهو السعر الذي دخل به."
+
+#, python-brace-format
+msgid "{0} average per unit"
+msgstr "المتوسط لكل وحدة {0}"
+
+#, python-brace-format
+msgid "{0} batches that share one value"
+msgstr "{0} دفعات تشترك في قيمة واحدة"
+
+#, python-brace-format
+msgid "{0} billed"
+msgstr "مُفوتَر {0}"
+
+#, python-brace-format
+msgid "{0} bills"
+msgstr "الفواتير: {0}"
+
+#, python-brace-format
+msgid "{0} cancelled"
+msgstr "ملغاة: {0}"
+
+#, python-brace-format
+msgid "{0} cannot be used in Terms and Conditions"
+msgstr "لا يمكن استخدام {0} في الشروط والأحكام"
+
+#, python-brace-format
+msgid "{0} completed"
+msgstr "مكتملة: {0}"
+
+#, python-brace-format
+msgid "{0} days"
+msgstr "{0} أيام"
+
+#, python-brace-format
+msgid "{0} days early"
+msgstr "قبل الموعد بـ {0} أيام"
+
+#, python-brace-format
+msgid "{0} days late"
+msgstr "متأخر {0} أيام"
+
+#, python-brace-format
+msgid "{0} days to pay"
+msgstr "{0} أيام للسداد"
+
+#, python-brace-format
+msgid "{0} done of {1} planned"
+msgstr "أُنجز {0} من {1} مخطط"
+
+#, python-brace-format
+msgid "{0} due in the next {1} days"
+msgstr "{0} مستحقة خلال الأيام الـ {1} القادمة"
+
+#, python-brace-format
+msgid "{0} entries"
+msgstr "القيود: {0}"
+
+#, python-brace-format
+msgid "{0} entries below were recalculated because of it."
+msgstr "أُعيد احتساب {0} من القيود أدناه بسبب ذلك."
+
+#, python-brace-format
+msgid "{0} entries have figures that don't add up"
+msgstr "{0} من القيود أرقامها غير متطابقة"
+
+#, python-brace-format
+msgid "{0} entries were posted with an earlier date"
+msgstr "رُحّل {0} من القيود بتاريخ سابق"
+
+#, python-brace-format
+msgid "{0} expiring this week"
+msgstr "{0} تنتهي صلاحيتها هذا الأسبوع"
+
+#, python-brace-format
+msgid "{0} for {1} in total."
+msgstr "{0} مقابل {1} إجمالًا."
+
+#, python-brace-format
+msgid "{0} from batch {1} at {2} each, the batch's own value per unit."
+msgstr "{0} من الدفعة {1} بسعر {2} للوحدة، وهي قيمة الوحدة الخاصة بالدفعة."
+
+#, python-brace-format
+msgid "{0} from batch {1} at {2} each, the value it shares with other batches."
+msgstr "{0} من الدفعة {1} بسعر {2} للوحدة، وهي القيمة التي تشترك فيها مع الدفعات الأخرى."
+
+#, python-brace-format
+msgid "{0} from {1} batches, each at its own value per unit: {2} in total."
+msgstr "{0} من {1} دفعات، كلٌّ بقيمة الوحدة الخاصة بها: {2} إجمالًا."
+
+#, python-brace-format
+msgid "{0} h have no costing rate"
+msgstr "{0} ساعة بلا سعر تكلفة"
+
+#, python-brace-format
+msgid "{0} h logged"
+msgstr "{0} ساعة مسجلة"
+
+#, python-brace-format
+msgid ""
+"{0} has submitted assets linked to it. You need to cancel the assets to create "
+"purchase return."
+msgstr "{0} مرتبط بأصول مُرحَّلة. يجب إلغاء الأصول لإنشاء مرتجع مشتريات."
+
+#, python-brace-format
+msgid "{0} into batch {1} at {2} each."
+msgstr "{0} إلى الدفعة {1} بسعر {2} للوحدة."
+
+#, python-brace-format
+msgid "{0} into {1} batches, worth {2}."
+msgstr "{0} إلى {1} دفعات، بقيمة {2}."
+
+#, python-brace-format
+msgid "{0} invoices"
+msgstr "الفواتير: {0}"
+
+#, python-brace-format
+msgid "{0} is month to date"
+msgstr "{0} من بداية الشهر حتى تاريخه"
+
+#, python-brace-format
+msgid "{0} is not a stock item."
+msgstr "{0} ليس صنف مخزون."
+
+#, python-brace-format
+msgid "{0} late"
+msgstr "متأخر {0}"
+
+#, python-brace-format
+msgid "{0} more did the same."
+msgstr "و{0} أخرى فعلت الشيء نفسه."
+
+#, python-brace-format
+msgid "{0} must be a Transit Warehouse"
+msgstr "يجب أن يكون {0} مستودع عبور"
+
+#, python-brace-format
+msgid "{0} must be a non-group Cost Center of {1}"
+msgstr "يجب أن يكون {0} مركز تكلفة ليس مجموعة في {1}"
+
+#, python-brace-format
+msgid "{0} must be a non-negative integer"
+msgstr "يجب أن يكون {0} عددًا صحيحًا غير سالب"
+
+#, python-brace-format
+msgid "{0} must be between 0 and 100"
+msgstr "يجب أن يكون {0} بين 0 و100"
+
+#, python-brace-format
+msgid "{0} must be {1}, the same as in {2}"
+msgstr "يجب أن يكون {0} هو {1}، كما في {2}"
+
+#, python-brace-format
+msgid "{0} notices"
+msgstr "الإشعارات: {0}"
+
+#, python-brace-format
+msgid "{0} of billable time not invoiced"
+msgstr "{0} من الوقت القابل للفوترة لم تصدر فاتورته"
+
+#, python-brace-format
+msgid "{0} of billed"
+msgstr "{0} من المُفوتَر"
+
+#, python-brace-format
+msgid "{0} of budget"
+msgstr "{0} من الميزانية"
+
+#, python-brace-format
+msgid "{0} of estimate"
+msgstr "{0} من التقدير"
+
+#, python-brace-format
+msgid ""
+"{0} of raw material {1} was not consumed by {2} or was already returned. Use Reset "
+"Raw Materials Table to pick the raw materials again."
+msgstr ""
+"{0} من المادة الخام {1} لم يستهلكها {2} أو أُرجعت بالفعل. استخدم إعادة تعيين جدول "
+"المواد الخام لاختيار المواد الخام من جديد."
+
+#, python-brace-format
+msgid "{0} of sales orders"
+msgstr "{0} من أوامر البيع"
+
+#, python-brace-format
+msgid "{0} of {1} tasks need a due date"
+msgstr "{0} من {1} مهام تحتاج إلى تاريخ استحقاق"
+
+#, python-brace-format
+msgid "{0} of {1} used"
+msgstr "مستخدم {0} من {1}"
+
+#, python-brace-format
+msgid "{0} open"
+msgstr "مفتوحة: {0}"
+
+#, python-brace-format
+msgid "{0} orders"
+msgstr "الأوامر: {0}"
+
+#, python-brace-format
+msgid "{0} over the estimate"
+msgstr "{0} فوق التقدير"
+
+#, python-brace-format
+msgid "{0} over {1} expected"
+msgstr "{0} من أصل {1} متوقع"
+
+#, python-brace-format
+msgid "{0} overdue"
+msgstr "متأخرة: {0}"
+
+#, python-brace-format
+msgid "{0} past promised date"
+msgstr "{0} بعد الموعد الموعود"
+
+#, python-brace-format
+msgid "{0} per unit"
+msgstr "{0} لكل وحدة"
+
+#, python-brace-format
+msgid "{0} pts ahead"
+msgstr "متقدم {0} نقطة"
+
+#, python-brace-format
+msgid "{0} pts behind"
+msgstr "متأخر {0} نقطة"
+
+#, python-brace-format
+msgid "{0} quotations"
+msgstr "عروض الأسعار: {0}"
+
+#, python-brace-format
+msgid "{0} serial numbers"
+msgstr "{0} أرقام تسلسلية"
+
+#, python-brace-format
+msgid "{0} still open"
+msgstr "لا يزال مفتوحًا: {0}"
+
+#, python-brace-format
+msgid "{0} still waiting, so their figures are not final yet."
+msgstr "{0} لا تزال بانتظار إعادة الاحتساب، لذا فإن أرقامها ليست نهائية بعد."
+
+#, python-brace-format
+msgid "{0} tasks finished late"
+msgstr "{0} مهام انتهت متأخرة"
+
+#, python-brace-format
+msgid "{0} to go"
+msgstr "متبقٍ {0}"
+
+#, python-brace-format
+msgid "{0} under the estimate"
+msgstr "{0} دون التقدير"
+
+#, python-brace-format
+msgid "{0} unpaid"
+msgstr "غير مدفوع: {0}"
+
+#, python-brace-format
+msgid "{0} without Completed On use their last change"
+msgstr "{0} بلا تاريخ اكتمال تستخدم آخر تغيير لها"
+
+#, python-brace-format
+msgid "{0} without a budget"
+msgstr "{0} بلا ميزانية"
+
+#, python-brace-format
+msgid "{0} worth {1}."
+msgstr "{0} بقيمة {1}."
+
+#, python-brace-format
+msgid "{0} {1} dated {2}, cancelled on {3}"
+msgstr "{0} {1} بتاريخ {2}، أُلغي في {3}"
+
+#, python-brace-format
+msgid "{0} {1} dated {2}, entered on {3}"
+msgstr "{0} {1} بتاريخ {2}، أُدخل في {3}"
+
+#, python-brace-format
+msgid "{0} {1} does not belong to Company {2}"
+msgstr "{0} {1} لا ينتمي إلى الشركة {2}"
+
+#, python-brace-format
+msgid "{0} {1} does not belong to item {2}"
+msgstr "{0} {1} لا ينتمي إلى الصنف {2}"
+
+#, python-brace-format
+msgid "{0} {1} does not belong to {2} {3}"
+msgstr "{0} {1} لا ينتمي إلى {2} {3}"
+
+#, python-brace-format
+msgid ""
+"{0} {1} has no conversion factor in this Item. Add it to the UOMs table, or disable "
+"{2} in Stock Settings."
+msgstr ""
+"{0} {1} ليس له معامل تحويل في هذا الصنف. أضفه إلى جدول وحدات القياس، أو عطّل {2} في "
+"إعدادات المخزون."
+
+#, python-brace-format
+msgid "{0} {1} on {2} sent out {3} at {4} each instead of {5}."
+msgstr "{0} {1} في {2} أخرج {3} بسعر {4} للوحدة بدلًا من {5}."
+
+#, python-brace-format
+msgid "{0} · about {1} of labour not counted"
+msgstr "{0} · نحو {1} من العمالة غير محتسبة"
+
+#, python-brace-format
+msgid "{0} ÷ {1} = {2}"
+msgstr "{0} ÷ {1} = {2}"
+
+#, python-brace-format
+msgid "{0}% complete"
+msgstr "مكتمل {0}%"
+
+#, python-brace-format
+msgid "{0}% of {1} expected"
+msgstr "{0}% من {1} متوقع"
+
+#, python-brace-format
+msgid "{0}, so {1} per unit, was {2}."
+msgstr "{0}، أي {1} لكل وحدة، وكان {2}."
+
+#, python-brace-format
+msgid "{0}, so {1} per unit."
+msgstr "{0}، أي {1} لكل وحدة."
+
+#, python-brace-format
+msgid "{0}, was {1}."
+msgstr "{0}، وكان {1}."
+
+#, python-brace-format
+msgid "{0}, {1} in total."
+msgstr "{0}، بإجمالي {1}."
+
+#, python-brace-format
+msgid "{0}. The value per unit did not change."
+msgstr "{0}. لم تتغير قيمة الوحدة."
+
+#, python-brace-format
+msgid "{0}/h average"
+msgstr "{0} في الساعة في المتوسط"
+
+#, python-brace-format
+msgid "{0}: Invalid company field"
+msgstr "{0}: حقل شركة غير صالح"
+
+#, python-brace-format
+msgid "{0}: {1} has an invalid {2}"
+msgstr "{0}: {1} له {2} غير صالح"
+
+#, python-brace-format
+msgid "{0}: {1}."
+msgstr "{0}: {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"None of this project's {0} tasks went ahead, so there is no progress or workload to "
+"show."
+msgstr "لم تُنفَّذ أي من مهام هذا المشروع البالغة {0}، لذا لا يوجد تقدم أو عبء عمل لعرضه."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} billed of {1} · {2}"
+msgstr "مُفوتَر {0} من {1} · {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "For {0} {1}"
+msgstr "لـ {0} {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Levels"
+msgstr "المستويات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Sub-assemblies"
+msgstr "التجميعات الفرعية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Short for This Run"
+msgstr "العجز لهذا التشغيل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Cost for {0} {1}"
+msgstr "التكلفة لـ {0} {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} per {1}"
+msgstr "{0} لكل {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You do not have permission to read BOM {0}"
+msgstr "ليست لديك صلاحية قراءة قائمة المواد {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "BOM {0} not found"
+msgstr "قائمة المواد {0} غير موجودة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Could not load BOM {0}"
+msgstr "تعذّر تحميل قائمة المواد {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Structure"
+msgstr "الهيكل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Exploded Materials"
+msgstr "المواد المفصّلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "makes {0} {1}"
+msgstr "تُنتج {0} {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Qty to Produce ({0})"
+msgstr "الكمية المراد إنتاجها ({0})"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Find item or BOM"
+msgstr "ابحث عن صنف أو قائمة مواد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Find in tree"
+msgstr "البحث في الشجرة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Nothing in this BOM matches {0}"
+msgstr "لا شيء في قائمة المواد هذه يطابق {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Quantities are in the BOM row's UOM. The stock UOM equivalent is shown below when it "
+"differs."
+msgstr ""
+"الكميات بوحدة قياس صف قائمة المواد. ويظهر المكافئ بوحدة قياس المخزون أدناه عند "
+"اختلافها."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Pick a BOM to see every level of it."
+msgstr "اختر قائمة مواد لرؤية جميع مستوياتها."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Search BOM or item"
+msgstr "البحث عن قائمة مواد أو صنف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Search BOMs"
+msgstr "البحث في قوائم المواد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Could not load BOMs"
+msgstr "تعذّر تحميل قوائم المواد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No submitted BOM found"
+msgstr "لم يتم العثور على قائمة مواد مُرحَّلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "BOM Browser"
+msgstr "مستعرض قوائم المواد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Open BOM"
+msgstr "فتح قائمة المواد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} min"
+msgstr "{0} دقيقة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No operations in this BOM"
+msgstr "لا توجد عمليات في قائمة المواد هذه"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "top level"
+msgstr "المستوى الأعلى"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "level {0}"
+msgstr "المستوى {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Total {0}"
+msgstr "الإجمالي {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Sub-assembly"
+msgstr "تجميع فرعي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Phantom"
+msgstr "وهمي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "In BOM"
+msgstr "في قائمة المواد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "per {0} {1}"
+msgstr "لكل {0} {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Conversion"
+msgstr "التحويل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "To Make"
+msgstr "للتصنيع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Shortage"
+msgstr "العجز"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Browse {0}"
+msgstr "استعراض {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Actual qty in all warehouses of {0}"
+msgstr "الكمية الفعلية في جميع مستودعات {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} materials"
+msgstr "المواد: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} short"
+msgstr "عجز {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Qty in BOM"
+msgstr "الكمية في قائمة المواد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Collapse {0}"
+msgstr "طي {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Expand {0}"
+msgstr "توسيع {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "It contains {0}, which cannot be used. Use only letters, numbers, spaces and {1}."
+msgstr "يحتوي على {0}، ولا يمكن استخدامه. استخدم الأحرف والأرقام والمسافات و{1} فقط."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"The running number {0} must be separated from the text next to it by a dot (.). Write"
+" it as {1}."
+msgstr "يجب فصل الرقم التسلسلي المتزايد {0} عن النص المجاور له بنقطة (.). اكتبه بالشكل {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"It has more than one running number ({0}), but only the first one is used. Keep only "
+"one."
+msgstr ""
+"يحتوي على أكثر من رقم تسلسلي متزايد ({0})، لكن لا يُستخدم سوى الأول. أبقِ على واحد "
+"فقط."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} must be on its own between dots, otherwise it is left blank. Write it as {1}."
+msgstr "يجب أن يكون {0} وحده بين نقطتين، وإلا تُرك فارغًا. اكتبه بالشكل {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is not a field of {1}, so it would be left blank."
+msgstr "{0} ليس حقلًا في {1}، لذا سيُترك فارغًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Did you mean {0}?"
+msgstr "هل تقصد {0}؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"There are no letters or numbers before the running number, so every {0} would look "
+"like {1} for every item. Add a prefix before it, for example {2}."
+msgstr ""
+"لا توجد أحرف أو أرقام قبل الرقم التسلسلي المتزايد، لذا سيبدو كل {0} مثل {1} لكل صنف. "
+"أضف بادئة قبله، مثل {2}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Please correct {0} in the {1} section of the {2} tab. {3} has these problems:"
+msgstr "يرجى تصحيح {0} في قسم {1} من علامة التبويب {2}. في {3} المشكلات التالية:"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Not permitted to read BOM {0}"
+msgstr "غير مسموح بقراءة قائمة المواد {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Source Warehouse is required for item {1} before Submit"
+msgstr "الصف #{0}: مستودع المصدر مطلوب للصنف {1} قبل الترحيل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Row #{0}: Cannot change the item of an existing row from {1} to {2}. Remove the row "
+"and add a new one instead."
+msgstr ""
+"الصف #{0}: لا يمكن تغيير صنف صف موجود من {1} إلى {2}. أزل الصف وأضف صفًا جديدًا بدلًا"
+" من ذلك."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Dunning Letter Text of Dunning Type {0} could not be rendered: {1}"
+msgstr "تعذّر عرض نص خطاب المطالبة لنوع المطالبة {0}: {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} cannot be used in Dunning Letter Text"
+msgstr "لا يمكن استخدام {0} في نص خطاب المطالبة"
 
 #~ msgid " Reserve Stock"
 #~ msgstr " حجز المخزون"
