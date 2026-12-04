@@ -76603,6 +76603,4884 @@ msgstr "جارٍ تقسيم {0} وحدة من {1}"
 msgid "Starting a background job to create {0} {1}"
 msgstr "جارٍ بدء مهمة في الخلفية لإنشاء {0} {1}"
 
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Bulk Payment Entry skipped for {0}"
+msgstr "تم تخطي إنشاء قيد الدفع المجمّع لـ {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No outstanding amount for the selected invoice(s)."
+msgstr "لا يوجد مبلغ مستحق للفواتير المحددة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Bulk Payment Entry creation failed for {0}"
+msgstr "فشل إنشاء قيد الدفع المجمّع لـ {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No Purchase Invoices selected"
+msgstr "لم يتم تحديد فواتير شراء"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "None of the selected invoices are payable"
+msgstr "لا توجد فاتورة مستحقة الدفع بين الفواتير المحددة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Created {0} draft Payment Entries"
+msgstr "تم إنشاء {0} من قيود الدفع كمسودات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} excluded (not payable)"
+msgstr "تم استبعاد {0} (غير مستحقة الدفع)"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} failed (see Error Log)"
+msgstr "فشل {0} (راجع سجل الأخطاء)"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Bulk Payment Entries"
+msgstr "قيود الدفع المجمّعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Already Paid"
+msgstr "مدفوعة بالفعل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is not a valid default account purpose"
+msgstr "{0} ليس غرضًا صالحًا للحساب الافتراضي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Last GL Entry update was done {0}. This operation is not allowed while system is "
+"actively being used. Please wait for 5 minutes before retrying."
+msgstr ""
+"تم آخر تحديث لقيود دفتر الأستاذ العام {0}. هذه العملية غير مسموحة أثناء الاستخدام "
+"النشط للنظام. يرجى الانتظار 5 دقائق قبل إعادة المحاولة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Stock Delivered But Not Billed"
+msgstr "مخزون مُسلَّم غير مفوتر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row {0}: {1} is a group account. Select a ledger account."
+msgstr "الصف {0}: {1} حساب مجموعة. اختر حساب دفتر أستاذ."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Group Account Not Allowed"
+msgstr "حساب المجموعة غير مسموح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} cannot be reconciled against a bank transaction"
+msgstr "لا يمكن تسوية {0} مقابل معاملة بنكية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Bank Account {0} in Bank Transaction {1} is not matching with Bank Account {2}"
+msgstr "الحساب البنكي {0} في المعاملة البنكية {1} لا يطابق الحساب البنكي {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} {1} is not affecting bank account {2}"
+msgstr "{0} {1} لا يؤثر على الحساب البنكي {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Invalid amount in accounting entries of {0} {1} for Account {2}: {3}"
+msgstr "مبلغ غير صالح في القيود المحاسبية لـ {0} {1} للحساب {2}: {3}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Party is required to create a payment entry."
+msgstr "الطرف مطلوب لإنشاء قيد دفع."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Another transaction changed the committed amount of Budget {0}. Please try again."
+msgstr "غيّرت معاملة أخرى المبلغ الملتزم به للميزانية {0}. يرجى المحاولة مرة أخرى."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row {0}: Account {1} is duplicated. Use a different name or account number"
+msgstr "الصف {0}: الحساب {1} مكرر. استخدم اسمًا أو رقم حساب مختلفًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is a child company."
+msgstr "{0} شركة تابعة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Please import accounts against parent company or enable {0} in company master."
+msgstr "يرجى استيراد الحسابات للشركة الأم أو تفعيل {0} في سجل الشركة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Error: {0}"
+msgstr "خطأ: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Zero Balance Journal: {0}"
+msgstr "قيد صفر الرصيد: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Revaluation Journal: {0}"
+msgstr "قيد إعادة التقييم: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Please select Company and Posting Date to get entries"
+msgstr "يرجى اختيار الشركة وتاريخ الترحيل لجلب القيود"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Formula Error"
+msgstr "خطأ في الصيغة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Template row {0} ({1})"
+msgstr "صف القالب {0} ({1})"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0}: formula {1} divides by zero. Check the divisor first, for example {2}."
+msgstr "{0}: الصيغة {1} تقسم على صفر. تحقق من المقسوم عليه أولًا، مثل {2}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0}: formula {1} couldn't be calculated: {2}."
+msgstr "{0}: تعذّر حساب الصيغة {1}: {2}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0}: formula {1} must return a number, got {2}."
+msgstr "{0}: يجب أن تُرجع الصيغة {1} رقمًا، ولكن أرجعت {2}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Invalid line reference format: '{0}'. Must start with a letter and contain only "
+"letters, numbers and underscores."
+msgstr ""
+"صيغة مرجع سطر غير صالحة: '{0}'. يجب أن يبدأ بحرف وأن يحتوي على أحرف وأرقام وشرطات "
+"سفلية فقط."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "'{0}' is a reserved name and cannot be used as a line reference."
+msgstr "'{0}' اسم محجوز ولا يمكن استخدامه كمرجع سطر."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Duplicate line reference: '{0}'."
+msgstr "مرجع سطر مكرر: '{0}'."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Balance Type is required for Account Data."
+msgstr "نوع الرصيد مطلوب لبيانات الحساب."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is required when {1} is {2}."
+msgstr "{0} مطلوب عندما يكون {1} هو {2}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Invalid color: '{0}'. Use a hex code such as #1F2937 or a color name such as red."
+msgstr "لون غير صالح: '{0}'. استخدم رمزًا سداسيًا مثل #1F2937 أو اسم لون مثل red."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Circular dependency detected: {0}."
+msgstr "تم اكتشاف اعتماد دائري: {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Formula has invalid syntax: {0}."
+msgstr "صياغة الصيغة غير صالحة: {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Formula exceeds maximum recursion depth."
+msgstr "تتجاوز الصيغة الحد الأقصى لعمق الاستدعاء."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Formula is not allowed: {0}."
+msgstr "الصيغة غير مسموحة: {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "assignment expressions and lambdas are not supported"
+msgstr "تعبيرات الإسناد ودوال lambda غير مدعومة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "it exceeds the maximum recursion depth"
+msgstr "تتجاوز الحد الأقصى لعمق الاستدعاء"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Formula uses unknown functions: {0}."
+msgstr "تستخدم الصيغة دوال غير معروفة: {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Formula references undefined codes: {0}."
+msgstr "تشير الصيغة إلى رموز غير معرَّفة: {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Formula references itself ('{0}')."
+msgstr "تشير الصيغة إلى نفسها ('{0}')."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Invalid JSON format: {0}."
+msgstr "تنسيق JSON غير صالح: {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Filter must be [field, operator, value]."
+msgstr "يجب أن يكون عامل التصفية [حقل، عامل، قيمة]."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Field and operator must be strings."
+msgstr "يجب أن يكون الحقل والعامل نصوصًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Field '{0}' is not a valid Account field."
+msgstr "الحقل '{0}' ليس حقل حساب صالحًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Invalid operator '{0}'."
+msgstr "عامل غير صالح '{0}'."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Operator '{0}' requires a list value."
+msgstr "يتطلب العامل '{0}' قيمة من نوع قائمة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Logical condition must have exactly one operator."
+msgstr "يجب أن يحتوي الشرط المنطقي على عامل واحد بالضبط."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Logical operators must be 'and' or 'or'."
+msgstr "يجب أن تكون العوامل المنطقية 'and' أو 'or'."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Logical conditions need at least 1 sub-condition."
+msgstr "تحتاج الشروط المنطقية إلى شرط فرعي واحد على الأقل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Filter must be a list or dict."
+msgstr "يجب أن يكون عامل التصفية قائمة أو قاموسًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} should be in format: app.module.method."
+msgstr "يجب أن يكون {0} بالتنسيق: app.module.method."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Method {0} is not registered in the {1} hook"
+msgstr "الدالة {0} غير مسجلة في الخطاف {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Method '{0}' must be registered in the {1} hook, whitelisted and permit GET requests."
+msgstr ""
+"يجب أن تكون الدالة '{0}' مسجلة في الخطاف {1}، ومدرجة في القائمة البيضاء، وتسمح بطلبات"
+" GET."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Could not validate {0}: {1}."
+msgstr "تعذّر التحقق من {0}: {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Template row {0}: {1}"
+msgstr "صف القالب {0}: {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row {0}: Account {1} does not belong to company {2}"
+msgstr "الصف {0}: الحساب {1} لا ينتمي إلى الشركة {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "One customer can be part of only a single Loyalty Program."
+msgstr "يمكن أن يكون الزبون الواحد جزءًا من برنامج ولاء واحد فقط."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Please select the Multiple Tier Program type for more than one collection rule."
+msgstr "يرجى اختيار نوع البرنامج متعدد المستويات لأكثر من قاعدة تحصيل واحدة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "POS Profile {0} contains Mode of Payment {1}. Please remove them to disable this mode."
+msgstr "يحتوي ملف نقطة البيع {0} على طريقة الدفع {1}. يرجى إزالتها لتعطيل هذه الطريقة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Either Party ID or Party Name is required"
+msgstr "الصف #{0}: مطلوب إما معرّف الطرف أو اسم الطرف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Party ID is required"
+msgstr "الصف #{0}: معرّف الطرف مطلوب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: {1} {2} does not exist."
+msgstr "الصف #{0}: {1} {2} غير موجود."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You had {0} errors while creating opening invoices. Check {1} for more details"
+msgstr "حدثت {0} من الأخطاء أثناء إنشاء الفواتير الافتتاحية. راجع {1} لمزيد من التفاصيل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} {1} is already linked with {2} {3}"
+msgstr "{0} {1} مرتبط بالفعل بـ {2} {3}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} {1} is already linked with another {2}"
+msgstr "{0} {1} مرتبط بالفعل بـ {2} آخر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Outstanding Above"
+msgstr "المستحق أعلى من"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Outstanding Below"
+msgstr "المستحق أقل من"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Leave both dates empty to include all open invoices."
+msgstr "اترك التاريخين فارغين لتضمين جميع الفواتير المفتوحة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "More Filters"
+msgstr "مزيد من عوامل التصفية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Get"
+msgstr "جلب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Get Orders"
+msgstr "جلب الأوامر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Applies {0} to these orders, oldest first."
+msgstr "يطبّق {0} على هذه الأوامر، الأقدم أولًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Applies {0} to these invoices, oldest due first."
+msgstr "يطبّق {0} على هذه الفواتير، الأقدم استحقاقًا أولًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0}: From Date must be on or before To Date"
+msgstr "{0}: يجب أن يكون من تاريخ في إلى تاريخ أو قبله"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No new invoices to add."
+msgstr "لا توجد فواتير جديدة لإضافتها."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No new orders to add."
+msgstr "لا توجد أوامر جديدة لإضافتها."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Showing the {0} oldest open invoices. Set a From Date to get newer ones."
+msgstr "عرض أقدم {0} من الفواتير المفتوحة. عيّن من تاريخ لجلب الأحدث."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} received + {1} deductions = {2}, but the invoices and advance add up to {3}."
+msgstr "المستلم {0} + الخصومات {1} = {2}، لكن مجموع الفواتير والسلفة {3}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} paid − {1} deductions = {2}, but the invoices and advance add up to {3}."
+msgstr "المدفوع {0} − الخصومات {1} = {2}، لكن مجموع الفواتير والسلفة {3}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Wrote off {0} to {1}"
+msgstr "تم شطب {0} إلى {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Cannot delete a system-generated deduction row"
+msgstr "لا يمكن حذف صف خصم أنشأه النظام"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Allocate to Invoices"
+msgstr "التخصيص للفواتير"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Get Outstanding"
+msgstr "جلب المستحقات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Book advance payments in separate party account"
+msgstr "قيد الدفعات المقدمة في حساب طرف منفصل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Consider for tax withholding"
+msgstr "مراعاة الاستقطاع الضريبي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Ignore tax withholding threshold"
+msgstr "تجاهل حد الاستقطاع الضريبي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Edit tax withholding entries"
+msgstr "تعديل قيود الاستقطاع الضريبي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Custom remarks"
+msgstr "ملاحظات مخصصة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Reduce this if the bank deducted a fee. The difference is added under Deductions or "
+"Loss on save."
+msgstr "قلّل هذا إذا خصم البنك رسومًا. يُضاف الفرق ضمن الخصومات أو الخسارة عند الحفظ."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Includes {0} of taxes and charges."
+msgstr "يتضمن {0} من الضرائب والرسوم."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "After deducting {0} of taxes and charges."
+msgstr "بعد خصم {0} من الضرائب والرسوم."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "The {0}'s account."
+msgstr "حساب {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The party's account."
+msgstr "حساب الطرف."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Bank or cash account the money is received into."
+msgstr "الحساب البنكي أو النقدي الذي يُستلم فيه المال."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Bank or cash account the money is paid from."
+msgstr "الحساب البنكي أو النقدي الذي يُدفع منه المال."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Account the money is transferred from."
+msgstr "الحساب الذي يُحوَّل منه المال."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Account the money is transferred to."
+msgstr "الحساب الذي يُحوَّل إليه المال."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Select a Company to fetch this party's details."
+msgstr "اختر شركة لجلب تفاصيل هذا الطرف."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Owes {0}"
+msgstr "مدين بمبلغ {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Has paid {0} in advance"
+msgstr "دفع {0} مقدمًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You owe {0}"
+msgstr "أنت مدين بمبلغ {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You have paid {0} in advance"
+msgstr "لقد دفعت {0} مقدمًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Party, accounts and references were cleared for Internal Transfer"
+msgstr "تم مسح الطرف والحسابات والمراجع للنقل الداخلي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Invoice rows were cleared because the party or payment type changed"
+msgstr "تم مسح صفوف الفواتير لأن الطرف أو نوع الدفع تغيّر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "No outstanding {0} found for {1} with these filters."
+msgstr "لم يتم العثور على {0} مستحقة لـ {1} بعوامل التصفية هذه."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} has no outstanding {1}."
+msgstr "لا توجد {1} مستحقة على {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Removed 1 row with nothing allocated from Payment References."
+msgstr "تمت إزالة صف واحد لم يُخصَّص له شيء من مراجع الدفع."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Removed {0} rows with nothing allocated from Payment References."
+msgstr "تمت إزالة {0} من الصفوف التي لم يُخصَّص لها شيء من مراجع الدفع."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Difference Amount is {0}. Use Write Off Difference Amount, add a row under Deductions"
+" or Loss, or change the amounts until it is zero."
+msgstr ""
+"مقدار الفرق {0}. استخدم شطب مقدار الفرق، أو أضف صفًا ضمن الخصومات أو الخسارة، أو غيّر"
+" المبالغ حتى يصبح صفرًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is on hold until {1}"
+msgstr "{0} معلّق حتى {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Amounts Don't Match"
+msgstr "المبالغ غير متطابقة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Discount of {0} applied as per Payment Term"
+msgstr "تم تطبيق خصم بقيمة {0} وفقًا لشرط الدفع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Cannot pay {0} against a net negative outstanding. Receive the balance against the "
+"negative documents on their own."
+msgstr ""
+"لا يمكن دفع {0} مقابل صافي مستحق سالب. استلم الرصيد مقابل المستندات السالبة بشكل "
+"منفصل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Payment Type must be one of Receive, Pay, or Internal Transfer"
+msgstr "يجب أن يكون نوع الدفع أحد: استلام، أو دفع، أو نقل داخلي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Payment Receipt {0}"
+msgstr "إيصال الدفع {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "We have received your payment of {0}. The receipt is attached."
+msgstr "لقد استلمنا دفعتك البالغة {0}. الإيصال مرفق."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Payment Advice {0}"
+msgstr "إشعار الدفع {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "We have paid {0} to you. The payment advice is attached."
+msgstr "لقد دفعنا لك {0}. إشعار الدفع مرفق."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Select a bank or cash account of {0}."
+msgstr "اختر حسابًا بنكيًا أو نقديًا لـ {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Enter an amount greater than zero."
+msgstr "أدخل مبلغًا أكبر من صفر."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "A refund cannot be more than {0}."
+msgstr "لا يمكن أن يتجاوز الاسترداد {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Select the account for Tax Withheld."
+msgstr "اختر الحساب للضريبة المستقطعة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Set {0} in Company {1}."
+msgstr "عيّن {0} في الشركة {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"{0} cannot be paid together with the other invoices. Select unpaid invoices of one "
+"{1}."
+msgstr "لا يمكن دفع {0} مع الفواتير الأخرى. اختر فواتير غير مدفوعة لـ {1} واحد."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"An early payment discount applies on this reference date. Use Edit Full Form to "
+"record it."
+msgstr "ينطبق خصم الدفع المبكر في تاريخ المرجع هذا. استخدم تعديل النموذج الكامل لتسجيله."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Early Payment Discount"
+msgstr "خصم الدفع المبكر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Exchange rate from {0} to {1} on {2} is required to create Journal Entries"
+msgstr "سعر الصرف من {0} إلى {1} في {2} مطلوب لإنشاء قيود اليومية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Only {1} references are allowed in this Payment Order."
+msgstr "الصف #{0}: لا يُسمح إلا بمراجع {1} في أمر الدفع هذا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Invalid parameter. 'schedules' should be a list"
+msgstr "معامل غير صالح. يجب أن يكون 'schedules' قائمة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Payment Schedule {0} does not belong to {1} {2}"
+msgstr "جدول الدفع {0} لا ينتمي إلى {1} {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Payment Account {0} is not configured under Payment Gateway {1} for company {2}"
+msgstr "حساب الدفع {0} غير مُعدّ ضمن بوابة الدفع {1} للشركة {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Payment Initialization Failed"
+msgstr "فشل بدء الدفع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Failed to initiate payment with {0}. Please try again or contact support."
+msgstr "فشل بدء الدفع عبر {0}. يرجى المحاولة مرة أخرى أو التواصل مع الدعم."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Payment gateway {0} failed to create a payment session"
+msgstr "فشلت بوابة الدفع {0} في إنشاء جلسة دفع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Processing GL Entries"
+msgstr "جارٍ معالجة قيود دفتر الأستاذ العام"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Period Closing Failed"
+msgstr "فشل إقفال الفترة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "POS Profile doesn't match {0}"
+msgstr "ملف نقطة البيع لا يطابق {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "POS Invoice isn't created by user {0}"
+msgstr "فاتورة نقطة البيع لم ينشئها المستخدم {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: {1}"
+msgstr "الصف #{0}: {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Sales Invoice isn't created by user {0}"
+msgstr "فاتورة المبيعات لم ينشئها المستخدم {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You need to cancel POS Closing Entry {0} to be able to cancel this document."
+msgstr "يجب إلغاء قيد إقفال نقطة البيع {0} لتتمكن من إلغاء هذا المستند."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Row #{0}: You cannot add positive quantities in a return invoice. Please remove item "
+"{1} to complete the return."
+msgstr ""
+"الصف #{0}: لا يمكنك إضافة كميات موجبة في فاتورة مرتجع. يرجى إزالة الصنف {1} لإكمال "
+"المرتجع."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Row #{0}: Serial No {1} cannot be returned since it was not transacted in original "
+"invoice {2}"
+msgstr "الصف #{0}: لا يمكن إرجاع الرقم التسلسلي {1} لأنه لم يُتداول في الفاتورة الأصلية {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "The selected change account {0} does not belong to Company {1}."
+msgstr "حساب الباقي المحدد {0} لا ينتمي إلى الشركة {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Company {0} does not match with POS Profile Company {1}"
+msgstr "الشركة {0} لا تطابق شركة ملف نقطة البيع {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "No Payment Gateway Account is configured for account {0}"
+msgstr "لا يوجد حساب بوابة دفع مُعدّ للحساب {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: POS Invoice {1} is not submitted yet"
+msgstr "الصف #{0}: فاتورة نقطة البيع {1} لم تُرحَّل بعد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: POS Invoice {1} has been {2}"
+msgstr "الصف #{0}: فاتورة نقطة البيع {1} أصبحت {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: The original Invoice {1} of return invoice {2} is not consolidated."
+msgstr "الصف #{0}: الفاتورة الأصلية {1} لفاتورة المرتجع {2} غير موحّدة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You can add the original invoice {0} manually to proceed."
+msgstr "يمكنك إضافة الفاتورة الأصلية {0} يدويًا للمتابعة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Please set Accounting Dimension {0} in {1}"
+msgstr "يرجى تعيين البُعد المحاسبي {0} في {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: POS Invoice {1} is not against customer {2}"
+msgstr "الصف #{0}: فاتورة نقطة البيع {1} ليست مقابل الزبون {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "POS Profile {0} does not exist."
+msgstr "ملف نقطة البيع {0} غير موجود."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "POS Profile {0} is disabled."
+msgstr "ملف نقطة البيع {0} معطّل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "POS Profile {0} does not belong to company {1}"
+msgstr "ملف نقطة البيع {0} لا ينتمي إلى الشركة {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "User {0} is disabled. Please select valid user/cashier"
+msgstr "المستخدم {0} معطّل. يرجى اختيار مستخدم/أمين صندوق صالح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Multiple Price Rules exist with same criteria, please resolve conflict by assigning "
+"priority. Price Rules: {0}"
+msgstr ""
+"توجد قواعد تسعير متعددة بالمعايير نفسها، يرجى حل التعارض بتعيين الأولوية. قواعد "
+"التسعير: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Job paused"
+msgstr "تم إيقاف العمل مؤقتًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Job started"
+msgstr "بدأ العمل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No customers found with selected options."
+msgstr "لم يتم العثور على زبائن بالخيارات المحددة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Enter {0} name."
+msgstr "أدخل اسم {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Emails queued"
+msgstr "تمت جدولة رسائل البريد الإلكتروني"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No records for these settings."
+msgstr "لا توجد سجلات لهذه الإعدادات."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "<p>Following {0}s do not belong to Company {1}:</p>"
+msgstr "<p>العناصر التالية من {0} لا تنتمي إلى الشركة {1}:</p>"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "The following invalid Pricing Rules are deleted:{0}"
+msgstr "تم حذف قواعد التسعير غير الصالحة التالية:{0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Purchase Order Required for item {0}"
+msgstr "أمر الشراء مطلوب للصنف {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Purchase Receipt Required for item {0}"
+msgstr "إشعار استلام المشتريات مطلوب للصنف {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Please set Fixed Asset Account in {0} against {1}."
+msgstr "يرجى تعيين حساب الأصول الثابتة في {0} مقابل {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Invalid field {0}"
+msgstr "حقل غير صالح {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Record Refund"
+msgstr "تسجيل استرداد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"You cannot update stock for a Debit Note. A Debit Note is a financial document that "
+"should not affect inventory. Please disable 'Update Stock'."
+msgstr ""
+"لا يمكنك تحديث المخزون لإشعار مدين. الإشعار المدين مستند مالي لا ينبغي أن يؤثر على "
+"المخزون. يرجى تعطيل 'تحديث المخزون'."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Invalid Configuration"
+msgstr "إعداد غير صالح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Please ensure {0} account is a Balance Sheet account."
+msgstr "يرجى التأكد من أن الحساب {0} من حسابات الميزانية العمومية."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Please ensure {0} account {1} is a Receivable account."
+msgstr "يرجى التأكد من أن حساب {0} {1} حساب مدينين."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Row #{0}: Asset {1} has a depreciation entry dated {2}, after its sale date {3}. "
+"Cancel the depreciation entries made after the sale before you cancel this return."
+msgstr ""
+"الصف #{0}: للأصل {1} قيد إهلاك بتاريخ {2}، بعد تاريخ بيعه {3}. ألغِ قيود الإهلاك "
+"المسجلة بعد البيع قبل إلغاء هذا المرتجع."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Depreciation After Sale"
+msgstr "إهلاك بعد البيع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Asset {1} is not an asset of Item {2} in Company {3}"
+msgstr "الصف #{0}: الأصل {1} ليس أصلًا للصنف {2} في الشركة {3}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"{0} cannot be cancelled since the Loyalty Points earned has been redeemed. First "
+"cancel the {1} No {2}"
+msgstr "لا يمكن إلغاء {0} لأن نقاط الولاء المكتسبة قد استُبدلت. ألغِ أولًا {1} رقم {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Total payments amount can't be greater than {0}"
+msgstr "لا يمكن أن يكون إجمالي مبلغ الدفعات أكبر من {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "To cancel a {0} you need to cancel the POS Closing Entry {1}."
+msgstr "لإلغاء {0} يجب إلغاء قيد إقفال نقطة البيع {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "To cancel this Sales Invoice you need to cancel the POS Closing Entry {0}."
+msgstr "لإلغاء فاتورة المبيعات هذه يجب إلغاء قيد إقفال نقطة البيع {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Please set default Cash or Bank account in Mode of Payments {0}"
+msgstr "يرجى تعيين الحساب النقدي أو البنكي الافتراضي في طريقة الدفع {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Shipping charges are added after the taxes, so no tax is charged on them. To charge "
+"tax on shipping, add it to the transaction as a service item instead."
+msgstr ""
+"تُضاف رسوم الشحن بعد الضرائب، لذا لا تُفرض عليها ضريبة. لفرض ضريبة على الشحن، أضفه "
+"إلى المعاملة كصنف خدمي بدلًا من ذلك."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Row #{0}: tax cannot be charged on the shipping charge in row #{1}. Select the Taxes "
+"and Charges Template again to add the shipping charge after the taxes, or add "
+"shipping as a service item to charge tax on it."
+msgstr ""
+"الصف #{0}: لا يمكن فرض ضريبة على رسوم الشحن في الصف #{1}. اختر قالب الضرائب والرسوم "
+"مرة أخرى لإضافة رسوم الشحن بعد الضرائب، أو أضف الشحن كصنف خدمي لفرض الضريبة عليه."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Shipping Charge Taxed"
+msgstr "رسوم شحن خاضعة للضريبة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Cannot cancel {0} {1} because it withheld tax for {2} {3}, and the return {4} "
+"reversed that tax. Cancel the return first."
+msgstr ""
+"لا يمكن إلغاء {0} {1} لأنه استقطع ضريبة لـ {2} {3}، وقد عكس المرتجع {4} تلك الضريبة. "
+"ألغِ المرتجع أولًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Create Payment Entries"
+msgstr "إنشاء قيود الدفع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Select one or more Purchase Invoice rows"
+msgstr "اختر صفًا أو أكثر من فواتير الشراء"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Payable Amount"
+msgstr "المبلغ المستحق الدفع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Payment Entries are created as drafts for your review"
+msgstr "تُنشأ قيود الدفع كمسودات لمراجعتها"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} Payment Entries"
+msgstr "قيود الدفع: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} invoice(s) excluded"
+msgstr "تم استبعاد {0} من الفواتير"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Presentation Currency cannot be {0}, when {1} is enabled."
+msgstr "لا يمكن أن تكون عملة العرض {0} عند تفعيل {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} account {1} does not belong to company {2}"
+msgstr "حساب {0} {1} لا ينتمي إلى الشركة {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Overbilling of {0} ignored because you have {1} role."
+msgstr "تم تجاهل الفوترة الزائدة لـ {0} لأن لديك دور {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Cannot change item {1} because it is closed. Reopen the row first."
+msgstr "الصف #{0}: لا يمكن تغيير الصنف {1} لأنه مغلق. أعد فتح الصف أولًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You do not have permissions to {0} items in a {1}."
+msgstr "ليست لديك صلاحيات {0} الأصناف في {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You are not allowed to update as per the conditions set in {0} Workflow."
+msgstr "غير مسموح لك بالتحديث وفقًا للشروط المحددة في سير العمل {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Cannot update items of Quotation {0} because it is not active."
+msgstr "لا يمكن تحديث أصناف عرض السعر {0} لأنه غير نشط."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Rate of '{0}' items cannot be changed"
+msgstr "لا يمكن تغيير سعر الأصناف '{0}'"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Books have been closed until the period ending on {0}"
+msgstr "تم إقفال الدفاتر حتى الفترة المنتهية في {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "You cannot create/amend any accounting entries until this date."
+msgstr "لا يمكنك إنشاء أو تعديل أي قيود محاسبية حتى هذا التاريخ."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"You cannot create or cancel any accounting entries within the closed Accounting "
+"Period {0}"
+msgstr "لا يمكنك إنشاء أو إلغاء أي قيود محاسبية ضمن الفترة المحاسبية المقفلة {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "At Row {0}: The field {1} is mandatory for internal transfer"
+msgstr "في الصف {0}: الحقل {1} إلزامي للنقل الداخلي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Disabled pricing rules since this {0} is an internal transfer"
+msgstr "تم تعطيل قواعد التسعير لأن {0} هذا نقل داخلي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Disabled tax included prices since this {0} is an internal transfer"
+msgstr "تم تعطيل الأسعار الشاملة للضريبة لأن {0} هذا نقل داخلي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Payment Gateway Account not created, please create one under a Payment Gateway "
+"manually."
+msgstr "لم يتم إنشاء حساب بوابة الدفع، يرجى إنشاء واحد يدويًا ضمن بوابة دفع."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Please set default Exchange Gain/Loss Account in Company {0}"
+msgstr "يرجى تعيين حساب أرباح/خسائر الصرف الافتراضي في الشركة {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Pre-Submit Warning"
+msgstr "تحذير قبل الترحيل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Credit limit warning — submission may be blocked: {0}"
+msgstr "تحذير حد الائتمان — قد يُمنع الترحيل: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Pre-Submit Warning: Credit Limit"
+msgstr "تحذير قبل الترحيل: حد الائتمان"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Pre-Submit Warning: Packed Qty"
+msgstr "تحذير قبل الترحيل: الكمية المعبأة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Company of asset {0} and purchase document {1} does not match."
+msgstr "شركة الأصل {0} لا تطابق شركة مستند الشراء {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Cost Center {0} is a group cost center and group cost centers cannot be used in "
+"transactions"
+msgstr ""
+"مركز التكلفة {0} مركز تكلفة مجموعة، ولا يمكن استخدام مراكز التكلفة المجموعة في "
+"المعاملات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Please set a Cost Center for the Asset or set an Asset Depreciation Cost Center for "
+"the Company {0}"
+msgstr "يرجى تعيين مركز تكلفة للأصل أو تعيين مركز تكلفة إهلاك الأصول للشركة {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Please use a different Finance Book."
+msgstr "الصف #{0}: يرجى استخدام دفتر مالي مختلف."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Finance Book should not be empty since you're using multiple."
+msgstr "الصف #{0}: يجب ألا يكون الدفتر المالي فارغًا لأنك تستخدم عدة دفاتر."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Target Asset {0} needs to be a composite asset"
+msgstr "يجب أن يكون الأصل المستهدف {0} أصلًا مركبًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Cannot set multiple account rows for the same company"
+msgstr "لا يمكن تعيين عدة صفوف حسابات للشركة نفسها"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"To enable Capital Work in Progress Accounting, you must select Capital Work in "
+"Progress Account in accounts table"
+msgstr ""
+"لتفعيل محاسبة الأعمال الرأسمالية قيد التنفيذ، يجب اختيار حساب الأعمال الرأسمالية قيد "
+"التنفيذ في جدول الحسابات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You can also set default CWIP account in Company {0}"
+msgstr "يمكنك أيضًا تعيين حساب الأعمال الرأسمالية قيد التنفيذ الافتراضي في الشركة {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Missing <b>{1}</b> for company <b>{2}</b>."
+msgstr "الصف #{0}: <b>{1}</b> مفقود للشركة <b>{2}</b>."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Missing account configuration for company <b>{0}</b>."
+msgstr "إعداد الحسابات مفقود للشركة <b>{0}</b>."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Since there are active depreciable assets under this category, the following accounts"
+" are required. <br><br>"
+msgstr "نظرًا لوجود أصول قابلة للإهلاك نشطة ضمن هذه الفئة، فالحسابات التالية مطلوبة. <br><br>"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"You can either configure default depreciation accounts in the Company or set the "
+"required accounts in the following rows: <br><br>"
+msgstr ""
+"يمكنك إما إعداد حسابات الإهلاك الافتراضية في الشركة أو تعيين الحسابات المطلوبة في "
+"الصفوف التالية: <br><br>"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Missing Accounts"
+msgstr "حسابات مفقودة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Currency of {1} - {2} does not match company currency."
+msgstr "الصف #{0}: عملة {1} - {2} لا تطابق عملة الشركة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Error: This asset already has {0} depreciation periods booked. The `depreciation "
+"start` date must be at least {1} periods after the `available for use` date. Please "
+"correct the dates accordingly."
+msgstr ""
+"خطأ: سُجّلت لهذا الأصل بالفعل {0} من فترات الإهلاك. يجب أن يكون تاريخ `بدء الإهلاك` "
+"بعد تاريخ `متاح للاستخدام` بـ {1} من الفترات على الأقل. يرجى تصحيح التواريخ وفقًا "
+"لذلك."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Serial No Bundle is mandatory for Item {0}"
+msgstr "حزمة الأرقام التسلسلية إلزامية للصنف {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Closed rows stop being expected. Their pending quantity is written off and they are "
+"skipped when creating a Purchase Receipt or Purchase Invoice."
+msgstr ""
+"تتوقف الصفوف المغلقة عن أن تكون متوقعة. تُشطب كميتها المعلقة وتُتخطى عند إنشاء إشعار "
+"استلام مشتريات أو فاتورة شراء."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Item {0} is closed. Reopen the row before updating its delivered quantity."
+msgstr "الصنف {0} مغلق. أعد فتح الصف قبل تحديث الكمية المسلّمة منه."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Row #{0}: {1} is on the open Subcontracting Order {2}. Close it before closing the "
+"row."
+msgstr "الصف #{0}: {1} موجود في أمر التعاقد من الباطن المفتوح {2}. أغلقه قبل إغلاق الصف."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Finished Good Item Qty cannot be zero"
+msgstr "الصف #{0}: لا يمكن أن تكون كمية صنف المنتج النهائي صفرًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Access to Request for Quotation from the portal is disabled. To allow access, enable "
+"it in Portal Settings."
+msgstr "الوصول إلى طلب عرض السعر من البوابة معطّل. للسماح بالوصول، فعّله في إعدادات البوابة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Standing {0} must have a minimum grade lower than its maximum grade"
+msgstr "يجب أن يكون الحد الأدنى للدرجة في التصنيف {0} أقل من حدها الأقصى"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Standing scores must be continuous and cover 0 to 100 without gaps or overlaps"
+msgstr "يجب أن تكون درجات التصنيف متصلة وتغطي من 0 إلى 100 دون فجوات أو تداخلات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Standing scores must cover the full range from 0 to 100"
+msgstr "يجب أن تغطي درجات التصنيف النطاق الكامل من 0 إلى 100"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Unable to find variable: {0}"
+msgstr "تعذّر العثور على المتغير: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Could not find path for {0}"
+msgstr "تعذّر العثور على مسار لـ {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You need read permission on {0} and {1} to get advances."
+msgstr "تحتاج إلى صلاحية القراءة على {0} و{1} لجلب الدفعات المقدمة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Purchase Orders {0} are unlinked"
+msgstr "تم فك ارتباط أوامر الشراء {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Rows: {0} in {1} section are invalid. Reference Name should point to a valid Payment "
+"Entry or Journal Entry."
+msgstr ""
+"الصفوف: {0} في قسم {1} غير صالحة. يجب أن يشير اسم المرجع إلى قيد دفع أو قيد يومية "
+"صالح."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Every row of {0} is closed. Reopen the rows you need instead, using {1}."
+msgstr "جميع صفوف {0} مغلقة. أعد فتح الصفوف التي تحتاجها بدلًا من ذلك، باستخدام {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Rows of {0} cannot be closed individually"
+msgstr "لا يمكن إغلاق صفوف {0} بشكل فردي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: {1} is already completed in full, so there is nothing to close"
+msgstr "الصف #{0}: اكتمل {1} بالكامل بالفعل، لذا لا يوجد ما يُغلق"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You are not permitted to receive into Company {0}"
+msgstr "غير مسموح لك بالاستلام في الشركة {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "'Update Stock' cannot be checked because items are not delivered via {0}"
+msgstr "لا يمكن تحديد 'تحديث المخزون' لأن الأصناف لم تُسلَّم عبر {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Please enable {0} in {1} to allow same item in multiple rows"
+msgstr "يرجى تفعيل {0} في {1} للسماح بالصنف نفسه في عدة صفوف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "This {0} will be treated as material transfer."
+msgstr "سيُعامَل {0} هذا كنقل مواد."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "For an item {0}, quantity must be a positive number"
+msgstr "للصنف {0}، يجب أن تكون الكمية رقمًا موجبًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "For an item {0}, quantity must be a negative number"
+msgstr "للصنف {0}، يجب أن تكون الكمية رقمًا سالبًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"For item {0}, rate must be a positive number. To allow negative rates, enable {1} in "
+"{2}"
+msgstr "للصنف {0}، يجب أن يكون السعر رقمًا موجبًا. للسماح بالأسعار السالبة، فعّل {1} في {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Row #{0}: Item {1} exceeds the quantity in {2} {3} by {4} {5}, counting all documents"
+" made against it."
+msgstr ""
+"الصف #{0}: يتجاوز الصنف {1} الكمية في {2} {3} بمقدار {4} {5}، باحتساب جميع المستندات "
+"المنشأة مقابله."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Quantity Exceeded"
+msgstr "تم تجاوز الكمية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "The Batch No {0} has not been supplied against the {1} {2}"
+msgstr "لم يتم توريد رقم الدفعة {0} مقابل {1} {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "The Serial Nos {0} have not been supplied against the {1} {2}"
+msgstr "لم يتم توريد الأرقام التسلسلية {0} مقابل {1} {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row {0}: Please select a valid BOM for Item {1}."
+msgstr "الصف {0}: يرجى اختيار قائمة مواد صالحة للصنف {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Row #{0}: Item {1} mismatch. Changing the item code is not permitted, add another row"
+" instead."
+msgstr "الصف #{0}: عدم تطابق الصنف {1}. لا يُسمح بتغيير رمز الصنف، أضف صفًا آخر بدلًا من ذلك."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Item {1} mismatch. Changing the item code is not permitted."
+msgstr "الصف #{0}: عدم تطابق الصنف {1}. لا يُسمح بتغيير رمز الصنف."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Target Warehouse for Finished Good must be same as Finished Good Warehouse {0} in "
+"Work Order {1} linked to the Subcontracting Inward Order."
+msgstr ""
+"يجب أن يكون المستودع المستهدف للمنتج النهائي هو نفسه مستودع المنتج النهائي {0} في أمر"
+" العمل {1} المرتبط بأمر التعاقد الوارد من الباطن."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Row #{0}: Batch No(s) {1} are not a part of the linked Subcontracting Inward Order. "
+"Please select valid Batch No(s)."
+msgstr ""
+"الصف #{0}: أرقام الدفعات {1} ليست جزءًا من أمر التعاقد الوارد من الباطن المرتبط. يرجى"
+" اختيار أرقام دفعات صالحة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Cannot cancel this Manufacturing Stock Entry as its Finished Good is already "
+"delivered against {0}. Cancel that Subcontracting Delivery first."
+msgstr ""
+"لا يمكن إلغاء قيد مخزون التصنيع هذا لأن منتجه النهائي قد سُلِّم بالفعل مقابل {0}. "
+"ألغِ تسليم التعاقد من الباطن ذلك أولًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row {0}: Item Tax template for {1} updated as per validity and rate applied"
+msgstr "الصف {0}: تم تحديث قالب ضريبة الصنف لـ {1} وفقًا للصلاحية والسعر المطبق"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "'Based On' and 'Group By' can not be the same"
+msgstr "لا يمكن أن يكون 'بناءً على' و'التجميع حسب' متطابقين"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Added {1} role to user {0}."
+msgstr "تمت إضافة الدور {1} إلى المستخدم {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Please add at least one user on Allowed Users to allow Data Synchronization from "
+"Frappe CRM site."
+msgstr ""
+"يرجى إضافة مستخدم واحد على الأقل في المستخدمين المسموح لهم للسماح بمزامنة البيانات من"
+" موقع Frappe CRM."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "There was an error updating Bank Account {0} while linking with Plaid."
+msgstr "حدث خطأ أثناء تحديث الحساب البنكي {0} عند ربطه بـ Plaid."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Serial and Batch Bundle {0} should have voucher type as 'Maintenance Schedule'"
+msgstr "يجب أن يكون نوع السند لحزمة الرقم التسلسلي والدفعة {0} هو 'جدول الصيانة'"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "A selected Serial No no longer exists. Please select it again."
+msgstr "لم يعد أحد الأرقام التسلسلية المحددة موجودًا. يرجى تحديده مرة أخرى."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Serial No {0} is under warranty until {1}"
+msgstr "الرقم التسلسلي {0} تحت الضمان حتى {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Serial No {0} is under maintenance contract until {1}"
+msgstr "الرقم التسلسلي {0} تحت عقد صيانة حتى {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Item Name is required."
+msgstr "اسم الصنف مطلوب."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Scheduled Date is required."
+msgstr "التاريخ المجدول مطلوب."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Selected Serial No no longer exists."
+msgstr "الصف #{0}: الرقم التسلسلي المحدد لم يعد موجودًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Closed rows can no longer be ordered. They are skipped when creating an order from "
+"this Blanket Order."
+msgstr "لا يمكن طلب الصفوف المغلقة بعد الآن. تُتخطى عند إنشاء أمر من أمر التوريد الشامل هذا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Blanket Order {0} is closed"
+msgstr "أمر التوريد الشامل {0} مغلق"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Item {0} is closed in Blanket Order {1}"
+msgstr "الصنف {0} مغلق في أمر التوريد الشامل {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Blanket Order {0} is valid from {1}"
+msgstr "أمر التوريد الشامل {0} ساري المفعول من {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Blanket Order Not Started"
+msgstr "أمر التوريد الشامل لم يبدأ"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Blanket Order {0} expired on {1}"
+msgstr "انتهت صلاحية أمر التوريد الشامل {0} في {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Blanket Order Expired"
+msgstr "أمر التوريد الشامل منتهي الصلاحية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row {0}: Quantity must be greater than zero."
+msgstr "الصف {0}: يجب أن تكون الكمية أكبر من صفر."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Components total 100%."
+msgstr "مجموع المكونات 100%."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"The other components already total {0}%, so no percentage remains for the Balance "
+"Item."
+msgstr "مجموع المكونات الأخرى {0}% بالفعل، لذا لا تتبقى نسبة لصنف الموازنة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Components total {0}%. Mark a Balance Item or adjust the percentages to reach 100%."
+msgstr "مجموع المكونات {0}%. حدد صنف موازنة أو عدّل النسب للوصول إلى 100%."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Item: {0} with Stock UOM: {1} cannot have fractional process loss qty as UOM {2} is a"
+" whole number."
+msgstr ""
+"الصنف: {0} بوحدة قياس المخزون {1} لا يمكن أن تكون له كمية فاقد عملية كسرية لأن وحدة "
+"القياس {2} عدد صحيح."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Batch Split is only supported when 'Produce Item per Operation' is enabled."
+msgstr "الصف #{0}: تقسيم الدفعة مدعوم فقط عند تفعيل 'إنتاج الصنف لكل عملية'."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Weight Per Piece is required for the Batch Split operation {1}."
+msgstr "الصف #{0}: الوزن لكل قطعة مطلوب لعملية تقسيم الدفعة {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Row #{0}: The item {1} must have 'Has Batch No' and 'Automatically Create New Batch' "
+"enabled as the operation {2} is marked as Batch Split."
+msgstr ""
+"الصف #{0}: يجب تفعيل 'له رقم دفعة' و'إنشاء دفعة جديدة تلقائيًا' للصنف {1} لأن العملية"
+" {2} محددة كتقسيم دفعة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"'Set Component Quantities Based On Percentage' cannot be used together with 'Produce "
+"Item per Operation', as the component rows are derived from the operation BOMs."
+msgstr ""
+"لا يمكن استخدام 'تعيين كميات المكونات بناءً على النسبة' مع 'إنتاج الصنف لكل عملية'، "
+"لأن صفوف المكونات مشتقة من قوائم مواد العمليات."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Invalid Formulation"
+msgstr "تركيبة غير صالحة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Row #{0}: A Percentage is required for the Item {1} as 'Set Component Quantities "
+"Based On Percentage' is enabled."
+msgstr "الصف #{0}: النسبة مطلوبة للصنف {1} لأن 'تعيين كميات المكونات بناءً على النسبة' مفعّل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"The percentages of the components must total 100%. The current total is {0}%. To fill"
+" the remaining percentage automatically, mark one component as Balance Item."
+msgstr ""
+"يجب أن يكون مجموع نسب المكونات 100%. المجموع الحالي {0}%. لملء النسبة المتبقية "
+"تلقائيًا، حدد مكونًا واحدًا كصنف موازنة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Only one component can be marked as Balance Item."
+msgstr "لا يمكن تحديد سوى مكون واحد كصنف موازنة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"The other components already total {0}%, so no percentage remains for the Balance "
+"Item {1}."
+msgstr "مجموع المكونات الأخرى {0}% بالفعل، لذا لا تتبقى نسبة لصنف الموازنة {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Row #{0}: The quantity of the Item {1} cannot be derived from its percentage because "
+"there is no UOM Conversion Factor from {2} to {3}."
+msgstr ""
+"الصف #{0}: لا يمكن اشتقاق كمية الصنف {1} من نسبته لعدم وجود معامل تحويل وحدة قياس من "
+"{2} إلى {3}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "BOM 1 {0} and BOM 2 {1} should not be the same"
+msgstr "يجب ألا تكون قائمة المواد 1 {0} وقائمة المواد 2 {1} متطابقتين"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "A phantom BOM cannot use 'Process Manufacturing'."
+msgstr "لا يمكن لقائمة مواد وهمية استخدام 'التصنيع بالعمليات'."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Remove the stage outputs from the materials. Each stage passes its output on by "
+"Sequence ID."
+msgstr "أزل مخرجات المراحل من المواد. تمرّر كل مرحلة مخرجاتها حسب معرّف التسلسل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Use the stock UOM {0} for {1}"
+msgstr "استخدم وحدة قياس المخزون {0} لـ {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Set Weight Per Unit and Weight UOM on {0}"
+msgstr "عيّن الوزن لكل وحدة ووحدة قياس الوزن في {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Set the Raw Material Warehouse"
+msgstr "عيّن مستودع المواد الخام"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Add at least one raw material"
+msgstr "أضف مادة خام واحدة على الأقل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Raw material {0} is in the formula more than once"
+msgstr "المادة الخام {0} موجودة في التركيبة أكثر من مرة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Only one raw material can be the balance item"
+msgstr "لا يمكن أن تكون سوى مادة خام واحدة صنف الموازنة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Every raw material needs a quantity above zero"
+msgstr "تحتاج كل مادة خام إلى كمية أكبر من صفر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "The other raw materials already make the batch, so {0} has nothing to top up"
+msgstr "المواد الخام الأخرى تكوّن الدفعة بالفعل، لذا لا يوجد ما يكمّله {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"The formula makes {0} {1} but the batch needs {2} {1}. Change a quantity or pick a "
+"balance item."
+msgstr "تنتج التركيبة {0} {1} لكن الدفعة تحتاج إلى {2} {1}. غيّر كمية أو اختر صنف موازنة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Set the Weight Per Unit of {1}, or add {0} to its units of measure"
+msgstr "عيّن الوزن لكل وحدة لـ {1}، أو أضف {0} إلى وحدات قياسه"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Add at least one process stage before packing"
+msgstr "أضف مرحلة معالجة واحدة على الأقل قبل التعبئة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "End with exactly one packing stage, a Filling Line or a Bagging Line"
+msgstr "انتهِ بمرحلة تعبئة واحدة بالضبط، خط تعبئة أو خط تكييس"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Only the last stage can pack the finished good"
+msgstr "لا يمكن إلا للمرحلة الأخيرة تعبئة المنتج النهائي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Add at least one packing material"
+msgstr "أضف مادة تعبئة واحدة على الأقل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is made by more than one stage. Give each stage its own semi-finished good."
+msgstr "يُنتج {0} في أكثر من مرحلة. امنح كل مرحلة منتجها نصف المصنّع الخاص بها."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Stage {0} needs an Operation"
+msgstr "تحتاج المرحلة {0} إلى عملية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Stage {0} needs a Workstation"
+msgstr "تحتاج المرحلة {0} إلى محطة عمل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Set a warehouse on workstation {0}"
+msgstr "عيّن مستودعًا لمحطة العمل {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Stage {0} needs a yield above 0% and up to 100%"
+msgstr "تحتاج المرحلة {0} إلى نسبة إنتاجية أكبر من 0% وحتى 100%"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Stage 1 needs Sequence ID 1"
+msgstr "تحتاج المرحلة 1 إلى معرّف التسلسل 1"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Stage {0} needs Sequence ID {1} or {2}"
+msgstr "تحتاج المرحلة {0} إلى معرّف التسلسل {1} أو {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The packing stage runs on its own, after all other stages"
+msgstr "تعمل مرحلة التعبئة بمفردها، بعد جميع المراحل الأخرى"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Stage {0} starts the process, so give it at least one raw material"
+msgstr "تبدأ المرحلة {0} العملية، لذا امنحها مادة خام واحدة على الأقل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Current BOM and New BOM cannot be the same"
+msgstr "لا يمكن أن تكون قائمة المواد الحالية والجديدة متطابقتين"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "BOM update is queued and may take a few minutes. Check {0} for progress."
+msgstr "تمت جدولة تحديث قائمة المواد وقد يستغرق بضع دقائق. راجع {0} لمتابعة التقدم."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Qty To Correct"
+msgstr "الكمية المراد تصحيحها"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Total Corrected Qty"
+msgstr "إجمالي الكمية المصححة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Job Card {0} still has a running time log. Set its To Time, then resume."
+msgstr "لا يزال لبطاقة العمل {0} سجل وقت قيد التشغيل. عيّن وقت الانتهاء الخاص به، ثم استأنف."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Running Time Log"
+msgstr "سجل وقت قيد التشغيل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Job Card {0}: As per the sequence of the operations in the work order {1}, complete "
+"the operation {2} before the operation {3}."
+msgstr ""
+"بطاقة العمل {0}: وفقًا لتسلسل العمليات في أمر العمل {1}، أكمل العملية {2} قبل العملية"
+" {3}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"The completed quantity {0} of an operation {1} cannot be greater than the "
+"manufactured quantity {2} of a previous operation {3}, as {4} was booked as process "
+"loss there."
+msgstr ""
+"لا يمكن أن تكون الكمية المكتملة {0} للعملية {1} أكبر من الكمية المصنّعة {2} للعملية "
+"السابقة {3}، لأن {4} سُجّلت كفاقد عملية هناك."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "You cannot make any changes to Job Card since Work Order is closed."
+msgstr "لا يمكنك إجراء أي تغييرات على بطاقة العمل لأن أمر العمل مغلق."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Job Card {0} is paused. Resume it instead."
+msgstr "بطاقة العمل {0} متوقفة مؤقتًا. استأنفها بدلًا من ذلك."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Stock Entry {0} has been created"
+msgstr "تم إنشاء قيد المخزون {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is not a field of Job Card"
+msgstr "{0} ليس حقلًا في بطاقة العمل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Not permitted to read Job Card"
+msgstr "غير مسموح بقراءة بطاقة العمل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row {0}: From Time and To Time of {1} are overlapping with {2}"
+msgstr "الصف {0}: يتداخل وقت البدء ووقت الانتهاء لـ {1} مع {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Corrective Operation is required"
+msgstr "العملية التصحيحية مطلوبة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "For Operation is required"
+msgstr "الحقل للعملية مطلوب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Corrective Job Cards cannot be created for Work Orders that track semi-finished goods"
+msgstr "لا يمكن إنشاء بطاقات عمل تصحيحية لأوامر العمل التي تتتبع المنتجات نصف المصنّعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "The operation {0} cannot be added multiple times"
+msgstr "لا يمكن إضافة العملية {0} أكثر من مرة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "The operation {0} cannot be its own sub-operation"
+msgstr "لا يمكن أن تكون العملية {0} عملية فرعية لنفسها"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "in {0}"
+msgstr "خلال {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "a moment"
+msgstr "لحظة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Production Schedule"
+msgstr "جدول الإنتاج"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Plan Visualizer"
+msgstr "مخطِّط الخطة المرئي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Schedule Items"
+msgstr "جدولة الأصناف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Schedule Production Plan"
+msgstr "جدولة خطة الإنتاج"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Use Item Wise Start Dates"
+msgstr "استخدام تواريخ بدء لكل صنف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Set a start date per assembly item below; its sub-assemblies are scheduled from the "
+"same date. The Start Date above is the earliest limit. Rows with a date here keep it "
+"as entered; clear a date to let the system schedule that item freely and write back "
+"the computed start."
+msgstr ""
+"عيّن تاريخ بدء لكل صنف تجميع أدناه؛ تُجدول تجميعاته الفرعية من التاريخ نفسه. تاريخ "
+"البدء أعلاه هو الحد الأدنى. الصفوف التي فيها تاريخ هنا تحتفظ به كما أُدخل؛ امسح "
+"التاريخ ليجدول النظام ذلك الصنف بحرية ويكتب تاريخ البدء المحسوب."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Item Wise Start Dates"
+msgstr "تواريخ البدء لكل صنف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Calculating Schedule..."
+msgstr "جارٍ حساب الجدول..."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Could not schedule {0} task(s), so this proposal cannot be applied"
+msgstr "تعذّرت جدولة {0} من المهام، لذا لا يمكن تطبيق هذا المقترح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Work Orders / Purchase Orders already exist against this plan, so the schedule is "
+"locked. Cancel them to re-schedule."
+msgstr ""
+"توجد بالفعل أوامر عمل / أوامر شراء مقابل هذه الخطة، لذا الجدول مقفل. ألغِها لإعادة "
+"الجدولة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Schedule Preview"
+msgstr "معاينة الجدول"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Apply Schedule"
+msgstr "تطبيق الجدول"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Starts In"
+msgstr "يبدأ خلال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Procurement ({0})"
+msgstr "المشتريات ({0})"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Expected Completion"
+msgstr "الإنجاز المتوقع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Total Duration"
+msgstr "المدة الإجمالية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Applying Schedule..."
+msgstr "جارٍ تطبيق الجدول..."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Schedule applied. Expected completion on {0}"
+msgstr "تم تطبيق الجدول. الإنجاز المتوقع في {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The items of the plan changed, so its schedule was cleared. Use Schedule Items again."
+msgstr "تغيّرت أصناف الخطة، لذا تم مسح جدولها. استخدم جدولة الأصناف مرة أخرى."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0} ({1}) of Sales Order {2} is closed, so it cannot be planned."
+msgstr "الصف #{0} ({1}) من أمر البيع {2} مغلق، لذا لا يمكن تخطيطه."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Sales Order Row Closed"
+msgstr "صف أمر البيع مغلق"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "If you still want to proceed, please disable {0} checkbox."
+msgstr "إذا كنت لا تزال تريد المتابعة، يرجى تعطيل خانة الاختيار {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Production Plan Schedule entries cannot be created manually. Use the Schedule Items "
+"action on the Production Plan."
+msgstr "لا يمكن إنشاء قيود جدول خطة الإنتاج يدويًا. استخدم إجراء جدولة الأصناف في خطة الإنتاج."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "From Time must be before To Time"
+msgstr "يجب أن يكون وقت البدء قبل وقت الانتهاء"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Workstation {0} has no free capacity between {1} and {2}: overlaps with {3}"
+msgstr "لا توجد سعة متاحة في محطة العمل {0} بين {1} و{2}: تتداخل مع {3}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Invalid Work Order"
+msgstr "أمر عمل غير صالح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Invalid Work Order or Item"
+msgstr "أمر عمل أو صنف غير صالح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The qty to convert must be greater than zero."
+msgstr "يجب أن تكون الكمية المراد تحويلها أكبر من صفر."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "For operation {0}: Quantity ({1}) can not be greater than pending quantity ({2})"
+msgstr "للعملية {0}: لا يمكن أن تكون الكمية ({1}) أكبر من الكمية المعلقة ({2})"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Only a running machine can be stopped for a breakdown"
+msgstr "لا يمكن إيقاف آلة بسبب عطل إلا إذا كانت قيد التشغيل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is not stopped for a breakdown"
+msgstr "{0} غير متوقفة بسبب عطل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Pick the operator who reports the breakdown"
+msgstr "اختر المشغل الذي يبلّغ عن العطل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Resume the Work Order before you consume materials"
+msgstr "استأنف أمر العمل قبل استهلاك المواد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "This stage does not consume that material"
+msgstr "هذه المرحلة لا تستهلك تلك المادة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Resume the Work Order before you record the output"
+msgstr "استأنف أمر العمل قبل تسجيل المخرجات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Consume the materials of this stage first"
+msgstr "استهلك مواد هذه المرحلة أولًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is stopped for a breakdown. Restart it first."
+msgstr "{0} متوقفة بسبب عطل. أعد تشغيلها أولًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is busy with {1}. Start this stage when it is free."
+msgstr "{0} مشغولة بـ {1}. ابدأ هذه المرحلة عندما تتفرغ."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Work Order {0} does not make an item at each operation, so the Plant Builder cannot "
+"run it"
+msgstr "أمر العمل {0} لا ينتج صنفًا في كل عملية، لذا لا يستطيع منشئ المصنع تشغيله"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Job Card {0} is not an open stage of this Work Order"
+msgstr "بطاقة العمل {0} ليست مرحلة مفتوحة في أمر العمل هذا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The quantity can be changed only before the Work Order starts"
+msgstr "لا يمكن تغيير الكمية إلا قبل بدء أمر العمل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} waits for the stages before it"
+msgstr "{0} بانتظار المراحل التي تسبقها"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"{0} is reserved for another Job Card by capacity planning. Start this stage when its "
+"slot is free, or turn off capacity planning in Manufacturing Settings."
+msgstr ""
+"{0} محجوزة لبطاقة عمل أخرى بواسطة تخطيط السعة. ابدأ هذه المرحلة عندما تتفرغ فترتها، "
+"أو أوقف تخطيط السعة في إعدادات التصنيع."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No stage is running"
+msgstr "لا توجد مرحلة قيد التشغيل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Pass some of the semi-finished goods to this stage first"
+msgstr "مرّر بعض المنتجات نصف المصنّعة إلى هذه المرحلة أولًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Only {0} {1} of {2} is waiting from {3}"
+msgstr "لا ينتظر سوى {0} {1} من {2} من {3}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} needs a quantity above zero"
+msgstr "يحتاج {0} إلى كمية أكبر من صفر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Only {0} {1} of {2} is in stock"
+msgstr "لا يتوفر في المخزون سوى {0} {1} من {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is {1}% off the formula. The allowed range is ±{2}%."
+msgstr "يبتعد {0} عن التركيبة بنسبة {1}%. النطاق المسموح ±{2}%."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Pick {0} of {1}. The picked serial and batch nos add up to {2}."
+msgstr "اختر {0} من {1}. مجموع الأرقام التسلسلية وأرقام الدفعات المختارة {2}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Serial and batch nos were picked for a material this stage does not consume"
+msgstr "تم اختيار أرقام تسلسلية وأرقام دفعات لمادة لا تستهلكها هذه المرحلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} already takes its serial and batch nos from the stage before"
+msgstr "يأخذ {0} أرقامه التسلسلية وأرقام دفعاته من المرحلة السابقة بالفعل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Consumed Qty {0} cannot be greater than Reserved Qty {1} for item {2}"
+msgstr "لا يمكن أن تكون الكمية المستهلكة {0} أكبر من الكمية المحجوزة {1} للصنف {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Cannot disassemble more than the produced quantity that is not converted to an "
+"alternative item."
+msgstr "لا يمكن تفكيك أكثر من الكمية المنتجة غير المحوّلة إلى صنف بديل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Operator Dashboard"
+msgstr "لوحة معلومات المشغّل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Change Finished Item"
+msgstr "تغيير المنتج النهائي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "The produced qty of the item {0} has already been converted or disassembled in full."
+msgstr "تم بالفعل تحويل أو تفكيك الكمية المنتجة من الصنف {0} بالكامل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Actual Finished Item"
+msgstr "المنتج النهائي الفعلي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Qty to Convert"
+msgstr "الكمية المراد تحويلها"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Available produced qty of the item {0} is {1}."
+msgstr "الكمية المنتجة المتاحة من الصنف {0} هي {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Please select at least one operation to create Job Card"
+msgstr "يرجى اختيار عملية واحدة على الأقل لإنشاء بطاقة عمل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Once the Work Order is Closed, it cannot be resumed."
+msgstr "بمجرد إغلاق أمر العمل، لا يمكن استئنافه."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Work Order cannot be raised against an Item Template"
+msgstr "لا يمكن إنشاء أمر عمل مقابل قالب صنف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Additional Transferred Qty {0} cannot be greater than {1}. To fix this, increase the "
+"percentage value of the field 'Transfer Extra Raw Materials to WIP' in Manufacturing "
+"Settings."
+msgstr ""
+"لا يمكن أن تكون الكمية المنقولة الإضافية {0} أكبر من {1}. لإصلاح ذلك، زِد قيمة النسبة"
+" في الحقل 'نقل مواد خام إضافية إلى الإنتاج تحت التشغيل' في إعدادات التصنيع."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Timings conflict with row {1}"
+msgstr "الصف #{0}: تتعارض الأوقات مع الصف {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Operation {0} is longer than any available working hours in workstation {1}, break "
+"down the operation into multiple operations"
+msgstr "العملية {0} أطول من أي ساعات عمل متاحة في محطة العمل {1}، قسّم العملية إلى عدة عمليات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "The job card {0} is in {1} state and you cannot complete it."
+msgstr "بطاقة العمل {0} في حالة {1} ولا يمكنك إكمالها."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Copy Preset Shapes"
+msgstr "نسخ الأشكال المعدّة مسبقًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Replace the shapes with the {0} preset?"
+msgstr "استبدال الأشكال بالإعداد المسبق {0}؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Open Designer"
+msgstr "فتح المصمم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row {0}: {1} needs a {2} greater than zero"
+msgstr "الصف {0}: يحتاج {1} إلى {2} أكبر من صفر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "This page could not be loaded"
+msgstr "تعذّر تحميل هذه الصفحة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Fit machine"
+msgstr "ملاءمة الآلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Show Batch Level"
+msgstr "إظهار مستوى الدفعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Shake While Working"
+msgstr "اهتزاز أثناء العمل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is down"
+msgstr "{0} متعطلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Stopped at {0}. Record why it stopped, then restart it once it is fixed."
+msgstr "توقفت عند {0}. سجّل سبب توقفها، ثم أعد تشغيلها بعد إصلاحها."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "What broke and how it was fixed"
+msgstr "ما الذي تعطّل وكيف أُصلح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Restart Machine"
+msgstr "إعادة تشغيل الآلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Restarting makes a Downtime Entry for the time the machine was down."
+msgstr "تُنشئ إعادة التشغيل قيد وقت توقف للمدة التي كانت فيها الآلة متوقفة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Overall Yield"
+msgstr "الإنتاجية الإجمالية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Raw material batches"
+msgstr "دفعات المواد الخام"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Not batch tracked"
+msgstr "غير مُتتبَّع بالدفعات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Work Order completed in {0}"
+msgstr "اكتمل أمر العمل خلال {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Batch genealogy"
+msgstr "سلسلة نسب الدفعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Run Another Batch"
+msgstr "تشغيل دفعة أخرى"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Manufacture · {0}"
+msgstr "تصنيع · {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Material Transfer · {0}"
+msgstr "نقل مواد · {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Stock entries"
+msgstr "قيود المخزون"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Nothing posted yet"
+msgstr "لم يُرحَّل شيء بعد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Start the Work Order to see every stock entry it makes."
+msgstr "ابدأ أمر العمل لرؤية كل قيد مخزون يُنشئه."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Formula for {0} {1}"
+msgstr "التركيبة لـ {0} {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "balance"
+msgstr "موازنة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Start Work Order"
+msgstr "بدء أمر العمل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Make at least one {0}"
+msgstr "أنتج {0} واحدًا على الأقل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} holds {1} {2}"
+msgstr "يحتوي {0} على {1} {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Pick a quantity and the formula scales"
+msgstr "اختر كمية وستتكيّف التركيبة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Plan the Batch"
+msgstr "تخطيط الدفعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} to Make"
+msgstr "{0} المراد إنتاجها"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Work Order is on hold"
+msgstr "أمر العمل معلّق"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The timer and the machines are stopped. Resume to carry on from where you left off."
+msgstr "المؤقت والآلات متوقفة. استأنف للمتابعة من حيث توقفت."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} from {1}"
+msgstr "{0} من {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No serial nos are in stock here."
+msgstr "لا توجد أرقام تسلسلية في المخزون هنا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No batches are in stock here."
+msgstr "لا توجد دفعات في المخزون هنا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Search serial no"
+msgstr "البحث عن رقم تسلسلي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Showing the first {0}. Search to find others."
+msgstr "عرض أول {0}. ابحث للعثور على غيرها."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Pick"
+msgstr "انتقاء"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Picked {0} of {1} {2}"
+msgstr "تم انتقاء {0} من {1} {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Pick First {0}"
+msgstr "انتقاء أول {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Fill in Order"
+msgstr "الملء بالترتيب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Pick Automatically"
+msgstr "انتقاء تلقائي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Use Picked"
+msgstr "استخدام المنتقى"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} serial nos"
+msgstr "الأرقام التسلسلية: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Pick Serial Nos"
+msgstr "انتقاء الأرقام التسلسلية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Pick Batches"
+msgstr "انتقاء الدفعات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Balance, tops the batch up"
+msgstr "موازنة، يكمّل الدفعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Waiting in {0}"
+msgstr "بانتظار في {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Lost in this stage"
+msgstr "مفقود في هذه المرحلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Yield"
+msgstr "الإنتاجية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Rejected {0}"
+msgstr "مرفوض {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} Reading"
+msgstr "قراءة {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Target is {0} to {1}"
+msgstr "الهدف من {0} إلى {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Good {0}"
+msgstr "{0} سليم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} Made ({1})"
+msgstr "المُنتَج من {0} ({1})"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Enter the quantity made"
+msgstr "أدخل الكمية المنتجة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Only {0} sets of packing material were issued to the line"
+msgstr "لم يُصرف للخط سوى {0} من مجموعات مواد التعبئة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You cannot make more than {0} {1} from the materials that went in"
+msgstr "لا يمكنك إنتاج أكثر من {0} {1} من المواد الداخلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Enter the {0} reading"
+msgstr "أدخل قراءة {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is outside {1} to {2}. Adjust the batch and test again."
+msgstr "{0} خارج النطاق من {1} إلى {2}. عدّل الدفعة وأعد الاختبار."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Filled into {0}"
+msgstr "تمت تعبئته في {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Left in the line"
+msgstr "المتبقي في الخط"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Went in"
+msgstr "الداخل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Made"
+msgstr "المُنتَج"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is busy with another batch. Start this stage when it is free."
+msgstr "{0} مشغولة بدفعة أخرى. ابدأ هذه المرحلة عندما تتفرغ."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Start Stage"
+msgstr "بدء المرحلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Consume Materials"
+msgstr "استهلاك المواد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Stage timer"
+msgstr "مؤقت المرحلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Stop {0} for a breakdown? Its timer stops until you restart it."
+msgstr "إيقاف {0} بسبب عطل؟ يتوقف مؤقتها حتى تعيد تشغيلها."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Stop Machine"
+msgstr "إيقاف الآلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Report Machine Breakdown"
+msgstr "الإبلاغ عن عطل آلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} {1} {2} into each {3}, then seal and label it."
+msgstr "{0} {1} {2} في كل {3}، ثم أغلقه وضع عليه الملصق."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} for {1} minutes."
+msgstr "{0} لمدة {1} دقيقة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "About {0}% of the weight is lost here."
+msgstr "يُفقد هنا نحو {0}% من الوزن."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Produce Finished Goods"
+msgstr "إنتاج المنتجات النهائية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Produce {0}"
+msgstr "إنتاج {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Charging"
+msgstr "التحميل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Made {0} {1} {2}"
+msgstr "تم إنتاج {0} {1} {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} lots"
+msgstr "التشغيلات: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Waits for {0}"
+msgstr "بانتظار {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Lot {0}"
+msgstr "التشغيلة {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "1 thing to fix before creating BOMs"
+msgstr "أمر واحد يجب إصلاحه قبل إنشاء قوائم المواد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} things to fix before creating BOMs"
+msgstr "{0} من الأمور يجب إصلاحها قبل إنشاء قوائم المواد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Remove Stage"
+msgstr "إزالة المرحلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Runs With"
+msgstr "تعمل مع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Semi-finished Good"
+msgstr "منتج نصف مصنّع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Makes {0} {1} for each batch"
+msgstr "تُنتج {0} {1} لكل دفعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Yield (%)"
+msgstr "الإنتاجية (%)"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Share of the weight that comes out"
+msgstr "نسبة الوزن الناتج"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No other stage"
+msgstr "لا توجد مرحلة أخرى"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Storage"
+msgstr "التخزين"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Move to Stage"
+msgstr "نقل إلى مرحلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Stop Using as Balance"
+msgstr "إيقاف الاستخدام كموازنة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Use as Balance"
+msgstr "استخدام كموازنة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Balance item"
+msgstr "صنف الموازنة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"{0} is the balance item. Its quantity is worked out so the batch makes the finished "
+"good weight after each stage's yield."
+msgstr ""
+"{0} هو صنف الموازنة. تُحسب كميته بحيث تُنتج الدفعة وزن المنتج النهائي بعد إنتاجية كل "
+"مرحلة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The balance item"
+msgstr "صنف الموازنة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Process Stages"
+msgstr "مراحل المعالجة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Add Stage"
+msgstr "إضافة مرحلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Set a Machine Model on a Workstation Type to add stages for it."
+msgstr "عيّن طراز آلة على نوع محطة عمل لإضافة مراحل له."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Move right"
+msgstr "تحريك لليمين"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Move left"
+msgstr "تحريك لليسار"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Raw material store"
+msgstr "مخزن المواد الخام"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Front"
+msgstr "الأمام"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Rotate left"
+msgstr "تدوير لليسار"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Rotate right"
+msgstr "تدوير لليمين"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Fit plant"
+msgstr "ملاءمة المصنع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Drag to rotate · Shift + drag to move · Scroll to zoom"
+msgstr "اسحب للتدوير · Shift + اسحب للتحريك · مرّر للتكبير"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Add Shape"
+msgstr "إضافة شكل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Machine Preview"
+msgstr "معاينة الآلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Positions are measured from the machine centre, where the two grey lines cross. One "
+"grid square is 20."
+msgstr ""
+"تُقاس المواضع من مركز الآلة، حيث يتقاطع الخطان الرماديان. المربع الواحد في الشبكة "
+"يساوي 20."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Run Machine"
+msgstr "تشغيل الآلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Packing lines keep their own drawing."
+msgstr "تحتفظ خطوط التعبئة برسمها الخاص."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "No shapes. The plant draws the {0} preset."
+msgstr "لا توجد أشكال. يرسم المصنع الإعداد المسبق {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Drawn from the {0} preset. Change it and save to make your own."
+msgstr "مرسوم من الإعداد المسبق {0}. غيّره واحفظه لإنشاء رسمك الخاص."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Open Workstation Type"
+msgstr "فتح نوع محطة العمل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Copy Preset"
+msgstr "نسخ الإعداد المسبق"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Time on the Work Order, without holds"
+msgstr "الوقت في أمر العمل، دون فترات التعليق"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Process Design"
+msgstr "تصميم العملية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Open Work Order"
+msgstr "فتح أمر العمل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Formula Tolerance (%)"
+msgstr "تفاوت التركيبة (%)"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Stop Machines"
+msgstr "إيقاف الآلات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Animate Machines"
+msgstr "تحريك الآلات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No schedule yet — use Schedule Items on the Production Plan to build one"
+msgstr "لا يوجد جدول بعد — استخدم جدولة الأصناف في خطة الإنتاج لإنشاء واحد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "By Item"
+msgstr "حسب الصنف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "By Workstation"
+msgstr "حسب محطة العمل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Sub Assembly"
+msgstr "تجميع فرعي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Stock for this warehouse is not visible to you"
+msgstr "مخزون هذا المستودع غير مرئي لك"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Material Readiness"
+msgstr "جاهزية المواد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} materials still to request"
+msgstr "لا تزال {0} من المواد بحاجة إلى طلب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Everything requested or in stock"
+msgstr "كل شيء مطلوب أو متوفر في المخزون"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} rows not started"
+msgstr "{0} من الصفوف لم تبدأ"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Every row has a document"
+msgstr "لكل صف مستند"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "produced"
+msgstr "مُنتَج"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Production Plan Visualizer"
+msgstr "مخطِّط خطة الإنتاج المرئي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} requests · {1} orders"
+msgstr "الطلبات: {0} · الأوامر: {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Not scheduled yet"
+msgstr "لم تتم الجدولة بعد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} workstations"
+msgstr "محطات العمل: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Filter items..."
+msgstr "تصفية الأصناف..."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} finished goods · {1} sub assemblies"
+msgstr "المنتجات النهائية: {0} · التجميعات الفرعية: {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} materials short"
+msgstr "عجز في {0} من المواد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Not started"
+msgstr "لم يبدأ"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "In progress"
+msgstr "قيد التنفيذ"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Items to Manufacture"
+msgstr "الأصناف المراد تصنيعها"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Search item or document..."
+msgstr "البحث عن صنف أو مستند..."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No items to manufacture in this plan"
+msgstr "لا توجد أصناف لتصنيعها في هذه الخطة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Unlinked Sub Assemblies"
+msgstr "تجميعات فرعية غير مرتبطة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No raw materials planned for this plan yet"
+msgstr "لم تُخطَّط مواد خام لهذه الخطة بعد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Requests"
+msgstr "الطلبات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Not linked to a finished good"
+msgstr "غير مرتبط بمنتج نهائي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Pick a Production Plan"
+msgstr "اختر خطة إنتاج"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Request {0}"
+msgstr "طلب {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Track readiness, shortages, work orders and the shop floor schedule on one screen."
+msgstr "تتبّع الجاهزية والعجز وأوامر العمل وجدول أرضية المصنع في شاشة واحدة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Needed by {0}. Quantities are the plan totals, as on the Production Plan."
+msgstr "مطلوب بحلول {0}. الكميات هي إجماليات الخطة، كما في خطة الإنتاج."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Planned Start"
+msgstr "البدء المخطط"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Planned End"
+msgstr "الانتهاء المخطط"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Job Card {0} not found"
+msgstr "بطاقة العمل {0} غير موجودة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Quality Inspection can be added only to a draft Job Card"
+msgstr "لا يمكن إضافة فحص الجودة إلا إلى بطاقة عمل في حالة مسودة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No Quality Inspection Template is configured for this operation."
+msgstr "لا يوجد قالب فحص جودة مُعدّ لهذه العملية."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Invalid status group: {0}"
+msgstr "مجموعة حالات غير صالحة: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "BOM {0} does not belong to company {1}"
+msgstr "قائمة المواد {0} لا تنتمي إلى الشركة {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "These items have no default BOM. Select one to create Work Orders."
+msgstr "ليس لهذه الأصناف قائمة مواد افتراضية. اختر واحدة لإنشاء أوامر العمل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Please select a BOM for {0}"
+msgstr "يرجى اختيار قائمة مواد لـ {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Warehouse is required"
+msgstr "المستودع مطلوب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Actual Finished Goods"
+msgstr "المنتجات النهائية الفعلية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Cannot apply an incomplete schedule. {0} task(s) could not be placed:<br>{1}"
+msgstr "لا يمكن تطبيق جدول غير مكتمل. تعذّر وضع {0} من المهام:<br>{1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Cannot schedule a cancelled Production Plan"
+msgstr "لا يمكن جدولة خطة إنتاج ملغاة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Cannot schedule a Production Plan with status {0}"
+msgstr "لا يمكن جدولة خطة إنتاج حالتها {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Work Orders / Purchase Orders have already been created against this Production Plan."
+" Cancel them before re-scheduling."
+msgstr ""
+"تم بالفعل إنشاء أوامر عمل / أوامر شراء مقابل خطة الإنتاج هذه. ألغِها قبل إعادة "
+"الجدولة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Costing and Billing fields have been updated"
+msgstr "تم تحديث حقول التكاليف والفوترة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Sales Order {0} is already linked to Project {1}, skipping the link."
+msgstr "أمر البيع {0} مرتبط بالفعل بالمشروع {1}، تم تخطي الربط."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Cannot complete task {0} as its dependent task {1} is not completed / cancelled."
+msgstr "لا يمكن إكمال المهمة {0} لأن المهمة المعتمد عليها {1} لم تكتمل / لم تُلغَ."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Child Task exists for this Task. You cannot delete this Task."
+msgstr "توجد مهمة فرعية لهذه المهمة. لا يمكنك حذف هذه المهمة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "To Time cannot be before From Time"
+msgstr "لا يمكن أن يكون وقت الانتهاء قبل وقت البدء"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "1 stage"
+msgstr "مرحلة واحدة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} stages"
+msgstr "{0} من المراحل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Valuation type charges cannot be marked as Inclusive"
+msgstr "لا يمكن تحديد رسوم نوع التقييم كشاملة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Assigning {0} to {1} (row {2})"
+msgstr "جارٍ إسناد {0} إلى {1} (الصف {2})"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Please specify {0}. It is needed to fetch Item Details."
+msgstr "يرجى تحديد {0}. إنه مطلوب لجلب تفاصيل الصنف."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Customer Overview"
+msgstr "نظرة عامة على الزبون"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Sales, receivables, open orders and recent transactions for this customer. To load it"
+" every time, turn on Enable Customer Overview Dashboard in Selling Settings."
+msgstr ""
+"المبيعات والذمم المدينة والأوامر المفتوحة والمعاملات الأخيرة لهذا الزبون. لتحميلها في"
+" كل مرة، فعّل لوحة معلومات النظرة العامة على الزبون في إعدادات البيع."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Load Overview"
+msgstr "تحميل النظرة العامة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Save & Continue"
+msgstr "حفظ ومتابعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Loading quality checklist..."
+msgstr "جارٍ تحميل قائمة فحص الجودة..."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Quality Inspection Template Missing"
+msgstr "قالب فحص الجودة مفقود"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"This operation requires a Quality Inspection but no template with parameters is "
+"configured. Set a Quality Inspection Template on Operation {0} to inspect from the "
+"Shop Floor."
+msgstr ""
+"تتطلب هذه العملية فحص جودة، لكن لا يوجد قالب بمعايير مُعدّ. عيّن قالب فحص جودة على "
+"العملية {0} لإجراء الفحص من أرضية المصنع."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Acceptable range: {0} to {1}"
+msgstr "النطاق المقبول: من {0} إلى {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Expected: {0}"
+msgstr "المتوقع: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Measured value"
+msgstr "القيمة المقاسة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Quality Check"
+msgstr "فحص الجودة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Inspect {0} for job card {1}"
+msgstr "فحص {0} لبطاقة العمل {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Submit Inspection"
+msgstr "ترحيل الفحص"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Please complete every check before submitting the inspection."
+msgstr "يرجى إكمال جميع الفحوصات قبل ترحيل الفحص."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Recording inspection..."
+msgstr "جارٍ تسجيل الفحص..."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Quality Inspection {0} is Rejected. Resolve the issue or follow your rejection "
+"process before submitting the job card."
+msgstr "فحص الجودة {0} مرفوض. عالج المشكلة أو اتبع إجراء الرفض لديك قبل ترحيل بطاقة العمل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Job Card Submitted"
+msgstr "تم ترحيل بطاقة العمل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Job card {0} has been submitted."
+msgstr "تم ترحيل بطاقة العمل {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Create a Manufacture stock entry for the finished goods?"
+msgstr "إنشاء قيد مخزون تصنيع للمنتجات النهائية؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Make Manufacture Entry"
+msgstr "إنشاء قيد تصنيع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Submit job card {0}? This finalizes the job card."
+msgstr "ترحيل بطاقة العمل {0}؟ سيؤدي هذا إلى إنهاء بطاقة العمل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Preparing stock entry..."
+msgstr "جارٍ تجهيز قيد المخزون..."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Updating job card..."
+msgstr "جارٍ تحديث بطاقة العمل..."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Switch to Light Theme"
+msgstr "التبديل إلى السمة الفاتحة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Switch to Dark Theme"
+msgstr "التبديل إلى السمة الداكنة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Show this help"
+msgstr "إظهار هذه المساعدة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Search work orders"
+msgstr "البحث في أوامر العمل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Scan job card"
+msgstr "مسح بطاقة العمل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Switch Board / Operator view"
+msgstr "التبديل بين عرض اللوحة / المشغّل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Switch board tab"
+msgstr "تبديل علامة تبويب اللوحة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Move selection"
+msgstr "نقل التحديد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Open work order / run primary action"
+msgstr "فتح أمر العمل / تنفيذ الإجراء الرئيسي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Close detail / blur search"
+msgstr "إغلاق التفاصيل / إلغاء تركيز البحث"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Start / Resume job"
+msgstr "بدء / استئناف العمل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Pause / Resume job"
+msgstr "إيقاف مؤقت / استئناف العمل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "End session for active job"
+msgstr "إنهاء جلسة العمل النشط"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Transfer materials"
+msgstr "نقل المواد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Submit focused job card"
+msgstr "ترحيل بطاقة العمل المحددة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Scan or enter Job Card"
+msgstr "امسح بطاقة العمل أو أدخلها"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Board"
+msgstr "اللوحة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Job Card {0} was not found."
+msgstr "لم يتم العثور على بطاقة العمل {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Job Card {0} is already submitted."
+msgstr "بطاقة العمل {0} مُرحَّلة بالفعل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Job Card {0} is already running. Open its machine or work order to pause or complete "
+"it."
+msgstr ""
+"بطاقة العمل {0} قيد التشغيل بالفعل. افتح آلتها أو أمر عملها لإيقافها مؤقتًا أو "
+"إكمالها."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Job {0} is running"
+msgstr "العمل {0} قيد التشغيل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is already in progress. Pause it or complete the session."
+msgstr "{0} قيد التنفيذ بالفعل. أوقفه مؤقتًا أو أكمل الجلسة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Shop Floor"
+msgstr "أرضية المصنع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Search work orders…"
+msgstr "البحث في أوامر العمل…"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Only show work orders that have job cards"
+msgstr "إظهار أوامر العمل التي لها بطاقات عمل فقط"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "With job cards only"
+msgstr "ذات بطاقات العمل فقط"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Pending / In Progress"
+msgstr "معلق / قيد التنفيذ"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No work orders here."
+msgstr "لا توجد أوامر عمل هنا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Showing all {0}"
+msgstr "عرض الكل ({0})"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Open in Plant Builder"
+msgstr "فتح في منشئ المصنع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Select a machine or work order to begin"
+msgstr "اختر آلة أو أمر عمل للبدء"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Capacity Reached"
+msgstr "تم بلوغ السعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"This machine can run at most {0} job(s) in parallel. Pause or complete a running job "
+"before starting another."
+msgstr ""
+"يمكن لهذه الآلة تشغيل {0} من الأعمال بالتوازي كحد أقصى. أوقف عملًا قيد التشغيل مؤقتًا"
+" أو أكمله قبل بدء آخر."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Completed Quantity should be greater than 0"
+msgstr "يجب أن تكون الكمية المكتملة أكبر من 0"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Scan Job Card"
+msgstr "مسح بطاقة العمل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Saving job card..."
+msgstr "جارٍ حفظ بطاقة العمل..."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Submitting job card..."
+msgstr "جارٍ ترحيل بطاقة العمل..."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Supplier Overview"
+msgstr "نظرة عامة على المورد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Purchases, payables, open orders and recent transactions for this supplier. To load "
+"it every time, turn on Enable Supplier Overview Dashboard in Buying Settings."
+msgstr ""
+"المشتريات والذمم الدائنة والأوامر المفتوحة والمعاملات الأخيرة لهذا المورد. لتحميلها "
+"في كل مرة، فعّل لوحة معلومات النظرة العامة على المورد في إعدادات الشراء."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Completed Operations"
+msgstr "العمليات المكتملة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "1 completed job card"
+msgstr "بطاقة عمل مكتملة واحدة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} completed job cards"
+msgstr "{0} من بطاقات العمل المكتملة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Today's Sessions"
+msgstr "جلسات اليوم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "1 submitted today"
+msgstr "تم ترحيل واحدة اليوم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} submitted today"
+msgstr "تم ترحيل {0} اليوم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Loss"
+msgstr "الفاقد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "In Queue"
+msgstr "في قائمة الانتظار"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "QC Passed"
+msgstr "اجتاز فحص الجودة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "QC Rejected"
+msgstr "رُفض في فحص الجودة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Run quality check"
+msgstr "تشغيل فحص الجودة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "QC Required"
+msgstr "فحص الجودة مطلوب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "QC Available"
+msgstr "فحص الجودة متاح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "End Session"
+msgstr "إنهاء الجلسة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Slot available — start a job from the queue."
+msgstr "توجد فترة متاحة — ابدأ عملًا من قائمة الانتظار."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Ready"
+msgstr "جاهز"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "In source"
+msgstr "في المصدر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Work Instructions"
+msgstr "تعليمات العمل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No active jobs and the queue is empty."
+msgstr "لا توجد أعمال نشطة وقائمة الانتظار فارغة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Ready to Submit"
+msgstr "جاهز للترحيل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "1 draft job card awaiting submission"
+msgstr "بطاقة عمل واحدة في حالة مسودة بانتظار الترحيل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} draft job cards awaiting submission"
+msgstr "{0} من بطاقات العمل في حالة مسودة بانتظار الترحيل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Qty Done"
+msgstr "الكمية المنجزة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "1 job card awaiting Manufacture entry"
+msgstr "بطاقة عمل واحدة بانتظار قيد التصنيع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} job cards awaiting Manufacture entry"
+msgstr "{0} من بطاقات العمل بانتظار قيد التصنيع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Up Next"
+msgstr "التالي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "1 pending job card"
+msgstr "بطاقة عمل معلقة واحدة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} pending job cards"
+msgstr "{0} من بطاقات العمل المعلقة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Sub"
+msgstr "فرعي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Materials Ready"
+msgstr "المواد جاهزة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Awaiting Transfer"
+msgstr "بانتظار النقل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Using negative stock disables FIFO/Moving average valuation when inventory is "
+"negative. This is considered dangerous from accounting point of view.<br>Do you still"
+" want to enable negative inventory?"
+msgstr ""
+"يؤدي استخدام المخزون السالب إلى تعطيل تقييم FIFO/المتوسط المتحرك عندما يكون المخزون "
+"سالبًا. ويُعد هذا خطرًا من الناحية المحاسبية.<br>هل لا تزال تريد تفعيل المخزون "
+"السالب؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Select Scanned Item"
+msgstr "اختر الصنف الممسوح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Record"
+msgstr "تسجيل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "A draft {0} already exists for this {1}: {2}. Do you still want to create a new one?"
+msgstr "توجد بالفعل مسودة {0} لـ {1} هذا: {2}. هل لا تزال تريد إنشاء واحدة جديدة؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"{0} draft {1} documents already exist for this {2}: {3}. Do you still want to create "
+"a new one?"
+msgstr ""
+"توجد بالفعل {0} من مستندات {1} في حالة مسودة لـ {2} هذا: {3}. هل لا تزال تريد إنشاء "
+"واحد جديد؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Closed rows stop being expected. Their unbilled amount is written off and they are "
+"skipped when creating a {0}."
+msgstr ""
+"تتوقف الصفوف المغلقة عن أن تكون متوقعة. يُشطب مبلغها غير المفوتر وتُتخطى عند إنشاء "
+"{0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Close Items"
+msgstr "إغلاق الأصناف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Reopen Items"
+msgstr "إعادة فتح الأصناف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Select at least one row"
+msgstr "اختر صفًا واحدًا على الأقل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No Impact on Payment Ledger"
+msgstr "لا تأثير على دفتر المدفوعات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Submit Payment"
+msgstr "ترحيل الدفعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Save Draft"
+msgstr "حفظ كمسودة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Refund from {0}"
+msgstr "استرداد من {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Refund to {0}"
+msgstr "استرداد إلى {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Payment from {0}"
+msgstr "دفعة من {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Payment to {0}"
+msgstr "دفعة إلى {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Submit a refund of {0} from {1}?"
+msgstr "ترحيل استرداد بمبلغ {0} من {1}؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Submit a refund of {0} to {1}?"
+msgstr "ترحيل استرداد بمبلغ {0} إلى {1}؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Submit a payment of {0} from {1}?"
+msgstr "ترحيل دفعة بمبلغ {0} من {1}؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Submit a payment of {0} to {1}?"
+msgstr "ترحيل دفعة بمبلغ {0} إلى {1}؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Amount Received"
+msgstr "المبلغ المستلم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Amount Paid"
+msgstr "المبلغ المدفوع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The oldest due date is paid first."
+msgstr "يُدفع الأقدم تاريخ استحقاق أولًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Deposit To"
+msgstr "الإيداع في"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Bank Charges and Tax Withheld"
+msgstr "الرسوم البنكية والضريبة المستقطعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Tax Withheld"
+msgstr "الضريبة المستقطعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Tax Withheld Account"
+msgstr "حساب الضريبة المستقطعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Outstanding After Payment"
+msgstr "المستحق بعد الدفع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Kept as Advance"
+msgstr "محتفظ به كسلفة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Email receipt to {0}"
+msgstr "إرسال الإيصال بالبريد الإلكتروني إلى {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Email payment advice to {0}"
+msgstr "إرسال إشعار الدفع بالبريد الإلكتروني إلى {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"{0} is a {1} account. Use Edit Full Form to pay through an account in another "
+"currency."
+msgstr "{0} حساب بعملة {1}. استخدم تعديل النموذج الكامل للدفع عبر حساب بعملة أخرى."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Write off the remaining {0}"
+msgstr "شطب المتبقي البالغ {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "This customer has {0} in unapplied payments and credit notes."
+msgstr "لدى هذا الزبون {0} من الدفعات والإشعارات الدائنة غير المطبقة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "This supplier has {0} in unapplied payments and debit notes."
+msgstr "لدى هذا المورد {0} من الدفعات والإشعارات المدينة غير المطبقة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Payment {0} submitted"
+msgstr "تم ترحيل الدفعة {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Draft {0} saved"
+msgstr "تم حفظ المسودة {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Qty updated to {0} to match the Serial and Batch Bundle. Please save the document."
+msgstr "تم تحديث الكمية إلى {0} لتطابق حزمة الرقم التسلسلي والدفعة. يرجى حفظ المستند."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Click to change Serial No"
+msgstr "انقر لتغيير الرقم التسلسلي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Click to change Batch No"
+msgstr "انقر لتغيير رقم الدفعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Click on 'Add row' to add Serial / Batch entries"
+msgstr "انقر على 'إضافة صف' لإضافة قيود الرقم التسلسلي / الدفعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Total Qty: {0}"
+msgstr "إجمالي الكمية: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "This will delete all {0} entries. Continue?"
+msgstr "سيؤدي هذا إلى حذف جميع القيود البالغة {0}. متابعة؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No entries found in the uploaded file"
+msgstr "لم يتم العثور على قيود في الملف المرفوع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "This will replace the existing entries. Continue?"
+msgstr "سيؤدي هذا إلى استبدال القيود الحالية. متابعة؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Please set Rejected Warehouse first"
+msgstr "يرجى تعيين مستودع المرفوضات أولًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Scan / select Serial No"
+msgstr "امسح / اختر الرقم التسلسلي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Auto Fetch Serial Nos"
+msgstr "جلب الأرقام التسلسلية تلقائيًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Auto Fetch Batch Nos"
+msgstr "جلب أرقام الدفعات تلقائيًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Scan Serial Nos"
+msgstr "مسح الأرقام التسلسلية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Scan Batch Nos"
+msgstr "مسح أرقام الدفعات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Create Serial Nos from Range"
+msgstr "إنشاء أرقام تسلسلية من نطاق"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Please set Warehouse first"
+msgstr "يرجى تعيين المستودع أولًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Existing entries will be replaced with the fetched entries"
+msgstr "ستُستبدل القيود الحالية بالقيود المجلوبة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Fetch"
+msgstr "جلب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "No stock available for Item {0} in Warehouse {1}"
+msgstr "لا يوجد مخزون متاح للصنف {0} في المستودع {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} entries fetched"
+msgstr "تم جلب {0} من القيود"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Missing Serial / Batch Nos will be created on Save"
+msgstr "ستُنشأ الأرقام التسلسلية / أرقام الدفعات المفقودة عند الحفظ"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Scanned: {0}"
+msgstr "تم المسح: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "\"SN-01::10\" for \"SN-01\" to \"SN-10\". Missing Serial Nos will be created on Save"
+msgstr ""
+"\"SN-01::10\" تعني من \"SN-01\" إلى \"SN-10\". ستُنشأ الأرقام التسلسلية المفقودة عند "
+"الحفظ"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Invalid range. Use the format {0}"
+msgstr "نطاق غير صالح. استخدم التنسيق {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} Serial Nos added. They will be saved with the document."
+msgstr "تمت إضافة {0} من الأرقام التسلسلية. ستُحفظ مع المستند."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Serial No {0} already added"
+msgstr "الرقم التسلسلي {0} مضاف بالفعل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Please wait for barcode scanning to finish"
+msgstr "يرجى انتظار انتهاء مسح الرمز الشريطي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Please add at least one Serial No / Batch No"
+msgstr "يرجى إضافة رقم تسلسلي / رقم دفعة واحد على الأقل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Rejected Warehouse and Accepted Warehouse cannot be the same."
+msgstr "لا يمكن أن يكون مستودع المرفوضات ومستودع المقبولات متطابقين."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Please select a valid Batch No for this Item in the transaction row"
+msgstr "يرجى اختيار رقم دفعة صالح لهذا الصنف في صف المعاملة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Numero has not been set in the XML file"
+msgstr "لم يتم تعيين Numero في ملف XML"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Please set an Address on the Company '{0}'"
+msgstr "يرجى تعيين عنوان للشركة '{0}'"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Please set Fiscal Code for the customer '{0}'"
+msgstr "يرجى تعيين الرمز الضريبي للزبون '{0}'"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Please set Fiscal Code for the public administration '{0}'"
+msgstr "يرجى تعيين الرمز الضريبي للإدارة العامة '{0}'"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Please set Tax ID for the customer '{0}'"
+msgstr "يرجى تعيين الرقم الضريبي للزبون '{0}'"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Linking to Supplier failed. Please try again."
+msgstr "فشل الربط بالمورد. يرجى المحاولة مرة أخرى."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Changed customer name to '{0}' as '{1}' already exists."
+msgstr "تم تغيير اسم الزبون إلى '{0}' لأن '{1}' موجود بالفعل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"A Customer Group exists with the same name. Please change the Customer name or rename"
+" the Customer Group"
+msgstr "توجد مجموعة زبائن بالاسم نفسه. يرجى تغيير اسم الزبون أو إعادة تسمية مجموعة الزبائن"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Multiple Loyalty Programs found for Customer {0}. Please select manually."
+msgstr "تم العثور على عدة برامج ولاء للزبون {0}. يرجى الاختيار يدويًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Serial and Batch Bundle does not belong to Item {1}"
+msgstr "الصف #{0}: حزمة الرقم التسلسلي والدفعة لا تنتمي إلى الصنف {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"This Product Bundle is linked with {0}. You will have to cancel these documents in "
+"order to delete this Product Bundle"
+msgstr "حزمة المنتجات هذه مرتبطة بـ {0}. يجب إلغاء هذه المستندات لحذف حزمة المنتجات هذه"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Item {0} is already a component of active Product Bundle {1}; nested bundles are not "
+"supported."
+msgstr "الصنف {0} مكوّن بالفعل في حزمة المنتجات النشطة {1}؛ الحزم المتداخلة غير مدعومة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Cannot add Quotation {0}: its {1} {2} does not match {3} already in this document."
+msgstr ""
+"لا يمكن إضافة عرض السعر {0}: {1} الخاص به {2} لا يطابق {3} الموجود بالفعل في هذا "
+"المستند."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The other versions of this Quotation will also be set as Lost. Continue?"
+msgstr "ستُعيَّن الإصدارات الأخرى من عرض السعر هذا كخاسرة أيضًا. متابعة؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Newer versions of this Quotation already exist. Create a new version anyway?"
+msgstr "توجد بالفعل إصدارات أحدث من عرض السعر هذا. إنشاء إصدار جديد على أي حال؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Quotation {0} is Lost and cannot be revised."
+msgstr "عرض السعر {0} خاسر ولا يمكن مراجعته."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Transaction Date must be after {0}, the date of the latest version of this Quotation."
+msgstr "يجب أن يكون تاريخ المعاملة بعد {0}، تاريخ أحدث إصدار من عرض السعر هذا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "A revision must have the same company as Quotation {0}."
+msgstr "يجب أن تكون للمراجعة الشركة نفسها التي لعرض السعر {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "A revision must be for the same {0} as Quotation {1}."
+msgstr "يجب أن تكون المراجعة لـ {0} نفسه الذي لعرض السعر {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Is Active cannot be changed on a Lost Quotation."
+msgstr "لا يمكن تغيير نشط في عرض سعر خاسر."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Cannot revise a Quotation with status {0}."
+msgstr "لا يمكن مراجعة عرض سعر حالته {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Items must be a list of DocType names."
+msgstr "يجب أن تكون الأصناف قائمة من أسماء أنواع المستندات."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Versions"
+msgstr "الإصدارات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Please select at least one item to continue"
+msgstr "يرجى اختيار صنف واحد على الأقل للمتابعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Please select Items from the Table"
+msgstr "يرجى اختيار الأصناف من الجدول"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Closed rows stop being expected. Their pending quantity is written off, stock is no "
+"longer reserved for them, and they are skipped when creating a Delivery Note, Sales "
+"Invoice or Work Order."
+msgstr ""
+"تتوقف الصفوف المغلقة عن أن تكون متوقعة. تُشطب كميتها المعلقة، ولا يعود المخزون "
+"محجوزًا لها، وتُتخطى عند إنشاء إشعار تسليم أو فاتورة مبيعات أو أمر عمل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Quotation {0} is Lost"
+msgstr "عرض السعر {0} خاسر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Quotation {0} is inactive"
+msgstr "عرض السعر {0} غير نشط"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: {1} has reserved stock. Unreserve it before closing the row."
+msgstr "الصف #{0}: لدى {1} مخزون محجوز. ألغِ حجزه قبل إغلاق الصف."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The selected Item is not available on this POS Profile"
+msgstr "الصنف المحدد غير متاح في ملف نقطة البيع هذا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The scanned record is no longer available. Please scan again."
+msgstr "السجل الممسوح لم يعد متاحًا. يرجى المسح مرة أخرى."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "This item requires serial numbers. Please scan a serial number."
+msgstr "يتطلب هذا الصنف أرقامًا تسلسلية. يرجى مسح رقم تسلسلي."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Receipts can only be emailed for a POS Invoice or a Sales Invoice."
+msgstr "لا يمكن إرسال الإيصالات بالبريد الإلكتروني إلا لفاتورة نقطة بيع أو فاتورة مبيعات."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Stock quantity is not enough for Item Code: {0} under warehouse {1}. Available "
+"quantity {2} {3}."
+msgstr "كمية المخزون غير كافية لرمز الصنف: {0} في المستودع {1}. الكمية المتاحة {2} {3}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Serial No {0} is already added."
+msgstr "الرقم التسلسلي {0} مضاف بالفعل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "All the items have already been returned."
+msgstr "تم إرجاع جميع الأصناف بالفعل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "You cannot submit an empty order."
+msgstr "لا يمكنك ترحيل طلب فارغ."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You can redeem up to {0}."
+msgstr "يمكنك استبدال ما يصل إلى {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "DocType can be one of {0}"
+msgstr "يمكن أن يكون نوع المستند أحد {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Company name does not match"
+msgstr "اسم الشركة غير مطابق"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Invalid sort key"
+msgstr "مفتاح فرز غير صالح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Stock Delivered But Not Billed Account cannot be changed or disabled since account "
+"{0} contains outstanding Delivery Notes: {1}"
+msgstr ""
+"لا يمكن تغيير أو تعطيل حساب المخزون المُسلَّم غير المفوتر لأن الحساب {0} يحتوي على "
+"إشعارات تسليم مستحقة: {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Please select Stock Delivered But Not Billed Account"
+msgstr "يرجى اختيار حساب المخزون المُسلَّم غير المفوتر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Exchange Loss"
+msgstr "خسارة الصرف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "You cannot edit the root node."
+msgstr "لا يمكنك تعديل العقدة الجذرية."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} Year Work Anniversary"
+msgstr "الذكرى السنوية {0} للعمل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} Years Work Anniversary"
+msgstr "الذكرى السنوية {0} للعمل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Cannot Deactivate Employee"
+msgstr "لا يمكن إلغاء تنشيط الموظف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "An Active employee must report to an Active employee."
+msgstr "يجب أن يتبع الموظف النشط موظفًا نشطًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Department {0} does not belong to Company {1}"
+msgstr "القسم {0} لا ينتمي إلى الشركة {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "These Sales Persons stay enabled. Reassign their work, then disable them:"
+msgstr "يبقى مندوبو المبيعات هؤلاء مفعّلين. أعد إسناد أعمالهم، ثم عطّلهم:"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Sales Persons Not Disabled"
+msgstr "لم يتم تعطيل مندوبي المبيعات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "A user with email {0} already exists. Link that user to the Employee instead."
+msgstr "يوجد بالفعل مستخدم بالبريد الإلكتروني {0}. اربط ذلك المستخدم بالموظف بدلًا من ذلك."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"All populated defaults are copied to items without Item Defaults. Group changes do "
+"not replace copied values. Empty defaults still inherit."
+msgstr ""
+"تُنسخ جميع القيم الافتراضية المعبأة إلى الأصناف التي ليست لها إعدادات افتراضية. "
+"تغييرات المجموعة لا تستبدل القيم المنسوخة. والقيم الافتراضية الفارغة تظل موروثة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Item Group Override"
+msgstr "تجاوز مجموعة الأصناف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Left column shows system-level defaults (Company / Stock Settings). Right column is "
+"where you set overrides for this item group."
+msgstr ""
+"يعرض العمود الأيسر القيم الافتراضية على مستوى النظام (الشركة / إعدادات المخزون). "
+"والعمود الأيمن هو حيث تعيّن التجاوزات لمجموعة الأصناف هذه."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Not permitted to read the defaults of Company {0}"
+msgstr "غير مسموح بقراءة القيم الافتراضية للشركة {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "for tax category {0}"
+msgstr "للفئة الضريبية {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Cannot delete {0}, it is in the Excluded DocTypes list"
+msgstr "لا يمكن حذف {0}، فهو في قائمة أنواع المستندات المستثناة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Excluded DocType"
+msgstr "نوع مستند مستثنى"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0}: Excluded DocType"
+msgstr "{0}: نوع مستند مستثنى"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is not running. Cannot trigger events for this document"
+msgstr "{0} ليس قيد التشغيل. لا يمكن تشغيل أحداث لهذا المستند"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Batch Split"
+msgstr "تقسيم الدفعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Company {0} does not exist yet. Taxes setup aborted."
+msgstr "الشركة {0} غير موجودة بعد. تم إيقاف إعداد الضرائب."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Incompatible Payments app version detected. Please update the Payments app."
+msgstr "تم اكتشاف إصدار غير متوافق من تطبيق Payments. يرجى تحديث تطبيق Payments."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Batch Split Tree"
+msgstr "شجرة تقسيم الدفعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Row #{0}: Stock Delivered But Not Billed account cannot be used for items linked to a"
+" Sales Invoice"
+msgstr ""
+"الصف #{0}: لا يمكن استخدام حساب المخزون المُسلَّم غير المفوتر للأصناف المرتبطة "
+"بفاتورة مبيعات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "All these items have already been invoiced/returned"
+msgstr "تمت فوترة / إرجاع جميع هذه الأصناف بالفعل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Cannot map items from multiple Delivery Notes into a single internal Purchase Receipt."
+msgstr "لا يمكن ربط أصناف من عدة إشعارات تسليم في إشعار استلام مشتريات داخلي واحد."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: You are not permitted to receive into Warehouse {1}"
+msgstr "الصف #{0}: غير مسموح لك بالاستلام في المستودع {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Cannot optimize route as the driver address is missing."
+msgstr "لا يمكن تحسين المسار لأن عنوان السائق مفقود."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Optimizing route"
+msgstr "جارٍ تحسين المسار"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "No Delivery Note selected for Customer {0}"
+msgstr "لم يتم تحديد إشعار تسليم للزبون {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Calculating arrival times"
+msgstr "جارٍ حساب أوقات الوصول"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Cannot calculate arrival time as the driver address is missing."
+msgstr "لا يمكن حساب وقت الوصول لأن عنوان السائق مفقود."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Fetch Value From {0} is not a {1} field of the parent document"
+msgstr "جلب القيمة من {0} ليس حقل {1} في المستند الأصل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Left column shows inherited defaults (Item Group → Company / Stock Settings). Right "
+"column is where you set overrides for this item only."
+msgstr ""
+"يعرض العمود الأيسر القيم الافتراضية الموروثة (مجموعة الأصناف ← الشركة / إعدادات "
+"المخزون). والعمود الأيمن هو حيث تعيّن التجاوزات لهذا الصنف فقط."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: {1} {2} does not belong to Company {3}. Please select valid {4}."
+msgstr "الصف #{0}: {1} {2} لا ينتمي إلى الشركة {3}. يرجى اختيار {4} صالح."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "'Has Serial No' cannot be 'Yes' for non-stock item"
+msgstr "لا يمكن أن يكون 'له رقم تسلسلي' 'نعم' لصنف غير مخزني"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Cannot merge because both items have {0} {1}"
+msgstr "لا يمكن الدمج لأن لكلا الصنفين {0} {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Cannot set alternative item for the item {0}"
+msgstr "لا يمكن تعيين صنف بديل للصنف {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Allow Alternative Item must be checked on Item {0}"
+msgstr "يجب تحديد السماح بصنف بديل في الصنف {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Record already exists for the item {0}"
+msgstr "يوجد سجل بالفعل للصنف {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Supplier {1} is already added in the Supplier Lead Times table"
+msgstr "الصف #{0}: المورد {1} مضاف بالفعل في جدول مُهل توريد الموردين"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Only one supplier can be marked as default in the Supplier Lead Times table"
+msgstr "لا يمكن تحديد سوى مورد واحد كافتراضي في جدول مُهل توريد الموردين"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "The price list {0} does not exist or is disabled"
+msgstr "قائمة الأسعار {0} غير موجودة أو معطّلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row {0}: {1} {2} must be submitted"
+msgstr "الصف {0}: يجب ترحيل {1} {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Total {0} for all items is zero, maybe you should change 'Distribute Charges Based On'"
+msgstr "إجمالي {0} لجميع الأصناف صفر، ربما يجب تغيير 'توزيع الرسوم بناءً على'"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"For item <b>{0}</b>, only <b>{1}</b> assets have been created or linked to "
+"<b>{2}</b>. Please create or link <b>{3}</b> more assets with the respective "
+"document."
+msgstr ""
+"للصنف <b>{0}</b>، تم إنشاء أو ربط <b>{1}</b> فقط من الأصول بـ <b>{2}</b>. يرجى إنشاء "
+"أو ربط <b>{3}</b> أصول إضافية بالمستند المعني."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"The total Issue / Transfer quantity {0} in Material Request {1} cannot be greater "
+"than allowed requested quantity {2} for Item {3}"
+msgstr ""
+"لا يمكن أن تكون الكمية الإجمالية للصرف / النقل {0} في طلب المواد {1} أكبر من الكمية "
+"المطلوبة المسموح بها {2} للصنف {3}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Work Order cannot be created for the following reason: <br> {0}"
+msgstr "لا يمكن إنشاء أمر العمل للسبب التالي: <br> {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Product Bundle {1} is disabled and cannot be used in transactions."
+msgstr "الصف #{0}: حزمة المنتجات {1} معطّلة ولا يمكن استخدامها في المعاملات."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Disabled Product Bundle"
+msgstr "حزمة منتجات معطّلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Product Bundle {0} is not submitted"
+msgstr "حزمة المنتجات {0} غير مُرحَّلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Product Bundle {0} is disabled and cannot be used in transactions."
+msgstr "حزمة المنتجات {0} معطّلة ولا يمكن استخدامها في المعاملات."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "A Packing Slip can only be created for a Draft Delivery Note."
+msgstr "لا يمكن إنشاء إيصال تعبئة إلا لإشعار تسليم في حالة مسودة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The 'From Package No.' field must not be empty or have a value less than 1."
+msgstr "يجب ألا يكون الحقل 'من رقم الطرد' فارغًا أو ذا قيمة أقل من 1."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: cannot resolve the Product Bundle version for Item {1}."
+msgstr "الصف #{0}: تعذّر تحديد إصدار حزمة المنتجات للصنف {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Stock Availability"
+msgstr "توفر المخزون"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Add items with a warehouse in the Item Locations table"
+msgstr "أضف أصنافًا مع مستودع في جدول مواقع الأصناف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Held by Other Documents"
+msgstr "محجوز بواسطة مستندات أخرى"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Not Free to Pick"
+msgstr "غير متاح للانتقاء"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Held by Pick Lists"
+msgstr "محجوز بواسطة قوائم الانتقاء"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Free to Pick"
+msgstr "متاح للانتقاء"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Availability"
+msgstr "التوفر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Item / Document"
+msgstr "الصنف / المستند"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Stock Held By"
+msgstr "المخزون محجوز بواسطة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Cancel or delete these documents to release the stock."
+msgstr "ألغِ هذه المستندات أو احذفها لتحرير المخزون."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Reserved for {0}"
+msgstr "محجوز لـ {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The stock is held by the following Pick Lists:"
+msgstr "المخزون محجوز بواسطة قوائم الانتقاء التالية:"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Stock Held by Other Pick Lists"
+msgstr "مخزون محجوز بواسطة قوائم انتقاء أخرى"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: item {1} has been picked already."
+msgstr "الصف #{0}: تم انتقاء الصنف {1} بالفعل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Item Code is Mandatory"
+msgstr "الصف #{0}: رمز الصنف إلزامي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Delivery Notes can only be fetched for internal suppliers."
+msgstr "لا يمكن جلب إشعارات التسليم إلا للموردين الداخليين."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Purchase Receipt does not have any Item for which Retain Sample is enabled."
+msgstr "لا يحتوي إشعار استلام المشتريات على أي صنف مفعّل له الاحتفاظ بعينة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The following Items, having Putaway Rules, could not be accommodated:"
+msgstr "تعذّر استيعاب الأصناف التالية التي لها قواعد تخزين:"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Priority cannot be less than 1."
+msgstr "لا يمكن أن تكون الأولوية أقل من 1."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"'Inspection Required before Purchase' is disabled for the item {0}, no need to create"
+" the QI"
+msgstr "'الفحص مطلوب قبل الشراء' معطّل للصنف {0}، لا حاجة لإنشاء فحص الجودة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"'Inspection Required before Delivery' is disabled for the item {0}, no need to create"
+" the QI"
+msgstr "'الفحص مطلوب قبل التسليم' معطّل للصنف {0}، لا حاجة لإنشاء فحص الجودة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Due to period closing, you cannot repost item valuation before {0}"
+msgstr "بسبب إقفال الفترة، لا يمكنك إعادة ترحيل تقييم الصنف قبل {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You cannot repost item valuation before {0}"
+msgstr "لا يمكنك إعادة ترحيل تقييم الصنف قبل {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The selected row does not belong to the parent document"
+msgstr "الصف المحدد لا ينتمي إلى المستند الأصل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} does not carry a serial and batch bundle"
+msgstr "{0} لا يحمل حزمة رقم تسلسلي ودفعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Serial and Batch Bundle {0} is not a draft and its entries cannot be modified."
+msgstr "حزمة الرقم التسلسلي والدفعة {0} ليست مسودة ولا يمكن تعديل قيودها."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The selected bundle must belong to the same Item and Company"
+msgstr "يجب أن تنتمي الحزمة المحددة إلى الصنف والشركة نفسيهما"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Please add at least one Serial No or Batch to save"
+msgstr "يرجى إضافة رقم تسلسلي أو دفعة واحدة على الأقل للحفظ"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is not supported for the inline Serial / Batch editor"
+msgstr "{0} غير مدعوم في محرر الرقم التسلسلي / الدفعة المضمّن"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "The selected row does not belong to the {0}"
+msgstr "الصف المحدد لا ينتمي إلى {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Scanned serials must be a list of numbers and batches"
+msgstr "يجب أن تكون الأرقام التسلسلية الممسوحة قائمة من الأرقام والدفعات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "CSV entries must be a list of rows"
+msgstr "يجب أن تكون قيود CSV قائمة من الصفوف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Scanned batches must be a list of numbers and quantities"
+msgstr "يجب أن تكون الدفعات الممسوحة قائمة من الأرقام والكميات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Scanned batch quantities must be greater than zero"
+msgstr "يجب أن تكون كميات الدفعات الممسوحة أكبر من صفر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Add and Save"
+msgstr "إضافة وحفظ"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Serial and batch entries can only be changed in a draft bundle"
+msgstr "لا يمكن تغيير قيود الأرقام التسلسلية والدفعات إلا في حزمة بحالة مسودة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Serial and batch input must be a dictionary"
+msgstr "يجب أن تكون مدخلات الأرقام التسلسلية والدفعات قاموسًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"The Batch {0} of item {1} has negative stock in the warehouse {2}{3}. Please add a "
+"stock quantity of {4} to proceed with this entry. If it is not possible to make an "
+"adjustment entry, please enable 'Allow Negative Stock for Batch' in the batch {0} or "
+"in the Stock Settings to proceed. However, enabling this setting may lead to negative"
+" stock in the system. So please ensure the stock levels are adjusted as soon as "
+"possible to maintain the correct valuation rate."
+msgstr ""
+"الدفعة {0} للصنف {1} لها مخزون سالب في المستودع {2}{3}. يرجى إضافة كمية مخزون قدرها "
+"{4} للمتابعة في هذا القيد. إذا تعذّر إنشاء قيد تسوية، يرجى تفعيل 'السماح بالمخزون "
+"السالب للدفعة' في الدفعة {0} أو في إعدادات المخزون للمتابعة. ومع ذلك، قد يؤدي تفعيل "
+"هذا الإعداد إلى مخزون سالب في النظام. لذا يرجى التأكد من تسوية مستويات المخزون في "
+"أقرب وقت ممكن للحفاظ على سعر التقييم الصحيح."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Batch No {0} of Item {1} has negative stock of quantity {2} in the warehouse {3}"
+msgstr "رقم الدفعة {0} للصنف {1} له مخزون سالب بكمية {2} في المستودع {3}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Serial Nos {0} are not part of the original document."
+msgstr "الأرقام التسلسلية {0} ليست جزءًا من المستند الأصلي."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Batch Nos {0} are not part of the original document."
+msgstr "أرقام الدفعات {0} ليست جزءًا من المستند الأصلي."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Duplicate Serial No {0} found"
+msgstr "تم العثور على رقم تسلسلي مكرر {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Duplicate Batch No {0} found"
+msgstr "تم العثور على رقم دفعة مكرر {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"You cannot process the serial number {0} as it has already been used in the SABB {1}."
+" {2} If you want to inward the same serial number multiple times, then enable 'Allow "
+"existing Serial No to be Manufactured/Received again' in the {3}"
+msgstr ""
+"لا يمكنك معالجة الرقم التسلسلي {0} لأنه استُخدم بالفعل في حزمة الرقم التسلسلي والدفعة"
+" {1}. {2} إذا أردت إدخال الرقم التسلسلي نفسه عدة مرات، ففعّل 'السماح بتصنيع/استلام "
+"رقم تسلسلي موجود مرة أخرى' في {3}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Serial No {0} is already Delivered. You cannot use it again in Manufacture / Repack "
+"entry."
+msgstr ""
+"الرقم التسلسلي {0} مُسلَّم بالفعل. لا يمكنك استخدامه مرة أخرى في قيد تصنيع / إعادة "
+"تعبئة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"You cannot outward the following {0} as they are either Delivered, Inactive or "
+"located in a different warehouse."
+msgstr "لا يمكنك إخراج {0} التالية لأنها إما مُسلَّمة أو غير نشطة أو موجودة في مستودع مختلف."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "The serial and batch bundle {0} is not linked to {1} {2}"
+msgstr "حزمة الرقم التسلسلي والدفعة {0} غير مرتبطة بـ {1} {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "The {0} {1} is in submitted state, please cancel it first"
+msgstr "{0} {1} في حالة مُرحَّل، يرجى إلغاؤه أولًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "The Item {0} does not have Serial No or Batch No"
+msgstr "الصنف {0} ليس له رقم تسلسلي أو رقم دفعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Set your full name, email and phone or mobile number in {0} to continue."
+msgstr "عيّن اسمك الكامل وبريدك الإلكتروني ورقم هاتفك أو جوالك في {0} للمتابعة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "your profile"
+msgstr "ملفك الشخصي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You have entered a duplicate Delivery Note on row {0}. Please rectify and try again."
+msgstr "لقد أدخلت إشعار تسليم مكررًا في الصف {0}. يرجى التصحيح والمحاولة مرة أخرى."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Stock Closing Entry {0} has been queued for processing, the system will take some "
+"time to complete it."
+msgstr "تمت جدولة قيد إقفال المخزون {0} للمعالجة، وسيستغرق النظام بعض الوقت لإكماله."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"The Batch Split operation requires a batch tracked raw material to be consumed in the"
+" Stock Entry {0}."
+msgstr "تتطلب عملية تقسيم الدفعة استهلاك مادة خام مُتتبَّعة بالدفعات في قيد المخزون {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"The Batch Split entry {0} must consume exactly one batch tracked raw material, found "
+"{1} ({2})."
+msgstr ""
+"يجب أن يستهلك قيد تقسيم الدفعة {0} مادة خام واحدة بالضبط مُتتبَّعة بالدفعات، وُجد {1}"
+" ({2})."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"The batches consumed in the Stock Entry {0} can supply only {1} whole pieces of {2} "
+"units each, but {3} pieces are required. Reduce the finished quantity or consume "
+"larger batches."
+msgstr ""
+"لا يمكن للدفعات المستهلكة في قيد المخزون {0} توفير سوى {1} من القطع الكاملة بواقع {2}"
+" وحدة لكل منها، لكن المطلوب {3} قطعة. قلّل الكمية النهائية أو استهلك دفعات أكبر."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "The Batch Split entry {0} must have exactly one finished good row."
+msgstr "يجب أن يحتوي قيد تقسيم الدفعة {0} على صف منتج نهائي واحد بالضبط."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Row #{0}: Remove the Serial and Batch Bundle as the batches for the Batch Split item "
+"{1} are created automatically."
+msgstr ""
+"الصف #{0}: أزل حزمة الرقم التسلسلي والدفعة لأن دفعات صنف تقسيم الدفعة {1} تُنشأ "
+"تلقائيًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Row #{0}: The item {1} must have 'Has Batch No' and 'Automatically Create New Batch' "
+"enabled for the Batch Split operation."
+msgstr ""
+"الصف #{0}: يجب تفعيل 'له رقم دفعة' و'إنشاء دفعة جديدة تلقائيًا' للصنف {1} لعملية "
+"تقسيم الدفعة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Please set the Weight Per Piece to split the produced quantity into batches in the "
+"Stock Entry {0}."
+msgstr "يرجى تعيين الوزن لكل قطعة لتقسيم الكمية المنتجة إلى دفعات في قيد المخزون {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Row #{0}: The quantity {1} of the Batch Split item {2} must be a multiple of the "
+"Weight Per Piece {3}."
+msgstr "الصف #{0}: يجب أن تكون الكمية {1} لصنف تقسيم الدفعة {2} من مضاعفات الوزن لكل قطعة {3}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Enable 'Allow Alternative Finished Goods' in Manufacturing Settings to make a "
+"finished good conversion entry."
+msgstr "فعّل 'السماح بمنتجات نهائية بديلة' في إعدادات التصنيع لإنشاء قيد تحويل منتج نهائي."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Work Order is mandatory for a finished good conversion entry."
+msgstr "أمر العمل إلزامي لقيد تحويل المنتج النهائي."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Please create Item Alternative records for the item {0} to change the finished item."
+msgstr "يرجى إنشاء سجلات بدائل الصنف للصنف {0} لتغيير المنتج النهائي."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Item {1} is not an alternative item of the production item {2}."
+msgstr "الصف #{0}: الصنف {1} ليس صنفًا بديلًا لصنف الإنتاج {2}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"A finished good conversion entry must consume the production item {0} of the Work "
+"Order {1}."
+msgstr "يجب أن يستهلك قيد تحويل المنتج النهائي صنف الإنتاج {0} لأمر العمل {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"The qty {0} of the item {1} to convert cannot be more than the available produced qty"
+" {2} against the Work Order {3}."
+msgstr ""
+"لا يمكن أن تكون الكمية {0} من الصنف {1} المراد تحويلها أكثر من الكمية المنتجة المتاحة"
+" {2} مقابل أمر العمل {3}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"The total qty {0} of the alternative finished goods must be equal to the converted "
+"qty {1} of the production item {2}."
+msgstr ""
+"يجب أن يساوي إجمالي الكمية {0} للمنتجات النهائية البديلة الكمية المحوّلة {1} من صنف "
+"الإنتاج {2}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Work Order is mandatory"
+msgstr "أمر العمل إلزامي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Source or Target Warehouse is required for item {0}"
+msgstr "المستودع المصدر أو المستهدف مطلوب للصنف {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Item {1} not found in 'Raw Materials Supplied' table in {2} {3}"
+msgstr "الصف #{0}: لم يتم العثور على الصنف {1} في جدول 'المواد الخام الموردة' في {2} {3}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Link the Serial and Batch Bundles of the raw materials and finished goods first. If "
+"you skip this, they are mapped automatically on submit."
+msgstr ""
+"اربط حزم الأرقام التسلسلية والدفعات للمواد الخام والمنتجات النهائية أولًا. إذا تخطيت "
+"ذلك، فستُربط تلقائيًا عند الترحيل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "There must be at least 1 Finished Good in this Stock Entry"
+msgstr "يجب أن يكون هناك منتج نهائي واحد على الأقل في قيد المخزون هذا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Quantity {0} should not be greater than allowed quantity {1}"
+msgstr "يجب ألا تكون الكمية {0} أكبر من الكمية المسموح بها {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Please set Finished Good Quantity before fetching items from the BOM."
+msgstr "يرجى تعيين كمية المنتج النهائي قبل جلب الأصناف من قائمة المواد."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"This entry is made from BOM {0}, so its finished good must be {1} or a variant of it."
+" Uncheck From BOM to make another item."
+msgstr ""
+"هذا القيد مُنشأ من قائمة المواد {0}، لذا يجب أن يكون منتجه النهائي {1} أو أحد "
+"متغيراته. ألغِ تحديد من قائمة المواد لإنتاج صنف آخر."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Finished Good Does Not Match BOM"
+msgstr "المنتج النهائي لا يطابق قائمة المواد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Row {0}: {1} has stock UOM {2}, but Finished Good Quantity is in {3}, the stock UOM "
+"of {4}. Make it through a Work Order, or uncheck From BOM."
+msgstr ""
+"الصف {0}: وحدة قياس المخزون لـ {1} هي {2}، لكن كمية المنتج النهائي بوحدة {3}، وهي "
+"وحدة قياس مخزون {4}. أنتجه عبر أمر عمل، أو ألغِ تحديد من قائمة المواد."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Finished Good UOM Mismatch"
+msgstr "عدم تطابق وحدة قياس المنتج النهائي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The Process Loss Qty has been reset as per the job card's Process Loss Qty"
+msgstr "تمت إعادة تعيين كمية فاقد العملية وفقًا لكمية فاقد العملية في بطاقة العمل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Invalid subcontract order field: {0}"
+msgstr "حقل أمر تعاقد من الباطن غير صالح: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "A finished good conversion entry must have the purpose 'Repack'."
+msgstr "يجب أن يكون غرض قيد تحويل المنتج النهائي 'إعادة تعبئة'."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Row #{0}: The job card item reference is missing. Kindly create the stock entry from "
+"the job card. If you have added the row manually then you won't be able to add job "
+"card item reference."
+msgstr ""
+"الصف #{0}: مرجع صنف بطاقة العمل مفقود. يرجى إنشاء قيد المخزون من بطاقة العمل. إذا "
+"أضفت الصف يدويًا فلن تتمكن من إضافة مرجع صنف بطاقة العمل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row {0}: The item {1}, quantity must be a positive number"
+msgstr "الصف {0}: للصنف {1}، يجب أن تكون الكمية رقمًا موجبًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Difference Account must be an Asset/Liability type account (Temporary Opening), since"
+" this Stock Entry is an Opening Entry"
+msgstr ""
+"يجب أن يكون حساب الفروقات من نوع أصل/التزام (افتتاحي مؤقت)، لأن قيد المخزون هذا قيد "
+"افتتاحي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "At row #{0}: the Difference Account must not be a Stock type account..."
+msgstr "في الصف #{0}: يجب ألا يكون حساب الفروقات من نوع حساب مخزون..."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "At row #{0}: you have selected the Difference Account {1}..."
+msgstr "في الصف #{0}: لقد اخترت حساب الفروقات {1}..."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Stock Entry Type {0} cannot be set as standard"
+msgstr "لا يمكن تعيين نوع قيد المخزون {0} كقياسي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Difference Account must be an Asset/Liability type account, since this Stock "
+"Reconciliation is an Opening Entry"
+msgstr "يجب أن يكون حساب الفروقات من نوع أصل/التزام، لأن تسوية المخزون هذه قيد افتتاحي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Cannot cancel Stock Reservation Entry {0}, as it has been used in the work order {1}."
+" Please cancel the work order first or unreserve the stock"
+msgstr ""
+"لا يمكن إلغاء قيد حجز المخزون {0}، لأنه استُخدم في أمر العمل {1}. يرجى إلغاء أمر "
+"العمل أولًا أو إلغاء حجز المخزون"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Row #{0}: Qty should be less than or equal to Available Qty to Reserve (Actual Qty - "
+"Reserved Qty) {1} for Item {2} against Batch {3} in Warehouse {4}."
+msgstr ""
+"الصف #{0}: يجب أن تكون الكمية أقل من أو تساوي الكمية المتاحة للحجز (الكمية الفعلية - "
+"الكمية المحجوزة) {1} للصنف {2} مقابل الدفعة {3} في المستودع {4}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Cannot reserve more than Allowed Qty {0} {1} for Item {2} against {3} {4}.<br /><br "
+"/>The <b>Allowed Qty</b> is calculated as follows:<br /><ul><li>Actual Qty [Available"
+" Qty at Warehouse] = {5}</li><li>Reserved Stock [Ignore current SRE] = "
+"{6}</li><li>Available Qty To Reserve [Actual Qty - Reserved Stock] = "
+"{7}</li><li>Voucher Qty [Voucher Item Qty] = {8}</li><li>Delivered Qty [Qty delivered"
+" against the Voucher Item] = {9}</li><li>Total Reserved Qty [Qty reserved against the"
+" Voucher Item] = {10}</li><li>Allowed Qty [Minimum of (Available Qty To Reserve, "
+"(Voucher Qty - Delivered Qty - Total Reserved Qty))] = {11}</li></ul>"
+msgstr ""
+"لا يمكن حجز أكثر من الكمية المسموح بها {0} {1} للصنف {2} مقابل {3} {4}.<br /><br "
+"/>تُحسب <b>الكمية المسموح بها</b> كما يلي:<br /><ul><li>الكمية الفعلية [الكمية "
+"المتاحة في المستودع] = {5}</li><li>المخزون المحجوز [تجاهل قيد الحجز الحالي] = "
+"{6}</li><li>الكمية المتاحة للحجز [الكمية الفعلية - المخزون المحجوز] = "
+"{7}</li><li>كمية السند [كمية صنف السند] = {8}</li><li>الكمية المسلّمة [الكمية "
+"المسلّمة مقابل صنف السند] = {9}</li><li>إجمالي الكمية المحجوزة [الكمية المحجوزة مقابل"
+" صنف السند] = {10}</li><li>الكمية المسموح بها [الأدنى من (الكمية المتاحة للحجز، (كمية"
+" السند - الكمية المسلّمة - إجمالي الكمية المحجوزة))] = {11}</li></ul>"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Serial No and Batch Selector cannot be used when Use Serial / Batch Fields is enabled."
+msgstr ""
+"لا يمكن استخدام محدد الرقم التسلسلي والدفعة عند تفعيل استخدام حقول الرقم التسلسلي / "
+"الدفعة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Can't change the valuation method, as there are transactions against some items which"
+" do not have their own valuation method"
+msgstr ""
+"لا يمكن تغيير طريقة التقييم، لوجود معاملات على بعض الأصناف التي ليست لها طريقة تقييم "
+"خاصة بها"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "As there is reserved stock, you cannot disable {0}."
+msgstr "نظرًا لوجود مخزون محجوز، لا يمكنك تعطيل {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Customer cannot be changed for Warehouse {0} as it has stock transactions"
+msgstr "لا يمكن تغيير الزبون للمستودع {0} لأن عليه معاملات مخزون"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Invalid warehouse filter"
+msgstr "عامل تصفية مستودع غير صالح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Serial No {0} belongs to multiple items. Please select an Item first."
+msgstr "الرقم التسلسلي {0} ينتمي إلى عدة أصناف. يرجى اختيار صنف أولًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Item {0} is a template, please select one of its variants"
+msgstr "الصنف {0} قالب، يرجى اختيار أحد متغيراته"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Created Via"
+msgstr "أُنشئ عبر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Reserved Stock (Current)"
+msgstr "المخزون المحجوز (الحالي)"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Stock Closing Entry is ignored in this report. Balances are computed from the full "
+"stock ledger."
+msgstr "يُتجاهل قيد إقفال المخزون في هذا التقرير. تُحسب الأرصدة من دفتر أستاذ المخزون الكامل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Reposting Entry will change the value of accounts Stock In Hand and Stock Expenses in"
+" the Trial Balance report and will also change the Balance Value in the Stock Balance"
+" report."
+msgstr ""
+"سيغيّر قيد إعادة الترحيل قيمة حسابات المخزون المتوفر ومصروفات المخزون في تقرير ميزان "
+"المراجعة، كما سيغيّر قيمة الرصيد في تقرير رصيد المخزون."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Are you sure you want to create a Reposting Entry?"
+msgstr "هل أنت متأكد أنك تريد إنشاء قيد إعادة ترحيل؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Reposting Entries will change the value of accounts Stock In Hand, and Stock Expenses"
+" in the Trial Balance report and will also change the Balance Value in the Stock "
+"Balance report."
+msgstr ""
+"ستغيّر قيود إعادة الترحيل قيمة حسابات المخزون المتوفر ومصروفات المخزون في تقرير ميزان"
+" المراجعة، كما ستغيّر قيمة الرصيد في تقرير رصيد المخزون."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Are you sure you want to create Reposting Entries?"
+msgstr "هل أنت متأكد أنك تريد إنشاء قيود إعادة ترحيل؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Report already contains column {0}"
+msgstr "يحتوي التقرير بالفعل على العمود {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} ID"
+msgstr "معرّف {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"For the item {0}, the Available qty {1} is less than the Required Qty {2} in the "
+"warehouse {3}. Please add sufficient qty in the warehouse."
+msgstr ""
+"للصنف {0}، الكمية المتاحة {1} أقل من الكمية المطلوبة {2} في المستودع {3}. يرجى إضافة "
+"كمية كافية في المستودع."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} {1} does not exist for Item {2}"
+msgstr "{0} {1} غير موجود للصنف {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Item {0} does not have serial numbers enabled"
+msgstr "الأرقام التسلسلية غير مفعّلة للصنف {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} {1} already exists for Item {2}"
+msgstr "{0} {1} موجود بالفعل للصنف {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Item is required"
+msgstr "الصنف مطلوب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Physical numbers must be a list of strings"
+msgstr "يجب أن تكون الأرقام الفعلية قائمة من النصوص"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Physical numbers cannot be empty"
+msgstr "لا يمكن أن تكون الأرقام الفعلية فارغة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} {1} matches multiple records for Item {2}"
+msgstr "{0} {1} يطابق عدة سجلات للصنف {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Item {0} cannot be received in more than {1} qty against the {2} {3}"
+msgstr "لا يمكن استلام الصنف {0} بكمية تتجاوز {1} مقابل {2} {3}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"At row {0}: Serial and Batch Bundle {1} has already been created. Please remove the "
+"values from the serial no or batch no fields."
+msgstr ""
+"في الصف {0}: تم إنشاء حزمة الرقم التسلسلي والدفعة {1} بالفعل. يرجى إزالة القيم من "
+"حقلي الرقم التسلسلي أو رقم الدفعة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"The stock for the item {0} in the {1} warehouse was negative on the {2}. You should "
+"create a positive entry {3} before the date {4} and time {5} to post the correct "
+"valuation rate. For more details, please read the <a "
+"href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-"
+"negative-stock'>documentation</a>."
+msgstr ""
+"كان مخزون الصنف {0} في المستودع {1} سالبًا في {2}. يجب إنشاء قيد موجب {3} قبل التاريخ"
+" {4} والوقت {5} لترحيل سعر التقييم الصحيح. لمزيد من التفاصيل، يرجى قراءة <a "
+"href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-"
+"negative-stock'>التوثيق</a>."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "The field {0} is required for reposting"
+msgstr "الحقل {0} مطلوب لإعادة الترحيل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "At least one raw material for Finished Good Item {0} should be customer provided."
+msgstr "يجب أن يكون الزبون قد وفّر مادة خام واحدة على الأقل للمنتج النهائي {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Please submit Purchase Order {0} before proceeding."
+msgstr "يرجى ترحيل أمر الشراء {0} قبل المتابعة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Cannot create more Subcontracting Orders against the Purchase Order {0}."
+msgstr "لا يمكن إنشاء المزيد من أوامر التعاقد من الباطن مقابل أمر الشراء {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Item {1} is closed in {2} {3} and cannot be processed further"
+msgstr "الصف #{0}: الصنف {1} مغلق في {2} {3} ولا يمكن معالجته أكثر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Reserve Warehouse must be different from Supplier Warehouse for Supplied Item {0}."
+msgstr "يجب أن يختلف مستودع الحجز عن مستودع المورد للصنف المورَّد {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Please select a supplier"
+msgstr "يرجى اختيار مورد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Posting Date cannot be a future date"
+msgstr "لا يمكن أن يكون تاريخ الترحيل تاريخًا مستقبليًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "New issue created: {0}"
+msgstr "تم إنشاء بلاغ جديد: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Please select a valid document type."
+msgstr "يرجى اختيار نوع مستند صالح."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Failed to authenticate the API key. Please check the error logs."
+msgstr "فشلت مصادقة مفتاح API. يرجى مراجعة سجلات الأخطاء."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Appointment created successfully"
+msgstr "تم إنشاء الموعد بنجاح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Something went wrong, please try again"
+msgstr "حدث خطأ ما، يرجى المحاولة مرة أخرى"
+
 #~ msgid " Reserve Stock"
 #~ msgstr " حجز المخزون"
 

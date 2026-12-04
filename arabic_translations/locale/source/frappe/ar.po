@@ -52780,3 +52780,1605 @@ msgstr "بانتظار أن يتسلّم أحد العمّال هذه المهم
 msgid "Cancel Task"
 msgstr "إلغاء المهمة"
 
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "App {0} is disabled on this site"
+msgstr "التطبيق {0} معطّل على هذا الموقع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "App {} is disabled on this site"
+msgstr "التطبيق {} معطّل على هذا الموقع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "User does not exist"
+msgstr "المستخدم غير موجود"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Too many failed login attempts. Please try again after {0} seconds"
+msgstr "محاولات تسجيل دخول فاشلة كثيرة جدًا. يرجى المحاولة مرة أخرى بعد {0} ثانية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Auto Repeat creates each {0} as a draft, and drafts cannot be printed. Enable {1}, "
+"enable {2} in {3}, or disable {4}."
+msgstr ""
+"ينشئ التكرار التلقائي كل {0} كمسودة، ولا يمكن طباعة المسودات. فعّل {1}، أو فعّل {2} "
+"في {3}، أو عطّل {4}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Cannot Attach Print"
+msgstr "لا يمكن إرفاق الطباعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} does not support Auto Repeat"
+msgstr "{0} لا يدعم التكرار التلقائي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "This document is the reference of Auto Repeat {0}. Disable the Auto Repeat instead."
+msgstr "هذا المستند هو مرجع التكرار التلقائي {0}. عطّل التكرار التلقائي بدلًا من ذلك."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Cannot Unlink Auto Repeat"
+msgstr "لا يمكن فك ارتباط التكرار التلقائي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Save the Automation Flow to change its steps"
+msgstr "احفظ تدفق الأتمتة لتغيير خطواته"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You cannot use the field {0}"
+msgstr "لا يمكنك استخدام الحقل {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Only a System Manager can add this step"
+msgstr "لا يمكن إضافة هذه الخطوة إلا لمدير النظام"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Pick a target whose Document Type is known"
+msgstr "اختر هدفًا نوع مستنده معروف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You do not have create permission on {0}"
+msgstr "ليست لديك صلاحية الإنشاء على {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Invalid email recipients"
+msgstr "مستلمو البريد الإلكتروني غير صالحين"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Not a user or an email address: {0}"
+msgstr "ليس مستخدمًا ولا عنوان بريد إلكتروني: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Only a System Manager's flow can run a written script"
+msgstr "لا يمكن تشغيل نص برمجي مكتوب إلا في تدفق يملكه مدير النظام"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "You do not have read permission on Server Script"
+msgstr "ليست لديك صلاحية القراءة على النص البرمجي للخادم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You do not have {0} permission on {1}"
+msgstr "ليست لديك صلاحية {0} على {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You cannot change the field {0}"
+msgstr "لا يمكنك تغيير الحقل {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Only a System Manager's flow can run this script step"
+msgstr "لا يمكن تشغيل خطوة النص البرمجي هذه إلا في تدفق يملكه مدير النظام"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} (by {1} on {2})"
+msgstr "{0} (بواسطة {1} في {2})"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Invalid Parent Field"
+msgstr "حقل أصل غير صالح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "You can't link this Contact to a User."
+msgstr "لا يمكنك ربط جهة الاتصال هذه بمستخدم."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "MapReduce Job reference is mandatory for log running tasks"
+msgstr "مرجع مهمة MapReduce إلزامي للمهام طويلة التشغيل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Reference can only be made to MapReduce Job"
+msgstr "لا يمكن الإشارة إلا إلى مهمة MapReduce"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Sync Fields"
+msgstr "مزامنة الحقول"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Fetching fields…"
+msgstr "جارٍ جلب الحقول…"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Standard DocType Layouts can only be modified in developer mode."
+msgstr "لا يمكن تعديل تخطيطات أنواع المستندات القياسية إلا في وضع المطوّر."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Based On layout {0} must be for the same Document Type ({1})"
+msgstr "يجب أن يكون التخطيط الأساس {0} لنوع المستند نفسه ({1})"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "1 Queued Error Log"
+msgstr "سجل خطأ واحد في قائمة الانتظار"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} Queued Error Logs"
+msgstr "{0} من سجلات الأخطاء في قائمة الانتظار"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Flush Error Logs"
+msgstr "تفريغ سجلات الأخطاء"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Queued Error Logs flushed"
+msgstr "تم تفريغ سجلات الأخطاء في قائمة الانتظار"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Optimizing file..."
+msgstr "جارٍ تحسين الملف..."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "File optimized"
+msgstr "تم تحسين الملف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Files attached to {0} must be private."
+msgstr "يجب أن تكون الملفات المرفقة بـ {0} خاصة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Public File Not Allowed"
+msgstr "الملف العام غير مسموح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "A remote file cannot link a stored blob"
+msgstr "لا يمكن لملف بعيد أن يرتبط بكائن ثنائي مخزَّن"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "File Blob {0} no longer exists"
+msgstr "الكائن الثنائي للملف {0} لم يعد موجودًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"This file cannot be deleted as it is set in field {0} of {1} {2}. Clear the field "
+"first."
+msgstr "لا يمكن حذف هذا الملف لأنه معيَّن في الحقل {0} من {1} {2}. امسح الحقل أولًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"This file cannot be deleted as it is set in field {0} in row {1} of {2} {3}. Clear "
+"the field first."
+msgstr ""
+"لا يمكن حذف هذا الملف لأنه معيَّن في الحقل {0} في الصف {1} من {2} {3}. امسح الحقل "
+"أولًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "File {0} is stored in the {1} storage driver and has no local file path"
+msgstr "الملف {0} مخزَّن في برنامج التخزين {1} وليس له مسار ملف محلي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Cannot fetch image from {0}: the URL resolves to a restricted address"
+msgstr "لا يمكن جلب الصورة من {0}: يشير الرابط إلى عنوان مقيَّد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} has been enabled"
+msgstr "تم تفعيل {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Disable <b>{0}</b> on this site? It keeps its data, but stops taking effect."
+msgstr "تعطيل <b>{0}</b> على هذا الموقع؟ ستبقى بياناته، لكنه سيتوقف عن العمل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} has been disabled"
+msgstr "تم تعطيل {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Enable <b>{0}</b> on this site again?"
+msgstr "تفعيل <b>{0}</b> على هذا الموقع مرة أخرى؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Force Retry"
+msgstr "فرض إعادة المحاولة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"This will force reset status of running tasks to 'queued' and will reschedule. Are "
+"you sure?"
+msgstr ""
+"سيؤدي هذا إلى فرض إعادة تعيين حالة المهام قيد التشغيل إلى 'في قائمة الانتظار' وإعادة "
+"جدولتها. هل أنت متأكد؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Running tasks requeued for processing"
+msgstr "أُعيدت المهام قيد التشغيل إلى قائمة الانتظار للمعالجة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Data cannot be an empty list"
+msgstr "لا يمكن أن تكون البيانات قائمة فارغة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "added {0} to {1}"
+msgstr "أضاف {0} إلى {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "removed {0} from {1}"
+msgstr "أزال {0} من {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Link filter {1} needs a DocType in Options"
+msgstr "الصف #{0}: يحتاج عامل تصفية الرابط {1} إلى نوع مستند في الخيارات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Wildcard Filter does not work for filter type {1}"
+msgstr "الصف #{0}: عامل تصفية الحرف البديل لا يعمل مع نوع التصفية {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Filter type {1} needs {2} to be enabled"
+msgstr "الصف #{0}: يتطلب نوع التصفية {1} تفعيل {2}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Validate Filters"
+msgstr "التحقق من عوامل التصفية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Selected Letter Head '{0}' is invalid for '{1}' Report."
+msgstr "ترويسة الخطاب المحددة '{0}' غير صالحة للتقرير '{1}'."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Filters must be an object of field names and values"
+msgstr "يجب أن تكون عوامل التصفية كائنًا من أسماء الحقول وقيمها"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Unknown filters: {0}"
+msgstr "عوامل تصفية غير معروفة: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} needs a value for {1}"
+msgstr "يحتاج {0} إلى قيمة لـ {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} must be a list of values"
+msgstr "يجب أن يكون {0} قائمة من القيم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} must have a start and an end date"
+msgstr "يجب أن يكون لـ {0} تاريخ بداية وتاريخ نهاية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} must not start after its end date"
+msgstr "يجب ألا يبدأ {0} بعد تاريخ نهايته"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} must be a single value"
+msgstr "يجب أن يكون {0} قيمة واحدة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Filter {0} cannot be \"{1}\". It should be one of \"{2}\""
+msgstr "لا يمكن أن يكون عامل التصفية {0} \"{1}\". يجب أن يكون أحد \"{2}\""
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} must be 0 or 1"
+msgstr "يجب أن يكون {0} صفرًا أو 1"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} must be a valid {1}"
+msgstr "يجب أن يكون {0} {1} صالحًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Cannot modify a job of a disabled app"
+msgstr "لا يمكن تعديل مهمة تابعة لتطبيق معطّل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Row #{0}: Key {1} must start with a letter and contain only letters, digits and "
+"underscores"
+msgstr "الصف #{0}: يجب أن يبدأ المفتاح {1} بحرف وأن يحتوي على أحرف وأرقام وشرطات سفلية فقط"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Key {1} is a reserved name"
+msgstr "الصف #{0}: المفتاح {1} اسم محجوز"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: Key {1} is already set"
+msgstr "الصف #{0}: المفتاح {1} معيَّن بالفعل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Duplicate Key"
+msgstr "مفتاح مكرر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is required for API scripts that allow guests"
+msgstr "{0} مطلوب لنصوص API البرمجية التي تسمح للزوار"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Rate Limit Required"
+msgstr "حد المعدل مطلوب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Environment variable {0} is not set in this Server Script"
+msgstr "متغير البيئة {0} غير معيَّن في هذا النص البرمجي للخادم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Missing Environment Variable"
+msgstr "متغير بيئة مفقود"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Environment variable {0} has no saved value. Set it again in this Server Script"
+msgstr "متغير البيئة {0} ليست له قيمة محفوظة. عيّنه مرة أخرى في هذا النص البرمجي للخادم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Read environment variables as {0} in their Server Script"
+msgstr "اقرأ متغيرات البيئة بالشكل {0} في نصها البرمجي للخادم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Either a password reset key or old password is required."
+msgstr "مطلوب إما مفتاح إعادة تعيين كلمة المرور أو كلمة المرور القديمة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Missing Credentials"
+msgstr "بيانات اعتماد مفقودة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"New password cannot be the same as your current password. Please choose a different "
+"password."
+msgstr ""
+"لا يمكن أن تكون كلمة المرور الجديدة مثل كلمة مرورك الحالية. يرجى اختيار كلمة مرور "
+"مختلفة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "We could not create an account with the provided details."
+msgstr "لم نتمكن من إنشاء حساب بالبيانات المقدمة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Standard users can't be invited"
+msgstr "لا يمكن دعوة المستخدمين القياسيين"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Activity Log for {0}"
+msgstr "سجل النشاط لـ {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Role Permissions Activity Log"
+msgstr "سجل نشاط صلاحيات الأدوار"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No activity recorded yet."
+msgstr "لم يُسجَّل أي نشاط بعد."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Restored to standard permissions"
+msgstr "تمت الاستعادة إلى الصلاحيات القياسية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "View full log"
+msgstr "عرض السجل الكامل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "View Activity Log"
+msgstr "عرض سجل النشاط"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is not a customization doctype."
+msgstr "{0} ليس نوع مستند تخصيص."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} has no is_app_disabled column. Run bench migrate first."
+msgstr "لا يحتوي {0} على العمود is_app_disabled. شغّل bench migrate أولًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} must be a doctype name in a {1} filter."
+msgstr "يجب أن يكون {0} اسم نوع مستند في عامل تصفية {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"Export only customizations assigned to the selected module.<br><span class='text-"
+"muted'><strong>Note:</strong> You must set the <em>Module (for export)</em> field on "
+"Custom Field and Property Setter records before applying this filter.</span>"
+msgstr ""
+"تصدير التخصيصات المسندة إلى الوحدة المحددة فقط.<br><span class='text-"
+"muted'><strong>ملاحظة:</strong> يجب تعيين الحقل <em>الوحدة (للتصدير)</em> في سجلات "
+"الحقل المخصص ومُعيِّن الخصائص قبل تطبيق عامل التصفية هذا.</span>"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Customizations from other modules will be excluded."
+msgstr "ستُستبعد التخصيصات من الوحدات الأخرى."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Field not found: {0}"
+msgstr "الحقل غير موجود: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Fieldname is limited to {0} bytes ({1})"
+msgstr "اسم الحقل محدود بـ {0} بايت ({1})"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Fieldname is limited to {0} characters ({1})"
+msgstr "اسم الحقل محدود بـ {0} حرفًا ({1})"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Bulk Submission"
+msgstr "الترحيل المجمّع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Bulk Cancellation"
+msgstr "الإلغاء المجمّع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} must be a Date or Datetime field"
+msgstr "يجب أن يكون {0} حقل تاريخ أو تاريخ ووقت"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} must be a field that holds a value"
+msgstr "يجب أن يكون {0} حقلًا يحمل قيمة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Report Name is required to create a dashboard chart"
+msgstr "اسم التقرير مطلوب لإنشاء مخطط لوحة معلومات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Only the owner can convert a private template to public"
+msgstr "لا يمكن إلا للمالك تحويل قالب خاص إلى عام"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Not permitted to create {0}"
+msgstr "غير مسموح بإنشاء {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "A private template named {0} already exists for {1}"
+msgstr "يوجد بالفعل قالب خاص باسم {0} لـ {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "A public template named {0} already exists for {1}"
+msgstr "يوجد بالفعل قالب عام باسم {0} لـ {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Template data must be valid JSON"
+msgstr "يجب أن تكون بيانات القالب JSON صالحًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Template data must be a non-empty JSON object"
+msgstr "يجب أن تكون بيانات القالب كائن JSON غير فارغ"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is not a Select field in {1}"
+msgstr "{0} ليس حقل اختيار في {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Cannot edit Standard Number Cards"
+msgstr "لا يمكن تعديل بطاقات الأرقام القياسية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "You cannot create a number card from single DocTypes"
+msgstr "لا يمكنك إنشاء بطاقة أرقام من أنواع المستندات المفردة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is not a valid field for {1}"
+msgstr "{0} ليس حقلًا صالحًا لـ {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "A tag needs a name and cannot contain a comma"
+msgstr "يحتاج الوسم إلى اسم ولا يمكن أن يحتوي على فاصلة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Invalid Tag"
+msgstr "وسم غير صالح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Each app can be added only once"
+msgstr "لا يمكن إضافة كل تطبيق إلا مرة واحدة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Duplicate App"
+msgstr "تطبيق مكرر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "These apps are not installed: {0}"
+msgstr "هذه التطبيقات غير مثبتة: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "App Not Installed"
+msgstr "التطبيق غير مثبت"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Access must be one of private, group or public"
+msgstr "يجب أن يكون الوصول أحد: خاص أو مجموعة أو عام"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is not an enabled System User"
+msgstr "{0} ليس مستخدم نظام مفعّلًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Linked documents can only be ordered by standard fields"
+msgstr "لا يمكن ترتيب المستندات المرتبطة إلا حسب الحقول القياسية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You cannot sort by {0}"
+msgstr "لا يمكنك الفرز حسب {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Comment cannot be empty"
+msgstr "لا يمكن أن يكون التعليق فارغًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Cannot sort groups by {0}"
+msgstr "لا يمكن فرز المجموعات حسب {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Invalid aggregate {0}"
+msgstr "دالة تجميع غير صالحة {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Group by must be fieldnames including {0}"
+msgstr "يجب أن يكون التجميع حسب أسماء حقول تتضمن {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Bulk Deletion"
+msgstr "الحذف المجمّع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Deleting {0} of {1} ({2} failed)"
+msgstr "جارٍ حذف {0} من {1} (فشل {2})"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "An unexpected error occurred. Please contact your System Manager."
+msgstr "حدث خطأ غير متوقع. يرجى التواصل مع مدير النظام."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Failed to delete {0} documents"
+msgstr "فشل حذف {0} من المستندات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} of {1} documents could not be deleted"
+msgstr "تعذّر حذف {0} من أصل {1} من المستندات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "These documents are linked with other documents and cannot be deleted:"
+msgstr "هذه المستندات مرتبطة بمستندات أخرى ولا يمكن حذفها:"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Group By and aggregate fields can only use one child table, found: {0}"
+msgstr "لا يمكن لحقول التجميع والدوال التجميعية استخدام أكثر من جدول فرعي واحد، وُجد: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is not allowed to generate this report based on the permissions of {1}."
+msgstr "غير مسموح لـ {0} بإنشاء هذا التقرير بناءً على صلاحيات {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Notification Webhook URL is required for the Webhook channel"
+msgstr "رابط Webhook للإشعارات مطلوب لقناة Webhook"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Missing Webhook URL"
+msgstr "رابط Webhook مفقود"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} only accepts images"
+msgstr "{0} يقبل الصور فقط"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Method not found"
+msgstr "الدالة غير موجودة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "App {0} depends on {1}. Enable {1} first."
+msgstr "التطبيق {0} يعتمد على {1}. فعّل {1} أولًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "App frappe cannot be disabled"
+msgstr "لا يمكن تعطيل التطبيق frappe"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "App {0} is a dependency of {1}. Disable {1} first."
+msgstr "التطبيق {0} تابعية لـ {1}. عطّل {1} أولًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Dry run complete, nothing was removed from Site {0}"
+msgstr "اكتمل التشغيل التجريبي، لم يُحذف شيء من الموقع {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Test message"
+msgstr "رسالة تجريبية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Test message sent"
+msgstr "تم إرسال الرسالة التجريبية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Send Test Message"
+msgstr "إرسال رسالة تجريبية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Notification Webhook URL (Discord)"
+msgstr "رابط Webhook للإشعارات (Discord)"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Discord message truncated from {0} to 2000 characters"
+msgstr "تم اقتطاع رسالة Discord من {0} إلى 2000 حرف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Document link"
+msgstr "رابط المستند"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Unable to deliver the webhook notification."
+msgstr "تعذّر تسليم إشعار Webhook."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "400: Invalid Payload or User not found"
+msgstr "400: حمولة غير صالحة أو المستخدم غير موجود"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "403: Action Prohibited"
+msgstr "403: إجراء محظور"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "404: Channel not found"
+msgstr "404: القناة غير موجودة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "410: The Channel is Archived"
+msgstr "410: القناة مؤرشفة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "500: Rollup Error, Slack seems to be down"
+msgstr "500: خطأ في التجميع، يبدو أن Slack متوقف"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Retry queued. Reload to see the result."
+msgstr "تمت جدولة إعادة المحاولة. أعد التحميل لرؤية النتيجة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Only failed or exhausted requests can be retried"
+msgstr "لا يمكن إعادة محاولة إلا الطلبات الفاشلة أو المستنفدة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Cannot Retry"
+msgstr "لا يمكن إعادة المحاولة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Enable Webhook {0} to retry this request"
+msgstr "فعّل Webhook {0} لإعادة محاولة هذا الطلب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "A retry for this request is already queued"
+msgstr "إعادة محاولة هذا الطلب مجدولة بالفعل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} {1} has fields removed for reading and can't be saved."
+msgstr "أُزيلت حقول من {0} {1} لأغراض القراءة ولا يمكن حفظه."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Value cannot be less than {0} for"
+msgstr "لا يمكن أن تكون القيمة أقل من {0} لـ"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Value is too small"
+msgstr "القيمة صغيرة جدًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Value cannot be more than {0} for"
+msgstr "لا يمكن أن تكون القيمة أكبر من {0} لـ"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Value is too large"
+msgstr "القيمة كبيرة جدًا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Cannot change docstatus of non submittable doctype {0}"
+msgstr "لا يمكن تغيير حالة المستند لنوع مستند غير قابل للترحيل {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Virtual DocType {0} cannot be fetched in bulk."
+msgstr "لا يمكن جلب نوع المستند الافتراضي {0} بشكل مجمّع."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Single DocType {0} cannot be fetched in bulk."
+msgstr "لا يمكن جلب نوع المستند المفرد {0} بشكل مجمّع."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "limit cannot be None when limit_start is used"
+msgstr "لا يمكن أن يكون limit بلا قيمة عند استخدام limit_start"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No Workflow applies to this document"
+msgstr "لا ينطبق أي سير عمل على هذا المستند"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You cannot submit this document from workflow state {0}"
+msgstr "لا يمكنك ترحيل هذا المستند من حالة سير العمل {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You cannot cancel this document from workflow state {0}"
+msgstr "لا يمكنك إلغاء هذا المستند من حالة سير العمل {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "S3 blob migration failed. Check the storage log and rerun the migration."
+msgstr "فشل ترحيل الكائنات الثنائية إلى S3. راجع سجل التخزين وأعد تشغيل الترحيل."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "S3 Blob Migration Failed"
+msgstr "فشل ترحيل الكائنات الثنائية إلى S3"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "In the PDF, these classes are filled in on every page:"
+msgstr "في ملف PDF، تُملأ هذه الفئات في كل صفحة:"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Standard Letter Head can be updated in Developer Mode only."
+msgstr "لا يمكن تحديث ترويسة الخطاب القياسية إلا في وضع المطوّر."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Module is required when Standard is set to 'Yes'"
+msgstr "الوحدة مطلوبة عند تعيين القياسي إلى 'نعم'"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "A barcode built with Jinja was left out; add it again in the editor."
+msgstr "تم استبعاد رمز شريطي مبني بـ Jinja؛ أضفه مرة أخرى في المحرر."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is not a converted Print Designer format."
+msgstr "{0} ليس تنسيقًا محوَّلًا من مصمم الطباعة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} has no editor copy."
+msgstr "لا توجد نسخة محرر لـ {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Default for {0}"
+msgstr "الافتراضي لـ {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No row and column layout was saved, so rows were grouped by position."
+msgstr "لم يُحفظ تخطيط صفوف وأعمدة، لذا جُمعت الصفوف حسب موضعها."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The header or footer differs between pages; the first page's version was kept."
+msgstr "يختلف الرأس أو التذييل بين الصفحات؛ تم الإبقاء على نسخة الصفحة الأولى."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "A box border was left out; add it again in the editor."
+msgstr "تم استبعاد حد صندوق؛ أضفه مرة أخرى في المحرر."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "A column with no width was left out, as Print Designer did not print it."
+msgstr "تم استبعاد عمود بلا عرض، إذ لم يكن مصمم الطباعة يطبعه."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "A {0} element was left out."
+msgstr "تم استبعاد عنصر {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} is not a Print Designer format."
+msgstr "{0} ليس تنسيقًا من مصمم الطباعة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "A table with no child table selected was left out."
+msgstr "تم استبعاد جدول لم يُحدَّد له جدول فرعي."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Not a Print Designer Format"
+msgstr "ليس تنسيقًا من مصمم الطباعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Table column {0} has no field and was left out."
+msgstr "عمود الجدول {0} بلا حقل وتم استبعاده."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "The {0} barcode type was changed to CODE128."
+msgstr "تم تغيير نوع الرمز الشريطي {0} إلى CODE128."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Convert to Editor Format"
+msgstr "تحويل إلى تنسيق المحرر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Enter a Paper Width and Paper Height above 0 for a Custom paper size."
+msgstr "أدخل عرضًا وارتفاعًا للورق أكبر من 0 لحجم الورق المخصص."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Invalid Paper Size"
+msgstr "حجم ورق غير صالح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"{0} was the default print format for {1}. Since it is now disabled, it has been "
+"removed as the default."
+msgstr "كان {0} تنسيق الطباعة الافتراضي لـ {1}. وبما أنه معطّل الآن، فقد أُزيل كافتراضي."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Back to Form"
+msgstr "العودة إلى النموذج"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Print Designer can't render this format."
+msgstr "لا يستطيع مصمم الطباعة عرض هذا التنسيق."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Generate PDF in background"
+msgstr "إنشاء PDF في الخلفية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Files attached to {0} must be private"
+msgstr "يجب أن تكون الملفات المرفقة بـ {0} خاصة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Uploading"
+msgstr "جارٍ الرفع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You removed tag {0}"
+msgstr "أزلت الوسم {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} removed tag {1}"
+msgstr "أزال {0} الوسم {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You added tag {0}"
+msgstr "أضفت الوسم {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} added tag {1}"
+msgstr "أضاف {0} الوسم {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "using {0} via {1}"
+msgstr "باستخدام {0} عبر {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Attaching PDF..."
+msgstr "جارٍ إرفاق PDF..."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Attached {0}"
+msgstr "تم إرفاق {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The earlier PDF is protected, so it was kept."
+msgstr "ملف PDF السابق محمي، لذا تم الإبقاء عليه."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "With Letter Head"
+msgstr "مع ترويسة الخطاب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Change image"
+msgstr "تغيير الصورة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Upload image"
+msgstr "رفع صورة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Remove image"
+msgstr "إزالة الصورة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Attach PDF"
+msgstr "إرفاق PDF"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Save the document before attaching its PDF."
+msgstr "احفظ المستند قبل إرفاق ملف PDF الخاص به."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Unlink Auto Repeat"
+msgstr "فك ارتباط التكرار التلقائي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Save the document before unlinking its Auto Repeat."
+msgstr "احفظ المستند قبل فك ارتباط التكرار التلقائي الخاص به."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Remove the Auto Repeat link from this document?"
+msgstr "إزالة رابط التكرار التلقائي من هذا المستند؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"This DocType has been updated. Save or discard your changes, then reload the page to "
+"see the latest version."
+msgstr ""
+"تم تحديث نوع المستند هذا. احفظ تغييراتك أو تجاهلها، ثم أعد تحميل الصفحة لرؤية أحدث "
+"إصدار."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "DocType updated. Reloading…"
+msgstr "تم تحديث نوع المستند. جارٍ إعادة التحميل…"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Aggregate Function"
+msgstr "دالة التجميع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Aggregate fields from a child table need a Group By field from the same child table."
+msgstr "تحتاج حقول التجميع من جدول فرعي إلى حقل تجميع حسب من الجدول الفرعي نفسه."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Group By and aggregate fields can only use one child table."
+msgstr "لا يمكن لحقول التجميع حسب والدوال التجميعية استخدام أكثر من جدول فرعي واحد."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Minimum of {0}"
+msgstr "الحد الأدنى لـ {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Maximum of {0}"
+msgstr "الحد الأقصى لـ {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Results are Grouped by {0}"
+msgstr "النتائج مجمّعة حسب {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Confirm Sensitive Action"
+msgstr "تأكيد إجراء حساس"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "This is a sensitive action. Are you sure you want to continue?"
+msgstr "هذا إجراء حساس. هل أنت متأكد أنك تريد المتابعة؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Editing for"
+msgstr "التعديل لـ"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Switch to {0}? Your changes to this arrangement are not saved."
+msgstr "التبديل إلى {0}؟ لم تُحفظ تغييراتك على هذا الترتيب."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Discard your changes?"
+msgstr "تجاهل تغييراتك؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Save your changes?"
+msgstr "حفظ تغييراتك؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "You are leaving {0}, and your changes to it are not saved."
+msgstr "أنت تغادر {0}، ولم تُحفظ تغييراتك عليه."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Stay"
+msgstr "البقاء"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "this arrangement"
+msgstr "هذا الترتيب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Arranging the dock"
+msgstr "ترتيب شريط الإرساء"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Puts everyone back on the app's dock."
+msgstr "يعيد الجميع إلى شريط الإرساء الخاص بالتطبيق."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} of this app's modules are not on the dock, for anyone: {1}"
+msgstr "{0} من وحدات هذا التطبيق ليست على شريط الإرساء لأي أحد: {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "New item"
+msgstr "عنصر جديد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "There is already a module called {0}."
+msgstr "توجد بالفعل وحدة باسم {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Module Exists"
+msgstr "الوحدة موجودة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "A new module is added for everyone. Switch to For everyone to add {0}."
+msgstr "تُضاف الوحدة الجديدة للجميع. بدّل إلى للجميع لإضافة {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Not on This Dock"
+msgstr "ليست على شريط الإرساء هذا"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "the {0} dock"
+msgstr "شريط الإرساء {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "the dock"
+msgstr "شريط الإرساء"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "New module"
+msgstr "وحدة جديدة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Brings every entry back."
+msgstr "يعيد جميع الإدخالات."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Toggle {0}"
+msgstr "تبديل {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "the {0} sidebar"
+msgstr "الشريط الجانبي {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Removes site and personal changes."
+msgstr "يزيل تغييرات الموقع والتغييرات الشخصية."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Add link or section"
+msgstr "إضافة رابط أو قسم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Go back to {0}."
+msgstr "العودة إلى {0}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "just for me"
+msgstr "لي فقط"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "for everyone"
+msgstr "للجميع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Nest its entries under it."
+msgstr "ضع إدخالاته تحته."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Empty keeps the inherited one."
+msgstr "الفارغ يُبقي على الموروث."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Edit Link"
+msgstr "تعديل الرابط"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Its look is set by the layer that holds it."
+msgstr "يحدد مظهره الطبقةُ التي تحتويه."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Opens {0}: {1}"
+msgstr "يفتح {0}: {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "A label is required."
+msgstr "التسمية مطلوبة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "for {0}"
+msgstr "لـ {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Download Report as CSV"
+msgstr "تنزيل التقرير بصيغة CSV"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Default Order"
+msgstr "الترتيب الافتراضي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Name A to Z"
+msgstr "الاسم من أ إلى ي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Name Z to A"
+msgstr "الاسم من ي إلى أ"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Req"
+msgstr "إلزامي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "RO"
+msgstr "للقراءة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Toggle Hidden"
+msgstr "تبديل الإخفاء"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Toggle Required"
+msgstr "تبديل الإلزام"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Toggle Read Only"
+msgstr "تبديل القراءة فقط"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No fields yet. Set a Document Type and click Sync Fields."
+msgstr "لا توجد حقول بعد. عيّن نوع المستند وانقر على مزامنة الحقول."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Click a field to edit its layout overrides"
+msgstr "انقر على حقل لتعديل تجاوزات تخطيطه"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "No records to preview yet"
+msgstr "لا توجد سجلات للمعاينة بعد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Viewing {0}. Editing is off."
+msgstr "عرض {0}. التعديل متوقف."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "PDF standard"
+msgstr "معيار PDF"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Global variables"
+msgstr "المتغيرات العامة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Set them with {0}. Every HTML block in this format can use them."
+msgstr "عيّنها باستخدام {0}. يمكن لكل كتلة HTML في هذا التنسيق استخدامها."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Label color"
+msgstr "لون التسمية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Value color"
+msgstr "لون القيمة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Margins (mm)"
+msgstr "الهوامش (مم)"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Text or {fieldname}"
+msgstr "نص أو {fieldname}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Image URL"
+msgstr "رابط الصورة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Blank column"
+msgstr "عمود فارغ"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "As in Print Settings"
+msgstr "كما في إعدادات الطباعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Every page"
+msgstr "كل صفحة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "First page only"
+msgstr "الصفحة الأولى فقط"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Last page only"
+msgstr "الصفحة الأخيرة فقط"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Every page but the first"
+msgstr "كل صفحة عدا الأولى"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Show on"
+msgstr "الإظهار في"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "No header in {0}, click to add one"
+msgstr "لا يوجد رأس في {0}، انقر لإضافة واحد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "No footer in {0}, click to add one"
+msgstr "لا يوجد تذييل في {0}، انقر لإضافة واحد"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "File content does not match its extension"
+msgstr "محتوى الملف لا يطابق امتداده"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Unknown storage driver: {0}"
+msgstr "برنامج تخزين غير معروف: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "batch_size must be greater than zero"
+msgstr "يجب أن يكون batch_size أكبر من صفر"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "The S3 storage prefix may only contain letters, digits, '-', '_' and '.'"
+msgstr "لا يمكن أن تحتوي بادئة تخزين S3 إلا على أحرف وأرقام و'-' و'_' و'.'"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "The S3 storage driver requires a {0} in {1}"
+msgstr "يتطلب برنامج تخزين S3 وجود {0} في {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "The S3 storage driver requires the {0} package. Install it with: {1}"
+msgstr "يتطلب برنامج تخزين S3 الحزمة {0}. ثبّتها باستخدام: {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Checksum mismatch"
+msgstr "عدم تطابق المجموع الاختباري"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "File Storage v2 is not enabled for this site"
+msgstr "تخزين الملفات الإصدار 2 غير مفعّل لهذا الموقع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Invalid upload id"
+msgstr "معرّف رفع غير صالح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Upload session not found or expired"
+msgstr "جلسة الرفع غير موجودة أو منتهية الصلاحية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "This upload session expects a direct upload, not chunks"
+msgstr "تتوقع جلسة الرفع هذه رفعًا مباشرًا، لا أجزاء"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Invalid chunk offset"
+msgstr "إزاحة جزء غير صالحة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Upload exceeds the declared file size"
+msgstr "يتجاوز الرفع حجم الملف المعلن"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Upload session has no data"
+msgstr "لا توجد بيانات في جلسة الرفع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "QR code to scan with your authenticator app"
+msgstr "رمز QR للمسح بتطبيق المصادقة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Can't scan the code?"
+msgstr "لا يمكنك مسح الرمز؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Enter this setup key manually:"
+msgstr "أدخل مفتاح الإعداد هذا يدويًا:"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Authorize App"
+msgstr "تفويض التطبيق"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} wants to connect to your account"
+msgstr "يريد {0} الاتصال بحسابك"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Full name"
+msgstr "الاسم الكامل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Profile photo"
+msgstr "صورة الملف الشخصي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "This lets {0}:"
+msgstr "يتيح هذا لـ {0}:"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "See your profile details:"
+msgstr "رؤية تفاصيل ملفك الشخصي:"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Read and change your data on this site"
+msgstr "قراءة بياناتك وتغييرها على هذا الموقع"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Have an account? Sign in"
+msgstr "لديك حساب؟ سجّل الدخول"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Backup requested only for DocType(s) held in the log database: {0}. Log DocTypes are "
+"not included in site backups, so there is nothing to back up."
+msgstr ""
+"طُلب النسخ الاحتياطي فقط لأنواع مستندات موجودة في قاعدة بيانات السجلات: {0}. لا "
+"تُضمَّن أنواع مستندات السجلات في النسخ الاحتياطية للموقع، لذا لا يوجد ما يُنسخ "
+"احتياطيًا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Backup requested for unknown DocType(s): {0}. Check for typos or use the exact "
+"DocType name (case-sensitive). Aborting to avoid taking a full backup instead of the "
+"requested subset."
+msgstr ""
+"طُلب النسخ الاحتياطي لأنواع مستندات غير معروفة: {0}. تحقق من الأخطاء الإملائية أو "
+"استخدم الاسم الدقيق لنوع المستند (مع مراعاة حالة الأحرف). تم الإيقاف لتجنب أخذ نسخة "
+"احتياطية كاملة بدلًا من المجموعة المطلوبة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} {1} must be a group node"
+msgstr "يجب أن يكون {0} {1} عقدة مجموعة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Invalid Parent"
+msgstr "أصل غير صالح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Cannot merge a node into its own descendants"
+msgstr "لا يمكن دمج عقدة في العقد المتفرعة منها"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"This Office 365 Social Login Key is not restricted to a specific tenant. Set a Tenant"
+" ID, or enable 'Trust Any Tenant' if you intend to allow sign-in from any "
+"organization."
+msgstr ""
+"مفتاح تسجيل الدخول الاجتماعي Office 365 هذا غير مقيَّد بمستأجر محدد. عيّن معرّف "
+"المستأجر، أو فعّل 'الوثوق بأي مستأجر' إذا كنت تنوي السماح بتسجيل الدخول من أي مؤسسة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "This Microsoft account does not belong to the expected organization."
+msgstr "حساب Microsoft هذا لا ينتمي إلى المؤسسة المتوقعة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Unexpected error while optimizing one image in PDF"
+msgstr "خطأ غير متوقع أثناء تحسين إحدى الصور في ملف PDF"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Failed to optimize PDF: {0}"
+msgstr "فشل تحسين ملف PDF: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Unexpected error while optimizing PDF"
+msgstr "خطأ غير متوقع أثناء تحسين ملف PDF"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "You are not allowed to perform bulk actions."
+msgstr "غير مسموح لك بتنفيذ الإجراءات المجمّعة."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "The global variables of this print format could not be set: {0}"
+msgstr "تعذّر تعيين المتغيرات العامة لتنسيق الطباعة هذا: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid ""
+"A PDF/A file cannot be password protected. Print it without a password or clear the "
+"PDF Standard of this Print Format."
+msgstr ""
+"لا يمكن حماية ملف PDF/A بكلمة مرور. اطبعه دون كلمة مرور أو امسح معيار PDF لتنسيق "
+"الطباعة هذا."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "PDF Standard"
+msgstr "معيار PDF"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "This document cannot be printed as {0}: {1}"
+msgstr "لا يمكن طباعة هذا المستند بصيغة {0}: {1}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Environment variables are only available in Server Scripts"
+msgstr "متغيرات البيئة متاحة فقط في النصوص البرمجية للخادم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Environment Variables Unavailable"
+msgstr "متغيرات البيئة غير متاحة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "{0} has no field to identify the user by. Tried: {1}."
+msgstr "لا يحتوي {0} على حقل لتحديد المستخدم. تمت تجربة: {1}."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Invalid Personal Data Deletion Configuration"
+msgstr "إعداد حذف البيانات الشخصية غير صالح"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Data deletion is incomplete for: {0}"
+msgstr "حذف البيانات غير مكتمل لـ: {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Personal Data Deletion Failed"
+msgstr "فشل حذف البيانات الشخصية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "No user has the email {0}"
+msgstr "لا يوجد مستخدم بالبريد الإلكتروني {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Default Role must be an enabled role without desk access"
+msgstr "يجب أن يكون الدور الافتراضي دورًا مفعّلًا دون وصول إلى المكتب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "You have already submitted a response to this form"
+msgstr "لقد أرسلت ردًا على هذا النموذج بالفعل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Slide {0}"
+msgstr "الشريحة {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Workflow {0} on {1} uses the state field {2}. Every active workflow of a doctype must"
+" use the same field."
+msgstr ""
+"يستخدم سير العمل {0} على {1} حقل الحالة {2}. يجب أن تستخدم جميع مسارات سير العمل "
+"النشطة لنوع المستند الحقل نفسه."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid ""
+"Workflow {0} has the same priority and can govern the same {1}. Narrow the conditions"
+" of either workflow, or give them different priorities."
+msgstr ""
+"سير العمل {0} له الأولوية نفسها ويمكن أن يحكم {1} نفسه. ضيّق شروط أحد مسارَي سير "
+"العمل، أو امنحهما أولويتين مختلفتين."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Workflow must have atleast one state and transition"
+msgstr "يجب أن يحتوي سير العمل على حالة وانتقال واحد على الأقل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Row #{0}: {1} is required"
+msgstr "الصف #{0}: {1} مطلوب"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Let's set up your account."
+msgstr "لنُعِدّ حسابك."
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Sign in with password"
+msgstr "تسجيل الدخول بكلمة المرور"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Sign in with LDAP"
+msgstr "تسجيل الدخول عبر LDAP"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Sign in with email link"
+msgstr "تسجيل الدخول عبر رابط البريد الإلكتروني"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgid "Sign in with {0}"
+msgstr "تسجيل الدخول باستخدام {0}"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Pass a print format, or use frappe.get_print() for the default print."
+msgstr "مرّر تنسيق طباعة، أو استخدم frappe.get_print() للطباعة الافتراضية."
+

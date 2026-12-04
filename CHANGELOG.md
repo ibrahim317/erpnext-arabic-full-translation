@@ -45,6 +45,15 @@
   form templates (Save as Template), the Print Designer migration page, the
   background tasks panel and new validation messages, plus a few ERPNext stock
   entry and HRMS profile strings.
+- **1,340 develop strings translated ahead of the next release** (frappe
+  develop 955ec58: 351, erpnext develop f08d20b: 989; hrms develop had none
+  missing). ERPNext's share is mostly the new manufacturing screens (Plant
+  Builder, process stages and formulas, Production Plan scheduling, the Shop
+  Floor and operator view), the redesigned Payment Entry, bulk payments,
+  financial report formulas and the inline Serial / Batch editor. Frappe adds
+  the Print Designer converter, the dock and sidebar editor, file storage v2,
+  OAuth app authorization and new filter validation. They resolve by msgid
+  as soon as a site runs that code.
 - **Employee CTC Break-up**: the period cards (Monthly CTC, Monthly Gross Pay,
   Monthly Net Pay, and the other payroll frequencies) are built at runtime and
   are now translated. The row labels, the appraisal chart legend and the
