@@ -5607,6 +5607,10 @@ msgid "Action if Quality Inspection is rejected"
 msgstr "الإجراء في حال رفض فحص الجودة"
 
 #. source: erpnext
+msgid "Action if Same Rate is Not Maintained Throughout  Internal Transaction"
+msgstr "الإجراء في حال عدم الحفاظ على السعر نفسه طوال المعاملة الداخلية"
+
+#. source: erpnext
 msgid "Action if Same Rate is Not Maintained Throughout Sales Cycle"
 msgstr "الإجراء إذا لم يتم الحفاظ على نفس السعر طوال دورة المبيعات"
 
@@ -7350,6 +7354,10 @@ msgid "Adjust Allocation"
 msgstr "تعديل التخصيص"
 
 #. source: erpnext
+msgid "Adjust Qty"
+msgstr "تعديل الكمية"
+
+#. source: erpnext
 msgid "Adjusted By"
 msgstr "عُدِّل بواسطة"
 
@@ -8906,6 +8914,10 @@ msgstr "السماح للمستخدم بتحرير سعر قائمة الأسع�
 #. source: erpnext
 msgid "Allow User to Edit Rate"
 msgstr "السماح للمستخدم بتعديل السعر"
+
+#. source: erpnext
+msgid "Allow User to Edit Warehouse"
+msgstr "السماح للمستخدم بتعديل المستودع"
 
 #. source: hrms
 msgid "Allow Users"
@@ -13731,6 +13743,10 @@ msgstr "إضافة الصنف المصفّى إلى السلة تلقائيًا"
 msgid "Automatically Add Taxes and Charges from Item Tax Template"
 msgstr "إضافة الضرائب والرسوم تلقائيا من قالب الضريبة الصنف"
 
+#. source: erpnext
+msgid "Automatically Add Taxes from Taxes and Charges Template"
+msgstr "إضافة الضرائب تلقائيًا من قالب الضرائب والرسوم"
+
 #. source: frappe
 msgid "Automatically Assign Documents to Users"
 msgstr "إسناد المستندات إلى المستخدمين تلقائيًا"
@@ -14422,6 +14438,10 @@ msgstr "تقرير مخزون قائمة المواد"
 #. source: erpnext
 msgid "BOM Tree"
 msgstr "شجرة قائمة المواد"
+
+#. source: erpnext
+msgid "BOM UOM"
+msgstr "وحدة قياس قائمة المواد"
 
 #. source: erpnext
 msgid "BOM Update Batch"
@@ -23904,7 +23924,7 @@ msgstr "تكلفة الأصناف المستهلكة"
 
 #. source: erpnext
 msgid "Consumed Qty"
-msgstr "تستهلك الكمية"
+msgstr "الكمية المستهلكة"
 
 #. source: erpnext
 #, python-brace-format
@@ -30139,6 +30159,10 @@ msgid "Deliver (Dropship)"
 msgstr "تسليم (شحن مباشر)"
 
 #. source: erpnext
+msgid "Deliver Scrap Items"
+msgstr "تسليم أصناف الخردة"
+
+#. source: erpnext
 msgid "Deliver secondary Items"
 msgstr "تسليم الأصناف الثانوية"
 
@@ -33045,6 +33069,10 @@ msgid "Driving License Category"
 msgstr "رخصة قيادة الفئة"
 
 #. source: erpnext
+msgid "Drop Procedures"
+msgstr "حذف الإجراءات المخزنة"
+
+#. source: erpnext
 msgid "Drop Ship"
 msgstr "شحن مباشر"
 
@@ -34933,7 +34961,7 @@ msgstr "البريد الإلكتروني للموظف"
 msgid "Employee Emails"
 msgstr "رسائل البريد الإلكتروني للموظفين"
 
-#. source: hrms
+#. source: erpnext
 msgid "Employee Exit"
 msgstr "إنهاء خدمة الموظف"
 
@@ -42057,6 +42085,10 @@ msgid "Forecast Demand"
 msgstr "توقعات الطلب"
 
 #. source: erpnext
+msgid "Forecast Qty"
+msgstr "الكمية المتوقعة"
+
+#. source: erpnext
 msgid "Forecast: cost to date ÷ % complete, drawn to the expected end date"
 msgstr "التوقع: التكلفة حتى تاريخه ÷ نسبة الإنجاز، ممتدة حتى تاريخ الانتهاء المتوقع"
 
@@ -48492,7 +48524,7 @@ msgstr "في المصدر"
 
 #. source: erpnext
 msgid "In stock"
-msgstr "في المخزن"
+msgstr "متوفر في المخزون"
 
 #. source: frappe
 msgid "In the PDF, these classes are filled in on every page:"
@@ -49825,6 +49857,10 @@ msgstr "مرجع المبيعات الداخلية مفقود"
 #. source: frappe
 msgid "Internal Server Error"
 msgstr "خطأ في الخادم الداخلي"
+
+#. source: erpnext
+msgid "Internal Supplier Accounting"
+msgstr "محاسبة المورد الداخلي"
 
 #. source: erpnext
 msgid "Internal Supplier Already Exists"
@@ -53517,7 +53553,7 @@ msgstr "الصنف {0} يجب أن يكون صنف التعاقد الفرعي"
 #. source: erpnext
 #, python-brace-format
 msgid "Item {0} must be a non-stock item"
-msgstr "الصنف {0} يجب ألا يكون صنف مخزن"
+msgstr "يجب أن يكون الصنف {0} صنفًا غير مخزني"
 
 #. source: erpnext
 #, python-brace-format
@@ -57966,6 +58002,10 @@ msgid "Maintain Asset"
 msgstr "صيانة الأصل"
 
 #. source: erpnext
+msgid "Maintain Same Rate Throughout Internal Transaction"
+msgstr "الحفاظ على السعر نفسه طوال المعاملة الداخلية"
+
+#. source: erpnext
 msgid "Maintain Same Rate Throughout Sales Cycle"
 msgstr "الحفاظ على نفس معدل خلال دورة المبيعات"
 
@@ -58095,7 +58135,7 @@ msgstr "نوع الصيانة"
 
 #. source: frappe
 msgid "Maintenance User"
-msgstr "عضو الصيانة"
+msgstr "مستخدم الصيانة"
 
 #. source: erpnext
 msgid "Maintenance Visit"
@@ -58153,6 +58193,10 @@ msgstr "أنشئ قيد اهلاك"
 #. source: erpnext
 msgid "Make Difference Entry"
 msgstr "إنشاء قيد الفرق"
+
+#. source: erpnext
+msgid "Make Lead Time"
+msgstr "إنشاء مدة توريد الصنف"
 
 #. source: erpnext
 msgid "Make Manufacture Entry"
@@ -68795,6 +68839,14 @@ msgstr ""
 "أُدرج إنشاء مخزون أول المدة في قائمة الانتظار وسيُنشأ في الخلفية. يُرجى مراجعة جرد "
 "المخزون بعد قليل."
 
+#. source: erpnext
+msgid ""
+"Opening stock creation has been queued and will be created in the background. Please "
+"check the stock entry after some time."
+msgstr ""
+"تم وضع إنشاء مخزون أول المدة في قائمة الانتظار وسيُنشأ في الخلفية. يرجى التحقق من قيد"
+" المخزون بعد قليل."
+
 #. source: hrms
 msgid "Openings, applicants and offers for each designation in a staffing plan."
 msgstr "الشواغر والمتقدمون والعروض لكل مسمى وظيفي في خطة التوظيف."
@@ -78243,6 +78295,10 @@ msgstr "مشكلة"
 msgid "Procedure"
 msgstr "إجراء"
 
+#. source: erpnext
+msgid "Procedures dropped"
+msgstr "تم حذف الإجراءات المخزنة"
+
 #. source: frappe
 msgid "Proceed"
 msgstr "متابعة"
@@ -78891,7 +78947,7 @@ msgstr "تحديث المشروع."
 
 #. source: erpnext
 msgid "Project User"
-msgstr "عضو المشروع"
+msgstr "مستخدم المشروع"
 
 #. source: erpnext
 msgid "Project Value"
@@ -78977,7 +79033,7 @@ msgstr "إعداد المشاريع"
 
 #. source: erpnext
 msgid "Projects User"
-msgstr "عضو المشاريع"
+msgstr "مستخدم المشاريع"
 
 #. source: frappe
 msgid "Promise that fails"
@@ -79706,7 +79762,7 @@ msgstr "وقت الشراء"
 
 #. source: frappe
 msgid "Purchase User"
-msgstr "عضو الشراء"
+msgstr "مستخدم المشتريات"
 
 #. source: erpnext
 msgid "Purchase Value"
@@ -81073,6 +81129,10 @@ msgstr "يقيّم أداء المورد بمرور الوقت وفق معايي
 #. source: erpnext
 msgid "Rates and thresholds for tax withheld on payments, like TDS."
 msgstr "النسب والحدود الدنيا للضريبة المستقطعة من المدفوعات، مثل TDS."
+
+#. source: erpnext
+msgid "Rates cannot be modified for quoted items"
+msgstr "لا يمكن تعديل الأسعار للأصناف المسعّرة"
 
 #. source: hrms
 msgid "Rating"
@@ -91182,7 +91242,7 @@ msgstr "تكرار تحديث المبيعات في الشركة والمشرو�
 
 #. source: frappe
 msgid "Sales User"
-msgstr "عضو المبيعات"
+msgstr "مستخدم المبيعات"
 
 #. source: erpnext
 msgid "Sales Value"
@@ -92087,6 +92147,10 @@ msgstr "اسم صنف الخردة"
 #. source: erpnext
 msgid "Scrap Items"
 msgstr "أصناف الخردة"
+
+#. source: erpnext
+msgid "Scrap Items Generated"
+msgstr "أصناف الخردة الناتجة"
 
 #. source: erpnext
 msgid "Scrap Material Cost"
@@ -100303,7 +100367,7 @@ msgstr "المخزون المتاح"
 
 #. source: erpnext
 msgid "Stock Items"
-msgstr "أصناف المخزن"
+msgstr "أصناف المخزون"
 
 #. source: erpnext
 msgid "Stock Ledger"
@@ -100371,7 +100435,7 @@ msgstr "خصوم المخزون"
 
 #. source: erpnext
 msgid "Stock Manager"
-msgstr "مدير المخزن"
+msgstr "مدير المخزون"
 
 #. source: erpnext
 msgid "Stock Movement"
@@ -100557,7 +100621,7 @@ msgstr "تحديث المخزون غير مسموح به"
 
 #. source: erpnext
 msgid "Stock User"
-msgstr "عضو المخزن"
+msgstr "مستخدم المخزون"
 
 #. source: erpnext
 msgid "Stock Validations"
@@ -101318,11 +101382,15 @@ msgstr "عدد الطلبات الواردة من الباطن"
 
 #. source: erpnext
 msgid "Subcontracting Inward Order Item"
-msgstr "صنف طلب داخلي للتعاقد من الباطن"
+msgstr "صنف أمر تعاقد وارد من الباطن"
 
 #. source: erpnext
 msgid "Subcontracting Inward Order Received Item"
 msgstr "صنف تم استلامه من الباطن"
+
+#. source: erpnext
+msgid "Subcontracting Inward Order Scrap Item"
+msgstr "صنف خردة أمر تعاقد وارد من الباطن"
 
 #. source: erpnext
 msgid "Subcontracting Inward Order Secondary Item"
@@ -101335,6 +101403,10 @@ msgstr "صنف خدمة طلب داخلي للتعاقد من الباطن"
 #. source: erpnext
 msgid "Subcontracting Inward Order Summary"
 msgstr "ملخص أوامر التعاقد الواردة من الباطن"
+
+#. source: erpnext
+msgid "Subcontracting Inward Settings"
+msgstr "إعدادات التعاقد الوارد من الباطن"
 
 #. source: erpnext
 msgid "Subcontracting Order"
@@ -115272,6 +115344,14 @@ msgid "Use Legacy (Client side) Reactivity"
 msgstr "استخدام التفاعلية القديمة (من جانب العميل)"
 
 #. source: erpnext
+msgid "Use Legacy Budget Controller"
+msgstr "استخدام وحدة تحكم الميزانية القديمة"
+
+#. source: erpnext
+msgid "Use Legacy Controller For Period Closing Voucher"
+msgstr "استخدام وحدة التحكم القديمة لقيد إقفال الفترة"
+
+#. source: erpnext
 msgid "Use Multi-Level BOM"
 msgstr "استخدام قائمة مواد متعددة المستويات"
 
@@ -116234,6 +116314,10 @@ msgstr "التحقق من صحة الحضور"
 #. source: erpnext
 msgid "Validate Components and Quantities Per BOM"
 msgstr "التحقق من المكونات والكميات لكل قائمة مواد"
+
+#. source: erpnext
+msgid "Validate Consumed Qty (as per BOM)"
+msgstr "التحقق من الكمية المستهلكة (حسب قائمة المواد)"
 
 #. source: frappe
 msgid "Validate Field"
@@ -117955,7 +118039,7 @@ msgstr "تحذير: تم تغيير الحساب للمستودع"
 #. source: erpnext
 #, python-brace-format
 msgid "Warning: Another {0} # {1} exists against stock entry {2}"
-msgstr "تحذير: {0} أخر # {1} موجود في مدخل المخزن {2}"
+msgstr "تحذير: يوجد {0} آخر برقم {1} مقابل قيد المخزون {2}"
 
 #. source: frappe
 #, python-brace-format

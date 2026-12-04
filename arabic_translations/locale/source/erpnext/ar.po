@@ -4189,9 +4189,8 @@ msgstr "الإجراء إذا تجاوزت الميزانية السنوية ا�
 #. Label of the maintain_same_rate_action (Select) field in DocType 'Accounts
 #. Settings'
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
-#, fuzzy
 msgid "Action if Same Rate is Not Maintained Throughout  Internal Transaction"
-msgstr "الإجراء في حال عدم الحفاظ على نفس السعر طوال المعاملة الداخلية"
+msgstr "الإجراء في حال عدم الحفاظ على السعر نفسه طوال المعاملة الداخلية"
 
 #. Label of the maintain_same_rate_action (Select) field in DocType 'Selling
 #. Settings'
@@ -5046,9 +5045,8 @@ msgstr "العنوان المستخدم لتحديد فئة الضريبة في 
 
 #. Label of the adjust_qty (Float) field in DocType 'Sales Forecast Item'
 #: erpnext/manufacturing/doctype/sales_forecast_item/sales_forecast_item.json
-#, fuzzy
 msgid "Adjust Qty"
-msgstr "كمية خارجة"
+msgstr "تعديل الكمية"
 
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.js:1130
 msgid "Adjustment Against"
@@ -6073,9 +6071,8 @@ msgstr "السماح للمستخدم بتعديل السعر"
 
 #. Label of the allow_warehouse_change (Check) field in DocType 'POS Profile'
 #: erpnext/accounts/doctype/pos_profile/pos_profile.json
-#, fuzzy
 msgid "Allow User to Edit Warehouse"
-msgstr "السماح للمستخدم بتعديل السعر"
+msgstr "السماح للمستخدم بتعديل المستودع"
 
 #. Label of the allow_different_uom (Check) field in DocType 'Item Variant
 #. Settings'
@@ -8208,9 +8205,8 @@ msgstr "إضافة الضرائب والرسوم تلقائيا من قالب ا
 #. Label of the add_taxes_from_taxes_and_charges_template (Check) field in
 #. DocType 'Accounts Settings'
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
-#, fuzzy
 msgid "Automatically Add Taxes from Taxes and Charges Template"
-msgstr "إضافة الضرائب والرسوم تلقائيا من قالب الضريبة البند"
+msgstr "إضافة الضرائب تلقائيًا من قالب الضرائب والرسوم"
 
 #. Label of the create_new_batch (Check) field in DocType 'Item'
 #: erpnext/stock/doctype/item/item.json
@@ -8691,7 +8687,6 @@ msgid "BOM Tree"
 msgstr "شجرة قائمة المواد"
 
 #: erpnext/manufacturing/report/bom_stock_report/bom_stock_report.py:27
-#, fuzzy
 msgid "BOM UOM"
 msgstr "وحدة قياس قائمة المواد"
 
@@ -13349,7 +13344,7 @@ msgstr "تكلفة الأصناف المستهلكة"
 #: erpnext/subcontracting/doctype/subcontracting_order_supplied_item/subcontracting_order_supplied_item.json
 #: erpnext/subcontracting/doctype/subcontracting_receipt_supplied_item/subcontracting_receipt_supplied_item.json
 msgid "Consumed Qty"
-msgstr "تستهلك الكمية"
+msgstr "الكمية المستهلكة"
 
 #: erpnext/manufacturing/doctype/work_order/work_order.py:1732
 #, python-brace-format
@@ -17012,9 +17007,8 @@ msgstr "خيارات المحدد"
 
 #. Label of the deliver_scrap_items (Check) field in DocType 'Selling Settings'
 #: erpnext/selling/doctype/selling_settings/selling_settings.json
-#, fuzzy
 msgid "Deliver Scrap Items"
-msgstr "الحصول على أصناف الخردة"
+msgstr "تسليم أصناف الخردة"
 
 #. Option for the 'Status' (Select) field in DocType 'Purchase Order'
 #. Option for the 'Status' (Select) field in DocType 'Serial No'
@@ -18602,9 +18596,8 @@ msgstr "رخصة قيادة الفئة"
 #. Label of the drop_ar_procedures (Button) field in DocType 'Accounts
 #. Settings'
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
-#, fuzzy
 msgid "Drop Procedures"
-msgstr "شجرة الإجراءات"
+msgstr "حذف الإجراءات المخزنة"
 
 #. Label of the drop_ship (Section Break) field in DocType 'POS Invoice Item'
 #. Label of the drop_ship (Section Break) field in DocType 'Sales Invoice Item'
@@ -19189,7 +19182,6 @@ msgstr "المستوى التعليمي للموظف"
 
 #. Label of the exit (Tab Break) field in DocType 'Employee'
 #: erpnext/setup/doctype/employee/employee.json
-#, fuzzy
 msgid "Employee Exit"
 msgstr "إنهاء خدمة الموظف"
 
@@ -21541,9 +21533,8 @@ msgstr "توقعات الطلب"
 
 #. Label of the forecast_qty (Float) field in DocType 'Sales Forecast Item'
 #: erpnext/manufacturing/doctype/sales_forecast_item/sales_forecast_item.json
-#, fuzzy
 msgid "Forecast Qty"
-msgstr "توقعات"
+msgstr "الكمية المتوقعة"
 
 #. Label of the foreign_trade_details (Section Break) field in DocType 'Item'
 #: erpnext/stock/doctype/item/item.json
@@ -24362,7 +24353,7 @@ msgstr "في الصف {0} من خانات حجز المواعيد: يجب أن �
 
 #: erpnext/templates/includes/products_as_grid.html:18
 msgid "In stock"
-msgstr "في المخزن"
+msgstr "متوفر في المخزون"
 
 #: erpnext/accounts/doctype/loyalty_program/loyalty_program.js:12
 msgid ""
@@ -25185,9 +25176,8 @@ msgstr "مرجع المبيعات الداخلية مفقود"
 #. Label of the internal_supplier_section (Section Break) field in DocType
 #. 'Supplier'
 #: erpnext/buying/doctype/supplier/supplier.json
-#, fuzzy
 msgid "Internal Supplier Accounting"
-msgstr "مورد داخلي"
+msgstr "محاسبة المورد الداخلي"
 
 #: erpnext/buying/doctype/supplier/supplier.py:181
 #, python-brace-format
@@ -27692,7 +27682,7 @@ msgstr "الصنف {0} يجب أن يكون صنف التعاقد الفرعي"
 #: erpnext/assets/doctype/asset/asset.py:349
 #, python-brace-format
 msgid "Item {0} must be a non-stock item"
-msgstr "الصنف {0} يجب ألا يكون صنف مخزن"
+msgstr "يجب أن يكون الصنف {0} صنفًا غير مخزني"
 
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:1482
 #, python-brace-format
@@ -29209,9 +29199,8 @@ msgstr "صيانة الأصل"
 #. Label of the maintain_same_internal_transaction_rate (Check) field in
 #. DocType 'Accounts Settings'
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
-#, fuzzy
 msgid "Maintain Same Rate Throughout Internal Transaction"
-msgstr "حافظ على نفس السعر طوال دورة الشراء"
+msgstr "الحفاظ على السعر نفسه طوال المعاملة الداخلية"
 
 #. Label of the maintain_same_sales_rate (Check) field in DocType 'Selling
 #. Settings'
@@ -29444,9 +29433,8 @@ msgid "Make Difference Entry"
 msgstr "إنشاء قيد الفرق"
 
 #: erpnext/stock/doctype/item/item.js:591
-#, fuzzy
 msgid "Make Lead Time"
-msgstr "المهلة"
+msgstr "إنشاء مدة توريد الصنف"
 
 #. Label of the make_payment_via_journal_entry (Check) field in DocType
 #. 'Accounts Settings'
@@ -33160,13 +33148,10 @@ msgid "Opening and Closing"
 msgstr "افتتاح واختتام"
 
 #: erpnext/stock/doctype/item/item.py:191
-#, fuzzy
 msgid ""
 "Opening stock creation has been queued and will be created in the background. Please "
 "check the stock entry after some time."
-msgstr ""
-"تم وضع إنشاء المخزون الافتتاحي في قائمة الانتظار وسيُنشأ في الخلفية. يرجى التحقق من "
-"قيد المخزون بعد قليل."
+msgstr "تم وضع إنشاء مخزون أول المدة في قائمة الانتظار وسيُنشأ في الخلفية. يرجى التحقق من قيد المخزون بعد قليل."
 
 #. Label of the operating_component (Link) field in DocType 'Workstation Cost'
 #: erpnext/manufacturing/doctype/workstation_cost/workstation_cost.json
@@ -38808,9 +38793,8 @@ msgid "Procedure"
 msgstr "إجراء"
 
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.js:39
-#, fuzzy
 msgid "Procedures dropped"
-msgstr "إجراء"
+msgstr "تم حذف الإجراءات المخزنة"
 
 #. Label of the process_deferred_accounting (Link) field in DocType 'Journal
 #. Entry'
@@ -39375,7 +39359,7 @@ msgstr "تحديث المشروع."
 #. Name of a DocType
 #: erpnext/projects/doctype/project_user/project_user.json
 msgid "Project User"
-msgstr "عضو المشروع"
+msgstr "مستخدم المشروع"
 
 #: erpnext/projects/report/project_wise_stock_tracking/project_wise_stock_tracking.py:46
 msgid "Project Value"
@@ -39484,7 +39468,7 @@ msgstr "إعدادات المشاريع"
 #: erpnext/projects/doctype/timesheet/timesheet.json
 #: erpnext/setup/doctype/company/company.json
 msgid "Projects User"
-msgstr "عضو المشاريع"
+msgstr "مستخدم المشاريع"
 
 #. Option for the 'Coupon Type' (Select) field in DocType 'Coupon Code'
 #: erpnext/accounts/doctype/coupon_code/coupon_code.json
@@ -41559,7 +41543,6 @@ msgid "Rates"
 msgstr "معدلات"
 
 #: erpnext/controllers/accounts_controller.py:4023
-#, fuzzy
 msgid "Rates cannot be modified for quoted items"
 msgstr "لا يمكن تعديل الأسعار للأصناف المسعّرة"
 
@@ -46843,9 +46826,8 @@ msgstr "أصناف الخردة"
 #. Label of the scrap_items_generated_section (Section Break) field in DocType
 #. 'Subcontracting Inward Order'
 #: erpnext/subcontracting/doctype/subcontracting_inward_order/subcontracting_inward_order.json
-#, fuzzy
 msgid "Scrap Items Generated"
-msgstr "اسم صنف الخردة"
+msgstr "أصناف الخردة الناتجة"
 
 #. Label of the scrap_material_cost (Currency) field in DocType 'BOM'
 #: erpnext/manufacturing/doctype/bom/bom.json
@@ -50031,7 +50013,7 @@ msgstr "المخزون المتاح"
 #: erpnext/assets/doctype/asset_capitalization/asset_capitalization.json
 #: erpnext/assets/doctype/asset_repair/asset_repair.json
 msgid "Stock Items"
-msgstr "أصناف المخزن"
+msgstr "أصناف المخزون"
 
 #. Name of a report
 #. Label of a Link in the Stock Workspace
@@ -50127,7 +50109,7 @@ msgstr "خصوم المخزون"
 #: erpnext/stock/doctype/warehouse_type/warehouse_type.json
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.json
 msgid "Stock Manager"
-msgstr "مدير المخزن"
+msgstr "مدير المخزون"
 
 #: erpnext/stock/doctype/item/item_dashboard.py:34
 msgid "Stock Movement"
@@ -50521,7 +50503,7 @@ msgstr "وحدة قياس المخزون"
 #: erpnext/subcontracting/doctype/subcontracting_order/subcontracting_order.json
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.json
 msgid "Stock User"
-msgstr "عضو المخزن"
+msgstr "مستخدم المخزون"
 
 #. Label of the stock_validations_tab (Tab Break) field in DocType 'Stock
 #. Settings'
@@ -50892,7 +50874,7 @@ msgstr "عدد الطلبات الواردة من الباطن"
 #: erpnext/manufacturing/doctype/work_order/work_order.json
 #: erpnext/subcontracting/doctype/subcontracting_inward_order_item/subcontracting_inward_order_item.json
 msgid "Subcontracting Inward Order Item"
-msgstr "صنف طلب داخلي للتعاقد من الباطن"
+msgstr "صنف أمر تعاقد وارد من الباطن"
 
 #. Name of a DocType
 #: erpnext/subcontracting/doctype/subcontracting_inward_order_received_item/subcontracting_inward_order_received_item.json
@@ -50901,9 +50883,8 @@ msgstr "صنف تم استلامه من الباطن"
 
 #. Name of a DocType
 #: erpnext/subcontracting/doctype/subcontracting_inward_order_scrap_item/subcontracting_inward_order_scrap_item.json
-#, fuzzy
 msgid "Subcontracting Inward Order Scrap Item"
-msgstr "صنف أمر تعاقد من الباطن"
+msgstr "صنف خردة أمر تعاقد وارد من الباطن"
 
 #. Name of a DocType
 #: erpnext/subcontracting/doctype/subcontracting_inward_order_service_item/subcontracting_inward_order_service_item.json
@@ -50913,9 +50894,8 @@ msgstr "صنف خدمة طلب داخلي للتعاقد من الباطن"
 #. Label of the section_break_zwh6 (Section Break) field in DocType 'Selling
 #. Settings'
 #: erpnext/selling/doctype/selling_settings/selling_settings.json
-#, fuzzy
 msgid "Subcontracting Inward Settings"
-msgstr "إعدادات التعاقد من الباطن"
+msgstr "إعدادات التعاقد الوارد من الباطن"
 
 #. Label of a Link in the Manufacturing Workspace
 #. Label of the subcontracting_order (Link) field in DocType 'Stock Entry'
@@ -56910,16 +56890,14 @@ msgstr "استخدام التفاعلية القديمة (من جانب العم
 #. Label of the use_legacy_budget_controller (Check) field in DocType 'Accounts
 #. Settings'
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
-#, fuzzy
 msgid "Use Legacy Budget Controller"
-msgstr "استخدام وحدة تحكم الميزانية الجديدة"
+msgstr "استخدام وحدة تحكم الميزانية القديمة"
 
 #. Label of the use_legacy_controller_for_pcv (Check) field in DocType
 #. 'Accounts Settings'
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
-#, fuzzy
 msgid "Use Legacy Controller For Period Closing Voucher"
-msgstr "استخدام وحدة التحكم القديمة لقيد إغلاق الفترة"
+msgstr "استخدام وحدة التحكم القديمة لقيد إقفال الفترة"
 
 #. Label of the use_multi_level_bom (Check) field in DocType 'Work Order'
 #. Label of the use_multi_level_bom (Check) field in DocType 'Stock Entry'
@@ -57228,9 +57206,8 @@ msgstr "التحقق من المكونات والكميات لكل قائمة م
 #. Label of the validate_consumed_qty (Check) field in DocType 'Buying
 #. Settings'
 #: erpnext/buying/doctype/buying_settings/buying_settings.json
-#, fuzzy
 msgid "Validate Consumed Qty (as per BOM)"
-msgstr "التحقق من المكونات والكميات لكل قائمة مواد"
+msgstr "التحقق من الكمية المستهلكة (حسب قائمة المواد)"
 
 #. Label of the validate_material_transfer_warehouses (Check) field in DocType
 #. 'Stock Settings'
@@ -58265,7 +58242,7 @@ msgstr "تحذير!"
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:1312
 #, python-brace-format
 msgid "Warning: Another {0} # {1} exists against stock entry {2}"
-msgstr "تحذير: {0} أخر # {1} موجود في مدخل المخزن {2}"
+msgstr "تحذير: يوجد {0} آخر برقم {1} مقابل قيد المخزون {2}"
 
 #: erpnext/stock/doctype/material_request/material_request.js:556
 msgid "Warning: Material Requested Qty is less than Minimum Order Qty"

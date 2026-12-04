@@ -18763,7 +18763,7 @@ msgstr "مدير الصيانة"
 #: frappe/contacts/doctype/address/address.json
 #: frappe/contacts/doctype/contact/contact.json
 msgid "Maintenance User"
-msgstr "عضو الصيانة"
+msgstr "مستخدم الصيانة"
 
 #. Label of the major (Int) field in DocType 'Package Release'
 #: frappe/core/doctype/package_release/package_release.json
@@ -23936,7 +23936,7 @@ msgstr "المدير الرئيسي للمشتريات"
 #: frappe/contacts/doctype/address/address.json
 #: frappe/contacts/doctype/contact/contact.json frappe/geo/doctype/currency/currency.json
 msgid "Purchase User"
-msgstr "عضو الشراء"
+msgstr "مستخدم المشتريات"
 
 #. Option for the 'Color' (Select) field in DocType 'DocType State'
 #. Option for the 'Indicator' (Select) field in DocType 'Kanban Board Column'
@@ -26072,7 +26072,7 @@ msgstr "المدير الرئيسي للمبيعات"
 #: frappe/contacts/doctype/address/address.json
 #: frappe/contacts/doctype/contact/contact.json frappe/geo/doctype/currency/currency.json
 msgid "Sales User"
-msgstr "عضو المبيعات"
+msgstr "مستخدم المبيعات"
 
 #. Option for the 'Social Login Provider' (Select) field in DocType 'Social
 #. Login Key'
