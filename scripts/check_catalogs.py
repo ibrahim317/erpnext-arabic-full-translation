@@ -5,7 +5,8 @@ Checks
 1. msgfmt --check passes (syntax, plural forms, format-string consistency).
 2. No msgstr introduces a {placeholder} absent from its msgid (crash risk:
    frappe._() output goes straight into str.format()).
-3. No HTML-entity artifacts (&#39; etc.) in msgstr that aren't in msgid.
+3. No HTML-entity artifacts (&#39; etc.) in msgstr that aren't in msgid, and the
+   msgstr keeps the msgid's HTML tags and class/style/href/target/src values.
 4. CSV bundles have no header row and no empty msgid/msgstr.
 
 Read-only: it runs msgfmt and reads the catalogs, and never writes to them.
@@ -30,6 +31,27 @@ PLACEHOLDER_WHITELIST = {
 	"Only values between [0,1) are allowed.",
 	"Special Characters except",  # literal {{ }} escapes, Arabic conjunction differs
 }
+
+TAG = re.compile(r"<\s*(/?)\s*([a-zA-Z][a-zA-Z0-9]*)((?:[^<>\"']|\"[^\"]*\"|'[^']*')*)>")
+ATTR = re.compile(r"""\b(class|style|href|target|src)\s*=\s*("[^"]*"|'[^']*')""")
+
+
+def markup_problem(sid: str, st: str) -> str | None:
+	"""Return why the msgstr's HTML differs from the msgid's, or None.
+
+	Tags must open and close the same way, and class/style/href/target/src
+	values must be copied verbatim: a translated class or an Arabic ';' inside
+	a style breaks the page.
+	"""
+	def tags(s):
+		return sorted((c, n.lower()) for c, n, _ in TAG.findall(s))
+
+	if tags(sid) != tags(st):
+		return "HTML tags differ"
+	if sorted(ATTR.findall(sid)) != sorted(ATTR.findall(st)):
+		return "HTML attributes differ"
+	return None
+
 
 failures = 0
 
@@ -65,6 +87,10 @@ def check_po(path: Path):
 				fail(f"{path}: extra placeholder(s) {extra} in msgstr for: {sid[:80]!r}")
 			if ENT.search(st) and not ENT.search(sid):
 				fail(f"{path}: HTML entity artifact in msgstr for: {sid[:80]!r}")
+			if TAG.search(sid):
+				problem = markup_problem(sid, st)
+				if problem:
+					fail(f"{path}: {problem} in msgstr for: {sid[:80]!r}")
 
 
 def check_csv(path: Path):
