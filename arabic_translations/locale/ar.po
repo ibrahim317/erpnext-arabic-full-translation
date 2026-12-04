@@ -1536,7 +1536,7 @@ msgid ""
 " this."
 msgstr ""
 "<b>{0}</b> مُضمَّن مع تطبيقه. حفظ هذا التخطيط يُبقي ترتيبك، ولن تظهر هنا بعد ذلك "
-"تغييرات التطبيق اللاحقة على تخطيط هذه الصفحة. تبقى صلاحياتها وأيقونتها وظهورها تابعة "
+"تغييرات التطبيق اللاحقة على تخطيط هذه الصفحة. تبقى أدوارها وأيقونتها وظهورها تابعة "
 "للتطبيق في الحالتين، و<b>إعادة التعيين إلى القياسي</b> تتراجع عن ذلك."
 
 #. source: erpnext
@@ -7743,7 +7743,7 @@ msgstr "مقابل نوع المستند"
 
 #. source: erpnext
 msgid "Against Document Detail No"
-msgstr "مقابل المستند التفصيلى رقم"
+msgstr "مقابل رقم تفصيل المستند"
 
 #. source: erpnext
 msgid "Against Document No"
@@ -7764,7 +7764,7 @@ msgstr "مقابل حساب الدخل"
 #. source: erpnext
 #, python-brace-format
 msgid "Against Journal Entry {0} does not have any unmatched {1} entry"
-msgstr "قيد اليومية المقابل {0} لا يحتوى مدخل {1} غير مطابق"
+msgstr "قيد اليومية المقابل {0} لا يحتوي على أي قيد {1} غير مطابق"
 
 #. source: erpnext
 #, python-brace-format

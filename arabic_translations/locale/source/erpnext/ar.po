@@ -5273,7 +5273,7 @@ msgstr "مقابل نوع المستند"
 #. Note Item'
 #: erpnext/selling/doctype/installation_note_item/installation_note_item.json
 msgid "Against Document Detail No"
-msgstr "مقابل المستند التفصيلى رقم"
+msgstr "مقابل رقم تفصيل المستند"
 
 #. Label of the prevdoc_docname (Dynamic Link) field in DocType 'Maintenance
 #. Visit Purpose'
@@ -5307,7 +5307,7 @@ msgstr "مقابل حساب الدخل"
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:776
 #, python-brace-format
 msgid "Against Journal Entry {0} does not have any unmatched {1} entry"
-msgstr "قيد اليومية المقابل {0} لا يحتوى مدخل {1} غير مطابق"
+msgstr "قيد اليومية المقابل {0} لا يحتوي على أي قيد {1} غير مطابق"
 
 #: erpnext/accounts/doctype/gl_entry/gl_entry.py:393
 #, python-brace-format
