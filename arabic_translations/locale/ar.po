@@ -15502,6 +15502,18 @@ msgstr "يصدر فواتير لزبون أو مورد عن الأشياء نف�
 msgid "Bimonthly"
 msgstr "نصف شهري"
 
+#. source: hrms
+msgid "Bimonthly CTC"
+msgstr "التكلفة النصف شهرية الإجمالية على الشركة"
+
+#. source: hrms
+msgid "Bimonthly Gross Pay"
+msgstr "إجمالي الراتب النصف شهري"
+
+#. source: hrms
+msgid "Bimonthly Net Pay"
+msgstr "صافي الراتب النصف شهري"
+
 #. source: erpnext
 msgid "Bin"
 msgstr "رصيد مخزون"
@@ -26698,6 +26710,10 @@ msgstr "رابط الخدمة الخلفية"
 msgid "Daily"
 msgstr "يومي"
 
+#. source: hrms
+msgid "Daily CTC"
+msgstr "التكلفة اليومية الإجمالية على الشركة"
+
 #. source: frappe
 msgid "Daily Event Digest is sent for Calendar Events where reminders are set."
 msgstr "يتم إرسال ملخص الأحداث اليومي لأحداث التقويم المطلوب لها تذكير"
@@ -26706,6 +26722,10 @@ msgstr "يتم إرسال ملخص الأحداث اليومي لأحداث ال
 msgid "Daily Events should finish on the Same Day."
 msgstr "يجب أن تنتهي الأحداث اليومية في نفس اليوم."
 
+#. source: hrms
+msgid "Daily Gross Pay"
+msgstr "إجمالي الراتب اليومي"
+
 #. source: frappe
 msgid "Daily Long"
 msgstr "يوميا طويلة"
@@ -26713,6 +26733,10 @@ msgstr "يوميا طويلة"
 #. source: frappe
 msgid "Daily Maintenance"
 msgstr "صيانة يومية"
+
+#. source: hrms
+msgid "Daily Net Pay"
+msgstr "صافي الراتب اليومي"
 
 #. source: erpnext
 #, python-brace-format
@@ -40249,6 +40273,18 @@ msgstr "الصيغة/المبلغ"
 #. source: frappe
 msgid "Fortnightly"
 msgstr "كل أسبوعين"
+
+#. source: hrms
+msgid "Fortnightly CTC"
+msgstr "التكلفة الإجمالية على الشركة كل أسبوعين"
+
+#. source: hrms
+msgid "Fortnightly Gross Pay"
+msgstr "إجمالي الراتب كل أسبوعين"
+
+#. source: hrms
+msgid "Fortnightly Net Pay"
+msgstr "صافي الراتب كل أسبوعين"
 
 #. source: frappe
 msgid "Forum"
@@ -56930,6 +56966,10 @@ msgid ""
 "{3}."
 msgstr "الحد الأقصى للعينات - {0} تم الاحتفاظ به مسبقا للدفعة {1} و الصنف {2} في الدفعة {3}."
 
+#. source: hrms
+msgid "Maximum Score"
+msgstr "الدرجة القصوى"
+
 #. source: erpnext
 msgid "Maximum Use"
 msgstr "الاستخدام الأقصى"
@@ -58312,6 +58352,10 @@ msgstr "شهري"
 msgid "Monthly Attendance Sheet"
 msgstr "ورقة الحضور الشهرية"
 
+#. source: hrms
+msgid "Monthly CTC"
+msgstr "التكلفة الشهرية الإجمالية على الشركة"
+
 #. source: erpnext
 msgid "Monthly Completed Work Order"
 msgstr "أوامر العمل المكتملة شهريًا"
@@ -58332,9 +58376,17 @@ msgstr "النسبة المئوية للتوزيع الشهري"
 msgid "Monthly Distribution Percentages"
 msgstr "النسب المئوية للتوزيع الشهري"
 
+#. source: hrms
+msgid "Monthly Gross Pay"
+msgstr "إجمالي الراتب الشهري"
+
 #. source: frappe
 msgid "Monthly Long"
 msgstr "الشهرية الطويلة"
+
+#. source: hrms
+msgid "Monthly Net Pay"
+msgstr "صافي الراتب الشهري"
 
 #. source: hrms
 msgid "Monthly Pay"
@@ -69772,6 +69824,330 @@ msgstr "ترحيل دائم {0}؟"
 
 #. source: hrms
 #, python-brace-format
+msgctxt "Additional Salary"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Appraisal"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Arrear"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Asset Request"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Attendance"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Attendance Request"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Bank Details Change Request"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Compensatory Leave Request"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Employee Advance"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Employee Benefit Application"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Employee Benefit Claim"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Employee Grievance"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Employee Incentive"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Employee Onboarding"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Employee Other Income"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Employee Performance Feedback"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Employee Promotion"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Employee Referral"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Employee Separation"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Employee Tax Exemption Declaration"
+msgid "Permanently Submit {0}?"
+msgstr "تقديم {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Employee Tax Exemption Proof Submission"
+msgid "Permanently Submit {0}?"
+msgstr "تقديم {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Employee Transfer"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Exit Interview"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Expense Claim"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Full and Final Statement"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Gratuity"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Holiday List Assignment"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Income Tax Slab"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Interview"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Interview Feedback"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Job Offer"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Leave Adjustment"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Leave Allocation"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Leave Application"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Leave Encashment"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Leave Policy"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Leave Policy Assignment"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Overtime Slip"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Payroll Correction"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Payroll Entry"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Retention Bonus"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Salary Slip"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Salary Structure"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Salary Structure Assignment"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Salary Withholding"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Shift Assignment"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Shift Request"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Shift Schedule"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Staffing Plan"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Training Event"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Training Feedback"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Training Result"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Travel Request"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
+msgctxt "Vehicle Log"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. source: hrms
+#, python-brace-format
 msgid "Permanently cancel {0}"
 msgstr "إلغاء {0} بشكل دائم"
 
@@ -80180,6 +80556,10 @@ msgid "Res: {0}"
 msgstr "الدقة: {0}"
 
 #. source: hrms
+msgid "Reschedule"
+msgstr "إعادة جدولة"
+
+#. source: hrms
 msgid "Reschedule Interview"
 msgstr "إعادة جدولة المقابلة"
 
@@ -87015,6 +87395,10 @@ msgstr "الدرجة (0-5)"
 #. source: hrms
 msgid "Score Earned"
 msgstr "الدرجة المكتسبة"
+
+#. source: hrms
+msgid "Score Obtained"
+msgstr "الدرجة المُحرَزة"
 
 #. source: hrms
 msgid "Score must be less than or equal to 5"
@@ -95988,6 +96372,41 @@ msgstr "لا يُسمح بإرسال {0} قبل {1}"
 msgid "Submit"
 msgstr "ترحيل"
 
+#. source: hrms
+msgctxt "Additional Salary"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Appraisal"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Arrear"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Asset Request"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Attendance"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Attendance Request"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Bank Details Change Request"
+msgid "Submit"
+msgstr "إرسال"
+
 #. source: frappe
 msgctxt "Button in list view actions menu"
 msgid "Submit"
@@ -95995,6 +96414,171 @@ msgstr "ترحيل"
 
 #. source: frappe
 msgctxt "Button in web form"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Compensatory Leave Request"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Employee Advance"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Employee Benefit Application"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Employee Benefit Claim"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Employee Grievance"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Employee Incentive"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Employee Onboarding"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Employee Other Income"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Employee Performance Feedback"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Employee Promotion"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Employee Referral"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Employee Separation"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Employee Tax Exemption Declaration"
+msgid "Submit"
+msgstr "تقديم"
+
+#. source: hrms
+msgctxt "Employee Tax Exemption Proof Submission"
+msgid "Submit"
+msgstr "تقديم"
+
+#. source: hrms
+msgctxt "Employee Transfer"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Exit Interview"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Expense Claim"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Full and Final Statement"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Gratuity"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Holiday List Assignment"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Income Tax Slab"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Interview"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Interview Feedback"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Job Offer"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Leave Adjustment"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Leave Allocation"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Leave Application"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Leave Encashment"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Leave Policy"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Leave Policy Assignment"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Overtime Slip"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Payroll Correction"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Payroll Entry"
 msgid "Submit"
 msgstr "إرسال"
 
@@ -96008,8 +96592,78 @@ msgctxt "Primary action of prompt dialog"
 msgid "Submit"
 msgstr "إرسال"
 
+#. source: hrms
+msgctxt "Retention Bonus"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Salary Slip"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Salary Structure"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Salary Structure Assignment"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Salary Withholding"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Shift Assignment"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Shift Request"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Shift Schedule"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Staffing Plan"
+msgid "Submit"
+msgstr "إرسال"
+
 #. source: frappe
 msgctxt "Submit password for Email Account"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Training Event"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Training Feedback"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Training Result"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Travel Request"
+msgid "Submit"
+msgstr "إرسال"
+
+#. source: hrms
+msgctxt "Vehicle Log"
 msgid "Submit"
 msgstr "إرسال"
 
@@ -96142,6 +96796,276 @@ msgstr "ترحيل {0} وثائق؟"
 #. source: frappe
 msgid "Submitted"
 msgstr "مُرحَّل"
+
+#. source: hrms
+msgctxt "Additional Salary"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Appraisal"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Arrear"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Asset Request"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Attendance"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Attendance Request"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Bank Details Change Request"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Compensatory Leave Request"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Employee Advance"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Employee Benefit Application"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Employee Benefit Claim"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Employee Grievance"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Employee Incentive"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Employee Onboarding"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Employee Other Income"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Employee Performance Feedback"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Employee Promotion"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Employee Referral"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Employee Separation"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Employee Tax Exemption Declaration"
+msgid "Submitted"
+msgstr "مُقدَّم"
+
+#. source: hrms
+msgctxt "Employee Tax Exemption Proof Submission"
+msgid "Submitted"
+msgstr "مُقدَّم"
+
+#. source: hrms
+msgctxt "Employee Transfer"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Exit Interview"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Expense Claim"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Full and Final Statement"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Gratuity"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Holiday List Assignment"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Income Tax Slab"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Interview"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Interview Feedback"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Job Offer"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Leave Adjustment"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Leave Allocation"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Leave Application"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Leave Encashment"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Leave Policy"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Leave Policy Assignment"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Overtime Slip"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Payroll Correction"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Payroll Entry"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Retention Bonus"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Salary Slip"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Salary Structure"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Salary Structure Assignment"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Salary Withholding"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Shift Assignment"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Shift Request"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Shift Schedule"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Staffing Plan"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Training Event"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Training Feedback"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Training Result"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Travel Request"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. source: hrms
+msgctxt "Vehicle Log"
+msgid "Submitted"
+msgstr "مُرسَل"
 
 #. source: frappe
 #, python-brace-format
@@ -97825,6 +98749,10 @@ msgstr "تم تغيير فئة الضرائب إلى \"توتال\" لأن جم�
 #. source: hrms
 msgid "Tax Deducted Till Date"
 msgstr "الضريبة المقتطعة حتى تاريخه"
+
+#. source: hrms
+msgid "Tax Deductions"
+msgstr "الاستقطاعات الضريبية"
 
 #. source: hrms
 msgid "Tax Exemption Category"
@@ -104713,6 +105641,10 @@ msgid "Total Goal Score"
 msgstr "إجمالي درجة الهدف"
 
 #. source: hrms
+msgid "Total Gross Earnings"
+msgstr "إجمالي المستحقات"
+
+#. source: hrms
 msgid "Total Gross Pay"
 msgstr "مجموع إجمالي الرواتب"
 
@@ -104840,6 +105772,10 @@ msgstr "إجمالي الرسائل"
 #. source: erpnext
 msgid "Total Monthly Sales"
 msgstr "إجمالي المبيعات الشهرية"
+
+#. source: hrms
+msgid "Total Net Earnings"
+msgstr "إجمالي صافي المستحقات"
 
 #. source: hrms
 msgid "Total Net Pay"
@@ -111694,9 +112630,21 @@ msgstr "مضاعِف عطلة نهاية الأسبوع"
 msgid "Weekly"
 msgstr "أسبوعي"
 
+#. source: hrms
+msgid "Weekly CTC"
+msgstr "التكلفة الأسبوعية الإجمالية على الشركة"
+
+#. source: hrms
+msgid "Weekly Gross Pay"
+msgstr "إجمالي الراتب الأسبوعي"
+
 #. source: frappe
 msgid "Weekly Long"
 msgstr "أسبوعي طويل"
+
+#. source: hrms
+msgid "Weekly Net Pay"
+msgstr "صافي الراتب الأسبوعي"
 
 #. source: erpnext
 msgid "Weekly Off"

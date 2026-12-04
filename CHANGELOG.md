@@ -17,9 +17,21 @@
 - **HRMS no longer says ترحيل for submit.** ترحيل is the accounting
   sense (posting). HR documents are sent: leave applications, salary slips,
   promotions, transfers, appraisals and job offers now use إرسال (65
-  entries). Declarations and proofs keep تقديم. The bare "Submit" button and
-  the "Submitted" status stay ترحيل / مُرحَّل, because HRMS wins in the overlay
-  and would otherwise relabel ERPNext's Sales Invoice button too.
+  entries). Declarations and proofs keep تقديم. The plain "Submit" and
+  "Submitted" stay ترحيل / مُرحَّل, because HRMS wins in the overlay and would
+  otherwise relabel ERPNext's Sales Invoice too.
+- **The Submitted badge on HR documents reads مُرسَل.** Frappe already passes
+  the DocType as translation context for status badges, so each of the 53
+  HRMS submittable DocTypes gets its own "Submitted" (مُرسَل; مُقدَّم for the
+  tax exemption declaration and proof), and every other DocType falls back to
+  مُرحَّل. "Submit" and "Permanently Submit {0}?" get the same per-DocType
+  entries; the form button doesn't pass a context yet (frappe/frappe issue
+  linked in the PR), so they take effect once it does. Leave Ledger Entry is
+  left as a posting.
+- **Employee CTC Break-up**: the period cards (Monthly CTC, Monthly Gross Pay,
+  Monthly Net Pay, and the other payroll frequencies) are built at runtime and
+  are now translated. The row labels, the appraisal chart legend and the
+  Reschedule button are translated ahead of the HRMS fixes that wrap them.
 - **Screenshot fixes**: the employee overview period picker (Current Fiscal
   Year, Last 12 Months), the employee profile page, the Leave Control Panel
   filters (Add filter, Clear all, Where), the project overview cards and task

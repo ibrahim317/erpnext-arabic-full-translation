@@ -19880,3 +19880,951 @@ msgstr "خطأ في إلغاء {0}"
 msgid "submission"
 msgstr "إرسال"
 
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Additional Salary"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Additional Salary"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Additional Salary"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Appraisal"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Appraisal"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Appraisal"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Arrear"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Arrear"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Arrear"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Asset Request"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Asset Request"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Asset Request"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Attendance"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Attendance"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Attendance"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Attendance Request"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Attendance Request"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Attendance Request"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Bank Details Change Request"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Bank Details Change Request"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Bank Details Change Request"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Compensatory Leave Request"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Compensatory Leave Request"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Compensatory Leave Request"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Advance"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Advance"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Employee Advance"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Benefit Application"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Benefit Application"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Employee Benefit Application"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Benefit Claim"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Benefit Claim"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Employee Benefit Claim"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Grievance"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Grievance"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Employee Grievance"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Incentive"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Incentive"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Employee Incentive"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Onboarding"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Onboarding"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Employee Onboarding"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Other Income"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Other Income"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Employee Other Income"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Performance Feedback"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Performance Feedback"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Employee Performance Feedback"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Promotion"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Promotion"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Employee Promotion"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Referral"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Referral"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Employee Referral"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Separation"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Separation"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Employee Separation"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Transfer"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Transfer"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Employee Transfer"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Exit Interview"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Exit Interview"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Exit Interview"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Expense Claim"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Expense Claim"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Expense Claim"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Full and Final Statement"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Full and Final Statement"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Full and Final Statement"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Gratuity"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Gratuity"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Gratuity"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Holiday List Assignment"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Holiday List Assignment"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Holiday List Assignment"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Income Tax Slab"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Income Tax Slab"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Income Tax Slab"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Interview"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Interview"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Interview"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Interview Feedback"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Interview Feedback"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Interview Feedback"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Job Offer"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Job Offer"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Job Offer"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Leave Adjustment"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Leave Adjustment"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Leave Adjustment"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Leave Allocation"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Leave Allocation"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Leave Allocation"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Leave Application"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Leave Application"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Leave Application"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Leave Encashment"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Leave Encashment"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Leave Encashment"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Leave Policy"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Leave Policy"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Leave Policy"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Leave Policy Assignment"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Leave Policy Assignment"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Leave Policy Assignment"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Overtime Slip"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Overtime Slip"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Overtime Slip"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Payroll Correction"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Payroll Correction"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Payroll Correction"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Payroll Entry"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Payroll Entry"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Payroll Entry"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Retention Bonus"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Retention Bonus"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Retention Bonus"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Salary Slip"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Salary Slip"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Salary Slip"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Salary Structure"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Salary Structure"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Salary Structure"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Salary Structure Assignment"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Salary Structure Assignment"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Salary Structure Assignment"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Salary Withholding"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Salary Withholding"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Salary Withholding"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Shift Assignment"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Shift Assignment"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Shift Assignment"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Shift Request"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Shift Request"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Shift Request"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Shift Schedule"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Shift Schedule"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Shift Schedule"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Staffing Plan"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Staffing Plan"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Staffing Plan"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Training Event"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Training Event"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Training Event"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Training Feedback"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Training Feedback"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Training Feedback"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Training Result"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Training Result"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Training Result"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Travel Request"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Travel Request"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Travel Request"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Vehicle Log"
+msgid "Submitted"
+msgstr "مُرسَل"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Vehicle Log"
+msgid "Submit"
+msgstr "إرسال"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Vehicle Log"
+msgid "Permanently Submit {0}?"
+msgstr "إرسال {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Tax Exemption Declaration"
+msgid "Submitted"
+msgstr "مُقدَّم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Tax Exemption Declaration"
+msgid "Submit"
+msgstr "تقديم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Employee Tax Exemption Declaration"
+msgid "Permanently Submit {0}?"
+msgstr "تقديم {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Tax Exemption Proof Submission"
+msgid "Submitted"
+msgstr "مُقدَّم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgctxt "Employee Tax Exemption Proof Submission"
+msgid "Submit"
+msgstr "تقديم"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+#, python-brace-format
+msgctxt "Employee Tax Exemption Proof Submission"
+msgid "Permanently Submit {0}?"
+msgstr "تقديم {0} نهائيًا؟"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Monthly CTC"
+msgstr "التكلفة الشهرية الإجمالية على الشركة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Monthly Gross Pay"
+msgstr "إجمالي الراتب الشهري"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Monthly Net Pay"
+msgstr "صافي الراتب الشهري"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Fortnightly CTC"
+msgstr "التكلفة الإجمالية على الشركة كل أسبوعين"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Fortnightly Gross Pay"
+msgstr "إجمالي الراتب كل أسبوعين"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Fortnightly Net Pay"
+msgstr "صافي الراتب كل أسبوعين"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Bimonthly CTC"
+msgstr "التكلفة النصف شهرية الإجمالية على الشركة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Bimonthly Gross Pay"
+msgstr "إجمالي الراتب النصف شهري"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Bimonthly Net Pay"
+msgstr "صافي الراتب النصف شهري"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Weekly CTC"
+msgstr "التكلفة الأسبوعية الإجمالية على الشركة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Weekly Gross Pay"
+msgstr "إجمالي الراتب الأسبوعي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Weekly Net Pay"
+msgstr "صافي الراتب الأسبوعي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Daily CTC"
+msgstr "التكلفة اليومية الإجمالية على الشركة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Daily Gross Pay"
+msgstr "إجمالي الراتب اليومي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Daily Net Pay"
+msgstr "صافي الراتب اليومي"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Reschedule"
+msgstr "إعادة جدولة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Maximum Score"
+msgstr "الدرجة القصوى"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Score Obtained"
+msgstr "الدرجة المُحرَزة"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Tax Deductions"
+msgstr "الاستقطاعات الضريبية"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Total Net Earnings"
+msgstr "إجمالي صافي المستحقات"
+
+#. site-only: not in any POT, resolved by msgid at runtime
+msgid "Total Gross Earnings"
+msgstr "إجمالي المستحقات"
+
