@@ -23,15 +23,15 @@ msgstr " إلغاء ربط الدفعة عند إلغاء سلفة الموظف"
 
 #: hrms/hr/report/employee_leave_balance/employee_leave_balance.py:22
 msgid "\"From Date\" can not be greater than or equal to \"To Date\""
-msgstr "لا يمكن أن يكون \"من التاريخ\" أكبر من أو يساوي \"حتى الآن\""
+msgstr "لا يمكن أن يكون \"من تاريخ\" أكبر من أو يساوي \"إلى تاريخ\""
 
 #: hrms/hr/report/employee_hours_utilization_based_on_timesheet/employee_hours_utilization_based_on_timesheet.py:86
 msgid "% Utilization (B + NB) / T"
-msgstr "٪ استخدام (B + NB) / T"
+msgstr "% الاستغلال (B + NB) / T"
 
 #: hrms/hr/report/employee_hours_utilization_based_on_timesheet/employee_hours_utilization_based_on_timesheet.py:92
 msgid "% Utilization (B / T)"
-msgstr "استخدام ٪ (ب / ر)"
+msgstr "% الاستغلال (B / T)"
 
 #: hrms/hr/doctype/employee_checkin/employee_checkin.py:154
 msgid "'employee_field_value' and 'timestamp' are required."
@@ -214,15 +214,15 @@ msgid ""
 "<b>Example:</b> SAL-{first_name}-{date_of_birth.year} <br>This will generate a "
 "password like SAL-Jane-1972"
 msgstr ""
-"<b>مثال:</b> SAL- {first_name} - {date_of_birth.year} <br> سيؤدي هذا إلى إنشاء كلمة "
-"مرور مثل SAL-Jane-1972"
+"<b>مثال:</b> SAL-{first_name}-{date_of_birth.year} <br>سيؤدي هذا إلى إنشاء كلمة مرور "
+"مثل SAL-Jane-1972"
 
 #: hrms/hr/doctype/leave_allocation/leave_allocation.py:280
 #: hrms/hr/doctype/leave_allocation/leave_allocation.py:288
 msgid ""
 "<b>Total Leaves Allocated</b> are more than the number of days in the allocation "
 "period"
-msgstr "<b> إجمالي الإجازات المخصصة </b> أكثر من عدد الأيام في فترة التخصيص"
+msgstr "<b>إجمالي الإجازات المخصصة</b> أكثر من عدد الأيام في فترة التخصيص"
 
 #. Content of the 'Help' (HTML) field in DocType 'Salary Component'
 #: hrms/payroll/doctype/salary_component/salary_component.json
@@ -354,12 +354,12 @@ msgstr "<span class=\"h4\"><b>اختصاراتك</b></span>"
 #. Header text in the Shift & Attendance Workspace
 #: hrms/hr/workspace/shift_&_attendance/shift_&_attendance.json
 msgid "<span style=\"font-size: 18px;\"><b>Masters &amp; Reports</b></span>"
-msgstr "<span style = \"font-size: 18px؛\"> <b> التقارير وإدارة البيانات الرئيسية </b> </span>"
+msgstr "<span style=\"font-size: 18px;\"><b>البيانات الرئيسية والتقارير</b></span>"
 
 #: hrms/public/js/utils/index.js:166
 #, python-brace-format
 msgid "<table class='table table-bordered'><tr><th>{0}</th><th>{1}</th></tr>"
-msgstr "<table class = 'table table-border'> <tr> <th> {0} </h> <th> {1} </h> </tr>"
+msgstr "<table class='table table-bordered'><tr><th>{0}</th><th>{1}</th></tr>"
 
 #: hrms/hr/doctype/job_requisition/job_requisition.py:30
 #, python-brace-format
@@ -648,8 +648,8 @@ msgid ""
 "leave allocations. You can still apply for leaves which would be compensated during "
 "the next allocation."
 msgstr ""
-"الأرصدة الفعلية غير متوفرة لأن تطبيق الإجازة يمتد على مخصصات إجازة مختلفة. لا يزال "
-"بإمكانك التقدم بطلب للحصول على الإجازات التي سيتم تعويضها أثناء التخصيص التالي."
+"الأرصدة الفعلية غير متوفرة لأن طلب الإجازة يمتد عبر مخصصات إجازة مختلفة. لا يزال "
+"بإمكانك طلب إجازات تُعوَّض خلال التخصيص التالي."
 
 #. Label of the add_day_wise_dates (Button) field in DocType 'Leave Block
 #. List'
@@ -755,7 +755,7 @@ msgstr "لا يمكن إنشاء راتب إضافي لمكافأة الإحال
 msgid ""
 "Additional Salary for this salary component with {0} enabled already exists for this "
 "date"
-msgstr "راتب إضافي لهذا مكون الرواتب مع {0} ممكّن موجود بالفعل لهذا التاريخ"
+msgstr "يوجد بالفعل راتب إضافي لمكوّن الراتب هذا مع تفعيل {0} لهذا التاريخ"
 
 #: hrms/payroll/doctype/additional_salary/additional_salary.py:67
 #, python-brace-format
@@ -1154,7 +1154,7 @@ msgstr "لا ينبغي أن يكون المبلغ أقل من الصفر"
 #. Advance'
 #: hrms/hr/doctype/employee_advance/employee_advance.json
 msgid "Amount that has been paid against this advance"
-msgstr "المبلغ الذي تم دفعه مقابل هذا التقدم"
+msgstr "المبلغ المدفوع مقابل هذه السلفة"
 
 #: hrms/payroll/doctype/employee_benefit_application/employee_benefit_application.py:58
 #, python-brace-format
@@ -1167,7 +1167,7 @@ msgstr "مبلغ {0} المطالب به بالفعل للمكون {1}، قم ب
 msgid ""
 "An attendance record is linked to this checkin. Please cancel the attendance before "
 "modifying time."
-msgstr "يرتبط سجل الحضور بهذا الشيكات. يرجى إلغاء الحضور قبل تعديل الوقت."
+msgstr "يرتبط سجل حضور بتسجيل الحضور هذا. يرجى إلغاء الحضور قبل تعديل الوقت."
 
 #. Label of the annual_allocation (Float) field in DocType 'Leave Policy
 #. Detail'
@@ -1507,7 +1507,7 @@ msgstr "هل أنت متأكد أنك تريد حذف {0}"
 
 #: hrms/payroll/doctype/salary_slip/salary_slip_list.js:19
 msgid "Are you sure you want to email the selected salary slips?"
-msgstr "هل أنت متأكد من أنك تريد إرسال رواتب محددة بالبريد الإلكتروني؟"
+msgstr "هل أنت متأكد من أنك تريد إرسال قسائم الرواتب المحددة بالبريد الإلكتروني؟"
 
 #: hrms/hr/doctype/appraisal_cycle/appraisal_cycle.js:134
 #: hrms/payroll/doctype/bulk_salary_structure_assignment/bulk_salary_structure_assignment.js:270
@@ -1881,43 +1881,43 @@ msgstr "بانتظار الرد"
 #: hrms/hr/doctype/leave_application/leave_application.py:166
 #, python-brace-format
 msgid "Backdated Leave Application is restricted. Please set the {} in {}"
-msgstr "تطبيق الإجازة الخلفية مقيد. يرجى تعيين {} في {}"
+msgstr "طلبات الإجازة بأثر رجعي مقيدة. يرجى تعيين {} في {}"
 
 #: hrms/payroll/report/salary_payments_via_ecs/salary_payments_via_ecs.py:55
 msgid "Bank"
-msgstr "مصرف"
+msgstr "بنك"
 
 #. Label of the bank_account (Link) field in DocType 'Payroll Entry'
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.json
 msgid "Bank Account"
-msgstr "حساب مصرفي"
+msgstr "حساب بنكي"
 
 #. Label of the bank_account_no (Data) field in DocType 'Salary Slip'
 #: hrms/payroll/doctype/salary_slip/salary_slip.json
 msgid "Bank Account No"
-msgstr "رقم الحساب المصرفي"
+msgstr "رقم الحساب البنكي"
 
 #. Label of the section_break_75 (Tab Break) field in DocType 'Salary Slip'
 #: hrms/payroll/doctype/salary_slip/salary_slip.json
 msgid "Bank Details"
-msgstr "تفاصيل المصرف"
+msgstr "تفاصيل البنك"
 
 #: hrms/hr/doctype/expense_claim/expense_claim.js:155
 msgid "Bank Entries"
-msgstr "القيود المصرفية"
+msgstr "القيود البنكية"
 
 #. Label of the bank_name (Data) field in DocType 'Salary Slip'
 #: hrms/payroll/doctype/salary_slip/salary_slip.json
 #: hrms/payroll/report/bank_remittance/bank_remittance.py:38
 msgid "Bank Name"
-msgstr "اسم المصرف"
+msgstr "اسم البنك"
 
 #. Name of a report
 #. Label of a Link in the Salary Payout Workspace
 #: hrms/payroll/report/bank_remittance/bank_remittance.json
 #: hrms/payroll/workspace/salary_payout/salary_payout.json
 msgid "Bank Remittance"
-msgstr "التحويلات المصرفية"
+msgstr "التحويلات البنكية"
 
 #. Label of the base (Currency) field in DocType 'Salary Structure Assignment'
 #: hrms/payroll/doctype/bulk_salary_structure_assignment/bulk_salary_structure_assignment.js:180
@@ -1976,7 +1976,7 @@ msgstr "الساعات المفوترة"
 
 #: hrms/hr/report/employee_hours_utilization_based_on_timesheet/employee_hours_utilization_based_on_timesheet.py:68
 msgid "Billed Hours (B)"
-msgstr "الساعات المفوترة (ب)"
+msgstr "الساعات المفوترة (B)"
 
 #. Option for the 'Payroll Frequency' (Select) field in DocType 'Payroll
 #. Entry'
@@ -6363,7 +6363,7 @@ msgstr "الهدف"
 #. Label of the goal_completion (Percent) field in DocType 'Appraisal KRA'
 #: hrms/hr/doctype/appraisal_kra/appraisal_kra.json
 msgid "Goal Completion (%)"
-msgstr "إنجاز الهدف (٪)"
+msgstr "إنجاز الهدف (%)"
 
 #: hrms/hr/report/appraisal_overview/appraisal_overview.py:55
 #: hrms/hr/report/appraisal_overview/appraisal_overview.py:122
@@ -6373,7 +6373,7 @@ msgstr "درجة الهدف"
 #. Label of the goal_score_percentage (Float) field in DocType 'Appraisal'
 #: hrms/hr/doctype/appraisal/appraisal.json
 msgid "Goal Score (%)"
-msgstr "درجة الهدف (٪)"
+msgstr "درجة الهدف (%)"
 
 #. Label of the goal_score (Float) field in DocType 'Appraisal KRA'
 #: hrms/hr/doctype/appraisal_kra/appraisal_kra.json
@@ -8602,7 +8602,7 @@ msgstr "إنشاء"
 
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.js:163
 msgid "Make Bank Entry"
-msgstr "إنشاء قيد مصرفي"
+msgstr "إنشاء قيد بنكي"
 
 #: hrms/hr/doctype/employee_attendance_tool/employee_attendance_tool.js:189
 #: hrms/hr/doctype/employee_attendance_tool/employee_attendance_tool.js:196
@@ -9323,7 +9323,7 @@ msgstr "لم يتم العثور على موظفين للمعايير المحد
 
 #: hrms/payroll/report/income_tax_computation/income_tax_computation.py:71
 msgid "No employees found with selected filters and active salary structure"
-msgstr "لم يتم العثور على موظفين مع المرشحات المحددة وهيكل الرواتب النشط"
+msgstr "لم يتم العثور على موظفين مع عوامل التصفية المحددة وهيكل الرواتب النشط"
 
 #: frontend/src/components/ExpensesTable.vue:64
 msgid "No expenses added"
@@ -9677,7 +9677,7 @@ msgstr "لا يمكن إرسال الملاحظات إلا للمحاورين"
 #: hrms/hr/doctype/leave_application/leave_application.py:174
 #, python-brace-format
 msgid "Only users with the {0} role can create backdated leave applications"
-msgstr "يمكن فقط للمستخدمين الذين لديهم دور {0} إنشاء تطبيقات إجازة متأخرة"
+msgstr "لا يمكن إنشاء طلبات إجازة بأثر رجعي إلا للمستخدمين الذين لديهم الدور {0}"
 
 #: hrms/hr/doctype/goal/goal_list.js:110
 #, python-brace-format
@@ -9992,7 +9992,7 @@ msgstr "الدفع عن طريق قسيمة الراتب"
 #: hrms/hr/doctype/leave_encashment/leave_encashment.json
 #: hrms/payroll/doctype/gratuity/gratuity.json
 msgid "Payable Account"
-msgstr "حساب الدائنين"
+msgstr "حساب الذمم الدائنة"
 
 #: hrms/hr/doctype/expense_claim/expense_claim.py:110
 msgid "Payable Account is mandatory to submit an Expense Claim"
@@ -10149,7 +10149,7 @@ msgstr "رقم الرواتب"
 #: hrms/patches/post_install/updates_for_multi_currency_payroll.py:65
 #: hrms/payroll/doctype/salary_structure_assignment/salary_structure_assignment.py:106
 msgid "Payroll Payable"
-msgstr "رواتب واجبة الدفع"
+msgstr "رواتب مستحقة الدفع"
 
 #. Label of the payroll_payable_account (Link) field in DocType 'Bulk Salary
 #. Structure Assignment'
@@ -10273,7 +10273,7 @@ msgstr "نسبة الاستقطاع"
 #. Label of the percentage (Int) field in DocType 'Employee Cost Center'
 #: hrms/payroll/doctype/employee_cost_center/employee_cost_center.json
 msgid "Percentage (%)"
-msgstr "النسبة المئوية (٪)"
+msgstr "النسبة المئوية (%)"
 
 #. Name of a Workspace
 #: hrms/hr/workspace/performance/performance.json
@@ -11515,7 +11515,7 @@ msgstr "حق"
 #. Label of the role (Link) field in DocType 'Employee Boarding Activity'
 #: hrms/hr/doctype/employee_boarding_activity/employee_boarding_activity.json
 msgid "Role"
-msgstr "صلاحية"
+msgstr "دور"
 
 #. Label of the role_allowed_to_create_backdated_leave_application (Link)
 #. field
@@ -11523,7 +11523,7 @@ msgstr "صلاحية"
 #: hrms/hr/doctype/hr_settings/hr_settings.json
 #: hrms/hr/doctype/leave_application/leave_application.py:167
 msgid "Role Allowed to Create Backdated Leave Application"
-msgstr "الدور المسموح به لإنشاء تطبيق إجازة Backdated"
+msgstr "الدور المسموح له بإنشاء طلب إجازة بأثر رجعي"
 
 #. Label of a shortcut in the Shift & Attendance Workspace
 #: hrms/hr/workspace/shift_&_attendance/shift_&_attendance.json
@@ -12124,7 +12124,7 @@ msgstr "حدد المستخدمين"
 
 #: hrms/hr/doctype/expense_claim/expense_claim.js:383
 msgid "Select an employee to get the employee advance."
-msgstr "حدد الموظف للحصول على تقدم الموظف."
+msgstr "حدد موظفًا لجلب سلفة الموظف."
 
 #: hrms/hr/doctype/leave_allocation/leave_allocation.js:200
 msgid "Select the Employee for which you want to allocate leaves."
@@ -12762,8 +12762,8 @@ msgid ""
 "Skipping Salary Structure Assignment for the following employees, as Salary Structure"
 " Assignment records already exists against them. {0}"
 msgstr ""
-"تخطي تعيين هيكل الرواتب للموظفين التاليين، لأن سجلات تعيين هيكل الرواتب موجودة بالفعل"
-" ضدهم. {0}"
+"تم تخطي تعيين هيكل الراتب للموظفين التاليين، لأن لديهم سجلات تعيين هيكل راتب بالفعل. "
+"{0}"
 
 #. Label of the source (Link) field in DocType 'Job Applicant'
 #. Label of the source (Data) field in DocType 'Employee Other Income'
@@ -14799,7 +14799,7 @@ msgstr "أسبوعي"
 #: hrms/hr/doctype/appraisal_template_goal/appraisal_template_goal.json
 #: hrms/hr/doctype/employee_feedback_rating/employee_feedback_rating.json
 msgid "Weightage (%)"
-msgstr "الوزن النسبي (٪)"
+msgstr "الوزن النسبي (%)"
 
 #. Description of the 'Status' (Select) field in DocType 'Shift Assignment
 #. Tool'
@@ -17106,10 +17106,10 @@ msgid "Back to Login"
 msgstr "العودة إلى تسجيل الدخول"
 
 msgid "Bank/Cash Account Not Set"
-msgstr "الحساب المصرفي/النقدي غير معيّن"
+msgstr "الحساب البنكي/النقدي غير معيّن"
 
 msgid "Bank/Cash Account Required"
-msgstr "الحساب المصرفي/النقدي مطلوب"
+msgstr "الحساب البنكي/النقدي مطلوب"
 
 msgid "Base and Variable"
 msgstr "الأساسي والمتغيّر"
@@ -17273,7 +17273,7 @@ msgid ""
 "the Accounting Entries below, or set a Default Cash Account in the {0} to avoid this "
 "next time."
 msgstr ""
-"تعذّر اختيار حساب مصرفي/نقدي تلقائيًا لهذا الإرجاع. يرجى تعيين حساب في القيود "
+"تعذّر اختيار حساب بنكي/نقدي تلقائيًا لهذا الإرجاع. يرجى تعيين حساب في القيود "
 "المحاسبية أدناه، أو تعيين حساب نقدي افتراضي في {0} لتجنّب ذلك في المرة القادمة."
 
 msgid "Create Appointment Letter"
@@ -17888,11 +17888,11 @@ msgstr "يرجى تعيين المخول بالموافقة على الإجاز�
 
 #, python-brace-format
 msgid "Please set a Default Bank/Cash Account in the Company {0}"
-msgstr "يرجى تعيين حساب مصرفي/نقدي افتراضي في الشركة {0}"
+msgstr "يرجى تعيين حساب بنكي/نقدي افتراضي في الشركة {0}"
 
 #, python-brace-format
 msgid "Please set a {0} on this document, or a Default Bank/Cash Account in the Company {1}"
-msgstr "يرجى تعيين {0} في هذا المستند، أو حساب مصرفي/نقدي افتراضي في الشركة {1}"
+msgstr "يرجى تعيين {0} في هذا المستند، أو حساب بنكي/نقدي افتراضي في الشركة {1}"
 
 #, python-brace-format
 msgid "Please set expense and liability accounts in Salary Component {0}"
@@ -17980,7 +17980,7 @@ msgid "Run your first payroll"
 msgstr "شغّل أول دورة رواتب"
 
 msgid "Salary and bank"
-msgstr "الراتب والمصرف"
+msgstr "الراتب والبنك"
 
 msgid ""
 "Salary slips, attendance, leaves and expense claims for this employee will show up "
@@ -18475,10 +18475,10 @@ msgid "1 year today"
 msgstr "يُتم اليوم سنة واحدة"
 
 msgid "A cancelled cheque or a bank statement of the new account"
-msgstr "شيك ملغى أو كشف حساب مصرفي للحساب الجديد"
+msgstr "شيك ملغى أو كشف حساب بنكي للحساب الجديد"
 
 msgid "A cancelled cheque or a bank statement of this account"
-msgstr "شيك ملغى أو كشف حساب مصرفي لهذا الحساب"
+msgstr "شيك ملغى أو كشف حساب بنكي لهذا الحساب"
 
 msgid "A document can only be verified or rejected"
 msgstr "لا يمكن إلا التحقق من المستند أو رفضه"
@@ -18506,7 +18506,7 @@ msgid "Add a topic"
 msgstr "إضافة موضوع"
 
 msgid "Add bank details"
-msgstr "إضافة البيانات المصرفية"
+msgstr "إضافة البيانات البنكية"
 
 msgid "Add link"
 msgstr "إضافة رابط"
@@ -18569,17 +18569,17 @@ msgid "Back {0}"
 msgstr "يعود {0}"
 
 msgid "Bank Details Change Request"
-msgstr "طلب تغيير البيانات المصرفية"
+msgstr "طلب تغيير البيانات البنكية"
 
 msgid "Bank account"
-msgstr "الحساب المصرفي"
+msgstr "الحساب البنكي"
 
 msgid "Bank details must be a set of fields"
-msgstr "يجب أن تكون البيانات المصرفية مجموعة من الحقول"
+msgstr "يجب أن تكون البيانات البنكية مجموعة من الحقول"
 
 #, python-brace-format
 msgid "Bank/Cash Account {0} must be a {1} Bank or Cash account of company {2}"
-msgstr "يجب أن يكون حساب البنك/النقدية {0} حساب {1} مصرفيًا أو نقديًا للشركة {2}"
+msgstr "يجب أن يكون حساب البنك/النقدية {0} حساب {1} بنكيًا أو نقديًا للشركة {2}"
 
 msgid "Birthday today"
 msgstr "عيد ميلاده اليوم"
@@ -18880,7 +18880,7 @@ msgid "Needed by"
 msgstr "مطلوب بحلول"
 
 msgid "New Bank Details"
-msgstr "البيانات المصرفية الجديدة"
+msgstr "البيانات البنكية الجديدة"
 
 msgid "New account"
 msgstr "الحساب الجديد"
@@ -18920,7 +18920,7 @@ msgid "None assigned"
 msgstr "لا شيء مخصص"
 
 msgid "Not permitted to see this bank account"
-msgstr "غير مسموح لك برؤية هذا الحساب المصرفي"
+msgstr "غير مسموح لك برؤية هذا الحساب البنكي"
 
 msgid "Not the Custodian"
 msgstr "لست أمين العهدة"
@@ -18947,16 +18947,16 @@ msgid "One line about you, at the top of your profile"
 msgstr "سطر واحد عنك، في أعلى ملفك الشخصي"
 
 msgid "Only HR can approve or reject a Bank Details Change Request"
-msgstr "لا يمكن إلا للموارد البشرية الموافقة على طلب تغيير البيانات المصرفية أو رفضه"
+msgstr "لا يمكن إلا للموارد البشرية الموافقة على طلب تغيير البيانات البنكية أو رفضه"
 
 msgid "Only HR can approve or reject an Asset Request"
 msgstr "لا يمكن إلا للموارد البشرية الموافقة على طلب الأصل أو رفضه"
 
 msgid "Only bank details and asset requests can be approved or rejected here"
-msgstr "لا يمكن هنا الموافقة أو الرفض إلا على طلبات البيانات المصرفية والأصول"
+msgstr "لا يمكن هنا الموافقة أو الرفض إلا على طلبات البيانات البنكية والأصول"
 
 msgid "Only bank details and asset requests can be withdrawn here"
-msgstr "لا يمكن هنا سحب سوى طلبات البيانات المصرفية والأصول"
+msgstr "لا يمكن هنا سحب سوى طلبات البيانات البنكية والأصول"
 
 msgid "Only you and HR"
 msgstr "أنت والموارد البشرية فقط"
@@ -19218,7 +19218,7 @@ msgid "The chart could not be exported. Try again, or with fewer teams open."
 msgstr "تعذّر تصدير الهيكل. حاول مرة أخرى، أو مع فتح عدد أقل من الفرق."
 
 msgid "The employee can send their bank details again."
-msgstr "يمكن للموظف إرسال بياناته المصرفية مرة أخرى."
+msgstr "يمكن للموظف إرسال بياناته البنكية مرة أخرى."
 
 msgid "The employee sees this"
 msgstr "يرى الموظف هذا"
@@ -19287,7 +19287,7 @@ msgid "You"
 msgstr "أنت"
 
 msgid "You can add your bank details again later."
-msgstr "يمكنك إضافة بياناتك المصرفية مرة أخرى لاحقًا."
+msgstr "يمكنك إضافة بياناتك البنكية مرة أخرى لاحقًا."
 
 msgid "You cannot approve or reject your own request"
 msgstr "لا يمكنك الموافقة على طلبك أو رفضه"
@@ -19507,7 +19507,7 @@ msgstr "لا يمكن تغيير الأدوار إلا للمستخدمين ال
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Role profiles replace all of the user's roles"
-msgstr "ملفات الصلاحيات تستبدل جميع أدوار المستخدم"
+msgstr "ملفات الأدوار تستبدل جميع أدوار المستخدم"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Keep Current Roles"
@@ -19519,7 +19519,7 @@ msgstr "جارٍ تعيين الأدوار"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Pick a role profile, or keep the current roles"
-msgstr "اختر ملف صلاحيات، أو أبقِ على الأدوار الحالية"
+msgstr "اختر ملف أدوار، أو أبقِ على الأدوار الحالية"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Could not save the document"
@@ -19836,7 +19836,7 @@ msgstr "عيّن كلمة مرورك قبل تسجيل الدخول:"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Select at least one role profile"
-msgstr "حدد ملف صلاحيات واحدًا على الأقل"
+msgstr "حدد ملف أدوار واحدًا على الأقل"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "this template"

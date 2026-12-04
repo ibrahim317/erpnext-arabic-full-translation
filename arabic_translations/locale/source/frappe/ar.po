@@ -664,7 +664,7 @@ msgstr "ينطبق على (نوع المستند)"
 
 #: frappe/custom/doctype/customize_form/customize_form.js:271
 msgid "Apply Module Export Filter"
-msgstr "تطبيق فلتر تصدير الوحدة"
+msgstr "تطبيق عامل تصفية تصدير الوحدة"
 
 #: frappe/core/doctype/user_invitation/user_invitation.js:18
 msgid "Are you sure you want to cancel the invitation?"
@@ -692,7 +692,7 @@ msgstr "سؤال"
 
 #: frappe/public/js/frappe/form/templates/form_sidebar.html:90
 msgid "Assign"
-msgstr "تعيين"
+msgstr "إسناد"
 
 #. Label of the assignee (Table MultiSelect) field in DocType 'Auto Repeat'
 #: frappe/automation/doctype/auto_repeat/auto_repeat.json
@@ -912,7 +912,7 @@ msgstr "عدد المستندات المرتبطة"
 
 #: frappe/public/js/frappe/list/list_filter.js:119
 msgid "Create Saved Filter"
-msgstr "إنشاء فلتر محفوظ"
+msgstr "إنشاء عامل تصفية محفوظ"
 
 #: frappe/public/js/frappe/form/sidebar/form_sidebar.js:174
 msgid "Created By You"
@@ -1034,7 +1034,7 @@ msgstr "يجب ألا يكون اسم المستند فارغاً"
 
 #: frappe/database/query.py:572
 msgid "Document cannot be used as a filter value"
-msgstr "لا يمكن استخدام المستند كقيمة فلتر"
+msgstr "لا يمكن استخدام المستند كقيمة عامل تصفية"
 
 #. Description of the 'Ignore XSS Filter' (Check) field in DocType 'DocField'
 #. Description of the 'Ignore XSS Filter' (Check) field in DocType 'Customize
@@ -1113,7 +1113,7 @@ msgstr "خطأ في {0}.get_list: {1}"
 #: frappe/database/query.py:458
 #, python-brace-format
 msgid "Error parsing nested filters: {0}. {1}"
-msgstr "خطأ في تحليل الفلاتر المتداخلة: {0}. {1}"
+msgstr "خطأ في تحليل عوامل التصفية المتداخلة: {0}. {1}"
 
 #: frappe/desk/search.py:255
 msgid "Error validating \"Ignore User Permissions\""
@@ -1158,8 +1158,8 @@ msgid ""
 msgstr ""
 "تصدير التخصيصات المعينة للوحدة المختارة فقط.<br><span class='text-"
 "muted'><strong>ملاحظة:</strong> يجب عليك تعيين حقل <em>الوحدة (للتصدير)</em> في سجلات"
-" الحقول المخصصة ومعدلات الخصائص قبل تطبيق هذا الفلتر.</span><p class='alert alert-"
-"warning'> <strong>تحذير:</strong> سيتم استبعاد التخصيصات من الوحدات الأخرى.</p>"
+" الحقول المخصصة ومعدلات الخصائص قبل تطبيق هذا عامل التصفية.</span><p class='alert "
+"alert-warning'> <strong>تحذير:</strong> سيتم استبعاد التخصيصات من الوحدات الأخرى.</p>"
 
 #. Option for the 'Link Type' (Select) field in DocType 'Desktop Icon'
 #: frappe/desk/doctype/desktop_icon/desktop_icon.json
@@ -1197,17 +1197,17 @@ msgstr "فشل رفع الملف."
 #. Label of the filter_area (HTML) field in DocType 'Workspace Sidebar Item'
 #: frappe/desk/doctype/workspace_sidebar_item/workspace_sidebar_item.json
 msgid "Filter Area"
-msgstr "منطقة الفلترة"
+msgstr "منطقة التصفية"
 
 #: frappe/database/query.py:730
 #, python-brace-format
 msgid "Filter condition missing after operator: {0}"
-msgstr "شرط الفلتر مفقود بعد المعامل: {0}"
+msgstr "شرط عامل التصفية مفقود بعد المعامل: {0}"
 
 #: frappe/database/query.py:817
 #, python-brace-format
 msgid "Filter fields have invalid backtick notation: {0}"
-msgstr "حقول الفلتر تحتوي على تدوين علامة اقتباس خلفية (backtick) غير صالح: {0}"
+msgstr "حقول عامل التصفية تحتوي على تدوين علامة اقتباس خلفية (backtick) غير صالح: {0}"
 
 #: frappe/public/js/frappe/form/controls/link.js:724
 #, python-brace-format
@@ -1217,7 +1217,7 @@ msgstr "مُصفّى حسب: {0}."
 #. Label of the filters_editor (HTML) field in DocType 'Notification'
 #: frappe/email/doctype/notification/notification.json
 msgid "Filters Editor"
-msgstr "محرر الفلاتر"
+msgstr "محرر عوامل التصفية"
 
 #. Description of the 'Subject' (Data) field in DocType 'Notification'
 #: frappe/email/doctype/notification/notification.json
@@ -1266,7 +1266,7 @@ msgstr "لا يمكن إنشاء مجموعات فرعية إضافية إلا �
 #. DocType 'Auto Repeat'
 #: frappe/automation/doctype/auto_repeat/auto_repeat.json
 msgid "Generate Separate Documents For Each Assignee"
-msgstr "إنشاء مستندات منفصلة لكل شخص معين له"
+msgstr "إنشاء مستندات منفصلة لكل مُسنَد إليه"
 
 #: frappe/database/query.py:1257
 msgid "Group By must be a string"
@@ -1414,7 +1414,7 @@ msgstr "نوع مستند غير صالح"
 
 #: frappe/database/query.py:819 frappe/database/query.py:846 frappe/database/query.py:856
 msgid "Invalid Filter"
-msgstr "فلتر غير صالح"
+msgstr "عامل تصفية غير صالح"
 
 #: frappe/database/query.py:2333
 #, python-brace-format
@@ -1452,7 +1452,7 @@ msgstr "أحرف غير صالحة في اسم الجدول: {0}"
 #: frappe/database/query.py:753
 #, python-brace-format
 msgid "Invalid condition type in nested filters: {0}"
-msgstr "نوع شرط غير صالح في الفلاتر المتداخلة: {0}"
+msgstr "نوع شرط غير صالح في عوامل التصفية المتداخلة: {0}"
 
 #: frappe/database/query.py:1301
 #, python-brace-format
@@ -1490,14 +1490,16 @@ msgstr "نوع حقل غير صالح: {0}"
 #: frappe/database/query.py:736
 #, python-brace-format
 msgid "Invalid filter condition: {0}. Expected a list or tuple."
-msgstr "شرط فلتر غير صالح: {0}. المتوقع قائمة (list) أو صف (tuple)."
+msgstr "شرط عامل تصفية غير صالح: {0}. المتوقع قائمة (list) أو صف (tuple)."
 
 #: frappe/database/query.py:842
 #, python-brace-format
 msgid ""
 "Invalid filter field format: {0}. Use 'fieldname' or "
 "'link_fieldname.target_fieldname'."
-msgstr "تنسيق حقل فلتر غير صالح: {0}. استخدم 'fieldname' أو 'link_fieldname.target_fieldname'."
+msgstr ""
+"تنسيق حقل عامل تصفية غير صالح: {0}. استخدم 'fieldname' أو "
+"'link_fieldname.target_fieldname'."
 
 #: frappe/database/query.py:2178
 #, python-brace-format
@@ -1538,12 +1540,12 @@ msgstr "دور غير صالح"
 #: frappe/database/query.py:793
 #, python-brace-format
 msgid "Invalid simple filter format: {0}"
-msgstr "تنسيق فلتر بسيط غير صالح: {0}"
+msgstr "تنسيق عامل تصفية بسيط غير صالح: {0}"
 
 #: frappe/database/query.py:713
 #, python-brace-format
 msgid "Invalid start for filter condition: {0}. Expected a list or tuple."
-msgstr "بداية غير صالحة لشرط الفلتر: {0}. المتوقع قائمة أو صف."
+msgstr "بداية غير صالحة لشرط عامل التصفية: {0}. المتوقع قائمة أو صف."
 
 #: frappe/database/query.py:2139
 #, python-brace-format
@@ -1754,7 +1756,7 @@ msgstr "هل تحتاج مساعدة؟"
 
 #: frappe/database/query.py:705
 msgid "Nested filters must be provided as a list or tuple."
-msgstr "يجب تقديم الفلاتر المتداخلة كقائمة أو صف."
+msgstr "يجب تقديم عوامل التصفية المتداخلة كقائمة أو صف."
 
 #. Option for the 'Show External Link Warning' (Select) field in DocType
 #. 'System Settings'
@@ -1934,7 +1936,7 @@ msgstr "يرجى حفظ النموذج قبل معاينة الرسالة"
 
 #: frappe/public/js/form_builder/components/Field.vue:158
 msgid "Please select a DocType in options before setting filters"
-msgstr "يرجى تحديد نوع مستند في الخيارات قبل ضبط الفلاتر"
+msgstr "يرجى تحديد نوع مستند في الخيارات قبل ضبط عوامل التصفية"
 
 #: frappe/email/doctype/notification/notification.py:172
 msgid "Please specify the field from which to attach files"
@@ -3370,7 +3372,7 @@ msgstr "قبل 5 أيام"
 
 #: frappe/desk/doctype/bulk_update/bulk_update.py:36
 msgid "; not allowed in condition"
-msgstr "; غير مسموح به في حالة"
+msgstr "الرمز ; غير مسموح به في الشرط"
 
 #. Option for the 'Condition' (Select) field in DocType 'Document Naming Rule
 #. Condition'
@@ -3647,8 +3649,8 @@ msgid ""
 msgstr ""
 "<p>يمكن إنشاء نماذج ويب متعددة لنوع مستند واحد. أضف عوامل تصفية خاصة بنموذج الويب هذا"
 " لعرض السجل الصحيح بعد الإرسال.</p><p>على سبيل المثال:</p>\n"
-"<p>إذا قمت بإنشاء نموذج ويب منفصل كل عام لجمع ملاحظات الموظفين، أضف حقلاً باسم "
-"\"السنة\" في نوع المستند وأضف عامل تصفية <b>السنة = 2023</b></p>\n"
+"<p>إذا أنشأت نموذج ويب منفصلًا كل عام لجمع ملاحظات الموظفين، فأضف حقلًا باسم year في "
+"نوع المستند وأضف عامل تصفية <b>year = 2023</b></p>\n"
 
 #. Description of the 'Context Script' (Code) field in DocType 'Web Page'
 #: frappe/website/doctype/web_page/web_page.json
@@ -3987,7 +3989,7 @@ msgstr "حوالي {0} ثانية متبقية"
 #. Form'
 #: frappe/website/doctype/web_form/web_form.json
 msgid "Access Control"
-msgstr "إعدادات التحكم"
+msgstr "التحكم في الوصول"
 
 #. Label of the access_key_id (Data) field in DocType 'S3 Backup Settings'
 #: frappe/integrations/doctype/s3_backup_settings/s3_backup_settings.json
@@ -4501,7 +4503,7 @@ msgstr "تمت إضافة أنواع مستندات السجل الافتراض�
 #: frappe/public/js/frappe/form/link_selector.js:202
 #, python-brace-format
 msgid "Added {0} ({1})"
-msgstr "وأضاف {0} ({1})"
+msgstr "تمت إضافة {0} ({1})"
 
 #. Label of the additional_permissions (Section Break) field in DocType
 #. 'Custom
@@ -4514,7 +4516,7 @@ msgstr "وأضاف {0} ({1})"
 #: frappe/core/doctype/docperm/docperm.json
 #: frappe/core/doctype/user_document_type/user_document_type.json
 msgid "Additional Permissions"
-msgstr "ضوابط إضافية"
+msgstr "أذونات إضافية"
 
 #. Name of a DocType
 #. Label of the address (Link) field in DocType 'Contact'
@@ -4555,7 +4557,7 @@ msgstr "اسم العنوان"
 
 #: frappe/contacts/doctype/address/address.py:72
 msgid "Address Title is mandatory."
-msgstr "عنوان العنوان إلزامي."
+msgstr "اسم العنوان إلزامي."
 
 #. Label of the address_type (Select) field in DocType 'Address'
 #: frappe/contacts/doctype/address/address.json
@@ -4566,7 +4568,7 @@ msgstr "نوع العنوان"
 #. Settings'
 #: frappe/website/doctype/website_settings/website_settings.json
 msgid "Address and other legal information you may want to put in the footer."
-msgstr "العنوان وغيرها من المعلومات القانونية قد تحتاج لوضع في تذييل الصفحة."
+msgstr "العنوان وأي معلومات قانونية أخرى ترغب في وضعها في تذييل الصفحة."
 
 #: frappe/contacts/doctype/address/address.py:206
 msgid "Addresses"
@@ -4615,7 +4617,7 @@ msgstr "تسجيل دخول مسؤول النظام"
 #: frappe/core/doctype/user/user.py:1205
 #, python-brace-format
 msgid "Administrator accessed {0} on {1} via IP Address {2}."
-msgstr "المسؤول ولج {0} بتاريخ {1} عبر العنوان {2}."
+msgstr "وصل المسؤول إلى {0} بتاريخ {1} عبر عنوان IP {2}."
 
 #: frappe/desk/form/document_follow.py:52
 msgid "Administrator can't follow"
@@ -4710,7 +4712,7 @@ msgstr "دالة التجميع بناءً على"
 
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.py:410
 msgid "Aggregate Function field is required to create a dashboard chart"
-msgstr "حقل تجميع الوظائف مطلوب لإنشاء مخطط لوحة المعلومات"
+msgstr "حقل دالة التجميع مطلوب لإنشاء مخطط لوحة المعلومات"
 
 #. Option for the 'Type' (Select) field in DocType 'Notification Log'
 #: frappe/desk/doctype/notification_log/notification_log.json
@@ -4776,7 +4778,7 @@ msgstr "طوال اليوم"
 
 #: frappe/website/doctype/website_slideshow/website_slideshow.py:43
 msgid "All Images attached to Website Slideshow should be public"
-msgstr "يجب أن تكون جميع الصور الملحقة لموقع معرض الصور على العام"
+msgstr "يجب أن تكون جميع الصور المرفقة بعرض شرائح الموقع عامة"
 
 #: frappe/public/js/frappe/data_import/data_exporter.js:29
 msgid "All Records"
@@ -4958,7 +4960,7 @@ msgstr "السماح بإعادة التسمية"
 #: frappe/core/doctype/role_permission_for_page_and_report/role_permission_for_page_and_report.json
 #: frappe/desk/doctype/module_onboarding/module_onboarding.json
 msgid "Allow Roles"
-msgstr "الصلاحيات المسموح بها"
+msgstr "الأدوار المسموح بها"
 
 #. Label of the allow_self_approval (Check) field in DocType 'Workflow
 #. Transition'
@@ -4975,7 +4977,7 @@ msgstr "السماح بإرسال بيانات الاستخدام لتحسين �
 #. Transition'
 #: frappe/workflow/doctype/workflow_transition/workflow_transition.json
 msgid "Allow approval for creator of the document"
-msgstr "السماح بالموافقة على منشئ المستند"
+msgstr "السماح لمنشئ المستند بالموافقة عليه"
 
 #. Label of the allow_comments (Check) field in DocType 'Web Form'
 #: frappe/website/doctype/web_form/web_form.json
@@ -5067,7 +5069,7 @@ msgstr "السماح بالطباعة"
 #. Form'
 #: frappe/website/doctype/web_form/web_form.json
 msgid "Allow saving if mandatory fields are not filled"
-msgstr "يسمح بحفظ البيانات في حالة عدم ملئ الحقول الإلزامية"
+msgstr "السماح بالحفظ إذا لم تُملأ الحقول الإلزامية"
 
 #: frappe/desk/page/setup_wizard/setup_wizard.js:412
 msgid "Allow sending usage data for improving applications"
@@ -5094,7 +5096,7 @@ msgstr ""
 #. Label of the allowed (Link) field in DocType 'Workflow Transition'
 #: frappe/workflow/doctype/workflow_transition/workflow_transition.json
 msgid "Allowed"
-msgstr "سمح"
+msgstr "مسموح"
 
 #. Label of the allowed_file_extensions (Small Text) field in DocType 'System
 #. Settings'
@@ -5291,12 +5293,12 @@ msgstr "ردود مجهولة"
 
 #: frappe/public/js/frappe/request.js:189
 msgid "Another transaction is blocking this one. Please try again in a few seconds."
-msgstr "معاملة أخرى يتم حظر هذه واحدة. يرجى المحاولة مرة أخرى في بضع ثوان."
+msgstr "توجد معاملة أخرى تحظر هذه المعاملة. يرجى المحاولة مرة أخرى بعد بضع ثوانٍ."
 
 #: frappe/model/rename_doc.py:379
 #, python-brace-format
 msgid "Another {0} with name {1} exists, select another name"
-msgstr "آخر {0} مع اسم {1} موجودا، حدد اسم آخر"
+msgstr "يوجد {0} آخر بالاسم {1}، يرجى اختيار اسم آخر"
 
 #. Description of the 'Raw Commands' (Code) field in DocType 'Print Format'
 #: frappe/printing/doctype/print_format/print_format.json
@@ -5307,10 +5309,10 @@ msgid ""
 "write their native commands. These commands are rendered on the server side using the"
 " Jinja Templating Language."
 msgstr ""
-"يمكن استخدام أي لغة الطابعة المستندة إلى سلسلة. تتطلب كتابة الأوامر الأولية معرفة "
-"اللغة الأصلية للطابعة التي توفرها الشركة المصنعة للطابعة. يرجى الرجوع إلى دليل المطور"
-" الذي توفره الشركة المصنعة للطابعة حول كيفية كتابة الأوامر الأصلية. يتم تقديم هذه "
-"الأوامر على جانب الخادم باستخدام Jinja Templating Language."
+"يمكن استخدام أي لغة طابعة نصية. تتطلب كتابة الأوامر الخام معرفة اللغة الأصلية للطابعة"
+" التي توفرها الشركة المصنّعة. يرجى الرجوع إلى دليل المطوّر الذي توفره الشركة المصنّعة"
+" لمعرفة كيفية كتابة أوامرها الأصلية. تُعرض هذه الأوامر على جانب الخادم باستخدام لغة "
+"قوالب Jinja."
 
 #: frappe/core/page/permission_manager/permission_manager_help.html:36
 msgid ""
@@ -5349,7 +5351,7 @@ msgstr "هوية العميل للتطبيق"
 #. Label of the client_secret (Data) field in DocType 'OAuth Client'
 #: frappe/integrations/doctype/oauth_client/oauth_client.json
 msgid "App Client Secret"
-msgstr "كلمة مرور التطبيق الثانوي"
+msgstr "المفتاح السري لعميل التطبيق"
 
 #. Label of the app_id (Data) field in DocType 'Google Settings'
 #: frappe/integrations/doctype/google_settings/google_settings.json
@@ -5459,7 +5461,7 @@ msgstr "تطبيق"
 #: frappe/public/js/frappe/list/list_view.js:1988
 msgctxt "Button in list view actions menu"
 msgid "Apply Assignment Rule"
-msgstr "تطبيق قاعدة الواجب"
+msgstr "تطبيق قاعدة الإسناد"
 
 #: frappe/public/js/frappe/ui/filters/filter_list.js:317
 msgid "Apply Filters"
@@ -5541,7 +5543,7 @@ msgstr "أعمدة من الأرشيف"
 
 #: frappe/public/js/frappe/list/list_view.js:1967
 msgid "Are you sure you want to clear the assignments?"
-msgstr "هل أنت متأكد أنك تريد مسح التعيينات؟"
+msgstr "هل أنت متأكد من أنك تريد مسح الإسنادات؟"
 
 #: frappe/public/js/frappe/form/grid.js:278
 msgid "Are you sure you want to delete all rows?"
@@ -5601,7 +5603,7 @@ msgstr "هل أنت متأكد أنك تريد إعادة تمكين المجد�
 #: frappe/core/doctype/communication/communication.js:163
 #, python-brace-format
 msgid "Are you sure you want to relink this communication to {0}?"
-msgstr "هل أنت متأكد أنك تريد إعادة ربط هذه الاتصالات إلى {0}؟"
+msgstr "هل أنت متأكد من أنك تريد إعادة ربط هذه المراسلة بـ {0}؟"
 
 #: frappe/core/doctype/rq_job/rq_job_list.js:10
 msgid "Are you sure you want to remove all failed jobs?"
@@ -5627,7 +5629,7 @@ msgstr "هل أنت متأكد أنك تريد إرسال هذه النشرة ا
 #: frappe/core/doctype/document_naming_rule/document_naming_rule.js:16
 #: frappe/core/doctype/user_permission/user_permission_list.js:165
 msgid "Are you sure?"
-msgstr "هل أنت واثق؟"
+msgstr "هل أنت متأكد؟"
 
 #. Label of the arguments (Code) field in DocType 'RQ Job'
 #: frappe/core/doctype/rq_job/rq_job.json
@@ -5665,46 +5667,46 @@ msgstr ""
 #. Label of the assign_condition (Code) field in DocType 'Assignment Rule'
 #: frappe/automation/doctype/assignment_rule/assignment_rule.json
 msgid "Assign Condition"
-msgstr "تعيين الشرط"
+msgstr "شرط الإسناد"
 
 #: frappe/public/js/frappe/form/sidebar/assign_to.js:190
 msgid "Assign To"
-msgstr "تكليف إلى"
+msgstr "إسناد إلى"
 
 #: frappe/public/js/frappe/list/list_view.js:1949
 msgctxt "Button in list view actions menu"
 msgid "Assign To"
-msgstr "تكليف إلى"
+msgstr "إسناد إلى"
 
 #: frappe/public/js/frappe/form/sidebar/assign_to.js:181
 msgid "Assign To User Group"
-msgstr "تعيين إلى مجموعة المستخدمين"
+msgstr "إسناد إلى مجموعة مستخدمين"
 
 #. Label of the assign_to_users_section (Section Break) field in DocType
 #. 'Assignment Rule'
 #: frappe/automation/doctype/assignment_rule/assignment_rule.json
 msgid "Assign To Users"
-msgstr "تخصيص للمستخدمين"
+msgstr "إسناد إلى المستخدمين"
 
 #: frappe/public/js/frappe/form/sidebar/assign_to.js:260
 msgid "Assign a user"
-msgstr "تعيين مستخدم"
+msgstr "إسناد إلى مستخدم"
 
 #: frappe/automation/doctype/assignment_rule/assignment_rule.js:52
 msgid "Assign one by one, in sequence"
-msgstr "تعيين واحد تلو الآخر، في التسلسل"
+msgstr "الإسناد واحدًا تلو الآخر بالتسلسل"
 
 #: frappe/public/js/frappe/form/sidebar/assign_to.js:174
 msgid "Assign to me"
-msgstr "تعيين لي"
+msgstr "إسناد إليّ"
 
 #: frappe/automation/doctype/assignment_rule/assignment_rule.js:53
 msgid "Assign to the one who has the least assignments"
-msgstr "عيِّن للمستخدم صاحب أقل عدد من التعيينات"
+msgstr "الإسناد إلى المستخدم صاحب أقل عدد من الإسنادات"
 
 #: frappe/automation/doctype/assignment_rule/assignment_rule.js:54
 msgid "Assign to the user set in this field"
-msgstr "تعيين المستخدم في هذا المجال"
+msgstr "الإسناد إلى المستخدم المحدد في هذا الحقل"
 
 #. Option for the 'Comment Type' (Select) field in DocType 'Comment'
 #: frappe/core/doctype/comment/comment.json
@@ -5714,12 +5716,12 @@ msgstr "تم تحديد المهمة"
 #. Label of the assigned_by (Link) field in DocType 'ToDo'
 #: frappe/desk/doctype/todo/todo.json frappe/desk/report/todo/todo.py:41
 msgid "Assigned By"
-msgstr "تعيين بواسطة"
+msgstr "أسنده"
 
 #. Label of the assigned_by_full_name (Read Only) field in DocType 'ToDo'
 #: frappe/desk/doctype/todo/todo.json
 msgid "Assigned By Full Name"
-msgstr "تعيين بواسطة الاسم كامل"
+msgstr "الاسم الكامل لمن أسنده"
 
 #: frappe/model/meta.py:58 frappe/public/js/frappe/form/templates/form_sidebar.html:49
 #: frappe/public/js/frappe/list/list_sidebar_group_by.js:71
@@ -5750,7 +5752,7 @@ msgstr "تم إنجاز المهمة"
 #. Label of the assignment_days (Table) field in DocType 'Assignment Rule'
 #: frappe/automation/doctype/assignment_rule/assignment_rule.json
 msgid "Assignment Days"
-msgstr "أيام الواجب"
+msgstr "أيام الإسناد"
 
 #. Name of a DocType
 #. Label of a Link in the Tools Workspace
@@ -5764,17 +5766,17 @@ msgstr "قاعدة إسناد"
 #. Name of a DocType
 #: frappe/automation/doctype/assignment_rule_day/assignment_rule_day.json
 msgid "Assignment Rule Day"
-msgstr "يوم قاعدة الواجب"
+msgstr "يوم قاعدة الإسناد"
 
 #. Name of a DocType
 #: frappe/automation/doctype/assignment_rule_user/assignment_rule_user.json
 msgid "Assignment Rule User"
-msgstr "قاعدة مستخدم الاحالة"
+msgstr "مستخدم قاعدة الإسناد"
 
 #: frappe/automation/doctype/assignment_rule/assignment_rule.py:55
 #, python-brace-format
 msgid "Assignment Rule is not allowed on document type {0}"
-msgstr "قاعدة التعيين غير مسموح بها على نوع المستند {0}"
+msgstr "قاعدة الإسناد غير مسموح بها على نوع المستند {0}"
 
 #. Label of the assignment_rules_section (Section Break) field in DocType
 #. 'Assignment Rule'
@@ -5785,24 +5787,24 @@ msgstr "قواعد إسناد"
 #: frappe/desk/doctype/notification_log/notification_log.py:152
 #, python-brace-format
 msgid "Assignment Update on {0}"
-msgstr "تحديث التكليف بتاريخ {0}"
+msgstr "تحديث الإسناد بتاريخ {0}"
 
 #: frappe/desk/form/assign_to.py:78
 #, python-brace-format
 msgid "Assignment for {0} {1}"
-msgstr "تعيين لـ {0} {1}"
+msgstr "إسناد لـ {0} {1}"
 
 #: frappe/desk/doctype/todo/todo.py:62
 #, python-brace-format
 msgid "Assignment of {0} removed by {1}"
-msgstr "تمت إزالة تعيين {0} بواسطة {1}"
+msgstr "أزال {1} إسناد {0}"
 
 #. Label of the enable_email_assignment (Check) field in DocType 'Notification
 #. Settings'
 #: frappe/desk/doctype/notification_settings/notification_settings.json
 #: frappe/public/js/frappe/form/sidebar/assign_to.js:255
 msgid "Assignments"
-msgstr "تعيينات"
+msgstr "الإسنادات"
 
 #: frappe/public/js/frappe/form/grid_row.js:680
 msgid "At least one column is required to show in the grid."
@@ -6044,7 +6046,7 @@ msgstr "السماح بوصول جهات اتصال Google"
 #. Drive'
 #: frappe/integrations/doctype/google_drive/google_drive.json
 msgid "Authorize Google Drive Access"
-msgstr "تخويل Google Drive Access"
+msgstr "تخويل الوصول إلى Google Drive"
 
 #. Label of the authorize_url (Data) field in DocType 'Social Login Key'
 #: frappe/integrations/doctype/social_login_key/social_login_key.json
@@ -6132,12 +6134,12 @@ msgstr "رد تلقائي على الرسائل"
 #: frappe/automation/doctype/assignment_rule/assignment_rule.py:177
 #, python-brace-format
 msgid "Auto assignment failed: {0}"
-msgstr "فشل التخصيص التلقائي: {0}"
+msgstr "فشل الإسناد التلقائي: {0}"
 
 #. Label of the follow_assigned_documents (Check) field in DocType 'User'
 #: frappe/core/doctype/user/user.json
 msgid "Auto follow documents that are assigned to you"
-msgstr "متابعة المستندات المعينة إليك تلقائيًا"
+msgstr "متابعة المستندات المسندة إليك تلقائيًا"
 
 #. Label of the follow_shared_documents (Check) field in DocType 'User'
 #: frappe/core/doctype/user/user.json
@@ -6204,7 +6206,7 @@ msgstr "لا يمكن تنشيط الربط التلقائي إلا إذا تم 
 #. Description of a DocType
 #: frappe/automation/doctype/assignment_rule/assignment_rule.json
 msgid "Automatically Assign Documents to Users"
-msgstr "تعيين المستندات تلقائيًا للمستخدمين"
+msgstr "إسناد المستندات إلى المستخدمين تلقائيًا"
 
 #: frappe/public/js/frappe/list/list_view.js:128
 msgid ""
@@ -7385,7 +7387,7 @@ msgstr "لا يمكن التغيير إلى/من اسم تلقائي ذي زيا
 #: frappe/core/doctype/communication/communication.py:169
 #, python-brace-format
 msgid "Cannot create a {0} against a child document: {1}"
-msgstr "لا يمكن إنشاء {0} ضد مستند طفل: {1}"
+msgstr "لا يمكن إنشاء {0} مقابل مستند فرعي: {1}"
 
 #: frappe/desk/doctype/workspace/workspace.py:272
 msgid "Cannot create private workspace of other users"
@@ -7920,7 +7922,7 @@ msgstr "مسح وإضافة قالب"
 #: frappe/public/js/frappe/list/list_view.js:1964
 msgctxt "Button in list view actions menu"
 msgid "Clear Assignment"
-msgstr "إلغاء التعيين"
+msgstr "إلغاء الإسناد"
 
 #: frappe/public/js/frappe/ui/keyboard.js:286
 msgid "Clear Cache and Reload"
@@ -7932,7 +7934,7 @@ msgstr "مسح سجلات الأخطاء"
 
 #: frappe/public/js/frappe/ui/filters/filter_list.js:298
 msgid "Clear Filters"
-msgstr "مسح المرشحات"
+msgstr "مسح عوامل التصفية"
 
 #. Label of the days (Int) field in DocType 'Logs To Clear'
 #: frappe/core/doctype/logs_to_clear/logs_to_clear.json
@@ -7965,7 +7967,7 @@ msgstr "انقر هنا للتأكيد"
 
 #: frappe/integrations/doctype/google_drive/google_drive.js:47
 msgid "Click on <b>Authorize Google Drive Access</b> to authorize Google Drive Access."
-msgstr "انقر فوق <b>السماح لـ Google Drive Access</b> بتخويل <b>الوصول</b> إلى Google Drive."
+msgstr "انقر على <b>تخويل الوصول إلى Google Drive</b> لتخويل الوصول إلى Google Drive."
 
 #: frappe/public/js/frappe/file_uploader/FileUploader.vue:518
 msgid "Click on a file to select it."
@@ -8010,13 +8012,13 @@ msgstr "انقر الجدول لتعديله"
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.js:502
 #: frappe/desk/doctype/number_card/number_card.js:402
 msgid "Click to Set Dynamic Filters"
-msgstr "انقر لتعيين المرشحات الديناميكية"
+msgstr "انقر لتعيين عوامل التصفية الديناميكية"
 
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.js:372
 #: frappe/desk/doctype/number_card/number_card.js:270
 #: frappe/website/doctype/web_form/web_form.js:262
 msgid "Click to Set Filters"
-msgstr "انقر لتعيين المرشحات"
+msgstr "انقر لتعيين عوامل التصفية"
 
 #: frappe/public/js/frappe/list/list_view.js:710
 #, python-brace-format
@@ -8976,7 +8978,7 @@ msgstr "عد التخصيصات"
 #: frappe/desk/doctype/workspace_shortcut/workspace_shortcut.json
 #: frappe/public/js/frappe/widgets/widget_dialog.js:512
 msgid "Count Filter"
-msgstr "عد مرشح"
+msgstr "عامل تصفية العدّ"
 
 #. Label of the counter (Int) field in DocType 'Document Naming Rule'
 #: frappe/core/doctype/document_naming_rule/document_naming_rule.json
@@ -9473,7 +9475,7 @@ msgstr "تقارير مخصصة"
 #. Name of a DocType
 #: frappe/core/doctype/custom_role/custom_role.json
 msgid "Custom Role"
-msgstr "تخصيص صلاحية"
+msgstr "دور مخصص"
 
 #. Label of the custom_scss (Code) field in DocType 'Website Theme'
 #: frappe/website/doctype/website_theme/website_theme.json
@@ -9827,7 +9829,7 @@ msgstr "حد حجم صف جدول قاعدة البيانات"
 #: frappe/public/js/frappe/doctype/index.js:40
 #, python-brace-format
 msgid "Database Table Row Size Utilization: {0}%, this limits number of fields you can add."
-msgstr "استخدام حجم صف جدول قاعدة البيانات: {0}٪، هذا يحد من عدد الحقول التي يمكنك إضافتها."
+msgstr "استخدام حجم صف جدول قاعدة البيانات: {0}%، هذا يحد من عدد الحقول التي يمكنك إضافتها."
 
 #. Label of the database_version (Data) field in DocType 'System Health
 #. Report'
@@ -10063,7 +10065,7 @@ msgstr "رابط إعادة التوجيه الافتراضي"
 #. Label of the default_role (Link) field in DocType 'Portal Settings'
 #: frappe/website/doctype/portal_settings/portal_settings.json
 msgid "Default Role at Time of Signup"
-msgstr "الصلاحية الافتراضية وقت الاشتراك"
+msgstr "الدور الافتراضي عند التسجيل"
 
 #: frappe/email/doctype/email_account/email_account_list.js:16
 msgid "Default Sending"
@@ -10579,7 +10581,7 @@ msgstr "تعطيل التحديث التلقائي"
 #. 'List View Settings'
 #: frappe/desk/doctype/list_view_settings/list_view_settings.json
 msgid "Disable Automatic Recency Filters"
-msgstr "تعطيل مرشحات الحداثة التلقائية"
+msgstr "تعطيل عوامل تصفية الحداثة التلقائية"
 
 #. Label of the disable_change_log_notification (Check) field in DocType
 #. 'System Settings'
@@ -11402,8 +11404,8 @@ msgid ""
 "Don't HTML Encode HTML tags like &lt;script&gt; or just characters like &lt; or &gt;,"
 " as they could be intentionally used in this field"
 msgstr ""
-"لا علامات HTML شفر HTML مثل &lt;script&gt; أو مجرد شخصيات مثل &lt;أو&gt;، لأنها يمكن "
-"أن تستخدم عمدا في هذا المجال"
+"لا ترمّز وسوم HTML مثل &lt;script&gt; أو الأحرف مثل &lt; أو &gt;، لأنها قد تُستخدم "
+"عمدًا في هذا الحقل"
 
 #: frappe/public/js/frappe/data_import/import_preview.js:272
 msgid "Don't Import"
@@ -11591,7 +11593,7 @@ msgstr "إدخال مكرر"
 
 #: frappe/public/js/frappe/list/list_filter.js:144
 msgid "Duplicate Filter Name"
-msgstr "تكرار اسم الفلتر"
+msgstr "تكرار اسم عامل التصفية"
 
 #: frappe/model/base_document.py:666 frappe/model/rename_doc.py:111
 msgid "Duplicate Name"
@@ -11630,20 +11632,20 @@ msgstr "ديناميكي"
 #. 'Dashboard Chart'
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.json
 msgid "Dynamic Filters"
-msgstr "مرشحات ديناميكية"
+msgstr "عوامل تصفية ديناميكية"
 
 #. Label of the dynamic_filters_json (Code) field in DocType 'Dashboard Chart'
 #. Label of the dynamic_filters_json (Code) field in DocType 'Number Card'
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.json
 #: frappe/desk/doctype/number_card/number_card.json
 msgid "Dynamic Filters JSON"
-msgstr "المرشحات الديناميكية JSON"
+msgstr "عوامل التصفية الديناميكية JSON"
 
 #. Label of the dynamic_filters_section (Section Break) field in DocType
 #. 'Number Card'
 #: frappe/desk/doctype/number_card/number_card.json
 msgid "Dynamic Filters Section"
-msgstr "قسم المرشحات الديناميكية"
+msgstr "قسم عوامل التصفية الديناميكية"
 
 #. Option for the 'Type' (Select) field in DocType 'DocField'
 #. Name of a DocType
@@ -11665,7 +11667,7 @@ msgstr "الارتباط الحيوي"
 #. 'Auto Email Report'
 #: frappe/email/doctype/auto_email_report/auto_email_report.json
 msgid "Dynamic Report Filters"
-msgstr "مرشحات تقرير ديناميكي"
+msgstr "عوامل تصفية تقرير ديناميكي"
 
 #. Label of the dynamic_route (Check) field in DocType 'Web Page'
 #: frappe/website/doctype/web_page/web_page.json
@@ -11757,7 +11759,7 @@ msgstr "تحرير الموجود"
 
 #: frappe/public/js/frappe/list/list_sidebar_group_by.js:55
 msgid "Edit Filters"
-msgstr "تحرير المرشحات"
+msgstr "تحرير عوامل التصفية"
 
 #: frappe/public/js/print_format_builder/PrintFormat.vue:29
 msgid "Edit Footer"
@@ -12146,7 +12148,7 @@ msgstr "قالب البريد الإلكتروني"
 #. DocType 'Notification Settings'
 #: frappe/desk/doctype/notification_settings/notification_settings.json
 msgid "Email Threads on Assigned Document"
-msgstr "سلاسل البريد الإلكتروني على المستند المعين"
+msgstr "سلاسل البريد الإلكتروني على المستند المسند"
 
 #. Label of the email_to (Small Text) field in DocType 'Auto Email Report'
 #: frappe/email/doctype/auto_email_report/auto_email_report.json
@@ -12598,9 +12600,9 @@ msgid ""
 " the first one will be picked. These defaults are also used to set \"match\" "
 "permission rules. To see list of fields, go to \"Customize Form\"."
 msgstr ""
-"إدخال الحقول القيمة الافتراضية (مفاتيح) والقيم. إذا قمت بإضافة قيم متعددة للحقل، "
-"وسيتم اختيار أول واحد. وتستخدم هذه الافتراضات أيضا إلى وضع قواعد إذن \"مباراة\". "
-"لمشاهدة قائمة من المجالات، انتقل إلى \"نموذج تخصيص\"."
+"أدخل حقول القيم الافتراضية (المفاتيح) وقيمها. إذا أضفت عدة قيم لحقل واحد، فستُختار "
+"القيمة الأولى. تُستخدم هذه القيم الافتراضية أيضًا لتعيين قواعد إذن \"المطابقة\". لعرض"
+" قائمة الحقول، انتقل إلى \"تخصيص النموذج\"."
 
 #: frappe/public/js/frappe/views/file/file_view.js:111
 msgid "Enter folder name"
@@ -13007,7 +13009,7 @@ msgstr "تصدير 1 سجل"
 
 #: frappe/custom/doctype/customize_form/customize_form.js:262
 msgid "Export Custom Permissions"
-msgstr "تصدير ضوابط مخصص"
+msgstr "تصدير الأذونات المخصصة"
 
 #: frappe/custom/doctype/customize_form/customize_form.js:242
 msgid "Export Customizations"
@@ -13746,7 +13748,7 @@ msgstr "تصفية ميتا"
 #: frappe/desk/doctype/list_filter/list_filter.json
 #: frappe/public/js/frappe/list/list_filter.js:33
 msgid "Filter Name"
-msgstr "اسم الفلتر"
+msgstr "اسم عامل التصفية"
 
 #. Label of the filter_values (HTML) field in DocType 'Prepared Report'
 #: frappe/core/doctype/prepared_report/prepared_report.json
@@ -13793,38 +13795,38 @@ msgstr "مُصفّى حسب \"{0}\""
 #: frappe/email/doctype/auto_email_report/auto_email_report.json
 #: frappe/email/doctype/notification/notification.json
 msgid "Filters"
-msgstr "مرشحات"
+msgstr "عوامل التصفية"
 
 #. Label of the filters_config (Code) field in DocType 'Number Card'
 #: frappe/desk/doctype/number_card/number_card.json
 msgid "Filters Configuration"
-msgstr "تكوين المرشحات"
+msgstr "تكوين عوامل التصفية"
 
 #. Label of the filters_display (HTML) field in DocType 'Auto Email Report'
 #: frappe/email/doctype/auto_email_report/auto_email_report.json
 msgid "Filters Display"
-msgstr "عرض المرشحات"
+msgstr "عرض عوامل التصفية"
 
 #. Label of the filters_json (Code) field in DocType 'Dashboard Chart'
 #. Label of the filters_json (Code) field in DocType 'Number Card'
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.json
 #: frappe/desk/doctype/number_card/number_card.json
 msgid "Filters JSON"
-msgstr "مرشحات JSON"
+msgstr "عوامل تصفية JSON"
 
 #. Label of the filters_section (Section Break) field in DocType 'Number Card'
 #: frappe/desk/doctype/number_card/number_card.json
 msgid "Filters Section"
-msgstr "قسم المرشحات"
+msgstr "قسم عوامل التصفية"
 
 #: frappe/public/js/frappe/form/controls/link.js:510
 #, python-brace-format
 msgid "Filters applied for {0}"
-msgstr "المرشحات المطبقة على {0}"
+msgstr "عوامل التصفية المطبقة على {0}"
 
 #: frappe/public/js/frappe/views/kanban/kanban_view.js:188
 msgid "Filters saved"
-msgstr "تم حفظ المرشحات"
+msgstr "تم حفظ عوامل التصفية"
 
 #. Description of the 'Script' (Code) field in DocType 'Report'
 #: frappe/core/doctype/report/report.json
@@ -13833,9 +13835,9 @@ msgid ""
 "<code>result = [result]</code>, or for old style <code>data = [columns], "
 "[result]</code>"
 msgstr ""
-"يمكن الوصول إلى <code>filters</code> عبر <code>filters</code>.<br><br> إرسال الإخراج "
-"<code>result = [result]</code>، أو <code>data = [columns], [result]</code> النمط "
-"القديم <code>data = [columns], [result]</code>"
+"يمكن الوصول إلى عوامل التصفية عبر <code>filters</code>. <br><br>أرسل المخرجات بالشكل "
+"<code>result = [result]</code>، أو بالنمط القديم <code>data = [columns], "
+"[result]</code>"
 
 #: frappe/public/js/frappe/ui/filters/filter_list.js:133
 #, python-brace-format
@@ -14184,7 +14186,7 @@ msgstr "للقيمة"
 #: frappe/public/js/frappe/views/reports/query_report.js:2066
 #: frappe/public/js/frappe/views/reports/report_view.js:102
 msgid "For comparison, use >5, <10 or =324. For ranges, use 5:10 (for values between 5 & 10)."
-msgstr "للمقارنة، استخدم> 5، <10 أو = 324. للنطاقات، استخدم 5:10 (للقيم بين 5 و 10)."
+msgstr "للمقارنة، استخدم >5 أو <10 أو =324. للنطاقات، استخدم 5:10 (للقيم بين 5 و10)."
 
 #: frappe/core/page/permission_manager/permission_manager_help.html:19
 msgid ""
@@ -14683,7 +14685,7 @@ msgstr "احصل على المزيد من الأفكار باستخدام"
 #. DocType 'Notification Settings'
 #: frappe/desk/doctype/notification_settings/notification_settings.json
 msgid "Get notified when an email is received on any of the documents assigned to you."
-msgstr "احصل على إشعار عند استلام بريد إلكتروني على أي من المستندات المعينة لك."
+msgstr "احصل على إشعار عند استلام بريد إلكتروني على أي من المستندات المسندة إليك."
 
 #. Description of the 'User Image' (Attach Image) field in DocType 'User'
 #: frappe/core/doctype/user/user.json
@@ -15202,7 +15204,7 @@ msgstr "لديه شرط تالي"
 #. Name of a DocType
 #: frappe/core/doctype/has_role/has_role.json
 msgid "Has Role"
-msgstr "له صلاحية"
+msgstr "له دور"
 
 #. Label of the has_web_view (Check) field in DocType 'DocType'
 #: frappe/core/doctype/doctype/doctype.json
@@ -15766,7 +15768,7 @@ msgstr "إذا كان المالك"
 
 #: frappe/core/page/permission_manager/permission_manager_help.html:25
 msgid "If a Role does not have access at Level 0, then higher levels are meaningless."
-msgstr "إذا لم يكن للدور صلاحية وصول في المستوى 0، فإن المستويات الأعلى لا معنى لها."
+msgstr "إذا لم يكن للدور وصول في المستوى 0، فلا معنى للمستويات الأعلى."
 
 #. Description of the 'Is Active' (Check) field in DocType 'Workflow'
 #: frappe/workflow/doctype/workflow/workflow.json
@@ -16019,7 +16021,7 @@ msgstr "تجاهل صلاحيات المستخدم"
 #: frappe/custom/doctype/custom_field/custom_field.json
 #: frappe/custom/doctype/customize_form_field/customize_form_field.json
 msgid "Ignore XSS Filter"
-msgstr "تجاهل فلتر XSS"
+msgstr "تجاهل عامل تصفية XSS"
 
 #. Description of the 'Attachment Limit (MB)' (Int) field in DocType 'Email
 #. Account'
@@ -16960,7 +16962,7 @@ msgstr "مسار الملف غير صالح: {0}"
 #: frappe/database/query.py:182 frappe/public/js/frappe/ui/filters/filter_list.js:201
 #, python-brace-format
 msgid "Invalid filter: {0}"
-msgstr "مرشح غير صالح: {0}"
+msgstr "عامل تصفية غير صالح: {0}"
 
 #: frappe/desk/doctype/dashboard/dashboard.py:67
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.py:424
@@ -20420,7 +20422,7 @@ msgstr "لم يتم العثور على إدخال للمستخدم {0} في LDA
 
 #: frappe/public/js/frappe/widgets/chart_widget.js:367
 msgid "No Filters Set"
-msgstr "لا توجد فلاتر"
+msgstr "لم تُعيَّن عوامل تصفية"
 
 #: frappe/integrations/doctype/google_calendar/google_calendar.py:372
 msgid "No Google Calendar Event to sync."
@@ -20467,7 +20469,7 @@ msgstr "لا الأذونات المحددة"
 
 #: frappe/core/page/permission_manager/permission_manager.js:199
 msgid "No Permissions set for this criteria."
-msgstr "لم يحدد ضوابط لهذه المعايير."
+msgstr "لم تُعيَّن أذونات لهذه المعايير."
 
 #: frappe/core/page/dashboard_view/dashboard_view.js:93
 msgid "No Permitted Charts"
@@ -20762,7 +20764,7 @@ msgstr "نوماتيم"
 #: frappe/custom/doctype/custom_field/custom_field.json
 #: frappe/custom/doctype/customize_form_field/customize_form_field.json
 msgid "Non Negative"
-msgstr "غير سلبي"
+msgstr "غير سالب"
 
 #: frappe/desk/page/setup_wizard/install_fixtures.py:33
 msgid "Non-Conforming"
@@ -22801,7 +22803,7 @@ msgstr "يرجى التحقق من عنوان URL تكوين OpenID"
 #: frappe/utils/dashboard.py:58
 #, python-brace-format
 msgid "Please check the filter values set for Dashboard Chart: {}"
-msgstr "يرجى التحقق من قيم المرشح المحددة لمخطط لوحة المعلومات: {}"
+msgstr "يرجى التحقق من قيم عامل التصفية المحددة لمخطط لوحة المعلومات: {}"
 
 #: frappe/model/base_document.py:945
 #, python-brace-format
@@ -22994,7 +22996,7 @@ msgstr "يرجى حفظ النشرة الإخبارية قبل إرسالها"
 
 #: frappe/public/js/frappe/form/sidebar/assign_to.js:52
 msgid "Please save the document before assignment"
-msgstr "الرجاء حفظ المستند قبل التعيين"
+msgstr "يرجى حفظ المستند قبل الإسناد"
 
 #: frappe/public/js/frappe/form/sidebar/assign_to.js:72
 msgid "Please save the document before removing assignment"
@@ -23043,7 +23045,7 @@ msgstr "يرجى تحديد ملف CSV ساري المفعول مع البيان
 
 #: frappe/utils/data.py:298
 msgid "Please select a valid date filter"
-msgstr "الرجاء تحديد مرشح تاريخ صالح"
+msgstr "الرجاء تحديد عامل تصفية تاريخ صالح"
 
 #: frappe/core/doctype/user_permission/user_permission_list.js:203
 msgid "Please select applicable Doctypes"
@@ -23087,7 +23089,7 @@ msgstr "يرجى تعيين ربط طابعة لتنسيق الطباعة هذا
 
 #: frappe/public/js/frappe/views/reports/query_report.js:1404
 msgid "Please set filters"
-msgstr "يرجى تعيين المرشحات"
+msgstr "يرجى تعيين عوامل التصفية"
 
 #: frappe/email/doctype/auto_email_report/auto_email_report.py:251
 msgid "Please set filters value in Report Filter table."
@@ -25102,7 +25104,7 @@ msgstr "عامل تصفية التقرير"
 #. Report'
 #: frappe/email/doctype/auto_email_report/auto_email_report.json
 msgid "Report Filters"
-msgstr "مرشحات تقرير"
+msgstr "عوامل تصفية تقرير"
 
 #. Label of the report_hide (Check) field in DocType 'DocField'
 #. Label of the report_hide (Check) field in DocType 'Custom Field'
@@ -25182,7 +25184,7 @@ msgstr "لا يمكن تعيين التقرير لأنواع واحدة"
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.js:208
 #: frappe/desk/doctype/number_card/number_card.js:191
 msgid "Report has no data, please modify the filters or change the Report Name"
-msgstr "لا يحتوي التقرير على بيانات، يرجى تعديل الفلاتر أو تغيير اسم التقرير"
+msgstr "لا يحتوي التقرير على بيانات، يرجى تعديل عوامل التصفية أو تغيير اسم التقرير"
 
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.js:196
 #: frappe/desk/doctype/number_card/number_card.js:186
@@ -25466,7 +25468,7 @@ msgstr "استعادة"
 
 #: frappe/core/page/permission_manager/permission_manager.js:509
 msgid "Restore Original Permissions"
-msgstr "استعادة ضوابط الأصل"
+msgstr "استعادة الأذونات الأصلية"
 
 #: frappe/website/doctype/portal_settings/portal_settings.js:20
 msgid "Restore to default settings?"
@@ -25638,7 +25640,7 @@ msgstr "ملف robots.txt"
 #: frappe/website/doctype/portal_menu_item/portal_menu_item.json
 #: frappe/workflow/doctype/workflow_action_permitted_role/workflow_action_permitted_role.json
 msgid "Role"
-msgstr "صلاحية"
+msgstr "دور"
 
 #: frappe/core/doctype/role/role.js:8
 msgid "Role 'All' will be given to all system + website users."
@@ -25659,25 +25661,25 @@ msgstr "اسم الدور"
 #: frappe/core/doctype/role_permission_for_page_and_report/role_permission_for_page_and_report.json
 #: frappe/core/workspace/users/users.json
 msgid "Role Permission for Page and Report"
-msgstr "إذن صلاحية لصفحة وتقرير"
+msgstr "أذونات الأدوار للصفحات والتقارير"
 
 #. Label of the permissions_section (Section Break) field in DocType 'User
 #. Document Type'
 #: frappe/core/doctype/user_document_type/user_document_type.json
 #: frappe/public/js/frappe/roles_editor.js:103
 msgid "Role Permissions"
-msgstr "أذونات الصلاحيات"
+msgstr "أذونات الأدوار"
 
 #. Label of a Link in the Users Workspace
 #: frappe/core/page/permission_manager/permission_manager.js:4
 #: frappe/core/workspace/users/users.json
 msgid "Role Permissions Manager"
-msgstr "مدير أذونات الصلاحيات"
+msgstr "مدير أذونات الأدوار"
 
 #: frappe/public/js/frappe/list/list_view.js:1787
 msgctxt "Button in list view menu"
 msgid "Role Permissions Manager"
-msgstr "مدير ضوابط الصلاحيات"
+msgstr "مدير أذونات الأدوار"
 
 #. Name of a DocType
 #. Label of the role_profile_name (Link) field in DocType 'User'
@@ -25687,12 +25689,12 @@ msgstr "مدير ضوابط الصلاحيات"
 #: frappe/core/doctype/user_role_profile/user_role_profile.json
 #: frappe/core/workspace/users/users.json
 msgid "Role Profile"
-msgstr "ملف صلاحيات"
+msgstr "ملف الأدوار"
 
 #. Label of the role_profiles (Table MultiSelect) field in DocType 'User'
 #: frappe/core/doctype/user/user.json
 msgid "Role Profiles"
-msgstr "ملفات صلاحيات"
+msgstr "ملفات الأدوار"
 
 #. Name of a DocType
 #: frappe/core/doctype/role_replication/role_replication.json
@@ -25705,7 +25707,7 @@ msgstr "تكرار الدور"
 #: frappe/core/doctype/custom_docperm/custom_docperm.json
 #: frappe/core/doctype/docperm/docperm.json
 msgid "Role and Level"
-msgstr "مستوى الصلاحية"
+msgstr "الدور والمستوى"
 
 #: frappe/core/doctype/user/user.py:363
 #, python-brace-format
@@ -25731,7 +25733,7 @@ msgstr "تم تعيين الدور حسب نوع المستخدم {0}"
 #: frappe/desk/doctype/dashboard_chart/dashboard_chart.json
 #: frappe/desk/doctype/workspace/workspace.json
 msgid "Roles"
-msgstr "صلاحيات"
+msgstr "الأدوار"
 
 #. Label of the roles_permissions_tab (Tab Break) field in DocType 'User'
 #: frappe/core/doctype/user/user.json
@@ -25742,7 +25744,7 @@ msgstr "الأدوار والأذونات"
 #. Label of the roles (Table) field in DocType 'User'
 #: frappe/core/doctype/role_profile/role_profile.json frappe/core/doctype/user/user.json
 msgid "Roles Assigned"
-msgstr "الصلاحيات المسندة"
+msgstr "الأدوار المسندة"
 
 #. Label of the roles_html (HTML) field in DocType 'Role Profile'
 #. Label of the roles_html (HTML) field in DocType 'User'
@@ -26161,7 +26163,7 @@ msgstr "احفظ التقرير"
 
 #: frappe/public/js/frappe/views/kanban/kanban_view.js:97
 msgid "Save filters"
-msgstr "حفظ المرشحات"
+msgstr "حفظ عوامل التصفية"
 
 #. Label of the save_on_complete (Check) field in DocType 'Form Tour'
 #: frappe/desk/doctype/form_tour/form_tour.json
@@ -26182,7 +26184,7 @@ msgstr "حفظ"
 
 #: frappe/public/js/frappe/list/list_sidebar.html:88
 msgid "Saved Filters"
-msgstr "المرشحات المحفوظة"
+msgstr "عوامل التصفية المحفوظة"
 
 #: frappe/public/js/frappe/list/list_settings.js:40
 #: frappe/public/js/frappe/views/kanban/kanban_settings.js:47
@@ -26251,7 +26253,7 @@ msgstr "من المقرر"
 #. Label of the scheduled_against (Link) field in DocType 'Scheduler Event'
 #: frappe/core/doctype/scheduler_event/scheduler_event.json
 msgid "Scheduled Against"
-msgstr "مجدول ضد"
+msgstr "مجدول مقابل"
 
 #. Label of the scheduled_job_type (Link) field in DocType 'Scheduled Job Log'
 #: frappe/core/doctype/scheduled_job_log/scheduled_job_log.json
@@ -26687,7 +26689,7 @@ msgstr "اختر أنواع المستندات لتعيين أذونات الم�
 #: frappe/public/js/form_builder/components/controls/FetchFromControl.vue:33
 #: frappe/public/js/frappe/doctype/index.js:200 frappe/public/js/frappe/form/toolbar.js:835
 msgid "Select Field"
-msgstr "اختر المجال"
+msgstr "اختر الحقل"
 
 #: frappe/public/js/frappe/ui/group_by/group_by.html:35
 #: frappe/public/js/frappe/ui/group_by/group_by.js:141
@@ -26710,7 +26712,7 @@ msgstr "حدد الحقول المراد تحديثها"
 
 #: frappe/public/js/frappe/list/list_sidebar_group_by.js:21
 msgid "Select Filters"
-msgstr "اختر المرشحات"
+msgstr "اختر عوامل التصفية"
 
 #: frappe/desk/doctype/event/event.py:102
 msgid "Select Google Calendar to which event should be synced."
@@ -26865,11 +26867,11 @@ msgstr "اختر أو اسحب عبر فتحات الوقت لإنشاء حدث 
 
 #: frappe/public/js/frappe/list/bulk_operations.js:239
 msgid "Select records for assignment"
-msgstr "اختر سجلات التعيين"
+msgstr "اختر السجلات للإسناد"
 
 #: frappe/public/js/frappe/list/bulk_operations.js:260
 msgid "Select records for removing assignment"
-msgstr "اختر السجلات لإزالة التعيين"
+msgstr "اختر السجلات لإزالة الإسناد"
 
 #. Description of the 'Insert After' (Select) field in DocType 'Custom Field'
 #: frappe/custom/doctype/custom_field/custom_field.json
@@ -27387,7 +27389,7 @@ msgstr "تعيين عوامل التصفية الديناميكية"
 #: frappe/public/js/form_builder/components/Field.vue:80
 #: frappe/website/doctype/web_form/web_form.js:269
 msgid "Set Filters"
-msgstr "ضبط المرشحات"
+msgstr "ضبط عوامل التصفية"
 
 #: frappe/public/js/frappe/widgets/chart_widget.js:396
 #: frappe/public/js/frappe/widgets/quick_list_widget.js:105
@@ -27446,7 +27448,7 @@ msgstr "ضبط الكمية"
 #. Page and Report'
 #: frappe/core/doctype/role_permission_for_page_and_report/role_permission_for_page_and_report.json
 msgid "Set Role For"
-msgstr "تعيين صلاحية لل"
+msgstr "تعيين الدور لـ"
 
 #: frappe/core/doctype/user/user.js:131
 #: frappe/core/page/permission_manager/permission_manager.js:72
@@ -27484,7 +27486,7 @@ msgstr "معين بواسطة المستخدم"
 
 #: frappe/public/js/frappe/utils/dashboard_utils.js:162
 msgid "Set dynamic filter values in JavaScript for the required fields here."
-msgstr "قم بتعيين قيم المرشح الديناميكي في JavaScript للحقول المطلوبة هنا."
+msgstr "قم بتعيين قيم عامل التصفية الديناميكي في JavaScript للحقول المطلوبة هنا."
 
 #. Description of the 'Precision' (Select) field in DocType 'DocField'
 #. Description of the 'Precision' (Select) field in DocType 'Custom Field'
@@ -27532,7 +27534,7 @@ msgid ""
 "}]\n"
 "</code></pre>"
 msgstr ""
-"قم بتعيين المرشحات هنا. على سبيل المثال:\n"
+"قم بتعيين عوامل التصفية هنا. على سبيل المثال:\n"
 "<pre class=\"small text-muted\"><code>\n"
 "[{\n"
 "\tfieldname: \"company\",\n"
@@ -27844,7 +27846,7 @@ msgstr "إظهار إحصائيات النسبة المئوية"
 
 #: frappe/core/report/permitted_documents_for_user/permitted_documents_for_user.js:30
 msgid "Show Permissions"
-msgstr "مشاهدة ضوابط"
+msgstr "عرض الأذونات"
 
 #: frappe/public/js/form_builder/form_builder.bundle.js:31
 #: frappe/public/js/form_builder/form_builder.bundle.js:43
@@ -27977,7 +27979,7 @@ msgstr "تظهر في القسم وحدة"
 #. Label of the show_in_filter (Check) field in DocType 'Web Form Field'
 #: frappe/website/doctype/web_form_field/web_form_field.json
 msgid "Show in filter"
-msgstr "اعرض في الفلتر"
+msgstr "اعرض في عامل التصفية"
 
 #. Label of the show_document_link (Check) field in DocType 'Slack Webhook
 #. URL'
@@ -29883,12 +29885,12 @@ msgstr "رمز ISO 3166 ALPHA-2 للبلد."
 
 #: frappe/public/js/frappe/views/interaction.js:301
 msgid "The document could not be correctly assigned"
-msgstr "لا يمكن تعيين المستند بشكل صحيح"
+msgstr "تعذّر إسناد المستند بشكل صحيح"
 
 #: frappe/public/js/frappe/views/interaction.js:295
 #, python-brace-format
 msgid "The document has been assigned to {0}"
-msgstr "تم تعيين المستند إلى {0}"
+msgstr "تم إسناد المستند إلى {0}"
 
 #. Description of the 'Parent Document Type' (Link) field in DocType
 #. 'Dashboard
@@ -29912,7 +29914,7 @@ msgstr "اسم الحقل الذي حددته في حقل المرفق بـ غي
 #: frappe/automation/doctype/assignment_rule/assignment_rule.py:62
 #, python-brace-format
 msgid "The following Assignment Days have been repeated: {0}"
-msgstr "تم تكرار أيام التعيين التالية: {0}"
+msgstr "تكررت أيام الإسناد التالية: {0}"
 
 #: frappe/printing/doctype/letter_head/letter_head.js:30
 msgid ""
@@ -30086,7 +30088,7 @@ msgstr "لا يوجد {0} لهذا {1}، لماذا لا تبدأ واحدًا!"
 #: frappe/public/js/frappe/views/reports/query_report.js:961
 #, python-brace-format
 msgid "There are {0} with the same filters already in the queue:"
-msgstr "يوجد {0} بنفس المرشحات بالفعل في قائمة الانتظار:"
+msgstr "يوجد {0} بنفس عوامل التصفية بالفعل في قائمة الانتظار:"
 
 #: frappe/website/doctype/web_form/web_form.js:81
 #: frappe/website/doctype/web_form/web_form.js:317
@@ -30118,7 +30120,7 @@ msgstr "هناك بعض المشاكل مع رابط الملف: {0}"
 #: frappe/public/js/frappe/views/reports/query_report.js:958
 #, python-brace-format
 msgid "There is {0} with the same filters already in the queue:"
-msgstr "يوجد {0} بنفس المرشحات بالفعل في قائمة الانتظار:"
+msgstr "يوجد {0} بنفس عوامل التصفية بالفعل في قائمة الانتظار:"
 
 #: frappe/core/page/permission_manager/permission_manager.py:156
 msgid "There must be atleast one permission rule."
@@ -30130,7 +30132,7 @@ msgstr "كان هناك خطأ في بناء هذه الصفحة"
 
 #: frappe/public/js/frappe/views/kanban/kanban_view.js:182
 msgid "There was an error saving filters"
-msgstr "كان هناك خطأ في حفظ المرشحات"
+msgstr "كان هناك خطأ في حفظ عوامل التصفية"
 
 #: frappe/public/js/frappe/form/sidebar/attachments.js:216
 msgid "There were errors"
@@ -30329,7 +30331,7 @@ msgstr "هذا يذهب فوق عرض الشرائح."
 msgid ""
 "This is a background report. Please set the appropriate filters and then generate a "
 "new one."
-msgstr "هذا هو تقرير الخلفية. يرجى تعيين المرشحات المناسبة ثم إنشاء واحدة جديدة."
+msgstr "هذا تقرير يعمل في الخلفية. يرجى تعيين عوامل التصفية المناسبة ثم إنشاء تقرير جديد."
 
 #: frappe/utils/password_strength.py:158
 msgid "This is a top-10 common password."
@@ -32261,7 +32263,7 @@ msgstr "أذونات المستخدمين"
 #: frappe/public/js/frappe/list/list_view.js:1776
 msgctxt "Button in list view menu"
 msgid "User Permissions"
-msgstr "ضوابط المستخدم"
+msgstr "أذونات المستخدمين"
 
 #: frappe/core/page/permission_manager/permission_manager_help.html:32
 msgid "User Permissions are used to limit users to specific records."
@@ -33374,7 +33376,7 @@ msgstr "يمكن تعيين العروض بالبكسل أو %."
 #. Label of the wildcard_filter (Check) field in DocType 'Report Filter'
 #: frappe/core/doctype/report_filter/report_filter.json
 msgid "Wildcard Filter"
-msgstr "مرشح البدل"
+msgstr "عامل تصفية بحرف بديل"
 
 #. Description of the 'Wildcard Filter' (Check) field in DocType 'Report
 #. Filter'
@@ -34173,7 +34175,7 @@ msgstr "عليك أن تكون في وضع المطور لتعديل نموذج 
 
 #: frappe/utils/response.py:275
 msgid "You need to be logged in and have System Manager Role to be able to access backups."
-msgstr "يتوجب عليك تسجيل الدخول بصلاحية مدير النظام حتي تتمكن من الوصول إلى النسخ الاحتياطية."
+msgstr "يجب أن تكون مسجّل الدخول ولديك دور مدير النظام لتتمكن من الوصول إلى النسخ الاحتياطية."
 
 #: frappe/www/me.py:13 frappe/www/third_party_apps.py:10
 msgid "You need to be logged in to access this page"
@@ -34306,7 +34308,7 @@ msgstr "تم قفل حسابك وسيتم استئنافه بعد {0} ثانية
 #: frappe/desk/form/assign_to.py:279
 #, python-brace-format
 msgid "Your assignment on {0} {1} has been removed by {2}"
-msgstr "تمت إزالة واجبك في {0} {1} بواسطة {2}"
+msgstr "أزال {2} إسنادك في {0} {1}"
 
 #: frappe/core/doctype/file/file.js:73
 msgid "Your browser does not support the audio element."
@@ -35293,7 +35295,7 @@ msgstr "{0} خصص مهمة جديدة {1} {2} لك"
 #: frappe/desk/doctype/todo/todo.py:48
 #, python-brace-format
 msgid "{0} assigned {1}: {2}"
-msgstr "{0} تعيين {1}: {2}"
+msgstr "أسند {0} إلى {1}: {2}"
 
 #: frappe/public/js/frappe/form/footer/form_timeline.js:415
 #, python-brace-format
@@ -35798,7 +35800,7 @@ msgstr "أزال {0} المرفق {1}"
 #: frappe/desk/doctype/todo/todo.py:58
 #, python-brace-format
 msgid "{0} removed their assignment."
-msgstr "أزال {0} تعيينهم."
+msgstr "أزال {0} إسناده."
 
 #: frappe/public/js/frappe/roles_editor.js:62
 #, python-brace-format
@@ -35818,7 +35820,7 @@ msgstr "تم حفظ {0} بنجاح"
 #: frappe/desk/doctype/todo/todo.py:44
 #, python-brace-format
 msgid "{0} self assigned this task: {1}"
-msgstr "{0} تم تعيين هذه المهمة بنفسها: {1}"
+msgstr "أسند {0} هذه المهمة إلى نفسه: {1}"
 
 #: frappe/share.py:233
 #, python-brace-format
@@ -35848,13 +35850,13 @@ msgstr "{0} يجب ألا يكون مطابقًا لـ {1}"
 #: frappe/public/js/frappe/form/footer/version_timeline_content_builder.js:51
 #, python-brace-format
 msgid "{0} submitted this document"
-msgstr "أرسل {0} هذا المستند"
+msgstr "رحّل {0} هذا المستند"
 
 #: frappe/public/js/frappe/form/footer/version_timeline_content_builder.js:42
 #, python-brace-format
 msgctxt "Form timeline"
 msgid "{0} submitted this document {1}"
-msgstr "أرسل {0} هذا المستند {1}"
+msgstr "رحّل {0} هذا المستند {1}"
 
 #: frappe/email/doctype/email_group/email_group.py:62
 #: frappe/email/doctype/email_group/email_group.py:133
@@ -35982,12 +35984,12 @@ msgstr "{0}: لا يمكن تعيين تعديل بدون إلغاء"
 #: frappe/core/doctype/doctype/doctype.py:1817
 #, python-brace-format
 msgid "{0}: Cannot set Assign Amend if not Submittable"
-msgstr "{0}: لا يمكن تعيين معدل إذا لم يتم ترحيله"
+msgstr "{0}: لا يمكن تعيين إذن التعديل إذا لم يكن قابلًا للترحيل"
 
 #: frappe/core/doctype/doctype/doctype.py:1815
 #, python-brace-format
 msgid "{0}: Cannot set Assign Submit if not Submittable"
-msgstr "{0}: لا يمكن تحديد تعيين الترحيل إذا لم يكن قابلاً للترحيل"
+msgstr "{0}: لا يمكن تعيين إذن الترحيل إذا لم يكن قابلًا للترحيل"
 
 #: frappe/core/doctype/doctype/doctype.py:1794
 #, python-brace-format
@@ -37517,7 +37519,7 @@ msgid "Attachment Gallery"
 msgstr "معرض المرفقات"
 
 msgid "Attachment Gallery filters must target File."
-msgstr "يجب أن تستهدف مرشحات معرض المرفقات نوع المستند File."
+msgstr "يجب أن تستهدف عوامل تصفية معرض المرفقات نوع المستند File."
 
 msgid "Authorization POST requests must use application/x-www-form-urlencoded"
 msgstr "يجب أن تستخدم طلبات POST الخاصة بالتفويض النوع application/x-www-form-urlencoded"
@@ -37584,10 +37586,12 @@ msgid "Fieldtype of {0} in {1} cannot be changed from {2} to {3}"
 msgstr "لا يمكن تغيير نوع الحقل {0} في {1} من {2} إلى {3}"
 
 msgid "Filters applied to Link queries and Attachment Gallery files."
-msgstr "المرشحات المطبقة على استعلامات الربط وملفات معرض المرفقات."
+msgstr "عوامل التصفية المطبقة على استعلامات الربط وملفات معرض المرفقات."
 
 msgid "Filters must be four-value rows with string doctypes, fields, and operators."
-msgstr "يجب أن تكون المرشحات صفوفًا رباعية القيم تحتوي على أنواع مستندات وحقول ومعاملات نصية."
+msgstr ""
+"يجب أن تكون عوامل التصفية صفوفًا رباعية القيم تحتوي على أنواع مستندات وحقول ومعاملات "
+"نصية."
 
 msgid "Handlers"
 msgstr "المعالجات"
@@ -37635,12 +37639,12 @@ msgid ""
 "Invalid Filters for field {0}. Filters must be a list of filters, where each filter "
 "is a list with four values: doctype, fieldname, operator, and value."
 msgstr ""
-"مرشحات غير صالحة للحقل {0}. يجب أن تكون المرشحات قائمة من المرشحات، كل مرشح منها "
-"قائمة من أربع قيم: نوع المستند، واسم الحقل، والمعامل، والقيمة."
+"عوامل تصفية غير صالحة للحقل {0}. يجب أن تكون عوامل التصفية قائمة من عوامل التصفية، كل"
+" عامل تصفية منها قائمة من أربع قيم: نوع المستند، واسم الحقل، والمعامل، والقيمة."
 
 #, python-brace-format
 msgid "Invalid Filters for field {0}. Filters must be valid JSON."
-msgstr "مرشحات غير صالحة للحقل {0}. يجب أن تكون المرشحات بصيغة JSON صالحة."
+msgstr "عوامل تصفية غير صالحة للحقل {0}. يجب أن تكون عوامل التصفية بصيغة JSON صالحة."
 
 #, python-brace-format
 msgid "Invalid aggregate function: {0}"
@@ -38066,10 +38070,10 @@ msgid ""
 msgstr ""
 "تجاوزات الموقع على مساحة عمل قياسية (مُضمَّنة مع تطبيق). مملوكة للموقع ومقتصرة على "
 "القياسية: لا توجد طبقة مستخدم عن قصد -- فمساحة العمل الخاصة ملكك وتعدّلها مباشرة، "
-"والعامة ملك الموقع. الدمج مقسوم عن قصد. الصلاحيات والأيقونة والظهور والتسلسل فرق "
-"حقيقي، فتستمر تغييرات التطبيق اللاحقة عليها في السريان. أما المحتوى فلقطة، لذا فإن "
-"تخصيص التخطيط يجمّده أمام تحديثات التطبيق: محتوى مساحة العمل كتل محرر متداخلة لا تحمل"
-" فيها العناوين والفقرات والفواصل أي مفتاح، ولا يمكن كتابة فرق على نص بلا مفاتيح. لا "
+"والعامة ملك الموقع. الدمج مقسوم عن قصد. الأدوار والأيقونة والظهور والتسلسل فرق حقيقي،"
+" فتستمر تغييرات التطبيق اللاحقة عليها في السريان. أما المحتوى فلقطة، لذا فإن تخصيص "
+"التخطيط يجمّده أمام تحديثات التطبيق: محتوى مساحة العمل كتل محرر متداخلة لا تحمل فيها "
+"العناوين والفقرات والفواصل أي مفتاح، ولا يمكن كتابة فرق على نص بلا مفاتيح. لا "
 "\"تُصلح\" هذا إلى أحدهما؛ `reset_workspace_customization` هو مخرج الطوارئ."
 
 #, python-brace-format
@@ -38219,7 +38223,7 @@ msgid "Add {0} to a module"
 msgstr "إضافة {0} إلى وحدة"
 
 msgid "Added Roles"
-msgstr "الصلاحيات المضافة"
+msgstr "الأدوار المضافة"
 
 msgid "Added Widgets"
 msgstr "العناصر المضافة"
@@ -40559,7 +40563,7 @@ msgid "New Print Format"
 msgstr "تنسيق طباعة جديد"
 
 msgid "New Role Name"
-msgstr "اسم الصلاحية الجديدة"
+msgstr "اسم الدور الجديد"
 
 msgid "New Template"
 msgstr "قالب جديد"
@@ -40602,7 +40606,7 @@ msgid "No Print Formats found"
 msgstr "لم يُعثر على تنسيقات طباعة"
 
 msgid "No Role Profiles include this role."
-msgstr "لا توجد ملفات صلاحيات تتضمن هذه الصلاحية."
+msgstr "لا توجد ملفات أدوار تتضمن هذا الدور."
 
 msgid "No Workflows found"
 msgstr "لم يُعثر على مسارات عمل"
@@ -40976,7 +40980,7 @@ msgid "Only to you"
 msgstr "لك فقط"
 
 msgid "Open Role Permissions Manager"
-msgstr "فتح مدير أذونات الصلاحيات"
+msgstr "فتح مدير أذونات الأدوار"
 
 msgid ""
 "Open a linked document in a side panel instead of navigating away from the report. "
@@ -41461,7 +41465,7 @@ msgid "Remove {0} from this role?"
 msgstr "إزالة {0} من هذه الصلاحية؟"
 
 msgid "Removed Roles"
-msgstr "الصلاحيات المُزالة"
+msgstr "الأدوار المُزالة"
 
 msgid "Removed from global search"
 msgstr "أُزيل من البحث الشامل"
@@ -41479,10 +41483,10 @@ msgid ""
 msgstr "استبدال مسودتك الحالية بـ {0}؟ لن يتغير شيء في الطباعة حتى تنقر «حفظ وتطبيق»."
 
 msgid "Replicate Role"
-msgstr "استنساخ الصلاحية"
+msgstr "استنساخ الدور"
 
 msgid "Replicating Role..."
-msgstr "جارٍ استنساخ الصلاحية..."
+msgstr "جارٍ استنساخ الدور..."
 
 #, python-brace-format
 msgid "Reply-To Addresses still include {0}. Change it to {1} as well?"
@@ -41605,13 +41609,13 @@ msgid "Right-click this task card"
 msgstr "انقر بزر الفأرة الأيمن على بطاقة المهمة هذه"
 
 msgid "Role Managed by Role Profile"
-msgstr "صلاحية يديرها ملف صلاحيات"
+msgstr "دور يديره ملف أدوار"
 
 msgid "Role Profiles that include this role."
-msgstr "ملفات الصلاحيات التي تتضمن هذه الصلاحية."
+msgstr "ملفات الأدوار التي تتضمن هذا الدور."
 
 msgid "Roles granted access on top of the app-shipped roles."
-msgstr "صلاحيات مُنح لها الوصول إضافةً إلى الصلاحيات المُضمَّنة مع التطبيق."
+msgstr "أدوار مُنحت الوصول إضافةً إلى الأدوار المُضمَّنة مع التطبيق."
 
 msgid "Root records can't be deleted"
 msgstr "لا يمكن حذف السجلات الجذرية"
@@ -44099,7 +44103,7 @@ msgstr "أصبح شريط إرساء {0} قياسيًا وصُدِّر إلى ا
 
 #, python-brace-format
 msgid "{0}'s roles come from the Role Profile {1}. Edit that to change this."
-msgstr "تأتي صلاحيات {0} من ملف الصلاحيات {1}. عدّله لتغيير ذلك."
+msgstr "تأتي أدوار {0} من ملف الأدوار {1}. عدّله لتغيير ذلك."
 
 #, python-brace-format
 msgid "{0}: pre-upgrade edits restored"
@@ -44947,7 +44951,7 @@ msgid ""
 "as \"vue\", or edit the component and uncheck \"Global Component\"."
 msgstr ""
 "لا يمكن للمكوّن العام استيراد ملف من تطبيق بعينه: {0}. استورد المكتبات فقط مثل "
-"\"vue\"، أو عدّل المكوّن وألغِ تحديد \"Global Component\"."
+"\"vue\"، أو عدّل المكوّن وألغِ تحديد \"مكوّن عام\"."
 
 #, python-brace-format
 msgid "A global component with the ID {0} already exists."
@@ -49938,7 +49942,7 @@ msgid ""
 " it local to this app, edit the component and uncheck \"Global Component\"."
 msgstr ""
 "لن يعمل هذا المكوّن العام في التطبيقات الأخرى. فهو يستخدم {0} من هذا التطبيق. لإبقائه"
-" محليًا لهذا التطبيق، عدّل المكوّن وألغِ تحديد \"Global Component\"."
+" محليًا لهذا التطبيق، عدّل المكوّن وألغِ تحديد \"مكوّن عام\"."
 
 msgid ""
 "This is a one-time step. Send these steps to your admin, or follow them if you are "
@@ -53193,7 +53197,7 @@ msgstr "سجل النشاط لـ {0}"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Role Permissions Activity Log"
-msgstr "سجل نشاط صلاحيات الأدوار"
+msgstr "سجل نشاط أذونات الأدوار"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "No activity recorded yet."

@@ -178,7 +178,7 @@ msgstr ""
 #: erpnext/assets/doctype/asset_depreciation_schedule/asset_depreciation_schedule.py:101
 #, python-brace-format
 msgid "Asset {0} is not submitted. Please submit the asset before proceeding."
-msgstr "الأصل {0} غير معتمد. يرجى اعتماد الأصل قبل المتابعة."
+msgstr "الأصل {0} غير مُرحَّل. يرجى ترحيل الأصل قبل المتابعة."
 
 #: erpnext/stock/doctype/serial_and_batch_bundle/serial_and_batch_bundle.py:1354
 #, python-brace-format
@@ -373,7 +373,7 @@ msgstr "تمت إعادة تشغيل عملية الحذف"
 
 #: erpnext/setup/doctype/transaction_deletion_record/transaction_deletion_record.js:97
 msgid "Deletion will start automatically after submission."
-msgstr "سيبدأ الحذف تلقائياً بعد الاعتماد."
+msgstr "سيبدأ الحذف تلقائيًا بعد الترحيل."
 
 #: erpnext/manufacturing/report/material_requirements_planning_report/material_requirements_planning_report.py:322
 #: erpnext/manufacturing/report/material_requirements_planning_report/material_requirements_planning_report.py:387
@@ -624,8 +624,8 @@ msgid ""
 "If enabled, the system will allow negative stock entries for the batch, but this "
 "could calculate the valuation rate incorrectly, so avoid using this option."
 msgstr ""
-"في حالة التفعيل، سيسمح النظام بقيود مخزون سالبة للدفعة، ولكن هذا قد يؤدي إلى حساب "
-"معدل التقييم بشكل غير صحيح، لذا يفضل تجنب هذا الخيار."
+"في حالة التفعيل، سيسمح النظام بقيود مخزون سالبة للدفعة، ولكن هذا قد يؤدي إلى حساب سعر"
+" التقييم بشكل غير صحيح، لذا يفضل تجنب هذا الخيار."
 
 #. Description of the 'Allow Editing of Items and Quantities in Work Order'
 #. (Check) field in DocType 'Manufacturing Settings'
@@ -846,7 +846,7 @@ msgstr "لم يتم العثور على صف <strong>بيانات الحساب</
 
 #: erpnext/setup/doctype/transaction_deletion_record/transaction_deletion_record.py:751
 msgid "No DocTypes in To Delete list. Please generate or import the list before submitting."
-msgstr "لا توجد أنواع مستندات في قائمة الحذف. يرجى إنشاء أو استيراد القائمة قبل الاعتماد."
+msgstr "لا توجد أنواع مستندات في قائمة الحذف. يرجى إنشاء القائمة أو استيرادها قبل الترحيل."
 
 #: erpnext/accounts/doctype/tax_withholding_category/tax_withholding_category.py:109
 #, python-brace-format
@@ -1335,9 +1335,9 @@ msgid ""
 "Numeric eg. 2: <b>mean &gt; 3.5</b> (mean of populated fields)<br>\n"
 "Value based eg.:  <b>reading_value in (\"A\", \"B\", \"C\")</b>"
 msgstr ""
-"صيغة Python بسيطة تطبق على حقول القراءة.<br> رقمي مثال 1: <b>reading_1 > 0.2 and "
-"reading_1 < 0.5</b><br>\n"
-"رقمي مثال 2: <b>mean > 3.5</b> (متوسط الحقول المملوءة)<br>\n"
+"صيغة Python بسيطة تطبق على حقول القراءة.<br> رقمي مثال 1: <b>reading_1 &gt; 0.2 and "
+"reading_1 &lt; 0.5</b><br>\n"
+"رقمي مثال 2: <b>mean &gt; 3.5</b> (متوسط الحقول المملوءة)<br>\n"
 "بناءً على القيمة مثال: <b>reading_value in (\"A\", \"B\", \"C\")</b>"
 
 #: erpnext/manufacturing/doctype/bom/bom.py:317
@@ -1415,9 +1415,9 @@ msgid ""
 " exchange rate of AED against USD."
 msgstr ""
 "سيقوم النظام بإجراء تحويل ضمني باستخدام العملة المربوطة. <br>\n"
-"مثال: بدلاً من درهم إماراتي -> روبية هندية، سيقوم النظام بتحويل درهم إماراتي -> دولار"
-" أمريكي -> روبية هندية باستخدام سعر الصرف المربوط للدرهم الإماراتي مقابل الدولار "
-"الأمريكي."
+"مثال: بدلاً من درهم إماراتي -&gt; روبية هندية، سيقوم النظام بتحويل درهم إماراتي -&gt;"
+" دولار أمريكي -&gt; روبية هندية باستخدام سعر الصرف المربوط للدرهم الإماراتي مقابل "
+"الدولار الأمريكي."
 
 #: erpnext/controllers/subcontracting_inward_controller.py:230
 #, python-brace-format
@@ -1637,7 +1637,7 @@ msgstr "عند تفعيل هذا، سيتم ترحيل قيد اليومية ب�
 #. Report Row'
 #: erpnext/accounts/doctype/financial_report_row/financial_report_row.json
 msgid "Use <strong>Python</strong> filters to get Accounts"
-msgstr "استخدم مرشحات <strong>Python</strong> للحصول على الحسابات"
+msgstr "استخدم عوامل تصفية <strong>Python</strong> للحصول على الحسابات"
 
 #. Label of the use_csv_sniffer (Check) field in DocType 'Bank Statement
 #. Import'
@@ -1918,7 +1918,7 @@ msgstr "# الأصناف المطلوبة"
 #. Label of the per_delivered (Percent) field in DocType 'Sales Order'
 #: erpnext/selling/doctype/sales_order/sales_order.json
 msgid "%  Delivered"
-msgstr "٪ تم التسليم"
+msgstr "% تم التسليم"
 
 #. Label of the per_billed (Percent) field in DocType 'Timesheet'
 #. Label of the per_billed (Percent) field in DocType 'Sales Order'
@@ -1929,12 +1929,12 @@ msgstr "٪ تم التسليم"
 #: erpnext/stock/doctype/delivery_note/delivery_note.json
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.json
 msgid "% Amount Billed"
-msgstr "٪ المبلغ المفوتر"
+msgstr "% المبلغ المفوتر"
 
 #. Label of the per_billed (Percent) field in DocType 'Purchase Order'
 #: erpnext/buying/doctype/purchase_order/purchase_order.json
 msgid "% Billed"
-msgstr "٪ مفوتر"
+msgstr "% مفوتر"
 
 #. Label of the percent_complete_method (Select) field in DocType 'Project'
 #: erpnext/projects/doctype/project/project.json
@@ -1944,7 +1944,7 @@ msgstr "طريقة نسبة الإنجاز"
 #. Label of the percent_complete (Percent) field in DocType 'Project'
 #: erpnext/projects/doctype/project/project.json
 msgid "% Completed"
-msgstr "٪ مكتمل"
+msgstr "% مكتمل"
 
 #. Label of the per_delivered (Percent) field in DocType 'Pick List'
 #. Label of the per_delivered (Percent) field in DocType 'Subcontracting Inward
@@ -1956,22 +1956,22 @@ msgstr "% تم تسليمه"
 
 #: erpnext/manufacturing/doctype/bom/bom.js:992
 msgid "% Finished Item Quantity"
-msgstr "٪ كمية الصنف المنتهي"
+msgstr "% كمية الصنف المنتهي"
 
 #. Label of the per_installed (Percent) field in DocType 'Delivery Note'
 #: erpnext/stock/doctype/delivery_note/delivery_note.json
 msgid "% Installed"
-msgstr "٪ تم التركيب"
+msgstr "% تم التركيب"
 
 #: erpnext/stock/page/warehouse_capacity_summary/warehouse_capacity_summary.js:70
 #: erpnext/stock/page/warehouse_capacity_summary/warehouse_capacity_summary_header.html:16
 msgid "% Occupied"
-msgstr "٪ مشغول"
+msgstr "% مشغول"
 
 #: erpnext/accounts/report/item_wise_purchase_register/item_wise_purchase_register.py:277
 #: erpnext/accounts/report/item_wise_sales_register/item_wise_sales_register.py:329
 msgid "% Of Grand Total"
-msgstr "٪ من المجموع الكلي"
+msgstr "% من المجموع الكلي"
 
 #. Label of the per_ordered (Percent) field in DocType 'Material Request'
 #: erpnext/stock/doctype/material_request/material_request.json
@@ -1981,7 +1981,7 @@ msgstr "% تم طلبه"
 #. Label of the per_picked (Percent) field in DocType 'Sales Order'
 #: erpnext/selling/doctype/sales_order/sales_order.json
 msgid "% Picked"
-msgstr "٪ تم الانتقاء"
+msgstr "% تم الانتقاء"
 
 #. Label of the process_loss_percentage (Percent) field in DocType 'BOM'
 #. Label of the process_loss_percentage (Percent) field in DocType 'Stock
@@ -1992,7 +1992,7 @@ msgstr "٪ تم الانتقاء"
 #: erpnext/stock/doctype/stock_entry/stock_entry.json
 #: erpnext/subcontracting/doctype/subcontracting_inward_order/subcontracting_inward_order.json
 msgid "% Process Loss"
-msgstr "٪ خسارة العملية"
+msgstr "% خسارة العملية"
 
 #. Label of the per_produced (Percent) field in DocType 'Subcontracting Inward
 #. Order'
@@ -2003,7 +2003,7 @@ msgstr "% تم إنتاجه"
 #. Label of the progress (Percent) field in DocType 'Task'
 #: erpnext/projects/doctype/task/task.json
 msgid "% Progress"
-msgstr "٪ التقدم"
+msgstr "% التقدم"
 
 #. Label of the per_raw_material_received (Percent) field in DocType
 #. 'Subcontracting Inward Order'
@@ -2085,7 +2085,7 @@ msgstr "لا يمكن أن تكون القيود فارغة"
 #: erpnext/stock/report/batch_wise_balance_history/batch_wise_balance_history.py:127
 #: erpnext/stock/report/stock_analytics/stock_analytics.py:312
 msgid "'From Date' is required"
-msgstr "من تاريخ (مطلوب)"
+msgstr "\"من تاريخ\" مطلوب"
 
 #: erpnext/stock/report/itemwise_recommended_reorder_level/itemwise_recommended_reorder_level.py:18
 msgid "'From Date' must be after 'To Date'"
@@ -2118,7 +2118,7 @@ msgstr "'افتتاحي'"
 #: erpnext/stock/report/batch_wise_balance_history/batch_wise_balance_history.py:129
 #: erpnext/stock/report/stock_analytics/stock_analytics.py:318
 msgid "'To Date' is required"
-msgstr "' إلى تاريخ ' مطلوب"
+msgstr "\"إلى تاريخ\" مطلوب"
 
 #: erpnext/stock/doctype/packing_slip/packing_slip.py:95
 msgid "'To Package No.' cannot be less than 'From Package No.'"
@@ -2153,38 +2153,38 @@ msgstr "يجب أن يكون '{0}' بعملة الشركة {1}."
 #: erpnext/stock/report/stock_ledger_invariant_check/stock_ledger_invariant_check.py:203
 #: erpnext/stock/report/stock_ledger_variance/stock_ledger_variance.py:106
 msgid "(A) Qty After Transaction"
-msgstr "(أ) الكمية بعد المعاملة"
+msgstr "(A) الكمية بعد المعاملة"
 
 #: erpnext/stock/report/stock_ledger_invariant_check/stock_ledger_invariant_check.py:208
 #: erpnext/stock/report/stock_ledger_variance/stock_ledger_variance.py:111
 msgid "(B) Expected Qty After Transaction"
-msgstr "(ب) الكمية المتوقعة بعد المعاملة"
+msgstr "(B) الكمية المتوقعة بعد المعاملة"
 
 #: erpnext/stock/report/stock_ledger_invariant_check/stock_ledger_invariant_check.py:223
 #: erpnext/stock/report/stock_ledger_variance/stock_ledger_variance.py:126
 msgid "(C) Total Qty in Queue"
-msgstr "(ج) إجمالي الكمية في قائمة الانتظار"
+msgstr "(C) إجمالي الكمية في قائمة الانتظار"
 
 #: erpnext/stock/report/fifo_queue_vs_qty_after_transaction_comparison/fifo_queue_vs_qty_after_transaction_comparison.py:184
 msgid "(C) Total qty in queue"
-msgstr "(ج) إجمالي الكمية في قائمة الانتظار"
+msgstr "(C) إجمالي الكمية في قائمة الانتظار"
 
 #: erpnext/stock/report/fifo_queue_vs_qty_after_transaction_comparison/fifo_queue_vs_qty_after_transaction_comparison.py:194
 #: erpnext/stock/report/stock_ledger_invariant_check/stock_ledger_invariant_check.py:233
 #: erpnext/stock/report/stock_ledger_variance/stock_ledger_variance.py:136
 msgid "(D) Balance Stock Value"
-msgstr "(د) قيمة رصيد المخزون"
+msgstr "(D) قيمة رصيد المخزون"
 
 #: erpnext/stock/report/fifo_queue_vs_qty_after_transaction_comparison/fifo_queue_vs_qty_after_transaction_comparison.py:199
 #: erpnext/stock/report/stock_ledger_invariant_check/stock_ledger_invariant_check.py:238
 #: erpnext/stock/report/stock_ledger_variance/stock_ledger_variance.py:141
 msgid "(E) Balance Stock Value in Queue"
-msgstr "(هـ) قيمة رصيد المخزون في قائمة الانتظار"
+msgstr "(E) قيمة رصيد المخزون في قائمة الانتظار"
 
 #: erpnext/stock/report/stock_ledger_invariant_check/stock_ledger_invariant_check.py:248
 #: erpnext/stock/report/stock_ledger_variance/stock_ledger_variance.py:151
 msgid "(F) Change in Stock Value"
-msgstr "(و) التغير في قيمة المخزون"
+msgstr "(F) التغير في قيمة المخزون"
 
 #: erpnext/manufacturing/report/exponential_smoothing_forecasting/exponential_smoothing_forecasting.py:192
 msgid "(Forecast)"
@@ -2193,16 +2193,16 @@ msgstr "(توقعات)"
 #: erpnext/stock/report/stock_ledger_invariant_check/stock_ledger_invariant_check.py:253
 #: erpnext/stock/report/stock_ledger_variance/stock_ledger_variance.py:156
 msgid "(G) Sum of Change in Stock Value"
-msgstr "(ز) مجموع التغير في قيمة المخزون"
+msgstr "(G) مجموع التغير في قيمة المخزون"
 
 #: erpnext/stock/report/stock_ledger_invariant_check/stock_ledger_invariant_check.py:263
 #: erpnext/stock/report/stock_ledger_variance/stock_ledger_variance.py:166
 msgid "(H) Change in Stock Value (FIFO Queue)"
-msgstr "(ح) التغير في قيمة المخزون (قائمة انتظار FIFO)"
+msgstr "(H) التغير في قيمة المخزون (قائمة انتظار FIFO)"
 
 #: erpnext/stock/report/fifo_queue_vs_qty_after_transaction_comparison/fifo_queue_vs_qty_after_transaction_comparison.py:209
 msgid "(H) Valuation Rate"
-msgstr "(ح) معدل التقييم"
+msgstr "(H) سعر التقييم"
 
 #. Description of the 'Actual Operating Cost' (Currency) field in DocType 'Work
 #. Order Operation'
@@ -2213,17 +2213,17 @@ msgstr "(سعر الساعة / 60) * وقت العمل الفعلي"
 #: erpnext/stock/report/stock_ledger_invariant_check/stock_ledger_invariant_check.py:273
 #: erpnext/stock/report/stock_ledger_variance/stock_ledger_variance.py:176
 msgid "(I) Valuation Rate"
-msgstr "(ط) معدل التقييم"
+msgstr "(I) سعر التقييم"
 
 #: erpnext/stock/report/stock_ledger_invariant_check/stock_ledger_invariant_check.py:278
 #: erpnext/stock/report/stock_ledger_variance/stock_ledger_variance.py:181
 msgid "(J) Valuation Rate as per FIFO"
-msgstr "(ي) معدل التقييم حسب FIFO"
+msgstr "(J) سعر التقييم حسب FIFO"
 
 #: erpnext/stock/report/stock_ledger_invariant_check/stock_ledger_invariant_check.py:288
 #: erpnext/stock/report/stock_ledger_variance/stock_ledger_variance.py:191
 msgid "(K) Valuation = Value (D) ÷ Qty (A)"
-msgstr "(ك) التقييم = القيمة (د) ÷ الكمية (أ)"
+msgstr "(K) التقييم = القيمة (D) ÷ الكمية (A)"
 
 #. Description of the 'Applicable on Cumulative Expense' (Check) field in
 #. DocType 'Budget'
@@ -2301,7 +2301,7 @@ msgstr "1{0}"
 #. Task'
 #: erpnext/assets/doctype/asset_maintenance_task/asset_maintenance_task.json
 msgid "2 Yearly"
-msgstr "عامين"
+msgstr "كل سنتين"
 
 #. Option for the 'No of Employees' (Select) field in DocType 'Lead'
 #. Option for the 'No of Employees' (Select) field in DocType 'Opportunity'
@@ -2543,7 +2543,7 @@ msgstr ""
 "<h4>كيفية الحصول على أسماء الحقول</h4>\n"
 "\n"
 "<p>أسماء الحقول التي يمكنك استخدامها في القالب الخاص بك هي الحقول الموجودة في "
-"المستند. يمكنك معرفة حقول أي مستندات عبر الإعداد > تخصيص عرض النموذج واختيار نوع "
+"المستند. يمكنك معرفة حقول أي مستندات عبر الإعداد &gt; تخصيص عرض النموذج واختيار نوع "
 "المستند (مثل فاتورة المبيعات)</p>\n"
 "\n"
 "<h4>القولبة</h4>\n"
@@ -2588,8 +2588,8 @@ msgstr ""
 "<h4>كيفية الحصول على أسماء الحقول</h4>\n"
 "\n"
 "<p>أسماء الحقول التي يمكنك استخدامها في قالب العقد الخاص بك هي الحقول الموجودة في "
-"العقد الذي تقوم بإنشاء القالب له. يمكنك معرفة حقول أي مستندات عبر الإعداد > تخصيص عرض"
-" النموذج واختيار نوع المستند (مثل العقد)</p>\n"
+"العقد الذي تقوم بإنشاء القالب له. يمكنك معرفة حقول أي مستندات عبر الإعداد &gt; تخصيص "
+"عرض النموذج واختيار نوع المستند (مثل العقد)</p>\n"
 "\n"
 "<h4>القولبة</h4>\n"
 "\n"
@@ -2634,7 +2634,7 @@ msgstr ""
 "\n"
 "<p>أسماء الحقول التي يمكنك استخدامها في قالب البريد الإلكتروني الخاص بك هي الحقول "
 "الموجودة في المستند الذي ترسل منه البريد الإلكتروني. يمكنك معرفة حقول أي مستندات عبر "
-"الإعداد > تخصيص عرض النموذج واختيار نوع المستند (مثل فاتورة المبيعات)</p>\n"
+"الإعداد &gt; تخصيص عرض النموذج واختيار نوع المستند (مثل فاتورة المبيعات)</p>\n"
 "\n"
 "<h4>القولبة</h4>\n"
 "\n"
@@ -3021,7 +3021,7 @@ msgstr "يجب تعيين سائق للترحيل."
 #. Description of a DocType
 #: erpnext/stock/doctype/warehouse/warehouse.json
 msgid "A logical Warehouse against which stock entries are made."
-msgstr "مستودع منطقي يتم مقابله قيود المخزون."
+msgstr "مستودع منطقي تُسجَّل مقابله قيود المخزون."
 
 #: erpnext/templates/emails/confirm_appointment.html:2
 #, python-brace-format
@@ -3405,7 +3405,7 @@ msgstr "قيمة الحساب"
 msgid ""
 "Account balance already in Credit, you are not allowed to set 'Balance Must Be' as "
 "'Debit'"
-msgstr "رصيد الحساب بالفعل دائن، لا يسمح لك لتعيين ' الرصيد يجب أن يكون ' ك ' مدين '"
+msgstr "رصيد الحساب دائن بالفعل، لا يمكنك تعيين \"يجب أن يكون الرصيد\" إلى \"مدين\""
 
 #: erpnext/accounts/doctype/account/account.py:322
 msgid ""
@@ -3454,7 +3454,7 @@ msgstr "لا يمكن تحويل حساب جرت عليه أي عملية إلى
 
 #: erpnext/accounts/doctype/account/account.py:467
 msgid "Account with existing transaction can not be deleted"
-msgstr "الحساب لديه معاملات موجودة لا يمكن حذفه"
+msgstr "لا يمكن حذف حساب عليه معاملات"
 
 #: erpnext/accounts/doctype/account/account.py:273
 #: erpnext/accounts/doctype/account/account.py:429
@@ -3559,7 +3559,7 @@ msgstr "الحساب {0}: الحساب الرئيسي {1} غير موجود"
 #: erpnext/accounts/doctype/account/account.py:149
 #, python-brace-format
 msgid "Account {0}: You can not assign itself as parent account"
-msgstr "الحساب {0}: لا يمكنك جعله حساب رئيسي"
+msgstr "الحساب {0}: لا يمكن تعيين الحساب حسابًا رئيسيًا لنفسه"
 
 #: erpnext/accounts/general_ledger.py:463
 #, python-brace-format
@@ -3679,12 +3679,12 @@ msgstr "البعد المحاسبي <b>{0}</b> مطلوب لحساب \"الرب�
 #. Name of a DocType
 #: erpnext/accounts/doctype/accounting_dimension_detail/accounting_dimension_detail.json
 msgid "Accounting Dimension Detail"
-msgstr "البعد المحاسبي التفاصيل"
+msgstr "تفاصيل البُعد المحاسبي"
 
 #. Name of a DocType
 #: erpnext/accounts/doctype/accounting_dimension_filter/accounting_dimension_filter.json
 msgid "Accounting Dimension Filter"
-msgstr "مرشح بُعد محاسبي"
+msgstr "عامل تصفية بُعد محاسبي"
 
 #. Label of the accounting_dimensions_section (Section Break) field in DocType
 #. 'Advance Taxes and Charges'
@@ -3797,14 +3797,14 @@ msgstr "الأبعاد المحاسبية "
 #. 'Payment Reconciliation'
 #: erpnext/accounts/doctype/payment_reconciliation/payment_reconciliation.json
 msgid "Accounting Dimensions Filter"
-msgstr "مرشح الأبعاد المحاسبية"
+msgstr "عامل تصفية الأبعاد المحاسبية"
 
 #. Label of the accounts (Table) field in DocType 'Journal Entry'
 #. Label of the accounts (Table) field in DocType 'Journal Entry Template'
 #: erpnext/accounts/doctype/journal_entry/journal_entry.json
 #: erpnext/accounts/doctype/journal_entry_template/journal_entry_template.json
 msgid "Accounting Entries"
-msgstr "القيود المحاسبة"
+msgstr "القيود المحاسبية"
 
 #: erpnext/assets/doctype/asset/asset.py:936 erpnext/assets/doctype/asset/asset.py:951
 #: erpnext/assets/doctype/asset_capitalization/asset_capitalization.py:542
@@ -3981,7 +3981,7 @@ msgstr "حسابات مدينة"
 #. field in DocType 'Accounts Settings'
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
 msgid "Accounts Receivable / Payable Tuning"
-msgstr "ضبط حسابات القبض / الدفع"
+msgstr "ضبط الحسابات المدينة / الدائنة"
 
 #. Label of the accounts_receivable_credit (Link) field in DocType 'Invoice
 #. Discounting'
@@ -4005,13 +4005,13 @@ msgstr "ملخص الحسابات المدينة"
 #. Discounting'
 #: erpnext/accounts/doctype/invoice_discounting/invoice_discounting.json
 msgid "Accounts Receivable Unpaid Account"
-msgstr "حسابات القبض غير المدفوعة"
+msgstr "حساب الحسابات المدينة غير المدفوعة"
 
 #. Label of the receivable_payable_remarks_length (Int) field in DocType
 #. 'Accounts Settings'
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
 msgid "Accounts Receivable/Payable"
-msgstr "حسابات القبض/الدفع"
+msgstr "الحسابات المدينة/الدائنة"
 
 #. Name of a DocType
 #. Label of a Link in the Invoicing Workspace
@@ -4042,7 +4042,7 @@ msgstr "المصروفات المستحقة"
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts_with_account_number.py:112
 #: erpnext/accounts/report/account_balance/account_balance.js:37
 msgid "Accumulated Depreciation"
-msgstr "استهلاك متراكم"
+msgstr "الإهلاك المتراكم"
 
 #. Label of the accumulated_depreciation_account (Link) field in DocType 'Asset
 #. Category Account'
@@ -4051,7 +4051,7 @@ msgstr "استهلاك متراكم"
 #: erpnext/assets/doctype/asset_category_account/asset_category_account.json
 #: erpnext/setup/doctype/company/company.json
 msgid "Accumulated Depreciation Account"
-msgstr "حساب الاستهلاك المتراكم"
+msgstr "حساب الإهلاك المتراكم"
 
 #. Label of the accumulated_depreciation_amount (Currency) field in DocType
 #. 'Depreciation Schedule'
@@ -4059,12 +4059,12 @@ msgstr "حساب الاستهلاك المتراكم"
 #: erpnext/assets/doctype/asset/asset.js:373
 #: erpnext/assets/doctype/depreciation_schedule/depreciation_schedule.json
 msgid "Accumulated Depreciation Amount"
-msgstr "قيمة الاستهلاك المتراكمة"
+msgstr "قيمة الإهلاك المتراكمة"
 
 #: erpnext/accounts/report/asset_depreciations_and_balances/asset_depreciations_and_balances.py:635
 #: erpnext/accounts/report/asset_depreciations_and_balances/asset_depreciations_and_balances.py:653
 msgid "Accumulated Depreciation as on"
-msgstr "الاستهلاك المتراكم كما في"
+msgstr "الإهلاك المتراكم كما في"
 
 #: erpnext/accounts/doctype/budget/budget.py:519
 msgid "Accumulated Monthly"
@@ -5256,7 +5256,7 @@ msgstr "مقابل طلب الزبون {0}"
 #. Label of the dn_detail (Data) field in DocType 'Delivery Note Item'
 #: erpnext/stock/doctype/delivery_note_item/delivery_note_item.json
 msgid "Against Delivery Note Item"
-msgstr "ضد صنف إشعار التسليم"
+msgstr "مقابل صنف إشعار التسليم"
 
 #. Label of the prevdoc_docname (Dynamic Link) field in DocType 'Quotation
 #. Item'
@@ -5312,7 +5312,7 @@ msgstr "قيد اليومية المقابل {0} لا يحتوى مدخل {1} غ
 #: erpnext/accounts/doctype/gl_entry/gl_entry.py:393
 #, python-brace-format
 msgid "Against Journal Entry {0} is already adjusted against some other voucher"
-msgstr "مدخل قيد اليومية {0} تم تعديله بالفعل لسند أخرى"
+msgstr "قيد اليومية المقابل {0} تمت تسويته بالفعل مقابل سند آخر"
 
 #. Label of the against_pick_list (Link) field in DocType 'Delivery Note Item'
 #: erpnext/stock/doctype/delivery_note_item/delivery_note_item.json
@@ -5520,7 +5520,7 @@ msgstr "جميع الأنشطة HTML"
 
 #: erpnext/manufacturing/doctype/bom/bom.py:369
 msgid "All BOMs"
-msgstr "كل الأصناف المركبة"
+msgstr "جميع قوائم المواد"
 
 #. Option for the 'Send To' (Select) field in DocType 'SMS Center'
 #: erpnext/selling/doctype/sms_center/sms_center.json
@@ -5641,7 +5641,7 @@ msgstr "جميع الأقاليم"
 
 #: erpnext/setup/doctype/company/company.py:381
 msgid "All Warehouses"
-msgstr "جميع المخازن"
+msgstr "جميع المستودعات"
 
 #. Description of the 'Reconciled' (Check) field in DocType 'Process Payment
 #. Reconciliation Log'
@@ -5651,7 +5651,7 @@ msgstr "تمت تسوية جميع التخصيصات بنجاح"
 
 #: erpnext/support/doctype/issue/issue.js:109
 msgid "All communications including and above this shall be moved into the new Issue"
-msgstr "يجب نقل جميع الاتصالات بما في ذلك وما فوقها إلى الإصدار الجديد"
+msgstr "ستُنقل هذه المراسلة وجميع المراسلات التي تسبقها إلى البلاغ الجديد"
 
 #: erpnext/manufacturing/doctype/production_plan/production_plan.py:968
 msgid "All items are already requested"
@@ -5816,7 +5816,7 @@ msgstr "الكمية المخصصة"
 #: erpnext/accounts/doctype/chart_of_accounts_importer/chart_of_accounts_importer.py:68
 #: erpnext/setup/doctype/company/company.json
 msgid "Allow Account Creation Against Child Company"
-msgstr "السماح بإنشاء حساب ضد شركة تابعة"
+msgstr "السماح بإنشاء حسابات للشركة التابعة"
 
 #. Label of the allow_alternative_item (Check) field in DocType 'BOM'
 #. Label of the allow_alternative_item (Check) field in DocType 'BOM Item'
@@ -5894,7 +5894,7 @@ msgstr "السماح بنقل المواد من إشعار التسليم إلى
 #. Label of the allow_from_pr (Check) field in DocType 'Stock Settings'
 #: erpnext/stock/doctype/stock_settings/stock_settings.json
 msgid "Allow Material Transfer from Purchase Receipt to Purchase Invoice"
-msgstr "السماح بنقل المواد من إيصال الشراء إلى فاتورة الشراء"
+msgstr "السماح بنقل المواد من إشعار استلام المشتريات إلى فاتورة الشراء"
 
 #: erpnext/manufacturing/doctype/manufacturing_settings/manufacturing_settings.js:9
 msgid "Allow Multiple Material Consumption"
@@ -5928,7 +5928,7 @@ msgstr "السماح بالمخزون السالب للدفعة"
 #. 'Selling Settings'
 #: erpnext/selling/doctype/selling_settings/selling_settings.json
 msgid "Allow Negative rates for Items"
-msgstr "السماح بأسعار سلبية للأصناف"
+msgstr "السماح بأسعار سالبة للأصناف"
 
 #. Label of the allow_or_restrict (Select) field in DocType 'Accounting
 #. Dimension Filter'
@@ -5974,7 +5974,7 @@ msgstr "السماح بإنشاء فاتورة الشراء بدون أمر شر
 #. (Check) field in DocType 'Supplier'
 #: erpnext/buying/doctype/supplier/supplier.json
 msgid "Allow Purchase Invoice Creation Without Purchase Receipt"
-msgstr "السماح بإنشاء فاتورة الشراء بدون إيصال الشراء"
+msgstr "السماح بإنشاء فاتورة الشراء بدون إشعار استلام المشتريات"
 
 #. Label of the allow_zero_qty_in_purchase_order (Check) field in DocType
 #. 'Buying Settings'
@@ -5993,7 +5993,7 @@ msgstr "السماح بعرض أسعار بكمية صفر"
 #: erpnext/controllers/item_variant.py:153
 #: erpnext/stock/doctype/item_variant_settings/item_variant_settings.json
 msgid "Allow Rename Attribute Value"
-msgstr "السماح بميزة إعادة التسمية"
+msgstr "السماح بإعادة تسمية قيمة السمة"
 
 #. Label of the allow_zero_qty_in_request_for_quotation (Check) field in
 #. DocType 'Buying Settings'
@@ -6109,7 +6109,7 @@ msgstr "السماح بسعر صفر"
 #: erpnext/stock/doctype/stock_entry_detail/stock_entry_detail.json
 #: erpnext/stock/doctype/stock_reconciliation_item/stock_reconciliation_item.json
 msgid "Allow Zero Valuation Rate"
-msgstr "السماح بقيمة صفر"
+msgstr "السماح بسعر تقييم صفري"
 
 #. Label of the allow_existing_serial_no (Check) field in DocType 'Stock
 #. Settings'
@@ -6180,7 +6180,7 @@ msgstr "الأصناف المسموح بها"
 #: erpnext/buying/doctype/supplier/supplier.json
 #: erpnext/selling/doctype/customer/customer.json
 msgid "Allowed To Transact With"
-msgstr "سمح للاعتماد مع"
+msgstr "مسموح بالتعامل مع"
 
 #: erpnext/accounts/doctype/party_link/party_link.py:27
 msgid ""
@@ -6726,7 +6726,7 @@ msgid ""
 "Another Budget record '{0}' already exists against {1} '{2}' and account '{3}' with "
 "overlapping fiscal years."
 msgstr ""
-"يوجد بالفعل سجل موازنة آخر '{0}' مقابل {1} '{2}' والحساب '{3}' مع تداخل في السنوات "
+"يوجد بالفعل سجل ميزانية آخر '{0}' مقابل {1} '{2}' والحساب '{3}' مع تداخل في السنوات "
 "المالية."
 
 #: erpnext/accounts/doctype/cost_center_allocation/cost_center_allocation.py:107
@@ -6801,7 +6801,7 @@ msgstr "قابلة للتطبيق على (الموظف)"
 #. Label of the system_role (Link) field in DocType 'Authorization Rule'
 #: erpnext/setup/doctype/authorization_rule/authorization_rule.json
 msgid "Applicable To (Role)"
-msgstr "قابلة للتطبيق على (الدور الوظيفي)"
+msgstr "ينطبق على (الدور)"
 
 #. Label of the system_user (Link) field in DocType 'Authorization Rule'
 #: erpnext/setup/doctype/authorization_rule/authorization_rule.json
@@ -6857,7 +6857,7 @@ msgstr "ينطبق على أمر الشراء"
 #. 'Budget'
 #: erpnext/accounts/doctype/budget/budget.json
 msgid "Applicable on booking actual expenses"
-msgstr "ينطبق على الحجز النفقات الفعلية"
+msgstr "ينطبق على تسجيل المصروفات الفعلية"
 
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts.py:10
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts_with_account_number.py:10
@@ -7073,11 +7073,11 @@ msgstr ""
 #. Label of the approving_role (Link) field in DocType 'Authorization Rule'
 #: erpnext/setup/doctype/authorization_rule/authorization_rule.json
 msgid "Approving Role (above authorized value)"
-msgstr "الدور الوظيفي الذي لديه صلاحية الموافقة على قيمة أعلى من القيمة المرخص بها"
+msgstr "الدور المعتمِد (فوق القيمة المصرّح بها)"
 
 #: erpnext/setup/doctype/authorization_rule/authorization_rule.py:79
 msgid "Approving Role cannot be same as role the rule is Applicable To"
-msgstr "لا يمكن أن يكون شرط الموافقة هو نفس الشرط الذي تنطبق عليه القاعدة"
+msgstr "لا يمكن أن يكون الدور المعتمِد هو نفسه الدور الذي تنطبق عليه القاعدة"
 
 #. Label of the approving_user (Link) field in DocType 'Authorization Rule'
 #: erpnext/setup/doctype/authorization_rule/authorization_rule.json
@@ -7328,7 +7328,7 @@ msgstr "فئة الموجودات إلزامية لأصناف الموجودات
 #. Label of the depreciation_cost_center (Link) field in DocType 'Company'
 #: erpnext/setup/doctype/company/company.json
 msgid "Asset Depreciation Cost Center"
-msgstr "مركز تكلفة استهلاك الأصول"
+msgstr "مركز تكلفة إهلاك الأصول"
 
 #. Name of a report
 #. Label of a Link in the Assets Workspace
@@ -7507,7 +7507,7 @@ msgstr "كمية الأصل"
 #: erpnext/accounts/report/account_balance/account_balance.js:38
 #: erpnext/setup/doctype/company/company.json
 msgid "Asset Received But Not Billed"
-msgstr "أصل مستلم ولكن غير فاتورة"
+msgstr "أصل مستلم وغير مفوتر"
 
 #. Name of a DocType
 #. Label of a Link in the Assets Workspace
@@ -7616,7 +7616,7 @@ msgstr "تم إنشاء الأصل"
 #: erpnext/assets/doctype/asset/asset.py:1423
 #, python-brace-format
 msgid "Asset created after being split from Asset {0}"
-msgstr "تم إنشاء الأصل بعد تقسيمة من الأصل {0}"
+msgstr "تم إنشاء الأصل بعد تقسيمه من الأصل {0}"
 
 #: erpnext/assets/doctype/asset/asset.py:289
 msgid "Asset deleted"
@@ -7676,7 +7676,7 @@ msgstr "تم نقل الأصل إلى الموقع {0}"
 #: erpnext/assets/doctype/asset/asset.py:1432
 #, python-brace-format
 msgid "Asset updated after being split into Asset {0}"
-msgstr "تم تحديث الأصل بعد تقسيمة إلى الأصل {0}"
+msgstr "تم تحديث الأصل بعد تقسيمه إلى الأصل {0}"
 
 #: erpnext/assets/doctype/asset_repair/asset_repair.py:442
 #, python-brace-format
@@ -7686,7 +7686,7 @@ msgstr "تم تحديث الأصل بسبب إصلاح الأصل {0} {1}."
 #: erpnext/assets/doctype/asset/depreciation.py:375
 #, python-brace-format
 msgid "Asset {0} cannot be scrapped, as it is already {1}"
-msgstr "لا يمكن إلغاء الأصل {0}، كما هو بالفعل {1}"
+msgstr "لا يمكن تخريد الأصل {0}، لأنه {1} بالفعل"
 
 #: erpnext/assets/doctype/asset_capitalization/asset_capitalization.py:195
 #, python-brace-format
@@ -7701,7 +7701,7 @@ msgstr "الأصل {0} لا ينتمي للشركة {1}"
 #: erpnext/assets/doctype/asset_movement/asset_movement.py:105
 #, python-brace-format
 msgid "Asset {0} does not belong to the custodian {1}"
-msgstr "الأصل {0} لا ينتمي إلى العُهدة {1}"
+msgstr "الأصل {0} ليس في عهدة {1}"
 
 #: erpnext/assets/doctype/asset_movement/asset_movement.py:77
 #, python-brace-format
@@ -7780,7 +7780,7 @@ msgstr "تم إنشاء الأصول {assets_link} للصنف {item_code}"
 
 #: erpnext/manufacturing/doctype/job_card/job_card.js:232
 msgid "Assign Job to Employee"
-msgstr "تعيين مهمة عمل للموظف"
+msgstr "إسناد العمل إلى موظف"
 
 #. Label of the assign_to_name (Read Only) field in DocType 'Asset Maintenance
 #. Task'
@@ -7835,7 +7835,7 @@ msgstr "يجب إدخال صنف واحد على الأقل بكمية سالب�
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.py:530
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:545
 msgid "At least one mode of payment is required for POS invoice."
-msgstr "يلزم وضع واحد نمط واحد للدفع لفاتورة نقطة البيع."
+msgstr "يلزم تحديد طريقة دفع واحدة على الأقل لفاتورة نقطة البيع."
 
 #: erpnext/setup/doctype/terms_and_conditions/terms_and_conditions.py:34
 msgid "At least one of the Applicable Modules should be selected"
@@ -7843,7 +7843,7 @@ msgstr "يجب اختيار واحدة على الأقل من الوحدات ا�
 
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.py:204
 msgid "At least one of the Selling or Buying must be selected"
-msgstr "يجب تحديد البيع أو الشراء واحد على الأقل"
+msgstr "يجب تحديد البيع أو الشراء على الأقل"
 
 #: erpnext/accounts/doctype/financial_report_template/financial_report_template.js:25
 msgid "At least one row is required for a financial report template"
@@ -8046,7 +8046,7 @@ msgstr "إنشاء تلقائي لإعادة تقييم سعر الصرف"
 #. Settings'
 #: erpnext/buying/doctype/buying_settings/buying_settings.json
 msgid "Auto Create Purchase Receipt"
-msgstr "إنشاء تلقائي لإيصال الشراء"
+msgstr "إنشاء تلقائي لإشعار استلام المشتريات"
 
 #. Label of the auto_create_serial_and_batch_bundle_for_outward (Check) field
 #. in DocType 'Stock Settings'
@@ -8199,7 +8199,7 @@ msgstr "شطب تلقائي لخسارة الدقة أثناء التوحيد"
 #. Label of the auto_add_item_to_cart (Check) field in DocType 'POS Profile'
 #: erpnext/accounts/doctype/pos_profile/pos_profile.json
 msgid "Automatically Add Filtered Item To Cart"
-msgstr "إضافة الصنف المفلتر إلى السلة تلقائيًا"
+msgstr "إضافة الصنف المصفّى إلى السلة تلقائيًا"
 
 #. Label of the add_taxes_from_item_tax_template (Check) field in DocType
 #. 'Accounts Settings'
@@ -8988,7 +8988,7 @@ msgstr "يجب أن يكون الرصيد"
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.py:99
 #: erpnext/setup/doctype/employee/employee.json
 msgid "Bank"
-msgstr "مصرف"
+msgstr "بنك"
 
 #. Label of the bank_cash_account (Link) field in DocType 'Payment
 #. Reconciliation'
@@ -8999,7 +8999,7 @@ msgstr "حساب البنك / النقدية"
 #. Label of the bank_ac_no (Data) field in DocType 'Employee'
 #: erpnext/setup/doctype/employee/employee.json
 msgid "Bank A/C No."
-msgstr "رقم الحساب المصرفي."
+msgstr "رقم الحساب البنكي."
 
 #. Name of a DocType
 #. Label of the bank_account (Link) field in DocType 'Bank Clearance'
@@ -9027,7 +9027,7 @@ msgstr "رقم الحساب المصرفي."
 #: erpnext/accounts/report/cheques_and_deposits_incorrectly_cleared/cheques_and_deposits_incorrectly_cleared.js:16
 #: erpnext/accounts/workspace/invoicing/invoicing.json
 msgid "Bank Account"
-msgstr "حساب مصرفي"
+msgstr "حساب بنكي"
 
 #. Label of the bank_account_details (Section Break) field in DocType 'Payment
 #. Order Reference'
@@ -9077,14 +9077,14 @@ msgstr "حسابات بنكية"
 #. Label of the bank_balance (Check) field in DocType 'Email Digest'
 #: erpnext/setup/doctype/email_digest/email_digest.json
 msgid "Bank Balance"
-msgstr "الرصيد المصرفي"
+msgstr "الرصيد البنكي"
 
 #. Label of the bank_charges (Currency) field in DocType 'Invoice Discounting'
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts.py:133
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts_with_account_number.py:219
 #: erpnext/accounts/doctype/invoice_discounting/invoice_discounting.json
 msgid "Bank Charges"
-msgstr "الرسوم المصرفية"
+msgstr "الرسوم البنكية"
 
 #. Label of the bank_charges_account (Link) field in DocType 'Invoice
 #. Discounting'
@@ -9148,7 +9148,7 @@ msgstr "رقم ضمان البنك"
 #. Label of the bg_type (Select) field in DocType 'Bank Guarantee'
 #: erpnext/accounts/doctype/bank_guarantee/bank_guarantee.json
 msgid "Bank Guarantee Type"
-msgstr "نوع الضمان المصرفي"
+msgstr "نوع الضمان البنكي"
 
 #. Label of the bank_name (Data) field in DocType 'Bank'
 #. Label of the bank_name (Data) field in DocType 'Cheque Print Template'
@@ -9157,7 +9157,7 @@ msgstr "نوع الضمان المصرفي"
 #: erpnext/accounts/doctype/cheque_print_template/cheque_print_template.json
 #: erpnext/setup/doctype/employee/employee.json
 msgid "Bank Name"
-msgstr "اسم المصرف"
+msgstr "اسم البنك"
 
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts.py:179
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts_with_account_number.py:309
@@ -9186,7 +9186,7 @@ msgstr "استيراد كشف حساب بنكي"
 
 #: erpnext/accounts/report/bank_reconciliation_statement/bank_reconciliation_statement.py:40
 msgid "Bank Statement balance as per General Ledger"
-msgstr "كشف رصيد الحساب المصرفي وفقا لدفتر الأستاذ العام"
+msgstr "كشف رصيد الحساب البنكي وفقا لدفتر الأستاذ العام"
 
 #. Name of a DocType
 #: erpnext/accounts/doctype/bank_transaction/bank_transaction.json
@@ -9199,12 +9199,12 @@ msgstr "معاملة بنكية"
 #: erpnext/accounts/doctype/bank/bank.json
 #: erpnext/accounts/doctype/bank_transaction_mapping/bank_transaction_mapping.json
 msgid "Bank Transaction Mapping"
-msgstr "رسم المعاملات المصرفية"
+msgstr "رسم المعاملات البنكية"
 
 #. Name of a DocType
 #: erpnext/accounts/doctype/bank_transaction_payments/bank_transaction_payments.json
 msgid "Bank Transaction Payments"
-msgstr "مدفوعات المعاملات المصرفية"
+msgstr "مدفوعات المعاملات البنكية"
 
 #: erpnext/public/js/bank_reconciliation_tool/dialog_manager.js:508
 #, python-brace-format
@@ -9234,12 +9234,12 @@ msgstr "تم تحديث المعاملة البنكية {0}"
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:575
 #, python-brace-format
 msgid "Bank account cannot be named as {0}"
-msgstr "لا يمكن تسمية الحساب المصرفي باسم {0}"
+msgstr "لا يمكن تسمية الحساب البنكي باسم {0}"
 
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.py:146
 #, python-brace-format
 msgid "Bank account {0} already exists and could not be created again"
-msgstr "الحساب المصرفي {0} موجود بالفعل ولا يمكن إنشاؤه مرة أخرى"
+msgstr "الحساب البنكي {0} موجود بالفعل ولا يمكن إنشاؤه مرة أخرى"
 
 #: erpnext/erpnext_integrations/doctype/plaid_settings/plaid_settings.js:158
 msgid "Bank accounts added"
@@ -10019,7 +10019,7 @@ msgstr "أمر توريد شامل"
 #: erpnext/buying/doctype/buying_settings/buying_settings.json
 #: erpnext/selling/doctype/selling_settings/selling_settings.json
 msgid "Blanket Order Allowance (%)"
-msgstr "نسبة السماح لأمر التوريد الشامل (٪)"
+msgstr "نسبة السماح لأمر التوريد الشامل (%)"
 
 #. Name of a DocType
 #: erpnext/manufacturing/doctype/blanket_order_item/blanket_order_item.json
@@ -10164,14 +10164,18 @@ msgstr "على حد سواء"
 msgid ""
 "Both Payable Account: {0} and Advance Account: {1} must be of same currency for "
 "company: {2}"
-msgstr "يجب أن يكون كل من حساب الدفع: {0} وحساب الدفعات المقدمة: {1} بنفس العملة للشركة: {2}"
+msgstr ""
+"يجب أن يكون حساب الذمم الدائنة: {0} وحساب الدفعات المقدمة: {1} بالعملة نفسها للشركة: "
+"{2}"
 
 #: erpnext/setup/doctype/customer_group/customer_group.py:62
 #, python-brace-format
 msgid ""
 "Both Receivable Account: {0} and Advance Account: {1} must be of same currency for "
 "company: {2}"
-msgstr "يجب أن يكون كل من حساب القبض: {0} وحساب الدفعات المقدمة: {1} بنفس العملة للشركة: {2}"
+msgstr ""
+"يجب أن يكون حساب الذمم المدينة: {0} وحساب الدفعات المقدمة: {1} بالعملة نفسها للشركة: "
+"{2}"
 
 #: erpnext/accounts/doctype/subscription/subscription.py:342
 msgid "Both Trial Period Start Date and Trial Period End Date must be set"
@@ -10319,7 +10323,7 @@ msgstr "قيمة الميزانية"
 #: erpnext/accounts/doctype/budget/budget.py:82
 #, python-brace-format
 msgid "Budget Amount can not be {0}."
-msgstr "لا يمكن أن يكون مبلغ الموازنة {0}."
+msgstr "لا يمكن أن يكون مبلغ الميزانية {0}."
 
 #. Label of the budget_detail (Section Break) field in DocType 'Company'
 #: erpnext/setup/doctype/company/company.json
@@ -10331,17 +10335,17 @@ msgstr "تفاصيل الميزانية"
 #: erpnext/accounts/doctype/budget/budget.json
 #: erpnext/accounts/doctype/budget_distribution/budget_distribution.json
 msgid "Budget Distribution"
-msgstr "توزيع الموازنة"
+msgstr "توزيع الميزانية"
 
 #. Label of the budget_distribution_total (Currency) field in DocType 'Budget'
 #: erpnext/accounts/doctype/budget/budget.json
 msgid "Budget Distribution Total"
-msgstr "إجمالي توزيع الموازنة"
+msgstr "إجمالي توزيع الميزانية"
 
 #. Label of the budget_end_date (Date) field in DocType 'Budget'
 #: erpnext/accounts/doctype/budget/budget.json
 msgid "Budget End Date"
-msgstr "تاريخ نهاية الموازنة"
+msgstr "تاريخ نهاية الميزانية"
 
 #: erpnext/accounts/doctype/budget/budget.py:568
 #: erpnext/accounts/doctype/budget/budget.py:570
@@ -10352,7 +10356,7 @@ msgstr "تم تجاوز الميزانية"
 
 #: erpnext/accounts/doctype/budget/budget.py:227
 msgid "Budget Limit Exceeded"
-msgstr "تم تجاوز حد الموازنة"
+msgstr "تم تجاوز حد الميزانية"
 
 #: erpnext/accounts/doctype/cost_center/cost_center_tree.js:61
 msgid "Budget List"
@@ -10361,7 +10365,7 @@ msgstr "قائمة الميزانية"
 #. Label of the budget_start_date (Date) field in DocType 'Budget'
 #: erpnext/accounts/doctype/budget/budget.json
 msgid "Budget Start Date"
-msgstr "تاريخ بداية الموازنة"
+msgstr "تاريخ بداية الميزانية"
 
 #. Name of a report
 #. Label of a Link in the Invoicing Workspace
@@ -10369,7 +10373,7 @@ msgstr "تاريخ بداية الموازنة"
 #: erpnext/accounts/report/budget_variance_report/budget_variance_report.json
 #: erpnext/accounts/workspace/invoicing/invoicing.json
 msgid "Budget Variance Report"
-msgstr "تقرير إنحرافات الموازنة"
+msgstr "تقرير انحرافات الميزانية"
 
 #: erpnext/accounts/doctype/budget/budget.py:155
 #, python-brace-format
@@ -10383,7 +10387,7 @@ msgstr "لا يمكن تعيين الميزانية مقابل {0}، حيث إن
 
 #: erpnext/accounts/doctype/fiscal_year/fiscal_year_dashboard.py:9
 msgid "Budgets"
-msgstr "موازنات"
+msgstr "ميزانيات"
 
 #. Label of the buffer_time (Int) field in DocType 'Item Lead Time'
 #: erpnext/stock/doctype/item_lead_time/item_lead_time.json
@@ -10654,7 +10658,7 @@ msgstr "المبلغ المحتسب"
 
 #: erpnext/accounts/report/bank_reconciliation_statement/bank_reconciliation_statement.py:53
 msgid "Calculated Bank Statement balance"
-msgstr "حساب رصيد الحساب المصرفي"
+msgstr "حساب رصيد الحساب البنكي"
 
 #. Name of a report
 #: erpnext/accounts/report/calculated_discount_mismatch/calculated_discount_mismatch.json
@@ -10863,7 +10867,7 @@ msgstr "لا يمكن التصفية بناءً على طريقة الدفع، �
 
 #: erpnext/accounts/report/general_ledger/general_ledger.py:83
 msgid "Can not filter based on Voucher No, if grouped by Voucher"
-msgstr "لا يمكن الفلترة على أساس (رقم السند)، إذا تم وضعه في مجموعة على أساس (سند)"
+msgstr "لا يمكن التصفية حسب رقم السند عند التجميع حسب السند"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:1378
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:2862
@@ -11670,7 +11674,7 @@ msgstr "الرسوم المتكبدة"
 
 #: erpnext/stock/doctype/landed_cost_voucher/landed_cost_voucher.js:9
 msgid "Charges are updated in Purchase Receipt against each item"
-msgstr "يتم تحديث الرسوم في إيصال الشراء مقابل كل صنف"
+msgstr "يتم تحديث الرسوم في إشعار استلام المشتريات مقابل كل صنف"
 
 #: erpnext/stock/doctype/landed_cost_voucher/landed_cost_voucher.js:9
 msgid ""
@@ -12192,7 +12196,7 @@ msgstr "الأعمدة ليست وفقًا للقالب. يرجى مقارنة �
 
 #: erpnext/accounts/doctype/payment_terms_template/payment_terms_template.py:39
 msgid "Combined invoice portion must equal 100%"
-msgstr "يجب أن يساوي جزء الفاتورة المجمع 100٪"
+msgstr "يجب أن يساوي جزء الفاتورة المجمع 100%"
 
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:178
 msgid "Commercial"
@@ -12229,7 +12233,7 @@ msgstr "نسبة العمولة"
 #: erpnext/selling/report/sales_partner_transaction_summary/sales_partner_transaction_summary.py:78
 #: erpnext/selling/report/sales_person_commission_summary/sales_person_commission_summary.py:83
 msgid "Commission Rate %"
-msgstr "معدل العمولة ٪"
+msgstr "معدل العمولة %"
 
 #. Label of the commission_rate (Float) field in DocType 'POS Invoice'
 #. Label of the commission_rate (Float) field in DocType 'Sales Invoice'
@@ -12238,7 +12242,7 @@ msgstr "معدل العمولة ٪"
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.json
 #: erpnext/stock/doctype/delivery_note/delivery_note.json
 msgid "Commission Rate (%)"
-msgstr "معدل العمولة (٪)"
+msgstr "معدل العمولة (%)"
 
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts.py:104
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts_with_account_number.py:172
@@ -13590,12 +13594,12 @@ msgstr "شروط وأحكام العقد"
 #: erpnext/selling/report/sales_person_commission_summary/sales_person_commission_summary.py:77
 #: erpnext/selling/report/sales_person_wise_transaction_summary/sales_person_wise_transaction_summary.py:122
 msgid "Contribution %"
-msgstr "المساهمة ٪"
+msgstr "المساهمة %"
 
 #. Label of the allocated_percentage (Float) field in DocType 'Sales Team'
 #: erpnext/selling/doctype/sales_team/sales_team.json
 msgid "Contribution (%)"
-msgstr "المساهمة (٪)"
+msgstr "المساهمة (%)"
 
 #: erpnext/selling/report/sales_person_commission_summary/sales_person_commission_summary.py:89
 #: erpnext/selling/report/sales_person_wise_transaction_summary/sales_person_wise_transaction_summary.py:130
@@ -14542,7 +14546,7 @@ msgstr "إنشاء أمر شراء..."
 #: erpnext/buying/doctype/purchase_order/purchase_order.js:497
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.js:73
 msgid "Creating Purchase Receipt ..."
-msgstr "جارٍ إنشاء إيصال شراء..."
+msgstr "جارٍ إنشاء إشعار استلام مشتريات..."
 
 #: erpnext/accounts/doctype/opening_invoice_creation_tool/opening_invoice_creation_tool.js:58
 msgid "Creating Sales Invoices ..."
@@ -14867,7 +14871,7 @@ msgstr "وزن المعايير"
 #: erpnext/buying/doctype/supplier_scorecard/supplier_scorecard.py:89
 #: erpnext/buying/doctype/supplier_scorecard_period/supplier_scorecard_period.py:55
 msgid "Criteria weights must add up to 100%"
-msgstr "يجب أن تصل أوزان المعايير إلى 100٪"
+msgstr "يجب أن تصل أوزان المعايير إلى 100%"
 
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.py:172
 msgid "Cron Interval should be between 1 and 59 Min"
@@ -15136,7 +15140,7 @@ msgstr "المخزون الحالية"
 #. Reconciliation Item'
 #: erpnext/stock/doctype/stock_reconciliation_item/stock_reconciliation_item.json
 msgid "Current Valuation Rate"
-msgstr "معدل التقييم الحالي"
+msgstr "سعر التقييم الحالي"
 
 #: erpnext/selling/report/sales_analytics/sales_analytics.js:90
 msgid "Curves"
@@ -15145,7 +15149,7 @@ msgstr "منحنيات"
 #. Label of the custodian (Link) field in DocType 'Asset'
 #: erpnext/assets/doctype/asset/asset.json
 msgid "Custodian"
-msgstr "وصي"
+msgstr "أمين العهدة"
 
 #. Label of the custody (Float) field in DocType 'Cashier Closing'
 #: erpnext/accounts/doctype/cashier_closing/cashier_closing.json
@@ -16409,7 +16413,7 @@ msgstr "لم يتم العثور على قائمة المواد الافتراض
 #. Label of the default_bank_account (Link) field in DocType 'Company'
 #: erpnext/setup/doctype/company/company.json
 msgid "Default Bank Account"
-msgstr "حساب المصرف الافتراضي"
+msgstr "حساب البنك الافتراضي"
 
 #. Label of the billing_rate (Currency) field in DocType 'Activity Type'
 #: erpnext/projects/doctype/activity_type/activity_type.json
@@ -16531,7 +16535,7 @@ msgstr "الدفتر المالي الافتراضي"
 #. Label of the default_fg_warehouse (Link) field in DocType 'Company'
 #: erpnext/setup/doctype/company/company.json
 msgid "Default Finished Goods Warehouse"
-msgstr "المخزن الافتراضي للبضائع التامة الصنع"
+msgstr "مستودع المنتجات النهائية الافتراضي"
 
 #. Label of the default_holiday_list (Link) field in DocType 'Company'
 #: erpnext/setup/doctype/company/company.json
@@ -16734,7 +16738,7 @@ msgstr "مجموعة الموردين الافتراضية"
 #: erpnext/manufacturing/doctype/bom/bom.json
 #: erpnext/stock/doctype/stock_entry/stock_entry.json
 msgid "Default Target Warehouse"
-msgstr "المخزن الوجهة الافتراضي"
+msgstr "المستودع المستهدف الافتراضي"
 
 #. Label of the territory (Link) field in DocType 'Selling Settings'
 #: erpnext/selling/doctype/selling_settings/selling_settings.json
@@ -17220,7 +17224,7 @@ msgstr "اتجاهات إشعارات التسليم"
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:1406
 #, python-brace-format
 msgid "Delivery Note {0} is not submitted"
-msgstr "لم يتم اعتماد إشعار التسليم {0}"
+msgstr "إشعار التسليم {0} غير مُرحَّل"
 
 #: erpnext/accounts/report/accounts_receivable/accounts_receivable.py:1243
 #: erpnext/stock/doctype/delivery_trip/delivery_trip.js:73
@@ -17405,7 +17409,7 @@ msgstr "الإهلاك بناءً على الورديات"
 #: erpnext/assets/report/fixed_asset_register/fixed_asset_register.py:452
 #: erpnext/assets/report/fixed_asset_register/fixed_asset_register.py:520
 msgid "Depreciated Amount"
-msgstr "المبلغ المستهلك"
+msgstr "المبلغ المُهلَك"
 
 #. Option for the 'Account Type' (Select) field in DocType 'Account'
 #. Label of the depreciation_tab (Tab Break) field in DocType 'Asset'
@@ -17722,13 +17726,13 @@ msgstr "تفاصيل البعد"
 
 #: erpnext/accounts/report/budget_variance_report/budget_variance_report.js:92
 msgid "Dimension Filter"
-msgstr "مرشح البعد"
+msgstr "عامل تصفية البعد"
 
 #. Label of the dimension_filter_help (HTML) field in DocType 'Accounting
 #. Dimension Filter'
 #: erpnext/accounts/doctype/accounting_dimension_filter/accounting_dimension_filter.json
 msgid "Dimension Filter Help"
-msgstr "مساعدة مرشح البعد"
+msgstr "مساعدة عامل تصفية البعد"
 
 #. Label of the label (Data) field in DocType 'Accounting Dimension'
 #. Label of the dimension_name (Data) field in DocType 'Inventory Dimension'
@@ -17929,7 +17933,7 @@ msgstr "خصم"
 
 #: erpnext/selling/page/point_of_sale/pos_item_details.js:176
 msgid "Discount (%)"
-msgstr "الخصم (٪)"
+msgstr "الخصم (%)"
 
 #. Label of the discount_percentage (Percent) field in DocType 'POS Invoice
 #. Item'
@@ -17943,7 +17947,7 @@ msgstr "الخصم (٪)"
 #: erpnext/selling/doctype/sales_order_item/sales_order_item.json
 #: erpnext/stock/doctype/delivery_note_item/delivery_note_item.json
 msgid "Discount (%) on Price List Rate with Margin"
-msgstr "الخصم (٪) على سعر قائمة الأسعار مع الهامش"
+msgstr "الخصم (%) على سعر قائمة الأسعار مع الهامش"
 
 #. Label of the additional_discount_account (Link) field in DocType 'Sales
 #. Invoice'
@@ -18074,11 +18078,11 @@ msgstr "الخصم والهامش"
 
 #: erpnext/selling/page/point_of_sale/pos_item_cart.js:824
 msgid "Discount cannot be greater than 100%"
-msgstr "لا يمكن أن يكون الخصم أكبر من 100٪"
+msgstr "لا يمكن أن يكون الخصم أكبر من 100%"
 
 #: erpnext/selling/page/point_of_sale/pos_item_cart.js:416
 msgid "Discount cannot be greater than 100%."
-msgstr "لا يمكن أن يكون الخصم أكبر من 100٪."
+msgstr "لا يمكن أن يكون الخصم أكبر من 100%."
 
 #: erpnext/setup/doctype/authorization_rule/authorization_rule.py:93
 msgid "Discount must be less than 100"
@@ -18110,7 +18114,7 @@ msgstr "خصم على صنف آخر"
 #: erpnext/buying/doctype/supplier_quotation_item/supplier_quotation_item.json
 #: erpnext/stock/doctype/purchase_receipt_item/purchase_receipt_item.json
 msgid "Discount on Price List Rate (%)"
-msgstr "الخصم على سعر قائمة الأسعار (٪)"
+msgstr "الخصم على سعر قائمة الأسعار (%)"
 
 #. Label of the discounted_amount (Currency) field in DocType 'Overdue Payment'
 #. Label of the discounted_amount (Currency) field in DocType 'Payment
@@ -19674,7 +19678,7 @@ msgstr "أدخل تاريخ تخريد الأصل"
 
 #: erpnext/assets/doctype/asset/asset.py:480
 msgid "Enter depreciation details"
-msgstr "أدخل تفاصيل الاستهلاك"
+msgstr "أدخل تفاصيل الإهلاك"
 
 #: erpnext/selling/page/point_of_sale/pos_item_cart.js:408
 msgid "Enter discount percentage."
@@ -19908,7 +19912,7 @@ msgstr "مثال: الرقم التسلسلي {0} محجوز في {1}."
 #. 'Company'
 #: erpnext/setup/doctype/company/company.json
 msgid "Exception Budget Approver Role"
-msgstr "دور المخول بالموافقة على الموازنة الاستثنائية"
+msgstr "دور المخول بالموافقة على الميزانية الاستثنائية"
 
 #: erpnext/manufacturing/report/work_order_consumed_materials/work_order_consumed_materials.js:55
 msgid "Excess Materials Consumed"
@@ -20592,9 +20596,8 @@ msgstr "جلب جدول الدوام في فاتورة المبيعات"
 #. Label of the fetch_valuation_rate_for_internal_transaction (Check) field in
 #. DocType 'Accounts Settings'
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
-#, fuzzy
 msgid "Fetch Valuation Rate for Internal Transaction"
-msgstr "تعيين معدل التقييم للمواد المرفوضة"
+msgstr "جلب سعر التقييم للمعاملات الداخلية"
 
 #. Label of the fetch_from_parent (Select) field in DocType 'Inventory
 #. Dimension'
@@ -20643,7 +20646,7 @@ msgstr "ربط الحقول"
 #. Transaction Mapping'
 #: erpnext/accounts/doctype/bank_transaction_mapping/bank_transaction_mapping.json
 msgid "Field in Bank Transaction"
-msgstr "الحقل في المعاملات المصرفية"
+msgstr "الحقل في المعاملات البنكية"
 
 #. Description of the 'Do not update variants on save' (Check) field in DocType
 #. 'Item Variant Settings'
@@ -20674,7 +20677,7 @@ msgstr "عامل التصفية على أساس"
 #. Accounts'
 #: erpnext/accounts/doctype/process_statement_of_accounts/process_statement_of_accounts.json
 msgid "Filter Duration (Months)"
-msgstr "مدة الفلتر (شهور)"
+msgstr "مدة عامل التصفية (شهور)"
 
 #: erpnext/stock/report/warehouse_wise_item_balance_age_and_value/warehouse_wise_item_balance_age_and_value.js:60
 msgid "Filter Total Zero Qty"
@@ -20702,11 +20705,11 @@ msgstr "تصفية على الدفع"
 
 #: erpnext/manufacturing/doctype/master_production_schedule/master_production_schedule.js:158
 msgid "Filters for Material Requests"
-msgstr "فلاتر طلبات المواد"
+msgstr "عوامل تصفية طلبات المواد"
 
 #: erpnext/manufacturing/doctype/master_production_schedule/master_production_schedule.js:92
 msgid "Filters for Sales Orders"
-msgstr "فلاتر أوامر البيع"
+msgstr "عوامل تصفية أوامر البيع"
 
 #: erpnext/accounts/report/invalid_ledger_entries/invalid_ledger_entries.py:74
 msgid "Filters missing"
@@ -21633,7 +21636,7 @@ msgstr "تكرار جمع التقدم"
 #: erpnext/assets/doctype/asset_depreciation_schedule/asset_depreciation_schedule.json
 #: erpnext/assets/doctype/asset_finance_book/asset_finance_book.json
 msgid "Frequency of Depreciation (Months)"
-msgstr "تواتر أو تكرار الإهلاك (أشهر)"
+msgstr "تكرار الإهلاك (بالأشهر)"
 
 #: erpnext/www/support/index.html:45
 msgid "Frequently Read Articles"
@@ -21917,7 +21920,7 @@ msgstr "من نوع السند"
 #: erpnext/stock/doctype/packed_item/packed_item.json
 #: erpnext/stock/doctype/purchase_receipt_item/purchase_receipt_item.json
 msgid "From Warehouse"
-msgstr "من المخزن"
+msgstr "من المستودع"
 
 #: erpnext/buying/report/purchase_order_analysis/purchase_order_analysis.py:36
 #: erpnext/buying/report/requested_items_to_order_and_receive/requested_items_to_order_and_receive.py:32
@@ -22031,7 +22034,7 @@ msgstr "سلمت بالكامل"
 #. Option for the 'Status' (Select) field in DocType 'Asset'
 #: erpnext/assets/doctype/asset/asset.json erpnext/assets/doctype/asset/asset_list.js:6
 msgid "Fully Depreciated"
-msgstr "مستهلك بالكامل"
+msgstr "مُهلَك بالكامل"
 
 #. Option for the 'Advance Payment Status' (Select) field in DocType 'Purchase
 #. Order'
@@ -22366,7 +22369,7 @@ msgstr "الحصول على الفواتير"
 
 #: erpnext/accounts/doctype/invoice_discounting/invoice_discounting.js:104
 msgid "Get Invoices based on Filters"
-msgstr "الحصول على الفواتير على أساس المرشحات"
+msgstr "الحصول على الفواتير على أساس عوامل التصفية"
 
 #. Label of the get_item_locations (Button) field in DocType 'Pick List'
 #: erpnext/stock/doctype/pick_list/pick_list.json
@@ -22429,7 +22432,7 @@ msgstr "جلب الأصناف من قائمة المواد"
 
 #: erpnext/buying/doctype/request_for_quotation/request_for_quotation.js:415
 msgid "Get Items from Material Requests against this Supplier"
-msgstr "الحصول على أصناف من طلبات المواد ضد هذا المورد"
+msgstr "جلب الأصناف من طلبات المواد الخاصة بهذا المورد"
 
 #: erpnext/public/js/controllers/buying.js:604
 msgid "Get Items from Product Bundle"
@@ -22805,7 +22808,7 @@ msgstr "هامش الربح الإجمالي"
 #. Label of the per_gross_margin (Percent) field in DocType 'Project'
 #: erpnext/projects/doctype/project/project.json
 msgid "Gross Margin %"
-msgstr "هامش الربح الإجمالي ٪"
+msgstr "هامش الربح الإجمالي %"
 
 #. Name of a report
 #. Label of a Link in the Financial Reports Workspace
@@ -23545,7 +23548,9 @@ msgstr ""
 msgid ""
 "If checked, Rejected Quantity will be included while making Purchase Invoice from "
 "Purchase Receipt."
-msgstr "إذا تم تحديده، سيتم تضمين الكمية المرفوضة عند إنشاء فاتورة شراء من إيصال الشراء."
+msgstr ""
+"إذا تم تحديده، سيتم تضمين الكمية المرفوضة عند إنشاء فاتورة شراء من إشعار استلام "
+"المشتريات."
 
 #. Description of the 'Reserve Stock' (Check) field in DocType 'Sales Order'
 #: erpnext/selling/doctype/sales_order/sales_order.json
@@ -23717,7 +23722,9 @@ msgstr ""
 msgid ""
 "If enabled, the system will generate an accounting entry for materials rejected in "
 "the Purchase Receipt."
-msgstr "إذا تم تمكينه، سيقوم النظام بإنشاء قيد محاسبي للمواد المرفوضة في إيصال الشراء."
+msgstr ""
+"إذا تم تمكينه، سيقوم النظام بإنشاء قيد محاسبي للمواد المرفوضة في إشعار استلام "
+"المشتريات."
 
 #. Description of the 'Do Not Use Batch-wise Valuation' (Check) field in
 #. DocType 'Stock Settings'
@@ -23727,7 +23734,7 @@ msgid ""
 "valuation rate for the batched items and will not consider the individual batch-wise "
 "incoming rate."
 msgstr ""
-"إذا تم تمكينه، سيستخدم النظام طريقة تقييم المتوسط المتحرك لحساب معدل التقييم للأصناف "
+"إذا تم تمكينه، سيستخدم النظام طريقة تقييم المتوسط المتحرك لحساب سعر التقييم للأصناف "
 "المجمعة ولن يأخذ في الاعتبار معدل الدخول الفردي حسب الدفعة."
 
 #. Description of the 'Validate Applied Rule' (Check) field in DocType 'Pricing
@@ -23896,9 +23903,9 @@ msgid ""
 "overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation"
 " Without Purchase Receipt' checkbox in the Supplier master."
 msgstr ""
-"إذا تم تكوين هذا الخيار \"نعم\"، سيمنعك ERPNext من إنشاء فاتورة شراء دون إنشاء إيصال "
-"شراء أولاً. يمكن تجاوز هذا التكوين لمورد معين عن طريق تمكين مربع الاختيار \"السماح "
-"بإنشاء فاتورة الشراء بدون إيصال شراء\" في مدير المورد."
+"إذا تم تكوين هذا الخيار \"نعم\"، سيمنعك ERPNext من إنشاء فاتورة شراء دون إنشاء إشعار "
+"استلام مشتريات أولاً. يمكن تجاوز هذا التكوين لمورد معين عن طريق تمكين مربع الاختيار "
+"\"السماح بإنشاء فاتورة الشراء بدون إشعار استلام مشتريات\" في مدير المورد."
 
 #: erpnext/manufacturing/doctype/manufacturing_settings/manufacturing_settings.js:10
 msgid ""
@@ -23913,7 +23920,7 @@ msgid ""
 "If ticked, the BOM cost will be automatically updated based on Valuation Rate / Price"
 " List Rate / last purchase rate of raw materials."
 msgstr ""
-"إذا تم تحديدها، فسيتم تحديث تكلفة قائمة مكونات الصنف تلقائيًا استنادًا إلى معدل "
+"إذا تم تحديدها، فسيتم تحديث تكلفة قائمة مكونات الصنف تلقائيًا استنادًا إلى سعر "
 "التقييم / سعر قائمة الأسعار / معدل الشراء الأخير للمواد الخام."
 
 #: erpnext/accounts/doctype/loyalty_program/loyalty_program.js:14
@@ -24092,7 +24099,7 @@ msgstr "تجاهل تداخل وقت المستخدم"
 #. Ledger'
 #: erpnext/accounts/doctype/repost_payment_ledger/repost_payment_ledger.json
 msgid "Ignore Voucher Type filter and Select Vouchers Manually"
-msgstr "تجاهل مرشح نوع السند وحدد السندات يدويًا"
+msgstr "تجاهل عامل تصفية نوع السند وحدد السندات يدويًا"
 
 #. Label of the ignore_workstation_time_overlap (Check) field in DocType
 #. 'Projects Settings'
@@ -24707,7 +24714,7 @@ msgstr "نوع الدفع غير صحيح"
 
 #: erpnext/stock/doctype/landed_cost_voucher/landed_cost_voucher.py:108
 msgid "Incorrect Reference Document (Purchase Receipt Item)"
-msgstr "مستند مرجعي غير صحيح (صنف إيصال الشراء)"
+msgstr "مستند مرجعي غير صحيح (صنف إشعار استلام المشتريات)"
 
 #. Name of a report
 #: erpnext/stock/report/incorrect_serial_no_valuation/incorrect_serial_no_valuation.json
@@ -25619,7 +25626,7 @@ msgstr "جزء الفاتورة"
 #: erpnext/accounts/doctype/payment_term/payment_term.json
 #: erpnext/accounts/doctype/payment_terms_template_detail/payment_terms_template_detail.json
 msgid "Invoice Portion (%)"
-msgstr "جزء الفاتورة (٪)"
+msgstr "جزء الفاتورة (%)"
 
 #: erpnext/accounts/report/payment_period_based_on_invoice_date/payment_period_based_on_invoice_date.py:106
 msgid "Invoice Posting Date"
@@ -25765,7 +25772,7 @@ msgstr "قيد تسوية"
 #: erpnext/accounts/doctype/payment_reconciliation_payment/payment_reconciliation_payment.json
 #: erpnext/accounts/doctype/process_payment_reconciliation_log_allocations/process_payment_reconciliation_log_allocations.json
 msgid "Is Advance"
-msgstr "مقدم"
+msgstr "دفعة مقدمة"
 
 #. Label of the is_alternative (Check) field in DocType 'Quotation Item'
 #: erpnext/selling/doctype/quotation/quotation.js:324
@@ -26065,7 +26072,7 @@ msgstr "هل طلب الشراء مطلوب لإنشاء فاتورة الشرا
 #. Label of the pr_required (Select) field in DocType 'Buying Settings'
 #: erpnext/buying/doctype/buying_settings/buying_settings.json
 msgid "Is Purchase Receipt Required for Purchase Invoice Creation?"
-msgstr "هل إيصال الشراء مطلوب لإنشاء فاتورة الشراء؟"
+msgstr "هل إشعار استلام المشتريات مطلوب لإنشاء فاتورة الشراء؟"
 
 #. Label of the is_debit_note (Check) field in DocType 'Sales Invoice'
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.json
@@ -28286,7 +28293,7 @@ msgstr "صنف تكاليف الشحن"
 #. Name of a DocType
 #: erpnext/stock/doctype/landed_cost_purchase_receipt/landed_cost_purchase_receipt.json
 msgid "Landed Cost Purchase Receipt"
-msgstr "إيصال شراء تكاليف الشحن"
+msgstr "إشعار استلام مشتريات لتكاليف الشحن"
 
 #. Name of a report
 #: erpnext/stock/report/landed_cost_report/landed_cost_report.json
@@ -28974,7 +28981,7 @@ msgstr "عروض أسعار خاسرة"
 
 #: erpnext/selling/report/lost_quotations/lost_quotations.py:37
 msgid "Lost Quotations %"
-msgstr "عروض الأسعار المفقودة ٪"
+msgstr "عروض الأسعار المفقودة %"
 
 #. Label of the lost_reason (Data) field in DocType 'Opportunity Lost Reason'
 #: erpnext/crm/doctype/opportunity_lost_reason/opportunity_lost_reason.json
@@ -29011,7 +29018,7 @@ msgstr "القيمة المفقودة"
 
 #: erpnext/selling/report/lost_quotations/lost_quotations.py:49
 msgid "Lost Value %"
-msgstr "القيمة المفقودة ٪"
+msgstr "القيمة المفقودة %"
 
 #. Label of the lower_deduction_certificate (Link) field in DocType 'Tax
 #. Withholding Entry'
@@ -29274,7 +29281,7 @@ msgstr "صيانة مطلوبة"
 #. Member'
 #: erpnext/assets/doctype/maintenance_team_member/maintenance_team_member.json
 msgid "Maintenance Role"
-msgstr "صلاحية الصيانة"
+msgstr "دور الصيانة"
 
 #. Label of a Link in the CRM Workspace
 #. Name of a DocType
@@ -29316,7 +29323,7 @@ msgstr "لم يتم إنشاء جدول الصيانة لجميع الأصناف
 #: erpnext/maintenance/doctype/maintenance_schedule/maintenance_schedule.py:247
 #, python-brace-format
 msgid "Maintenance Schedule {0} exists against {1}"
-msgstr "جدول الصيانة {0} موجود ضد {1}"
+msgstr "يوجد جدول الصيانة {0} مقابل {1}"
 
 #. Name of a report
 #: erpnext/maintenance/report/maintenance_schedules/maintenance_schedules.json
@@ -29569,7 +29576,7 @@ msgstr "أمر شراء إلزامي"
 
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.py:658
 msgid "Mandatory Purchase Receipt"
-msgstr "إيصال الشراء الإلزامي"
+msgstr "إشعار استلام المشتريات الإلزامي"
 
 #. Label of the conditional_mandatory_section (Section Break) field in DocType
 #. 'Inventory Dimension'
@@ -29653,7 +29660,7 @@ msgstr "تصنيع"
 #. Description of the 'Material Request' (Link) field in DocType 'Work Order'
 #: erpnext/manufacturing/doctype/work_order/work_order.json
 msgid "Manufacture against Material Request"
-msgstr "تصنيع ضد طلب مواد"
+msgstr "التصنيع مقابل طلب مواد"
 
 #. Label of a number card in the Manufacturing Workspace
 #: erpnext/manufacturing/workspace/manufacturing/manufacturing.json
@@ -30319,7 +30326,7 @@ msgstr "ماكس امت"
 #. Label of the max_discount (Float) field in DocType 'Item'
 #: erpnext/stock/doctype/item/item.json
 msgid "Max Discount (%)"
-msgstr "الحد الأقصى للخصم (٪)"
+msgstr "الحد الأقصى للخصم (%)"
 
 #. Label of the max_grade (Percent) field in DocType 'Supplier Scorecard
 #. Scoring Standing'
@@ -30363,7 +30370,7 @@ msgstr "أقصى درجة"
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.py:292
 #, python-brace-format
 msgid "Max discount allowed for item: {0} is {1}%"
-msgstr "الحد الأقصى للخصم المسموح به للصنف: {0} هو {1}٪"
+msgstr "الحد الأقصى للخصم المسموح به للصنف: {0} هو {1}%"
 
 #: erpnext/manufacturing/doctype/work_order/work_order.js:982
 #: erpnext/stock/doctype/pick_list/pick_list.js:198
@@ -30416,7 +30423,7 @@ msgstr "القيمة القصوى"
 #: erpnext/controllers/selling_controller.py:278
 #, python-brace-format
 msgid "Maximum discount for Item {0} is {1}%"
-msgstr "الحد الأقصى للخصم للصنف {0} هو {1}٪"
+msgstr "الحد الأقصى للخصم للصنف {0} هو {1}%"
 
 #: erpnext/public/js/utils/barcode_scanner.js:120
 #, python-brace-format
@@ -30455,17 +30462,17 @@ msgstr "ميجا واط"
 
 #: erpnext/stock/stock_ledger.py:2012
 msgid "Mention Valuation Rate in the Item master."
-msgstr "اذكر معدل التقييم في مدير السلعة."
+msgstr "اذكر سعر التقييم في سجل الصنف."
 
 #. Description of the 'Accounts' (Table) field in DocType 'Customer'
 #: erpnext/selling/doctype/customer/customer.json
 msgid "Mention if non-standard Receivable account"
-msgstr "اذكر إذا كان حساب القبض غير قياسي"
+msgstr "اذكر إذا كان حساب الذمم المدينة غير قياسي"
 
 #. Description of the 'Accounts' (Table) field in DocType 'Supplier'
 #: erpnext/buying/doctype/supplier/supplier.json
 msgid "Mention if non-standard payable account"
-msgstr "أذكر إذا كان الحساب غير القياسي مستحق الدفع"
+msgstr "اذكر إذا كان حساب الذمم الدائنة غير قياسي"
 
 #. Description of the 'Accounts' (Table) field in DocType 'Customer Group'
 #. Description of the 'Accounts' (Table) field in DocType 'Supplier Group'
@@ -30850,7 +30857,7 @@ msgstr "الافتراضي مفقود في الشركة"
 
 #: erpnext/stock/report/serial_no_and_batch_traceability/serial_no_and_batch_traceability.py:44
 msgid "Missing Filters"
-msgstr "فلاتر مفقودة"
+msgstr "عوامل تصفية مفقودة"
 
 #: erpnext/assets/doctype/asset/asset.py:422
 msgid "Missing Finance Book"
@@ -31282,7 +31289,7 @@ msgstr "تحليل الاحتياجات"
 
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.py:622
 msgid "Negative Quantity is not allowed"
-msgstr "الكمية السلبية غير مسموح بها"
+msgstr "الكمية السالبة غير مسموح بها"
 
 #: erpnext/stock/doctype/serial_and_batch_bundle/serial_and_batch_bundle.py:1477
 #: erpnext/stock/serial_batch_bundle.py:1521
@@ -31291,7 +31298,7 @@ msgstr "خطأ في المخزون السالب"
 
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.py:627
 msgid "Negative Valuation Rate is not allowed"
-msgstr "معدل التقييم السلبي غير مسموح به"
+msgstr "سعر التقييم السالب غير مسموح به"
 
 #: erpnext/setup/setup_wizard/data/sales_stage.txt:8
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:439
@@ -31442,7 +31449,7 @@ msgstr "يجب أن يكون صافي مبلغ الشراء <b>مساوياً</b
 #: erpnext/assets/doctype/asset_depreciation_schedule/deppreciation_schedule_controller.py:387
 #, python-brace-format
 msgid "Net Purchase Amount {0} cannot be depreciated over {1} cycles."
-msgstr "لا يمكن استهلاك صافي مبلغ الشراء {0} على مدى {1} دورة."
+msgstr "لا يمكن إهلاك صافي مبلغ الشراء {0} على مدى {1} دورة."
 
 #. Label of the net_rate (Currency) field in DocType 'POS Invoice Item'
 #. Label of the net_rate (Currency) field in DocType 'Purchase Invoice Item'
@@ -31734,7 +31741,7 @@ msgstr "إصدار جديد"
 
 #: erpnext/stock/doctype/warehouse/warehouse_tree.js:16
 msgid "New Warehouse Name"
-msgstr "اسم المخزن الجديد"
+msgstr "اسم المستودع الجديد"
 
 #. Label of the new_workplace (Data) field in DocType 'Employee'
 #: erpnext/setup/doctype/employee/employee.json
@@ -31793,7 +31800,7 @@ msgstr "نيوتن"
 #. Label of the next_depreciation_date (Date) field in DocType 'Asset'
 #: erpnext/assets/doctype/asset/asset.json
 msgid "Next Depreciation Date"
-msgstr "تاريخ الاستهلاك التالي"
+msgstr "تاريخ الإهلاك التالي"
 
 #. Label of the next_due_date (Date) field in DocType 'Asset Maintenance Task'
 #: erpnext/assets/doctype/asset_maintenance_task/asset_maintenance_task.json
@@ -31808,7 +31815,7 @@ msgstr "سيتم إرسال البريد الإلكترونية التالي ف�
 #: erpnext/setup/doctype/company/test_company.py:98
 #, python-brace-format
 msgid "No Account matched these filters: {}"
-msgstr "لا يوجد حساب مطابق لهذه الفلاتر: {}"
+msgstr "لا يوجد حساب مطابق لهذه عوامل التصفية: {}"
 
 #: erpnext/quality_management/doctype/quality_review/quality_review_list.js:5
 msgid "No Action"
@@ -32167,8 +32174,8 @@ msgid ""
 "No stock ledger entries were created. Please set the quantity or valuation rate for "
 "the items properly and try again."
 msgstr ""
-"لم يتم إنشاء قيود دفتر الأستاذ للمخزون. يرجى تعيين الكمية أو معدل التقييم للأصناف "
-"بشكل صحيح وحاول مرة أخرى."
+"لم يتم إنشاء قيود دفتر الأستاذ للمخزون. يرجى تعيين الكمية أو سعر التقييم للأصناف بشكل"
+" صحيح وحاول مرة أخرى."
 
 #. Description of the 'Stock Frozen Up To' (Date) field in DocType 'Stock
 #. Settings'
@@ -32371,7 +32378,7 @@ msgstr "ملاحظة: تمت إضافة الصنف {0} عدة مرات"
 
 #: erpnext/controllers/accounts_controller.py:708
 msgid "Note: Payment Entry will not be created since 'Cash or Bank Account' was not specified"
-msgstr "ملاحظة: لن يتم إنشاء قيد الدفع نظرا لأن \" حساب النقد أو المصرف\" لم يتم تحديده"
+msgstr "ملاحظة: لن يتم إنشاء قيد الدفع نظرا لأن \" حساب النقد أو البنك\" لم يتم تحديده"
 
 #: erpnext/accounts/doctype/cost_center/cost_center.js:30
 msgid "Note: This Cost Center is a Group. Cannot make accounting entries against groups."
@@ -33491,7 +33498,7 @@ msgstr "اختياري. تحديد العملة الافتراضية للشرك�
 
 #: erpnext/accounts/doctype/account/account_tree.js:162
 msgid "Optional. This setting will be used to filter in various transactions."
-msgstr "اختياري. سيتم استخدام هذا الإعداد لفلترت المعاملات المختلفة."
+msgstr "اختياري. سيُستخدم هذا الإعداد للتصفية في المعاملات المختلفة."
 
 #: erpnext/selling/report/territory_wise_sales/territory_wise_sales.py:43
 msgid "Order Amount"
@@ -33861,12 +33868,12 @@ msgstr "نحو الخارج"
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
 #: erpnext/stock/doctype/item/item.json
 msgid "Over Billing Allowance (%)"
-msgstr "بدل الفوترة الزائدة (٪)"
+msgstr "بدل الفوترة الزائدة (%)"
 
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.py:1309
 #, python-brace-format
 msgid "Over Billing Allowance exceeded for Purchase Receipt Item {0} ({1}) by {2}%"
-msgstr "تم تجاوز بدل الفوترة الزائدة لصنف إيصال الشراء {0} ({1}) بنسبة {2}٪"
+msgstr "تم تجاوز بدل الفوترة الزائدة لصنف إشعار استلام المشتريات {0} ({1}) بنسبة {2}%"
 
 #. Label of the over_delivery_receipt_allowance (Float) field in DocType 'Item'
 #. Label of the over_delivery_receipt_allowance (Float) field in DocType 'Stock
@@ -33874,7 +33881,7 @@ msgstr "تم تجاوز بدل الفوترة الزائدة لصنف إيصال
 #: erpnext/stock/doctype/item/item.json
 #: erpnext/stock/doctype/stock_settings/stock_settings.json
 msgid "Over Delivery/Receipt Allowance (%)"
-msgstr "بدل التسليم/الاستلام الزائد (٪)"
+msgstr "بدل التسليم/الاستلام الزائد (%)"
 
 #. Label of the over_picking_allowance (Percent) field in DocType 'Stock
 #. Settings'
@@ -33900,7 +33907,7 @@ msgstr "بدل النقل الزائد"
 #. Settings'
 #: erpnext/buying/doctype/buying_settings/buying_settings.json
 msgid "Over Transfer Allowance (%)"
-msgstr "بدل النقل الزائد (٪)"
+msgstr "بدل النقل الزائد (%)"
 
 #: erpnext/controllers/status_updater.py:478
 #, python-brace-format
@@ -34753,7 +34760,7 @@ msgstr "تم التسليم جزئيًا"
 #. Option for the 'Status' (Select) field in DocType 'Asset'
 #: erpnext/assets/doctype/asset/asset.json erpnext/assets/doctype/asset/asset_list.js:8
 msgid "Partially Depreciated"
-msgstr "مستهلك جزئيًا"
+msgstr "مُهلَك جزئيًا"
 
 #. Option for the 'Fulfilment Status' (Select) field in DocType 'Contract'
 #: erpnext/crm/doctype/contract/contract.json
@@ -35230,7 +35237,7 @@ msgstr "الدفع إلى / الاستلام من"
 #: erpnext/accounts/report/account_balance/account_balance.js:54
 #: erpnext/setup/doctype/party_type/party_type.json
 msgid "Payable"
-msgstr "واجب الدفع"
+msgstr "ذمم دائنة"
 
 #: erpnext/accounts/report/accounts_payable/accounts_payable.js:39
 #: erpnext/accounts/report/accounts_receivable/accounts_receivable.py:1164
@@ -35238,7 +35245,7 @@ msgstr "واجب الدفع"
 #: erpnext/accounts/report/purchase_register/purchase_register.py:193
 #: erpnext/accounts/report/purchase_register/purchase_register.py:234
 msgid "Payable Account"
-msgstr "حساب الدائنين"
+msgstr "حساب الذمم الدائنة"
 
 #. Label of the payables (Check) field in DocType 'Email Digest'
 #: erpnext/setup/doctype/email_digest/email_digest.json
@@ -35863,7 +35870,7 @@ msgstr "قيد الرواتب"
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts.py:156
 #: erpnext/accounts/doctype/account/chart_of_accounts/verified/standard_chart_of_accounts_with_account_number.py:262
 msgid "Payroll Payable"
-msgstr "رواتب واجبة الدفع"
+msgstr "رواتب مستحقة الدفع"
 
 #. Option for the 'Status' (Select) field in DocType 'Timesheet'
 #: erpnext/projects/doctype/timesheet/timesheet.json
@@ -35885,7 +35892,7 @@ msgstr "بيك (أمريكي)"
 #. Details'
 #: erpnext/accounts/doctype/pegged_currency_details/pegged_currency_details.json
 msgid "Pegged Against"
-msgstr "مُثبّت ضد"
+msgstr "مربوط بـ"
 
 #. Name of a DocType
 #: erpnext/accounts/doctype/pegged_currencies/pegged_currencies.json
@@ -35997,7 +36004,7 @@ msgstr "كل سنة"
 #. Percentage'
 #: erpnext/accounts/doctype/cost_center_allocation_percentage/cost_center_allocation_percentage.json
 msgid "Percentage (%)"
-msgstr "النسبة المئوية (٪)"
+msgstr "النسبة المئوية (%)"
 
 #. Label of the percentage_allocation (Float) field in DocType 'Monthly
 #. Distribution Percentage'
@@ -36007,7 +36014,7 @@ msgstr "نسبة توزيع"
 
 #: erpnext/accounts/doctype/monthly_distribution/monthly_distribution.py:57
 msgid "Percentage Allocation should be equal to 100%"
-msgstr "يجب أن يكون تخصيص النسبة المئوية مساويًا لـ 100٪"
+msgstr "يجب أن يكون تخصيص النسبة المئوية مساويًا لـ 100%"
 
 #. Description of the 'Blanket Order Allowance (%)' (Float) field in DocType
 #. 'Buying Settings'
@@ -36030,7 +36037,7 @@ msgid ""
 "allowed to transfer 110 units."
 msgstr ""
 "النسبة المئوية المسموح لك بنقلها أكثر من الكمية المطلوبة. على سبيل المثال: إذا طلبت "
-"100 وحدة. وكان بدل السماح الخاص بك هو 10٪، فيُسمح لك بنقل 110 وحدات."
+"100 وحدة. وكان بدل السماح الخاص بك هو 10%، فيُسمح لك بنقل 110 وحدات."
 
 #: erpnext/setup/setup_wizard/data/sales_stage.txt:6
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:437
@@ -36852,7 +36859,7 @@ msgstr "يرجى التأكد من أن الحساب {} هو حساب ميزان
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:1023
 #, python-brace-format
 msgid "Please ensure {} account {} is a Receivable account."
-msgstr "يرجى التأكد من أن الحساب {} {} هو حساب مستحق القبض."
+msgstr "يرجى التأكد من أن الحساب {} {} حساب ذمم مدينة."
 
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:700
 #, python-brace-format
@@ -36868,7 +36875,7 @@ msgstr "الرجاء إدخال الحساب لمبلغ التغيير"
 
 #: erpnext/setup/doctype/authorization_rule/authorization_rule.py:75
 msgid "Please enter Approving Role or Approving User"
-msgstr "الرجاء إدخال صلاحية المخول بالتصديق أو المستخدم المخول بالتصديق"
+msgstr "يرجى إدخال الدور المعتمِد أو المستخدم المعتمِد"
 
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.py:677
 msgid "Please enter Batch No"
@@ -36922,7 +36929,7 @@ msgstr "الرجاء إدخال صنف الإنتاج أولا"
 
 #: erpnext/stock/doctype/landed_cost_voucher/landed_cost_voucher.js:50
 msgid "Please enter Purchase Receipt first"
-msgstr "الرجاء إدخال إيصال الشراء أولا"
+msgstr "الرجاء إدخال إشعار استلام المشتريات أولا"
 
 #: erpnext/stock/doctype/landed_cost_voucher/landed_cost_voucher.py:113
 msgid "Please enter Receipt Document"
@@ -37362,7 +37369,7 @@ msgstr "يرجى تحديد رمز صنف قبل تعيين المستودع."
 
 #: erpnext/stock/report/serial_no_and_batch_traceability/serial_no_and_batch_traceability.py:43
 msgid "Please select at least one filter: Item Code, Batch, or Serial No."
-msgstr "يرجى تحديد فلتر واحد على الأقل: رمز الصنف، أو رقم الدفعة، أو الرقم التسلسلي."
+msgstr "يرجى تحديد عامل تصفية واحد على الأقل: رمز الصنف، أو رقم الدفعة، أو الرقم التسلسلي."
 
 #: erpnext/stock/report/incorrect_serial_and_batch_bundle/incorrect_serial_and_batch_bundle.js:33
 msgid "Please select at least one row to fix"
@@ -37393,7 +37400,7 @@ msgstr "يرجى تحديد التاريخ"
 msgid ""
 "Please select either the Item or Warehouse or Warehouse Type filter to generate the "
 "report."
-msgstr "يرجى تحديد مرشح الصنف أو المستودع أو نوع المستودع لإنشاء التقرير."
+msgstr "يرجى تحديد عامل تصفية الصنف أو المستودع أو نوع المستودع لإنشاء التقرير."
 
 #: erpnext/maintenance/doctype/maintenance_schedule/maintenance_schedule.py:228
 msgid "Please select item code"
@@ -37445,7 +37452,7 @@ msgstr "يرجى تحديد نوع الوثيقة أولاً"
 
 #: erpnext/stock/report/batch_item_expiry_status/batch_item_expiry_status.py:21
 msgid "Please select the required filters"
-msgstr "يرجى تحديد المرشحات المطلوبة"
+msgstr "يرجى تحديد عوامل التصفية المطلوبة"
 
 #: erpnext/support/doctype/service_level_agreement/service_level_agreement.py:200
 msgid "Please select valid document type."
@@ -37633,14 +37640,14 @@ msgstr "يرجى تعيين حساب النقد أو البنك الافتراض
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:3024
 #, python-brace-format
 msgid "Please set default Cash or Bank account in Mode of Payment {}"
-msgstr "الرجاء تعيين حساب نقدي أو مصرفي افتراضي في طريقة الدفع {}"
+msgstr "الرجاء تعيين حساب نقدي أو بنكي افتراضي في طريقة الدفع {}"
 
 #: erpnext/accounts/doctype/pos_opening_entry/pos_opening_entry.py:96
 #: erpnext/accounts/doctype/pos_profile/pos_profile.py:200
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:3026
 #, python-brace-format
 msgid "Please set default Cash or Bank account in Mode of Payments {}"
-msgstr "الرجاء تعيين حساب نقدي أو مصرفي افتراضي في طريقة الدفع {}"
+msgstr "الرجاء تعيين حساب نقدي أو بنكي افتراضي في طريقة الدفع {}"
 
 #: erpnext/accounts/utils.py:2452
 #, python-brace-format
@@ -37680,7 +37687,7 @@ msgstr "يرجى تعيين {0} الافتراضي للشركة {1}"
 
 #: erpnext/stock/report/warehouse_wise_item_balance_age_and_value/warehouse_wise_item_balance_age_and_value.py:114
 msgid "Please set filter based on Item or Warehouse"
-msgstr "يرجى ضبط الفلتر على أساس الصنف أو المخزن"
+msgstr "يرجى تعيين عامل التصفية حسب الصنف أو المستودع"
 
 #: erpnext/controllers/accounts_controller.py:2368
 msgid "Please set one of the following:"
@@ -38781,7 +38788,7 @@ msgstr "الاحتمالية"
 #. Label of the probability (Percent) field in DocType 'Opportunity'
 #: erpnext/crm/doctype/opportunity/opportunity.json
 msgid "Probability (%)"
-msgstr "الاحتمالية (٪)"
+msgstr "الاحتمالية (%)"
 
 #. Option for the 'Status' (Select) field in DocType 'Workstation'
 #. Label of the problem (Long Text) field in DocType 'Quality Action
@@ -39282,7 +39289,7 @@ msgstr "لا يمكن أن تتجاوز نسبة الإنجاز للمهمة 100
 
 #: erpnext/projects/report/delayed_tasks_summary/delayed_tasks_summary.py:116
 msgid "Progress (%)"
-msgstr "التقدم (٪)"
+msgstr "التقدم (%)"
 
 #: erpnext/projects/doctype/project/project.py:370
 msgid "Project Collaboration Invitation"
@@ -40045,7 +40052,7 @@ msgstr "إشعار استلام مشتريات"
 #. 'Buying Settings'
 #: erpnext/buying/doctype/buying_settings/buying_settings.json
 msgid "Purchase Receipt (Draft) will be auto-created on submission of Subcontracting Receipt."
-msgstr "سيتم إنشاء إيصال الشراء (مسودة) تلقائيًا عند ترحيل إيصال التعاقد من الباطن."
+msgstr "سيتم إنشاء إشعار استلام المشتريات (مسودة) تلقائيًا عند ترحيل إيصال التعاقد من الباطن."
 
 #. Label of the pr_detail (Data) field in DocType 'Purchase Invoice Item'
 #: erpnext/accounts/doctype/purchase_invoice_item/purchase_invoice_item.json
@@ -40078,12 +40085,12 @@ msgstr "لا شراء استلام"
 
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.py:654
 msgid "Purchase Receipt Required"
-msgstr "إيصال استلام المشتريات مطلوب"
+msgstr "إشعار استلام المشتريات مطلوب"
 
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.py:649
 #, python-brace-format
 msgid "Purchase Receipt Required for item {}"
-msgstr "إيصال الشراء مطلوب للصنف {}"
+msgstr "إشعار استلام المشتريات مطلوب للصنف {}"
 
 #. Label of a Link in the Buying Workspace
 #. Name of a report
@@ -40096,17 +40103,17 @@ msgstr "اتجاهات إشعارات استلام المشتريات"
 
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.js:358
 msgid "Purchase Receipt doesn't have any Item for which Retain Sample is enabled."
-msgstr "لا يحتوي إيصال الشراء على أي صنف تم تمكين الاحتفاظ عينة به."
+msgstr "لا يحتوي إشعار استلام المشتريات على أي صنف تم تمكين الاحتفاظ عينة به."
 
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.py:1051
 #, python-brace-format
 msgid "Purchase Receipt {0} created."
-msgstr "تم إنشاء إيصال الشراء {0}."
+msgstr "تم إنشاء إشعار استلام المشتريات {0}."
 
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.py:678
 #, python-brace-format
 msgid "Purchase Receipt {0} is not submitted"
-msgstr "إيصال استلام المشتريات {0} لم يتم ترحيله"
+msgstr "إشعار استلام المشتريات {0} لم يتم ترحيله"
 
 #. Name of a report
 #: erpnext/accounts/report/purchase_register/purchase_register.json
@@ -41501,20 +41508,20 @@ msgstr "لا يمكن تغيير سعر أصناف '{}'"
 #. Depreciation Schedule'
 #: erpnext/assets/doctype/asset_depreciation_schedule/asset_depreciation_schedule.json
 msgid "Rate of Depreciation"
-msgstr "معدل الاستهلاك"
+msgstr "معدل الإهلاك"
 
 #. Label of the rate_of_depreciation (Percent) field in DocType 'Asset Finance
 #. Book'
 #: erpnext/assets/doctype/asset_finance_book/asset_finance_book.json
 msgid "Rate of Depreciation (%)"
-msgstr "معدل الاستهلاك (%)"
+msgstr "معدل الإهلاك (%)"
 
 #. Label of the rate_of_interest (Float) field in DocType 'Dunning'
 #. Label of the rate_of_interest (Float) field in DocType 'Dunning Type'
 #: erpnext/accounts/doctype/dunning/dunning.json
 #: erpnext/accounts/doctype/dunning_type/dunning_type.json
 msgid "Rate of Interest (%) Yearly"
-msgstr "معدل الفائدة (٪) سنويًا"
+msgstr "معدل الفائدة (%) سنويًا"
 
 #. Label of the stock_uom_rate (Currency) field in DocType 'Purchase Invoice
 #. Item'
@@ -41875,13 +41882,13 @@ msgstr "أصناف الإيصال"
 #: erpnext/accounts/report/account_balance/account_balance.js:55
 #: erpnext/setup/doctype/party_type/party_type.json
 msgid "Receivable"
-msgstr "مستحق"
+msgstr "ذمم مدينة"
 
 #. Label of the receivable_payable_account (Link) field in DocType 'Payment
 #. Reconciliation'
 #: erpnext/accounts/doctype/payment_reconciliation/payment_reconciliation.json
 msgid "Receivable / Payable Account"
-msgstr "القبض / حساب الدائنة"
+msgstr "حساب الذمم المدينة / الدائنة"
 
 #: erpnext/accounts/report/accounts_receivable/accounts_receivable.js:68
 #: erpnext/accounts/report/accounts_receivable/accounts_receivable.py:1162
@@ -41889,7 +41896,7 @@ msgstr "القبض / حساب الدائنة"
 #: erpnext/accounts/report/sales_register/sales_register.py:216
 #: erpnext/accounts/report/sales_register/sales_register.py:270
 msgid "Receivable Account"
-msgstr "حساب مدين"
+msgstr "حساب الذمم المدينة"
 
 #. Label of the receivable_payable_account (Link) field in DocType 'Process
 #. Payment Reconciliation'
@@ -42285,7 +42292,7 @@ msgstr "رقم المرجع وتاريخه مطلوبان ل {0}"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:1209
 msgid "Reference No and Reference Date is mandatory for Bank transaction"
-msgstr "رقم المرجع و تاريخ المرجع إلزامي للمعاملة المصرفية"
+msgstr "رقم المرجع و تاريخ المرجع إلزامي للمعاملة البنكية"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:644
 msgid "Reference No is mandatory if you entered Reference Date"
@@ -43622,7 +43629,7 @@ msgstr "حقل معاينة النتيجة"
 #. Source'
 #: erpnext/support/doctype/support_search_source/support_search_source.json
 msgid "Result Route Field"
-msgstr "النتيجة مجال التوجيه"
+msgstr "حقل مسار النتيجة"
 
 #. Label of the result_title_field (Data) field in DocType 'Support Search
 #. Source'
@@ -43726,12 +43733,12 @@ msgstr "البضاعة المعادة مقابل إشعار تسليم"
 #. Label of the return_against (Link) field in DocType 'Purchase Invoice'
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.json
 msgid "Return Against Purchase Invoice"
-msgstr "العودة ضد شراء فاتورة"
+msgstr "مرتجع مقابل فاتورة الشراء"
 
 #. Label of the return_against (Link) field in DocType 'Purchase Receipt'
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.json
 msgid "Return Against Purchase Receipt"
-msgstr "العودة ضد شراء إيصال"
+msgstr "مرتجع مقابل إشعار استلام المشتريات"
 
 #. Label of the return_against (Link) field in DocType 'Subcontracting Receipt'
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.json
@@ -44007,7 +44014,7 @@ msgstr "يُسمح للدور بتجاوز قيود الفترة."
 #. 'Accounts Settings'
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
 msgid "Role to Notify on Depreciation Failure"
-msgstr "دور الإبلاغ عن فشل الاستهلاك"
+msgstr "الدور الذي يُبلَّغ عند فشل الإهلاك"
 
 #. Label of the role_allowed_for_frozen_entries (Link) field in DocType
 #. 'Company'
@@ -44240,7 +44247,7 @@ msgstr "الصف رقم {0}: الصنف الذي تم إرجاعه {1} غير م
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:2073
 #, python-brace-format
 msgid "Row #{0} (Payment Table): Amount must be negative"
-msgstr "الصف # {0} (جدول الدفع): يجب أن يكون المبلغ سلبيًا"
+msgstr "الصف #{0} (جدول الدفع): يجب أن يكون المبلغ سالبًا"
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.py:561
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:2068
@@ -44352,7 +44359,7 @@ msgstr "الصف # {0}: لا يمكن حذف الصنف {1} الذي تم است
 #: erpnext/controllers/accounts_controller.py:3744
 #, python-brace-format
 msgid "Row #{0}: Cannot delete item {1} which has work order assigned to it."
-msgstr "الصف # {0}: لا يمكن حذف الصنف {1} الذي تم تعيين ترتيب العمل إليه."
+msgstr "الصف #{0}: لا يمكن حذف الصنف {1} المرتبط به أمر عمل."
 
 #: erpnext/controllers/accounts_controller.py:3750
 #, python-brace-format
@@ -44506,7 +44513,7 @@ msgstr "الصف رقم {0}: بالنسبة لـ {1}، يمكنك تحديد م�
 #: erpnext/assets/doctype/asset/asset.py:664
 #, python-brace-format
 msgid "Row #{0}: Frequency of Depreciation must be greater than zero"
-msgstr "الصف #{0}: يجب أن يكون معدل الاستهلاك أكبر من الصفر"
+msgstr "الصف #{0}: يجب أن يكون تكرار الإهلاك أكبر من صفر"
 
 #: erpnext/accounts/doctype/tax_withholding_category/tax_withholding_category.py:50
 #, python-brace-format
@@ -44938,7 +44945,7 @@ msgstr ""
 #: erpnext/assets/doctype/asset/asset.py:660
 #, python-brace-format
 msgid "Row #{0}: Total Number of Depreciations must be greater than zero"
-msgstr "الصف #{0}: يجب أن يكون إجمالي عدد الاستهلاكات أكبر من الصفر"
+msgstr "الصف #{0}: يجب أن يكون إجمالي عدد الإهلاكات أكبر من الصفر"
 
 #: erpnext/accounts/doctype/tax_withholding_entry/tax_withholding_entry.py:94
 #, python-brace-format
@@ -44953,7 +44960,7 @@ msgid ""
 " is intended solely for performing opening entries."
 msgstr ""
 "الصف رقم {0}: لا يمكنك استخدام بُعد المخزون '{1}' في تسوية المخزون لتعديل الكمية أو "
-"معدل التقييم. تسوية المخزون بأبعاد المخزون مخصصة فقط لإجراء قيود افتتاحية."
+"سعر التقييم. تسوية المخزون بأبعاد المخزون مخصصة فقط لإجراء قيود افتتاحية."
 
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:429
 #, python-brace-format
@@ -45001,7 +45008,7 @@ msgstr ""
 msgid ""
 "Row #{idx}: Item rate has been updated as per valuation rate since its an internal "
 "stock transfer."
-msgstr "الصف رقم #{idx}: تم تحديث سعر الصنف حسب معدل التقييم لأنه تحويل مخزون داخلي."
+msgstr "الصف رقم #{idx}: تم تحديث سعر الصنف حسب سعر التقييم لأنه تحويل مخزون داخلي."
 
 #: erpnext/controllers/buying_controller.py:1043
 #, python-brace-format
@@ -45057,7 +45064,7 @@ msgstr "الصف رقم {}: فاتورة نقاط البيع {} كانت {}"
 #: erpnext/accounts/doctype/pos_invoice_merge_log/pos_invoice_merge_log.py:73
 #, python-brace-format
 msgid "Row #{}: POS Invoice {} is not against customer {}"
-msgstr "الصف رقم {}: فاتورة نقاط البيع {} ليست ضد الزبون {}"
+msgstr "الصف #{}: فاتورة نقطة البيع {} ليست مقابل الزبون {}"
 
 #: erpnext/accounts/doctype/pos_invoice_merge_log/pos_invoice_merge_log.py:88
 #, python-brace-format
@@ -45067,7 +45074,7 @@ msgstr "الصف رقم {}: فاتورة نقاط البيع {} لم يتم تر
 #: erpnext/assets/doctype/asset_maintenance/asset_maintenance.py:41
 #, python-brace-format
 msgid "Row #{}: Please assign task to a member."
-msgstr "الصف رقم #{}: يرجى تعيين المهمة لعضو."
+msgstr "الصف #{}: يرجى إسناد المهمة إلى عضو."
 
 #: erpnext/assets/doctype/asset/asset.py:413
 #, python-brace-format
@@ -45160,12 +45167,12 @@ msgstr "الصف {0}: نوع النشاط إلزامي."
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:668
 #, python-brace-format
 msgid "Row {0}: Advance against Customer must be credit"
-msgstr "الصف {0}: الدفعة المقدمة مقابل الزبائن يجب أن تكون دائن"
+msgstr "الصف {0}: يجب أن تكون الدفعة المقدمة من الزبون دائنة"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:670
 #, python-brace-format
 msgid "Row {0}: Advance against Supplier must be debit"
-msgstr "الصف {0}:المورد المقابل المتقدم يجب أن يكون مدين"
+msgstr "الصف {0}: يجب أن تكون الدفعة المقدمة للمورد مدينة"
 
 #: erpnext/accounts/doctype/payment_reconciliation/payment_reconciliation.py:737
 #, python-brace-format
@@ -45291,7 +45298,7 @@ msgid ""
 "in Purchase Receipt {2}"
 msgstr ""
 "الصف {0}: تم تغيير رأس المصروف إلى {1} لأنه تم تسجيل المصروف مقابل هذا الحساب في "
-"إيصال استلام المشتريات {2}"
+"إشعار استلام المشتريات {2}"
 
 #: erpnext/buying/doctype/request_for_quotation/request_for_quotation.py:142
 #, python-brace-format
@@ -45339,7 +45346,7 @@ msgstr "الصف {0}: تم تحديث قالب ضريبة الصنف حسب ال
 msgid ""
 "Row {0}: Item rate has been updated as per valuation rate since its an internal stock"
 " transfer"
-msgstr "الصف {0}: تم تحديث سعر الصنف حسب معدل التقييم لأنه تحويل مخزون داخلي"
+msgstr "الصف {0}: تم تحديث سعر الصنف حسب سعر التقييم لأنه تحويل مخزون داخلي"
 
 #: erpnext/controllers/subcontracting_controller.py:151
 #, python-brace-format
@@ -45389,7 +45396,7 @@ msgstr "الصف {0}: شرط الدفع إلزامي"
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:661
 #, python-brace-format
 msgid "Row {0}: Payment against Sales/Purchase Order should always be marked as advance"
-msgstr "الصف {0}: الدفع لطلب الشراء/البيع يجب أن يكون دائما معلم كمتقدم"
+msgstr "الصف {0}: يجب دائمًا تحديد الدفع مقابل أمر البيع/الشراء كدفعة مقدمة"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:654
 #, python-brace-format
@@ -45903,7 +45910,7 @@ msgstr "فاتورة مبيعات"
 #. Name of a DocType
 #: erpnext/accounts/doctype/sales_invoice_advance/sales_invoice_advance.json
 msgid "Sales Invoice Advance"
-msgstr "فاتورة مبيعات المقدمة"
+msgstr "دفعة مقدمة لفاتورة المبيعات"
 
 #. Label of the sales_invoice_item (Data) field in DocType 'Purchase Invoice
 #. Item'
@@ -46176,7 +46183,7 @@ msgstr ""
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:1400
 #, python-brace-format
 msgid "Sales Order {0} is not submitted"
-msgstr "لا يتم اعتماد أمر التوريد {0}"
+msgstr "أمر البيع {0} غير مُرحَّل"
 
 #: erpnext/manufacturing/doctype/work_order/work_order.py:461
 #, python-brace-format
@@ -46976,7 +46983,7 @@ msgstr "اختر قائمة المواد والكمية للإنتاج"
 
 #: erpnext/selling/doctype/sales_order/sales_order.js:1395
 msgid "Select BOM, Qty and For Warehouse"
-msgstr "اختر قائمة المواد، الكمية، وإلى المخزن"
+msgstr "اختر قائمة المواد والكمية والمستودع"
 
 #: erpnext/assets/doctype/asset_repair/asset_repair.js:234
 #: erpnext/public/js/utils/sales_common.js:443
@@ -46998,7 +47005,7 @@ msgstr "اختر الماركة..."
 
 #: erpnext/edi/doctype/code_list/code_list_import.js:109
 msgid "Select Columns and Filters"
-msgstr "حدد الأعمدة والفلاتر"
+msgstr "حدد الأعمدة وعوامل التصفية"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.js:152
 msgid "Select Company"
@@ -48409,7 +48416,7 @@ msgstr "تعيين تسمية حزمة الرقم التسلسلي والدفع�
 #: erpnext/stock/doctype/delivery_note/delivery_note.json
 #: erpnext/stock/doctype/material_request/material_request.json
 msgid "Set Source Warehouse"
-msgstr "تعيين المخزن المصدر"
+msgstr "تعيين المستودع المصدر"
 
 #: erpnext/selling/doctype/sales_order/sales_order.js:1602
 msgid "Set Supplier"
@@ -48427,19 +48434,19 @@ msgstr "مورد المجموعة"
 #: erpnext/stock/doctype/material_request/material_request.json
 #: erpnext/subcontracting/doctype/subcontracting_order/subcontracting_order.json
 msgid "Set Target Warehouse"
-msgstr "حدد المخزن الوجهة"
+msgstr "تعيين المستودع المستهدف"
 
 #. Label of the set_rate_based_on_warehouse (Check) field in DocType 'BOM
 #. Creator'
 #: erpnext/manufacturing/doctype/bom_creator/bom_creator.json
 msgid "Set Valuation Rate Based on Source Warehouse"
-msgstr "تعيين معدل التقييم بناءً على مستودع المصدر"
+msgstr "تعيين سعر التقييم بناءً على مستودع المصدر"
 
 #. Label of the set_valuation_rate_for_rejected_materials (Check) field in
 #. DocType 'Buying Settings'
 #: erpnext/buying/doctype/buying_settings/buying_settings.json
 msgid "Set Valuation Rate for Rejected Materials"
-msgstr "تعيين معدل التقييم للمواد المرفوضة"
+msgstr "تعيين سعر التقييم للمواد المرفوضة"
 
 #: erpnext/selling/doctype/sales_order/sales_order.js:256
 msgid "Set Warehouse"
@@ -50563,7 +50570,7 @@ msgstr "لا يمكن حجز المخزون في مستودع المجموعة {
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.py:736
 #, python-brace-format
 msgid "Stock cannot be updated against Purchase Receipt {0}"
-msgstr "لا يمكن تحديث المخزون مقابل إيصال الشراء {0}"
+msgstr "لا يمكن تحديث المخزون مقابل إشعار استلام المشتريات {0}"
 
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:1228
 #, python-brace-format
@@ -50613,8 +50620,8 @@ msgid ""
 "Stock will be reserved on submission of <b>Purchase Receipt</b> created against "
 "Material Request for Sales Order."
 msgstr ""
-"سيتم حجز المخزون عند ترحيل <b>إيصال الشراء</b> الذي تم إنشاؤه مقابل طلب مواد لأمر "
-"المبيعات."
+"سيتم حجز المخزون عند ترحيل <b>إشعار استلام المشتريات</b> الذي تم إنشاؤه مقابل طلب "
+"مواد لأمر المبيعات."
 
 #: erpnext/stock/utils.py:548
 msgid ""
@@ -52112,7 +52119,7 @@ msgstr "الكمية المستهدفة"
 #: erpnext/stock/doctype/stock_entry/stock_entry.js:722
 #: erpnext/stock/doctype/stock_entry_detail/stock_entry_detail.json
 msgid "Target Warehouse"
-msgstr "المخزن المستهدف"
+msgstr "المستودع المستهدف"
 
 #. Label of the target_address_display (Text Editor) field in DocType 'Stock
 #. Entry'
@@ -53500,7 +53507,7 @@ msgid ""
 "negative-stock'>documentation<a>."
 msgstr ""
 "كان مخزون الصنف {0} في المستودع {1} سالبًا في {2}. يجب عليك إنشاء قيد موجب {3} قبل "
-"التاريخ {4} والوقت {5} لترحيل معدل التقييم الصحيح. لمزيد من التفاصيل، يرجى قراءة <a "
+"التاريخ {4} والوقت {5} لترحيل سعر التقييم الصحيح. لمزيد من التفاصيل، يرجى قراءة <a "
 "href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-"
 "negative-stock'>الوثائق<a>."
 
@@ -53524,8 +53531,8 @@ msgid ""
 "processing in background, the system will add a comment about the error on this Stock"
 " Reconciliation and revert to the Draft stage"
 msgstr ""
-"وقد تم إرساء المهمة كعمل خلفية. في حالة وجود أي مشكلة في المعالجة في الخلفية، سيقوم "
-"النظام بإضافة تعليق حول الخطأ في تسوية المخزون هذا والعودة إلى مرحلة المسودة"
+"تمت جدولة المهمة كعمل في الخلفية. إذا حدثت مشكلة أثناء المعالجة في الخلفية، فسيضيف "
+"النظام تعليقًا عن الخطأ على تسوية المخزون هذه ويعيدها إلى حالة المسودة"
 
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.py:1037
 msgid ""
@@ -53639,7 +53646,7 @@ msgstr "يستخدم {0} {1} لحساب تكلفة التقييم للمنتج �
 msgid ""
 "There are active maintenance or repairs against the asset. You must complete all of "
 "them before cancelling the asset."
-msgstr "هناك صيانة نشطة أو إصلاحات ضد الأصل. يجب عليك إكمالها جميعًا قبل إلغاء الأصل."
+msgstr "توجد عمليات صيانة أو إصلاح نشطة على الأصل. يجب إكمالها جميعًا قبل إلغاء الأصل."
 
 #: erpnext/accounts/doctype/share_transfer/share_transfer.py:201
 msgid "There are inconsistencies between the rate, no of shares and the amount calculated"
@@ -53794,7 +53801,7 @@ msgid ""
 "with your bank accounts. It cannot be undone. Are you certain ?"
 msgstr ""
 "سيؤدي هذا الإجراء إلى إلغاء ربط هذا الحساب بأي خدمة خارجية تدمج ERPNext مع حساباتك "
-"المصرفية. لا يمكن التراجع. هل أنت متأكد؟"
+"البنكية. لا يمكن التراجع. هل أنت متأكد؟"
 
 #: erpnext/assets/doctype/asset/asset.py:431
 msgid ""
@@ -53813,7 +53820,7 @@ msgstr "وهذا يغطي جميع بطاقات الأداء مرتبطة بهذ
 msgid ""
 "This document is over limit by {0} {1} for item {4}. Are you making another {3} "
 "against the same {2}?"
-msgstr "هذه الوثيقة هي على حد كتبها {0} {1} لمادة {4}. وجعل لكم آخر {3} ضد نفسه {2}؟"
+msgstr "هذا المستند يتجاوز الحد بمقدار {0} {1} للصنف {4}. هل تنشئ {3} آخر مقابل {2} نفسه؟"
 
 #: erpnext/stock/doctype/delivery_note/delivery_note.js:487
 msgid "This field is used to set the 'Customer'."
@@ -53823,7 +53830,7 @@ msgstr "يستخدم هذا الحقل لتعيين 'الزبون'."
 #. Reconciliation'
 #: erpnext/accounts/doctype/payment_reconciliation/payment_reconciliation.json
 msgid "This filter will be applied to Journal Entry."
-msgstr "سيتم تطبيق هذا الفلتر على قيد اليومية."
+msgstr "سيتم تطبيق هذا عامل التصفية على قيد اليومية."
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.py:865
 msgid "This invoice has already been paid."
@@ -53898,15 +53905,13 @@ msgstr "ويستند هذا على حركة المخزون. راجع {0} لمز�
 
 #: erpnext/projects/doctype/project/project_dashboard.py:7
 msgid "This is based on the Time Sheets created against this project"
-msgstr "ويستند هذا على جداول زمنية خلق ضد هذا المشروع"
+msgstr "يستند هذا إلى سجلات الدوام المنشأة لهذا المشروع"
 
 #: erpnext/setup/doctype/sales_person/sales_person_dashboard.py:7
 msgid ""
 "This is based on transactions against this Sales Person. See timeline below for "
 "details"
-msgstr ""
-"هذا يعتمد على المعاملات ضد هذا المندوب المبيعات. انظر الجدول الزمني أدناه للحصول على "
-"التفاصيل"
+msgstr "يستند هذا إلى المعاملات الخاصة بمندوب المبيعات هذا. راجع الخط الزمني أدناه للتفاصيل"
 
 #: erpnext/stock/doctype/stock_settings/stock_settings.js:42
 msgid "This is considered dangerous from accounting point of view."
@@ -53917,8 +53922,8 @@ msgid ""
 "This is done to handle accounting for cases when Purchase Receipt is created after "
 "Purchase Invoice"
 msgstr ""
-"يتم إجراء ذلك للتعامل مع محاسبة الحالات التي يتم فيها إنشاء إيصال الشراء بعد فاتورة "
-"الشراء"
+"يتم إجراء ذلك للتعامل مع محاسبة الحالات التي يتم فيها إنشاء إشعار استلام المشتريات "
+"بعد فاتورة الشراء"
 
 #: erpnext/manufacturing/doctype/work_order/work_order.js:1137
 msgid ""
@@ -53942,7 +53947,7 @@ msgstr ""
 #: erpnext/selling/doctype/party_specific_item/party_specific_item.py:35
 #, python-brace-format
 msgid "This item filter has already been applied for the {0}"
-msgstr "تم تطبيق فلتر الصنف هذا بالفعل لـ {0}"
+msgstr "تم تطبيق عامل تصفية الصنف هذا بالفعل لـ {0}"
 
 #: erpnext/stock/doctype/delivery_note/delivery_note.js:500
 msgid "This option can be checked to edit the 'Posting Date' and 'Posting Time' fields."
@@ -54736,7 +54741,7 @@ msgstr "مجموع التكاليف الإضافية"
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.json
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.json
 msgid "Total Advance"
-msgstr "إجمالي المقدمة"
+msgstr "إجمالي الدفعات المقدمة"
 
 #. Label of the total_allocated_amount (Currency) field in DocType 'Payment
 #. Entry'
@@ -55084,7 +55089,7 @@ msgstr "إجمالي عدد الإهلاكات المسجلة "
 #: erpnext/assets/doctype/asset_depreciation_schedule/asset_depreciation_schedule.json
 #: erpnext/assets/doctype/asset_finance_book/asset_finance_book.json
 msgid "Total Number of Depreciations"
-msgstr "إجمالي عدد التلفيات"
+msgstr "إجمالي عدد الإهلاكات"
 
 #: erpnext/selling/report/sales_analytics/sales_analytics.js:96
 msgid "Total Only"
@@ -55758,7 +55763,7 @@ msgstr "تحويل من المستودعات"
 #: erpnext/manufacturing/doctype/bom/bom.json
 #: erpnext/manufacturing/doctype/work_order/work_order.json
 msgid "Transfer Material Against"
-msgstr "نقل المواد ضد"
+msgstr "نقل المواد مقابل"
 
 #: erpnext/manufacturing/doctype/workstation/workstation_job_card.html:92
 msgid "Transfer Materials"
@@ -56660,7 +56665,7 @@ msgstr "تحديث المبلغ المفوتر في أمر الشراء"
 #. DocType 'Purchase Invoice'
 #: erpnext/accounts/doctype/purchase_invoice/purchase_invoice.json
 msgid "Update Billed Amount in Purchase Receipt"
-msgstr "تحديث المبلغ المفوتر في إيصال الشراء"
+msgstr "تحديث المبلغ المفوتر في إشعار استلام المشتريات"
 
 #. Label of the update_billed_amount_in_sales_order (Check) field in DocType
 #. 'POS Invoice'
@@ -57251,7 +57256,7 @@ msgstr "التحقق من قاعدة التسعير"
 #. Settings'
 #: erpnext/selling/doctype/selling_settings/selling_settings.json
 msgid "Validate Selling Price for Item Against Purchase Rate or Valuation Rate"
-msgstr "تحقق من صحة سعر البيع للسلعة مقابل معدل الشراء أو معدل التقييم"
+msgstr "التحقق من سعر بيع الصنف مقابل سعر الشراء أو سعر التقييم"
 
 #. Label of the validate_stock_on_save (Check) field in DocType 'POS Profile'
 #: erpnext/accounts/doctype/pos_profile/pos_profile.json
@@ -57347,25 +57352,25 @@ msgstr "سعر التقييم"
 
 #: erpnext/stock/report/incorrect_serial_no_valuation/incorrect_serial_no_valuation.py:197
 msgid "Valuation Rate (In / Out)"
-msgstr "معدل التقييم (داخل / خارج)"
+msgstr "سعر التقييم (داخل / خارج)"
 
 #: erpnext/stock/stock_ledger.py:2015
 msgid "Valuation Rate Missing"
-msgstr "معدل التقييم مفقود"
+msgstr "سعر التقييم مفقود"
 
 #: erpnext/stock/stock_ledger.py:1993
 #, python-brace-format
 msgid "Valuation Rate for the Item {0}, is required to do accounting entries for {1} {2}."
-msgstr "معدل التقييم للصنف {0}، مطلوب لإجراء إدخالات محاسبية لـ {1} {2}."
+msgstr "سعر التقييم للصنف {0}، مطلوب لإجراء إدخالات محاسبية لـ {1} {2}."
 
 #: erpnext/stock/doctype/item/item.py:305
 msgid "Valuation Rate is mandatory if Opening Stock entered"
-msgstr "معدل التقييم إلزامي إذا ادخلت قيمة مبدئية للمخزون"
+msgstr "سعر التقييم إلزامي عند إدخال مخزون افتتاحي"
 
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.py:783
 #, python-brace-format
 msgid "Valuation Rate required for Item {0} at row {1}"
-msgstr "معدل التقييم مطلوب للصنف {0} في الصف {1}"
+msgstr "سعر التقييم مطلوب للصنف {0} في الصف {1}"
 
 #. Option for the 'Consider Tax or Charge for' (Select) field in DocType
 #. 'Purchase Taxes and Charges'
@@ -57375,7 +57380,7 @@ msgstr "التقييم والمجموع"
 
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.py:1003
 msgid "Valuation rate for customer provided items has been set to zero."
-msgstr "تم تعيين معدل التقييم للأصناف المقدمة من الزبون إلى صفر."
+msgstr "تم تعيين سعر التقييم للأصناف المقدمة من الزبون إلى صفر."
 
 #. Description of the 'Sales Incoming Rate' (Currency) field in DocType
 #. 'Purchase Invoice Item'
@@ -57412,7 +57417,7 @@ msgstr "القيمة ({0})"
 #: erpnext/assets/doctype/asset_depreciation_schedule/asset_depreciation_schedule.json
 #: erpnext/assets/doctype/asset_finance_book/asset_finance_book.json
 msgid "Value After Depreciation"
-msgstr "القيمة بعد الاستهلاك"
+msgstr "القيمة بعد الإهلاك"
 
 #. Label of the section_break_3 (Section Break) field in DocType 'Quality
 #. Inspection Reading'
@@ -59702,12 +59707,12 @@ msgstr ""
 #: erpnext/accounts/doctype/budget/budget.py:545
 #, python-brace-format
 msgid "{0} Budget for Account {1} against {2} {3} is {4}. It is already exceeded by {5}."
-msgstr "موازنة {0} للحساب {1} مقابل {2} {3} هي {4}. وقد تم تجاوزها بمقدار {5}."
+msgstr "ميزانية {0} للحساب {1} مقابل {2} {3} هي {4}. وقد تم تجاوزها بمقدار {5}."
 
 #: erpnext/accounts/doctype/budget/budget.py:548
 #, python-brace-format
 msgid "{0} Budget for Account {1} against {2} {3} is {4}. It will be exceeded by {5}."
-msgstr "موازنة {0} للحساب {1} مقابل {2} {3} هي {4}. وسيتم تجاوزها بمقدار {5}."
+msgstr "ميزانية {0} للحساب {1} مقابل {2} {3} هي {4}. وسيتم تجاوزها بمقدار {5}."
 
 #: erpnext/accounts/doctype/pricing_rule/utils.py:769
 #, python-brace-format
@@ -59954,7 +59959,7 @@ msgstr "{0} إلزامي. ربما لم يتم إنشاء سجل سعر صرف �
 #: erpnext/selling/doctype/customer/customer.py:234
 #, python-brace-format
 msgid "{0} is not a company bank account"
-msgstr "{0} ليس حسابًا مصرفيًا للشركة"
+msgstr "{0} ليس حسابًا بنكيًا للشركة"
 
 #: erpnext/accounts/doctype/cost_center/cost_center.py:53
 #, python-brace-format
@@ -60038,7 +60043,7 @@ msgstr "{0} المعلمة غير صالحة"
 #: erpnext/accounts/report/payment_period_based_on_invoice_date/payment_period_based_on_invoice_date.py:65
 #, python-brace-format
 msgid "{0} payment entries can not be filtered by {1}"
-msgstr "{0} لا يمكن فلترة المدفوعات المدخلة {1}"
+msgstr "لا يمكن تصفية قيود الدفع {0} حسب {1}"
 
 #: erpnext/controllers/stock_controller.py:1693
 #, python-brace-format
@@ -60256,7 +60261,7 @@ msgstr "{0} {1} قيد الانتظار"
 #: erpnext/accounts/doctype/payment_entry/payment_entry.py:711
 #, python-brace-format
 msgid "{0} {1} must be submitted"
-msgstr "{0} {1} يجب أن يتم اعتماده"
+msgstr "يجب ترحيل {0} {1}"
 
 #: erpnext/accounts/doctype/repost_accounting_ledger/repost_accounting_ledger.py:275
 #, python-brace-format
@@ -60340,7 +60345,7 @@ msgstr "{0} {1}: إما مبلغ دائن أو مدين مطلوب ل{2}"
 #: erpnext/accounts/doctype/gl_entry/gl_entry.py:150
 #, python-brace-format
 msgid "{0} {1}: Supplier is required against Payable account {2}"
-msgstr "{0} {1}: المورد مطلوب لحساب الدفع {2}"
+msgstr "{0} {1}: المورد مطلوب لحساب الذمم الدائنة {2}"
 
 #: erpnext/projects/doctype/project/project_list.js:6
 #, python-brace-format
@@ -60518,10 +60523,10 @@ msgid ""
 " also apply for variants) <a href=\"https://docs.frappe.io/erpnext/uom\" "
 "target=\"_blank\">Learn more &#8594;</a></div>"
 msgstr ""
-"<div style=\"margin-bottom:10px; color: var(--gray-500)!important;\">حدد وحدات قياس "
+"<div style=\"margin-bottom:10px; color: var(--gray-500) !important;\">حدد وحدات قياس "
 "بديلة لهذا الصنف. مثال: 1 صندوق = 12 حبة، عيّن معامل التحويل 12. (ينطبق أيضًا على "
 "المتغيرات) <a href=\"https://docs.frappe.io/erpnext/uom\" target=\"_blank\">تعرّف على"
-" المزيد</a></div>"
+" المزيد &#8592;</a></div>"
 
 #, python-brace-format
 msgid ""
@@ -60549,7 +60554,7 @@ msgstr "يجب إكمال فحص الجودة قبل إنشاء إشعار تس�
 msgid ""
 "A quality inspection must be completed before generating a Purchase Receipt for this "
 "item."
-msgstr "يجب إكمال فحص الجودة قبل إنشاء إيصال شراء لهذا الصنف."
+msgstr "يجب إكمال فحص الجودة قبل إنشاء إشعار استلام مشتريات لهذا الصنف."
 
 msgid "A verified appointment cannot be moved back to 'Unverified' status."
 msgstr "لا يمكن إعادة موعد تم التحقق منه إلى حالة 'غير مُتحقَّق'."
@@ -60929,7 +60934,7 @@ msgid "Auto User Creation Error"
 msgstr "خطأ في إنشاء المستخدم التلقائي"
 
 msgid "Auto create Purchase Receipt"
-msgstr "إنشاء إيصال شراء تلقائيًا"
+msgstr "إنشاء إشعار استلام مشتريات تلقائيًا"
 
 msgid "Auto create Serial and Batch Bundle for outward"
 msgstr "إنشاء حزمة الرقم التسلسلي والدفعة تلقائيًا للصادر"
@@ -61147,11 +61152,11 @@ msgid "Book tax loss on early payment discount"
 msgstr "تسجيل خسارة الضريبة على خصم السداد المبكر"
 
 msgid "Budget Variance"
-msgstr "انحراف الموازنة"
+msgstr "انحراف الميزانية"
 
 #, python-brace-format
 msgid "Budget cannot be assigned against {0}, as its Root Type is not of Income or Expense"
-msgstr "لا يمكن إسناد موازنة مقابل {0} لأن نوعه الجذري ليس إيرادًا أو مصروفًا"
+msgstr "لا يمكن إسناد ميزانية مقابل {0} لأن نوعه الجذري ليس إيرادًا أو مصروفًا"
 
 msgid "Bulk Bank Entry"
 msgstr "قيد بنكي مجمع"
@@ -61498,7 +61503,7 @@ msgid "Create Purchase Invoice"
 msgstr "إنشاء فاتورة شراء"
 
 msgid "Create Purchase Receipt"
-msgstr "إنشاء إيصال شراء"
+msgstr "إنشاء إشعار استلام مشتريات"
 
 msgid "Create Raw Material"
 msgstr "إنشاء مادة خام"
@@ -61876,8 +61881,8 @@ msgid ""
 "Enable this if you are experiencing issues with the new budget controller. Uses the "
 "older budget validation logic"
 msgstr ""
-"فعّل هذا الخيار إن كنت تواجه مشكلات مع وحدة التحكم الجديدة بالموازنة. يستخدم منطق "
-"التحقق القديم للموازنة"
+"فعّل هذا الخيار إن كنت تواجه مشكلات مع وحدة التحكم الجديدة بالميزانية. يستخدم منطق "
+"التحقق القديم للميزانية"
 
 msgid ""
 "Enable this option to permit the use of negative rates for items in sales "
@@ -62224,7 +62229,7 @@ msgid ""
 "Leave unchecked if a Purchase Receipt is created separately."
 msgstr ""
 "عند التحديد، يُحدَّث المخزون؛ وتُنشأ قيود المخزون والمحاسبة معاً. اتركه غير محدد إذا "
-"كان إيصال الشراء يُنشأ بشكل منفصل."
+"كان إشعار استلام المشتريات يُنشأ بشكل منفصل."
 
 msgid ""
 "If enabled, a weekly scheduler scans the Stock Ledger Variance for item-warehouses "
@@ -62471,7 +62476,7 @@ msgid "Is Purchase Order required for Purchase Invoice & Receipt creation?"
 msgstr "هل أمر الشراء مطلوب لإنشاء فاتورة الشراء وإيصال الشراء؟"
 
 msgid "Is Purchase Receipt required for Purchase Invoice creation?"
-msgstr "هل إيصال الشراء مطلوب لإنشاء فاتورة الشراء؟"
+msgstr "هل إشعار استلام المشتريات مطلوب لإنشاء فاتورة الشراء؟"
 
 msgid "Is Rule Evaluated"
 msgstr "تم تقييم القاعدة"
@@ -62854,7 +62859,7 @@ msgid "Only if the PDF is password protected"
 msgstr "فقط إذا كان ملف PDF محمياً بكلمة مرور"
 
 msgid "Only works for Purchase Receipt, Purchase Invoice and Stock Entry"
-msgstr "يعمل فقط مع إيصال الشراء وفاتورة الشراء وقيد المخزون"
+msgstr "يعمل فقط مع إشعار استلام المشتريات وفاتورة الشراء وقيد المخزون"
 
 msgid "Open the settings dialog"
 msgstr "فتح نافذة الإعدادات"
@@ -63809,7 +63814,7 @@ msgid "Setup Organization"
 msgstr "إعداد المؤسسة"
 
 msgid "Setup Role Permissions"
-msgstr "إعداد صلاحيات الأدوار"
+msgstr "إعداد أذونات الأدوار"
 
 msgid "Setup Sales Taxes"
 msgstr "إعداد ضرائب المبيعات"
@@ -63945,8 +63950,9 @@ msgid ""
 "already been created for this transaction. Please disable the 'Update Stock' checkbox"
 " in the Purchase Invoice and save the invoice."
 msgstr ""
-"لا يمكن تحديث المخزون لفاتورة الشراء {0} لأنه تم بالفعل إنشاء إيصال شراء {1} لهذه "
-"المعاملة. يرجى إلغاء تحديد خانة 'تحديث المخزون' في فاتورة الشراء وحفظ الفاتورة."
+"لا يمكن تحديث المخزون لفاتورة الشراء {0} لأنه تم بالفعل إنشاء إشعار استلام مشتريات "
+"{1} لهذه المعاملة. يرجى إلغاء تحديد خانة 'تحديث المخزون' في فاتورة الشراء وحفظ "
+"الفاتورة."
 
 msgid ""
 "Stock entries exist with the old account. Changing the account may lead to a mismatch"
@@ -64503,7 +64509,7 @@ msgid "Use Suggestion"
 msgstr "استخدام الاقتراح"
 
 msgid "Use legacy Budget Controller"
-msgstr "استخدام وحدة التحكم القديمة بالموازنة"
+msgstr "استخدام وحدة التحكم القديمة بالميزانية"
 
 msgid "Use legacy controller for Period Closing Voucher"
 msgstr "استخدام وحدة التحكم القديمة لسند إقفال الفترة"
@@ -64647,8 +64653,8 @@ msgid ""
 "Warn or stop if Item rate is changed in Purchase Invoice or Purchase Receipt "
 "generated from a Purchase Order."
 msgstr ""
-"التحذير أو الإيقاف عند تغيير سعر الصنف في فاتورة الشراء أو إيصال الشراء المُنشأ من "
-"أمر شراء."
+"التحذير أو الإيقاف عند تغيير سعر الصنف في فاتورة الشراء أو إشعار استلام المشتريات "
+"المُنشأ من أمر شراء."
 
 msgid "Warning: Account changed for warehouse"
 msgstr "تحذير: تم تغيير الحساب للمستودع"
@@ -65116,7 +65122,7 @@ msgid "API Method Path"
 msgstr "مسار دالة واجهة البرمجة"
 
 msgid "Account Filter"
-msgstr "مرشح الحساب"
+msgstr "عامل تصفية الحساب"
 
 msgid "Accounts Receivable / Payable Report"
 msgstr "تقرير الذمم المدينة / الدائنة"
@@ -65204,7 +65210,7 @@ msgid ""
 msgstr "أنشئ قيد إقفال مخزون للشركة بالكامل بتاريخ \"إلى\" {0} قبل ترحيل سند إقفال الفترة."
 
 msgid "Disable \"Consider Accounting Dimension\" Filter"
-msgstr "تعطيل مرشح \"مراعاة البعد المحاسبي\""
+msgstr "تعطيل عامل تصفية \"مراعاة البعد المحاسبي\""
 
 msgid "Duplicate POS Search Fields"
 msgstr "حقول بحث مكررة في نقطة البيع"
@@ -65237,10 +65243,10 @@ msgid "Field and operator must be strings"
 msgstr "يجب أن يكون الحقل والمعامل نصين"
 
 msgid "Filter must be [field, operator, value]"
-msgstr "يجب أن يكون المرشح بالشكل [الحقل، المعامل، القيمة]"
+msgstr "يجب أن يكون عامل التصفية بالشكل [الحقل، المعامل، القيمة]"
 
 msgid "Filter must be a list or dict"
-msgstr "يجب أن يكون المرشح قائمة أو قاموسًا"
+msgstr "يجب أن يكون عامل التصفية قائمة أو قاموسًا"
 
 #, python-brace-format
 msgid "Formula evaluation error: {0}"
@@ -66330,7 +66336,7 @@ msgid "Bring in your chart of accounts from a spreadsheet."
 msgstr "استورد دليل حساباتك من جدول بيانات."
 
 msgid "Budgeting"
-msgstr "موازنات"
+msgstr "الميزانيات"
 
 msgid "Build a multi-level BOM in one place."
 msgstr "أنشئ قائمة مواد متعددة المستويات في مكان واحد."
@@ -68023,7 +68029,7 @@ msgid "Spot your best sellers"
 msgstr "اكتشف الأكثر مبيعًا"
 
 msgid "Spreads a yearly budget or target across months for seasonal businesses."
-msgstr "يوزّع موازنة أو هدفًا سنويًا على الأشهر للأنشطة الموسمية."
+msgstr "يوزّع ميزانية أو هدفًا سنويًا على الأشهر للأنشطة الموسمية."
 
 msgid "Standard Cost"
 msgstr "التكلفة المعيارية"
@@ -69239,7 +69245,7 @@ msgstr "في الموقع"
 
 #. Site label with no POT entry
 msgid "Your budgets against what you actually spent."
-msgstr "موازناتك مقابل ما أنفقته فعليًا."
+msgstr "ميزانياتك مقابل ما أنفقته فعليًا."
 
 #. Site label with no POT entry
 msgid "How many opportunities each territory brings in."
@@ -69407,7 +69413,7 @@ msgstr "لا يمكن إرسال فاتورة مبدئية ملغاة بالبر
 
 #, python-brace-format
 msgid "A closing balance already exists for Bank Account {0} on {1}."
-msgstr "يوجد بالفعل رصيد إقفال للحساب المصرفي {0} بتاريخ {1}."
+msgstr "يوجد بالفعل رصيد إقفال للحساب البنكي {0} بتاريخ {1}."
 
 #, python-brace-format
 msgid "A design with the status {0} cannot be changed. Make a new revision to change it."
@@ -69666,19 +69672,19 @@ msgstr "تم إنشاء قوائم المواد من هذا التصميم با�
 
 #, python-brace-format
 msgid "Bank Account {0} does not belong to Company {1}"
-msgstr "الحساب المصرفي {0} لا ينتمي إلى الشركة {1}"
+msgstr "الحساب البنكي {0} لا ينتمي إلى الشركة {1}"
 
 #, python-brace-format
 msgid "Bank Account {0} does not belong to {1} {2}"
-msgstr "الحساب المصرفي {0} لا ينتمي إلى {1} {2}"
+msgstr "الحساب البنكي {0} لا ينتمي إلى {1} {2}"
 
 #, python-brace-format
 msgid "Bank Account {0} is missing or disabled"
-msgstr "الحساب المصرفي {0} مفقود أو معطّل"
+msgstr "الحساب البنكي {0} مفقود أو معطّل"
 
 #, python-brace-format
 msgid "Bank Account {0} must be a company account belonging to {1}"
-msgstr "يجب أن يكون الحساب المصرفي {0} حساب شركة يتبع {1}"
+msgstr "يجب أن يكون الحساب البنكي {0} حساب شركة يتبع {1}"
 
 msgid "Batch Size cannot be negative."
 msgstr "لا يمكن أن يكون حجم الدفعة سالبًا."
@@ -69892,7 +69898,7 @@ msgid "Closing Account {0} is disabled"
 msgstr "حساب الإقفال {0} معطّل"
 
 msgid "Closing balances can only be recorded for company bank accounts."
-msgstr "لا يمكن تسجيل أرصدة الإقفال إلا للحسابات المصرفية للشركة."
+msgstr "لا يمكن تسجيل أرصدة الإقفال إلا للحسابات البنكية للشركة."
 
 msgid "Comma separated email addresses"
 msgstr "عناوين بريد إلكتروني مفصولة بفواصل"
@@ -71599,7 +71605,7 @@ msgstr "الصف {0}: الحساب {1} معطّل."
 
 #, python-brace-format
 msgid "Row {0}: Account {1} must be a ledger account of type Bank, Cash or Receivable."
-msgstr "الصف {0}: يجب أن يكون الحساب {1} حساب دفتر أستاذ من نوع مصرف أو نقد أو مستحق."
+msgstr "الصف {0}: يجب أن يكون الحساب {1} حساب دفتر أستاذ من نوع بنك أو نقد أو مستحق."
 
 #, python-brace-format
 msgid "Row {0}: Applicable Charges for Item {1} cannot be negative"
@@ -72530,7 +72536,7 @@ msgstr "{0}: لا يمكن مقاصة إلا السندات المُرحَّلة
 msgid ""
 "{0}: Unreconcile the voucher from its Bank Transaction before changing the clearance "
 "date."
-msgstr "{0}: ألغِ تسوية السند من معاملته المصرفية قبل تغيير تاريخ المقاصة."
+msgstr "{0}: ألغِ تسوية السند من معاملته البنكية قبل تغيير تاريخ المقاصة."
 
 #, python-brace-format
 msgid "{0}: add raw materials or operations."
@@ -72723,7 +72729,7 @@ msgstr "شكرًا لتعاملك معنا!"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Banking Setup"
-msgstr "إعداد الخدمات المصرفية"
+msgstr "إعداد الخدمات البنكية"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Enter the Full Name of the Supplier"

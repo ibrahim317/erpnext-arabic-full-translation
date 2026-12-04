@@ -147,7 +147,7 @@ msgstr "\"الأصناف المقدَّمة من الزبائن\" لا يمكن 
 
 #. source: hrms
 msgid "\"From Date\" can not be greater than or equal to \"To Date\""
-msgstr "لا يمكن أن يكون \"من التاريخ\" أكبر من أو يساوي \"حتى الآن\""
+msgstr "لا يمكن أن يكون \"من تاريخ\" أكبر من أو يساوي \"إلى تاريخ\""
 
 #. source: erpnext
 msgid "\"Is Fixed Asset\" cannot be unchecked, as Asset record exists against the item"
@@ -287,15 +287,15 @@ msgstr "تمت إضافة ${values.doctype_name} إلى قائمة الانتظ�
 
 #. source: erpnext
 msgid "%  Delivered"
-msgstr "٪ تم التسليم"
+msgstr "% تم التسليم"
 
 #. source: erpnext
 msgid "% Amount Billed"
-msgstr "٪ المبلغ المفوتر"
+msgstr "% المبلغ المفوتر"
 
 #. source: erpnext
 msgid "% Billed"
-msgstr "٪ مفوتر"
+msgstr "% مفوتر"
 
 #. source: erpnext
 msgid "% Complete Method"
@@ -307,7 +307,7 @@ msgstr "يجب أن تكون نسبة الإكمال بين 0 و 100"
 
 #. source: erpnext
 msgid "% Completed"
-msgstr "٪ مكتمل"
+msgstr "% مكتمل"
 
 #. source: erpnext
 msgid "% Cost Allocation"
@@ -319,19 +319,19 @@ msgstr "% تم تسليمه"
 
 #. source: erpnext
 msgid "% Finished Item Quantity"
-msgstr "٪ كمية الصنف المنتهي"
+msgstr "% كمية الصنف المنتهي"
 
 #. source: erpnext
 msgid "% Installed"
-msgstr "٪ تم التركيب"
+msgstr "% تم التركيب"
 
 #. source: erpnext
 msgid "% Occupied"
-msgstr "٪ مشغول"
+msgstr "% مشغول"
 
 #. source: erpnext
 msgid "% Of Grand Total"
-msgstr "٪ من المجموع الكلي"
+msgstr "% من المجموع الكلي"
 
 #. source: erpnext
 msgid "% Ordered"
@@ -339,11 +339,11 @@ msgstr "% تم طلبه"
 
 #. source: erpnext
 msgid "% Picked"
-msgstr "٪ تم الانتقاء"
+msgstr "% تم الانتقاء"
 
 #. source: erpnext
 msgid "% Process Loss"
-msgstr "٪ خسارة العملية"
+msgstr "% خسارة العملية"
 
 #. source: erpnext
 msgid "% Produced"
@@ -351,7 +351,7 @@ msgstr "% تم إنتاجه"
 
 #. source: erpnext
 msgid "% Progress"
-msgstr "٪ التقدم"
+msgstr "% التقدم"
 
 #. source: erpnext
 msgid "% Raw Material Received"
@@ -371,11 +371,11 @@ msgstr "% تم إرجاعه"
 
 #. source: hrms
 msgid "% Utilization (B + NB) / T"
-msgstr "٪ استخدام (B + NB) / T"
+msgstr "% الاستغلال (B + NB) / T"
 
 #. source: hrms
 msgid "% Utilization (B / T)"
-msgstr "استخدام ٪ (ب / ر)"
+msgstr "% الاستغلال (B / T)"
 
 #. source: erpnext
 msgid "% of Component Cost"
@@ -450,7 +450,7 @@ msgstr "لا يمكن أن تكون القيود فارغة"
 
 #. source: erpnext
 msgid "'From Date' is required"
-msgstr "من تاريخ (مطلوب)"
+msgstr "\"من تاريخ\" مطلوب"
 
 #. source: erpnext
 msgid "'From Date' must be after 'To Date'"
@@ -530,7 +530,7 @@ msgstr ""
 
 #. source: erpnext
 msgid "'To Date' is required"
-msgstr "' إلى تاريخ ' مطلوب"
+msgstr "\"إلى تاريخ\" مطلوب"
 
 #. source: erpnext
 msgid "'To Package No.' cannot be less than 'From Package No.'"
@@ -609,7 +609,7 @@ msgstr "(A) كمية الرصيد"
 
 #. source: erpnext
 msgid "(A) Qty After Transaction"
-msgstr "(أ) الكمية بعد المعاملة"
+msgstr "(A) الكمية بعد المعاملة"
 
 #. source: erpnext
 msgid "(B) Expected Balance Qty"
@@ -617,7 +617,7 @@ msgstr "(B) كمية الرصيد المتوقعة"
 
 #. source: erpnext
 msgid "(B) Expected Qty After Transaction"
-msgstr "(ب) الكمية المتوقعة بعد المعاملة"
+msgstr "(B) الكمية المتوقعة بعد المعاملة"
 
 #. source: erpnext
 msgid "(C) Change in Stock Value"
@@ -625,15 +625,15 @@ msgstr "(C) التغير في قيمة المخزون"
 
 #. source: erpnext
 msgid "(C) Total Qty in Queue"
-msgstr "(ج) إجمالي الكمية في قائمة الانتظار"
+msgstr "(C) إجمالي الكمية في قائمة الانتظار"
 
 #. source: erpnext
 msgid "(C) Total qty in queue"
-msgstr "(ج) إجمالي الكمية في قائمة الانتظار"
+msgstr "(C) إجمالي الكمية في قائمة الانتظار"
 
 #. source: erpnext
 msgid "(D) Balance Stock Value"
-msgstr "(د) قيمة رصيد المخزون"
+msgstr "(D) قيمة رصيد المخزون"
 
 #. source: erpnext
 msgid "(D) Expected Change in Stock Value"
@@ -645,7 +645,7 @@ msgstr "(العائد اليومي * عدد الوحدات المنتجة) / 100
 
 #. source: erpnext
 msgid "(E) Balance Stock Value in Queue"
-msgstr "(هـ) قيمة رصيد المخزون في قائمة الانتظار"
+msgstr "(E) قيمة رصيد المخزون في قائمة الانتظار"
 
 #. source: erpnext
 msgid "(E) Valuation Rate"
@@ -653,7 +653,7 @@ msgstr "(E) سعر التقييم"
 
 #. source: erpnext
 msgid "(F) Change in Stock Value"
-msgstr "(و) التغير في قيمة المخزون"
+msgstr "(F) التغير في قيمة المخزون"
 
 #. source: erpnext
 msgid "(F) Expected Valuation Rate"
@@ -669,7 +669,7 @@ msgstr "(G) قيمة رصيد المخزون"
 
 #. source: erpnext
 msgid "(G) Sum of Change in Stock Value"
-msgstr "(ز) مجموع التغير في قيمة المخزون"
+msgstr "(G) مجموع التغير في قيمة المخزون"
 
 #. source: erpnext
 msgid "(Good Units Produced / Total Units Produced) × 100"
@@ -677,7 +677,7 @@ msgstr "(الوحدات الصالحة المنتجة / إجمالي الوحد�
 
 #. source: erpnext
 msgid "(H) Change in Stock Value (FIFO Queue)"
-msgstr "(ح) التغير في قيمة المخزون (قائمة انتظار FIFO)"
+msgstr "(H) التغير في قيمة المخزون (قائمة انتظار FIFO)"
 
 #. source: erpnext
 msgid "(H) Expected Balance Stock Value"
@@ -685,7 +685,7 @@ msgstr "(H) قيمة رصيد المخزون المتوقعة"
 
 #. source: erpnext
 msgid "(H) Valuation Rate"
-msgstr "(ح) معدل التقييم"
+msgstr "(H) سعر التقييم"
 
 #. source: erpnext
 msgid "(Hour Rate / 60) * Actual Operation Time"
@@ -693,15 +693,15 @@ msgstr "(سعر الساعة / 60) * وقت العمل الفعلي"
 
 #. source: erpnext
 msgid "(I) Valuation Rate"
-msgstr "(ط) معدل التقييم"
+msgstr "(I) سعر التقييم"
 
 #. source: erpnext
 msgid "(J) Valuation Rate as per FIFO"
-msgstr "(ي) معدل التقييم حسب FIFO"
+msgstr "(J) سعر التقييم حسب FIFO"
 
 #. source: erpnext
 msgid "(K) Valuation = Value (D) ÷ Qty (A)"
-msgstr "(ك) التقييم = القيمة (د) ÷ الكمية (أ)"
+msgstr "(K) التقييم = القيمة (D) ÷ الكمية (A)"
 
 #. source: frappe
 msgid "(Mandatory)"
@@ -1279,7 +1279,7 @@ msgstr "1{0}"
 
 #. source: erpnext
 msgid "2 Yearly"
-msgstr "عامين"
+msgstr "كل سنتين"
 
 #. source: frappe
 msgid "2 hours ago"
@@ -1431,7 +1431,7 @@ msgstr "أكثر من 90 يومًا"
 
 #. source: frappe
 msgid "; not allowed in condition"
-msgstr "; غير مسموح به في حالة"
+msgstr "الرمز ; غير مسموح به في الشرط"
 
 #. source: frappe
 msgid "<"
@@ -1491,8 +1491,8 @@ msgid ""
 "<b>Example:</b> SAL-{first_name}-{date_of_birth.year} <br>This will generate a "
 "password like SAL-Jane-1972"
 msgstr ""
-"<b>مثال:</b> SAL- {first_name} - {date_of_birth.year} <br> سيؤدي هذا إلى إنشاء كلمة "
-"مرور مثل SAL-Jane-1972"
+"<b>مثال:</b> SAL-{first_name}-{date_of_birth.year} <br>سيؤدي هذا إلى إنشاء كلمة مرور "
+"مثل SAL-Jane-1972"
 
 #. source: erpnext
 #, python-brace-format
@@ -1512,7 +1512,7 @@ msgstr ""
 msgid ""
 "<b>Total Leaves Allocated</b> are more than the number of days in the allocation "
 "period"
-msgstr "<b> إجمالي الإجازات المخصصة </b> أكثر من عدد الأيام في فترة التخصيص"
+msgstr "<b>إجمالي الإجازات المخصصة</b> أكثر من عدد الأيام في فترة التخصيص"
 
 #. source: frappe
 #, python-brace-format
@@ -1767,10 +1767,10 @@ msgid ""
 " also apply for variants) <a href=\"https://docs.frappe.io/erpnext/uom\" "
 "target=\"_blank\">Learn more &#8594;</a></div>"
 msgstr ""
-"<div style=\"margin-bottom:10px; color: var(--gray-500)!important;\">حدد وحدات قياس "
+"<div style=\"margin-bottom:10px; color: var(--gray-500) !important;\">حدد وحدات قياس "
 "بديلة لهذا الصنف. مثال: 1 صندوق = 12 حبة، عيّن معامل التحويل 12. (ينطبق أيضًا على "
 "المتغيرات) <a href=\"https://docs.frappe.io/erpnext/uom\" target=\"_blank\">تعرّف على"
-" المزيد</a></div>"
+" المزيد &#8592;</a></div>"
 
 #. source: erpnext
 msgid ""
@@ -2173,7 +2173,7 @@ msgstr ""
 "<h4>كيفية الحصول على أسماء الحقول</h4>\n"
 "\n"
 "<p>أسماء الحقول التي يمكنك استخدامها في القالب الخاص بك هي الحقول الموجودة في "
-"المستند. يمكنك معرفة حقول أي مستندات عبر الإعداد > تخصيص عرض النموذج واختيار نوع "
+"المستند. يمكنك معرفة حقول أي مستندات عبر الإعداد &gt; تخصيص عرض النموذج واختيار نوع "
 "المستند (مثل فاتورة المبيعات)</p>\n"
 "\n"
 "<h4>القولبة</h4>\n"
@@ -2238,8 +2238,8 @@ msgstr ""
 "<h4>كيفية الحصول على أسماء الحقول</h4>\n"
 "\n"
 "<p>أسماء الحقول التي يمكنك استخدامها في قالب العقد الخاص بك هي الحقول الموجودة في "
-"العقد الذي تقوم بإنشاء القالب له. يمكنك معرفة حقول أي مستندات عبر الإعداد > تخصيص عرض"
-" النموذج واختيار نوع المستند (مثل العقد)</p>\n"
+"العقد الذي تقوم بإنشاء القالب له. يمكنك معرفة حقول أي مستندات عبر الإعداد &gt; تخصيص "
+"عرض النموذج واختيار نوع المستند (مثل العقد)</p>\n"
 "\n"
 "<h4>القولبة</h4>\n"
 "\n"
@@ -2395,7 +2395,7 @@ msgstr ""
 "\n"
 "<p>أسماء الحقول التي يمكنك استخدامها في قالب البريد الإلكتروني الخاص بك هي الحقول "
 "الموجودة في المستند الذي ترسل منه البريد الإلكتروني. يمكنك معرفة حقول أي مستندات عبر "
-"الإعداد > تخصيص عرض النموذج واختيار نوع المستند (مثل فاتورة المبيعات)</p>\n"
+"الإعداد &gt; تخصيص عرض النموذج واختيار نوع المستند (مثل فاتورة المبيعات)</p>\n"
 "\n"
 "<h4>القولبة</h4>\n"
 "\n"
@@ -2646,8 +2646,8 @@ msgid ""
 msgstr ""
 "<p>يمكن إنشاء نماذج ويب متعددة لنوع مستند واحد. أضف عوامل تصفية خاصة بنموذج الويب هذا"
 " لعرض السجل الصحيح بعد الإرسال.</p><p>على سبيل المثال:</p>\n"
-"<p>إذا قمت بإنشاء نموذج ويب منفصل كل عام لجمع ملاحظات الموظفين، أضف حقلاً باسم "
-"\"السنة\" في نوع المستند وأضف عامل تصفية <b>السنة = 2023</b></p>\n"
+"<p>إذا أنشأت نموذج ويب منفصلًا كل عام لجمع ملاحظات الموظفين، فأضف حقلًا باسم year في "
+"نوع المستند وأضف عامل تصفية <b>year = 2023</b></p>\n"
 
 #. source: erpnext
 msgid "<p>Please correct the following row(s):</p><ul>"
@@ -2900,7 +2900,7 @@ msgstr "<span class=\"h4\"><b>اختصاراتك</b></span>"
 
 #. source: hrms
 msgid "<span style=\"font-size: 18px;\"><b>Masters &amp; Reports</b></span>"
-msgstr "<span style = \"font-size: 18px؛\"> <b> التقارير وإدارة البيانات الرئيسية </b> </span>"
+msgstr "<span style=\"font-size: 18px;\"><b>البيانات الرئيسية والتقارير</b></span>"
 
 #. source: erpnext
 #, python-brace-format
@@ -3026,7 +3026,7 @@ msgstr ""
 #. source: hrms
 #, python-brace-format
 msgid "<table class='table table-bordered'><tr><th>{0}</th><th>{1}</th></tr>"
-msgstr "<table class = 'table table-border'> <tr> <th> {0} </h> <th> {1} </h> </tr>"
+msgstr "<table class='table table-bordered'><tr><th>{0}</th><th>{1}</th></tr>"
 
 #. source: frappe
 msgid "="
@@ -3260,11 +3260,11 @@ msgstr "لا يمكن إرسال فاتورة مبدئية ملغاة بالبر
 
 #. source: hrms
 msgid "A cancelled cheque or a bank statement of the new account"
-msgstr "شيك ملغى أو كشف حساب مصرفي للحساب الجديد"
+msgstr "شيك ملغى أو كشف حساب بنكي للحساب الجديد"
 
 #. source: hrms
 msgid "A cancelled cheque or a bank statement of this account"
-msgstr "شيك ملغى أو كشف حساب مصرفي لهذا الحساب"
+msgstr "شيك ملغى أو كشف حساب بنكي لهذا الحساب"
 
 #. source: erpnext
 msgid "A certificate that lets you withhold less tax from a supplier."
@@ -3289,7 +3289,7 @@ msgstr "فئة من الأسهم، مثل الأسهم العادية أو ال�
 #. source: erpnext
 #, python-brace-format
 msgid "A closing balance already exists for Bank Account {0} on {1}."
-msgstr "يوجد بالفعل رصيد إقفال للحساب المصرفي {0} بتاريخ {1}."
+msgstr "يوجد بالفعل رصيد إقفال للحساب البنكي {0} بتاريخ {1}."
 
 #. source: erpnext
 msgid "A code customers enter to get a discount from a pricing rule."
@@ -3495,7 +3495,7 @@ msgid ""
 "as \"vue\", or edit the component and uncheck \"Global Component\"."
 msgstr ""
 "لا يمكن للمكوّن العام استيراد ملف من تطبيق بعينه: {0}. استورد المكتبات فقط مثل "
-"\"vue\"، أو عدّل المكوّن وألغِ تحديد \"Global Component\"."
+"\"vue\"، أو عدّل المكوّن وألغِ تحديد \"مكوّن عام\"."
 
 #. source: frappe
 #, python-brace-format
@@ -3627,7 +3627,7 @@ msgstr "نبذة عنك"
 
 #. source: erpnext
 msgid "A logical Warehouse against which stock entries are made."
-msgstr "مستودع منطقي يتم مقابله قيود المخزون."
+msgstr "مستودع منطقي تُسجَّل مقابله قيود المخزون."
 
 #. source: erpnext
 msgid "A machine or place where operations are done."
@@ -3858,7 +3858,7 @@ msgstr "يجب إكمال فحص الجودة قبل إنشاء إشعار تس�
 msgid ""
 "A quality inspection must be completed before generating a Purchase Receipt for this "
 "item."
-msgstr "يجب إكمال فحص الجودة قبل إنشاء إيصال شراء لهذا الصنف."
+msgstr "يجب إكمال فحص الجودة قبل إنشاء إشعار استلام مشتريات لهذا الصنف."
 
 #. source: erpnext
 msgid ""
@@ -4077,10 +4077,10 @@ msgid ""
 msgstr ""
 "تجاوزات الموقع على مساحة عمل قياسية (مُضمَّنة مع تطبيق). مملوكة للموقع ومقتصرة على "
 "القياسية: لا توجد طبقة مستخدم عن قصد -- فمساحة العمل الخاصة ملكك وتعدّلها مباشرة، "
-"والعامة ملك الموقع. الدمج مقسوم عن قصد. الصلاحيات والأيقونة والظهور والتسلسل فرق "
-"حقيقي، فتستمر تغييرات التطبيق اللاحقة عليها في السريان. أما المحتوى فلقطة، لذا فإن "
-"تخصيص التخطيط يجمّده أمام تحديثات التطبيق: محتوى مساحة العمل كتل محرر متداخلة لا تحمل"
-" فيها العناوين والفقرات والفواصل أي مفتاح، ولا يمكن كتابة فرق على نص بلا مفاتيح. لا "
+"والعامة ملك الموقع. الدمج مقسوم عن قصد. الأدوار والأيقونة والظهور والتسلسل فرق حقيقي،"
+" فتستمر تغييرات التطبيق اللاحقة عليها في السريان. أما المحتوى فلقطة، لذا فإن تخصيص "
+"التخطيط يجمّده أمام تحديثات التطبيق: محتوى مساحة العمل كتل محرر متداخلة لا تحمل فيها "
+"العناوين والفقرات والفواصل أي مفتاح، ولا يمكن كتابة فرق على نص بلا مفاتيح. لا "
 "\"تُصلح\" هذا إلى أحدهما؛ `reset_workspace_customization` هو مخرج الطوارئ."
 
 #. source: frappe
@@ -4675,7 +4675,7 @@ msgstr "الوصول"
 
 #. source: frappe
 msgid "Access Control"
-msgstr "إعدادات التحكم"
+msgstr "التحكم في الوصول"
 
 #. source: erpnext
 msgid "Access Key"
@@ -4789,7 +4789,7 @@ msgstr "تفاصيل الحساب"
 
 #. source: erpnext
 msgid "Account Filter"
-msgstr "مرشح الحساب"
+msgstr "عامل تصفية الحساب"
 
 #. source: erpnext
 msgid "Account Head"
@@ -4860,7 +4860,7 @@ msgstr "قيمة الحساب"
 msgid ""
 "Account balance already in Credit, you are not allowed to set 'Balance Must Be' as "
 "'Debit'"
-msgstr "رصيد الحساب بالفعل دائن، لا يسمح لك لتعيين ' الرصيد يجب أن يكون ' ك ' مدين '"
+msgstr "رصيد الحساب دائن بالفعل، لا يمكنك تعيين \"يجب أن يكون الرصيد\" إلى \"مدين\""
 
 #. source: erpnext
 msgid ""
@@ -4977,7 +4977,7 @@ msgstr "لا يمكن تحويل حساب جرت عليه أي عملية إلى
 
 #. source: erpnext
 msgid "Account with existing transaction can not be deleted"
-msgstr "الحساب لديه معاملات موجودة لا يمكن حذفه"
+msgstr "لا يمكن حذف حساب عليه معاملات"
 
 #. source: erpnext
 msgid "Account with existing transaction cannot be converted to ledger"
@@ -5106,7 +5106,7 @@ msgstr "الحساب {0}: الحساب الرئيسي {1} غير موجود"
 #. source: erpnext
 #, python-brace-format
 msgid "Account {0}: You can not assign itself as parent account"
-msgstr "الحساب {0}: لا يمكنك جعله حساب رئيسي"
+msgstr "الحساب {0}: لا يمكن تعيين الحساب حسابًا رئيسيًا لنفسه"
 
 #. source: erpnext
 #, python-brace-format
@@ -5164,11 +5164,11 @@ msgstr "البعد المحاسبي <b>{0}</b> مطلوب لحساب \"الرب�
 
 #. source: erpnext
 msgid "Accounting Dimension Detail"
-msgstr "البعد المحاسبي التفاصيل"
+msgstr "تفاصيل البُعد المحاسبي"
 
 #. source: erpnext
 msgid "Accounting Dimension Filter"
-msgstr "مرشح بُعد محاسبي"
+msgstr "عامل تصفية بُعد محاسبي"
 
 #. source: erpnext
 msgid "Accounting Dimensions"
@@ -5180,11 +5180,11 @@ msgstr "الأبعاد المحاسبية "
 
 #. source: erpnext
 msgid "Accounting Dimensions Filter"
-msgstr "مرشح الأبعاد المحاسبية"
+msgstr "عامل تصفية الأبعاد المحاسبية"
 
 #. source: erpnext
 msgid "Accounting Entries"
-msgstr "القيود المحاسبة"
+msgstr "القيود المحاسبية"
 
 #. source: erpnext
 msgid "Accounting Entry for Asset"
@@ -5302,7 +5302,7 @@ msgstr "تقرير الذمم المدينة / الدائنة"
 
 #. source: erpnext
 msgid "Accounts Receivable / Payable Tuning"
-msgstr "ضبط حسابات القبض / الدفع"
+msgstr "ضبط الحسابات المدينة / الدائنة"
 
 #. source: erpnext
 msgid "Accounts Receivable / Payable remarks length"
@@ -5326,11 +5326,11 @@ msgstr "ملخص الحسابات المدينة"
 
 #. source: erpnext
 msgid "Accounts Receivable Unpaid Account"
-msgstr "حسابات القبض غير المدفوعة"
+msgstr "حساب الحسابات المدينة غير المدفوعة"
 
 #. source: erpnext
 msgid "Accounts Receivable/Payable"
-msgstr "حسابات القبض/الدفع"
+msgstr "الحسابات المدينة/الدائنة"
 
 #. source: erpnext
 msgid "Accounts Settings"
@@ -5430,19 +5430,19 @@ msgstr "المبلغ المستحق {0} أقل من المبلغ المدفوع 
 
 #. source: erpnext
 msgid "Accumulated Depreciation"
-msgstr "استهلاك متراكم"
+msgstr "الإهلاك المتراكم"
 
 #. source: erpnext
 msgid "Accumulated Depreciation Account"
-msgstr "حساب الاستهلاك المتراكم"
+msgstr "حساب الإهلاك المتراكم"
 
 #. source: erpnext
 msgid "Accumulated Depreciation Amount"
-msgstr "قيمة الاستهلاك المتراكمة"
+msgstr "قيمة الإهلاك المتراكمة"
 
 #. source: erpnext
 msgid "Accumulated Depreciation as on"
-msgstr "الاستهلاك المتراكم كما في"
+msgstr "الإهلاك المتراكم كما في"
 
 #. source: erpnext
 msgid "Accumulated Monthly"
@@ -5915,8 +5915,8 @@ msgid ""
 "leave allocations. You can still apply for leaves which would be compensated during "
 "the next allocation."
 msgstr ""
-"الأرصدة الفعلية غير متوفرة لأن تطبيق الإجازة يمتد على مخصصات إجازة مختلفة. لا يزال "
-"بإمكانك التقدم بطلب للحصول على الإجازات التي سيتم تعويضها أثناء التخصيص التالي."
+"الأرصدة الفعلية غير متوفرة لأن طلب الإجازة يمتد عبر مخصصات إجازة مختلفة. لا يزال "
+"بإمكانك طلب إجازات تُعوَّض خلال التخصيص التالي."
 
 #. source: erpnext
 #, python-brace-format
@@ -6623,7 +6623,7 @@ msgstr "إضافة مرفق"
 
 #. source: hrms
 msgid "Add bank details"
-msgstr "إضافة البيانات المصرفية"
+msgstr "إضافة البيانات البنكية"
 
 #. source: erpnext
 msgid "Add budget"
@@ -6975,7 +6975,7 @@ msgstr "تاريخ الإضافة"
 
 #. source: frappe
 msgid "Added Roles"
-msgstr "الصلاحيات المضافة"
+msgstr "الأدوار المضافة"
 
 #. source: erpnext
 #, python-brace-format
@@ -7014,7 +7014,7 @@ msgstr "يُضاف إلى موجّه كل محادثة جديدة."
 #. source: frappe
 #, python-brace-format
 msgid "Added {0} ({1})"
-msgstr "وأضاف {0} ({1})"
+msgstr "تمت إضافة {0} ({1})"
 
 #. source: frappe
 #, python-brace-format
@@ -7147,7 +7147,7 @@ msgstr "صندوق ادخار إضافي (PF)"
 
 #. source: frappe
 msgid "Additional Permissions"
-msgstr "ضوابط إضافية"
+msgstr "أذونات إضافية"
 
 #. source: hrms
 msgid "Additional Salary"
@@ -7169,7 +7169,7 @@ msgstr "لا يمكن إنشاء راتب إضافي لمكافأة الإحال
 msgid ""
 "Additional Salary for this salary component with {0} enabled already exists for this "
 "date"
-msgstr "راتب إضافي لهذا مكون الرواتب مع {0} ممكّن موجود بالفعل لهذا التاريخ"
+msgstr "يوجد بالفعل راتب إضافي لمكوّن الراتب هذا مع تفعيل {0} لهذا التاريخ"
 
 #. source: hrms
 #, python-brace-format
@@ -7264,7 +7264,7 @@ msgstr "اسم العنوان"
 
 #. source: frappe
 msgid "Address Title is mandatory."
-msgstr "عنوان العنوان إلزامي."
+msgstr "اسم العنوان إلزامي."
 
 #. source: frappe
 msgid "Address Type"
@@ -7280,7 +7280,7 @@ msgstr "العناوين وجهات الاتصال"
 
 #. source: frappe
 msgid "Address and other legal information you may want to put in the footer."
-msgstr "العنوان وغيرها من المعلومات القانونية قد تحتاج لوضع في تذييل الصفحة."
+msgstr "العنوان وأي معلومات قانونية أخرى ترغب في وضعها في تذييل الصفحة."
 
 #. source: frappe
 msgid "Address autocomplete failed"
@@ -7423,7 +7423,7 @@ msgstr "تسجيل دخول مسؤول النظام"
 #. source: frappe
 #, python-brace-format
 msgid "Administrator accessed {0} on {1} via IP Address {2}."
-msgstr "المسؤول ولج {0} بتاريخ {1} عبر العنوان {2}."
+msgstr "وصل المسؤول إلى {0} بتاريخ {1} عبر عنوان IP {2}."
 
 #. source: frappe
 #, python-brace-format
@@ -7732,7 +7732,7 @@ msgstr "مقابل طلب الزبون {0}"
 
 #. source: erpnext
 msgid "Against Delivery Note Item"
-msgstr "ضد صنف إشعار التسليم"
+msgstr "مقابل صنف إشعار التسليم"
 
 #. source: erpnext
 msgid "Against Docname"
@@ -7770,7 +7770,7 @@ msgstr "قيد اليومية المقابل {0} لا يحتوى مدخل {1} غ
 #. source: erpnext
 #, python-brace-format
 msgid "Against Journal Entry {0} is already adjusted against some other voucher"
-msgstr "مدخل قيد اليومية {0} تم تعديله بالفعل لسند أخرى"
+msgstr "قيد اليومية المقابل {0} تمت تسويته بالفعل مقابل سند آخر"
 
 #. source: erpnext
 msgid "Against Pick List"
@@ -7930,7 +7930,7 @@ msgstr "دالة التجميع بناءً على"
 
 #. source: frappe
 msgid "Aggregate Function field is required to create a dashboard chart"
-msgstr "حقل تجميع الوظائف مطلوب لإنشاء مخطط لوحة المعلومات"
+msgstr "حقل دالة التجميع مطلوب لإنشاء مخطط لوحة المعلومات"
 
 #. source: erpnext
 msgid ""
@@ -8031,7 +8031,7 @@ msgstr "جميع الأنشطة HTML"
 
 #. source: erpnext
 msgid "All BOMs"
-msgstr "كل الأصناف المركبة"
+msgstr "جميع قوائم المواد"
 
 #. source: erpnext
 msgid "All Contact"
@@ -8084,7 +8084,7 @@ msgstr "جميع الأهداف"
 
 #. source: frappe
 msgid "All Images attached to Website Slideshow should be public"
-msgstr "يجب أن تكون جميع الصور الملحقة لموقع معرض الصور على العام"
+msgstr "يجب أن تكون جميع الصور المرفقة بعرض شرائح الموقع عامة"
 
 #. source: erpnext
 msgid "All Item Groups"
@@ -8158,7 +8158,7 @@ msgstr "جميع الأقاليم"
 
 #. source: erpnext
 msgid "All Warehouses"
-msgstr "جميع المخازن"
+msgstr "جميع المستودعات"
 
 #. source: erpnext
 msgid "All active prices for this item across buying and selling price lists."
@@ -8194,7 +8194,7 @@ msgstr "تمت فوترة كل الوقت القابل للفوترة"
 
 #. source: erpnext
 msgid "All communications including and above this shall be moved into the new Issue"
-msgstr "يجب نقل جميع الاتصالات بما في ذلك وما فوقها إلى الإصدار الجديد"
+msgstr "ستُنقل هذه المراسلة وجميع المراسلات التي تسبقها إلى البلاغ الجديد"
 
 #. source: frappe
 msgid "All customizations will be removed. Please confirm."
@@ -8544,7 +8544,7 @@ msgstr "السماح بالوصول إلى فهرسة API"
 
 #. source: erpnext
 msgid "Allow Account Creation Against Child Company"
-msgstr "السماح بإنشاء حساب ضد شركة تابعة"
+msgstr "السماح بإنشاء حسابات للشركة التابعة"
 
 #. source: erpnext
 msgid "Allow Alternative Item"
@@ -8710,7 +8710,7 @@ msgstr "السماح بنقل المواد من إشعار التسليم إلى
 
 #. source: erpnext
 msgid "Allow Material Transfer from Purchase Receipt to Purchase Invoice"
-msgstr "السماح بنقل المواد من إيصال الشراء إلى فاتورة الشراء"
+msgstr "السماح بنقل المواد من إشعار استلام المشتريات إلى فاتورة الشراء"
 
 #. source: frappe
 msgid "Allow Modules"
@@ -8742,7 +8742,7 @@ msgstr "السماح بالمخزون السالب للدفعة"
 
 #. source: erpnext
 msgid "Allow Negative rates for Items"
-msgstr "السماح بأسعار سلبية للأصناف"
+msgstr "السماح بأسعار سالبة للأصناف"
 
 #. source: frappe
 msgid "Allow Older Web View Links (Insecure)"
@@ -8790,7 +8790,7 @@ msgstr "السماح بإنشاء فاتورة الشراء بدون أمر شر
 
 #. source: erpnext
 msgid "Allow Purchase Invoice Creation Without Purchase Receipt"
-msgstr "السماح بإنشاء فاتورة الشراء بدون إيصال الشراء"
+msgstr "السماح بإنشاء فاتورة الشراء بدون إشعار استلام المشتريات"
 
 #. source: erpnext
 msgid "Allow Purchase Order with Zero Quantity"
@@ -8814,7 +8814,7 @@ msgstr "السماح بإعادة التسمية"
 
 #. source: erpnext
 msgid "Allow Rename Attribute Value"
-msgstr "السماح بميزة إعادة التسمية"
+msgstr "السماح بإعادة تسمية قيمة السمة"
 
 #. source: erpnext
 msgid "Allow Request for Quotation with Zero Quantity"
@@ -8830,7 +8830,7 @@ msgstr "السماح بإعادة ضبط اتفاقية مستوى الخدمة 
 
 #. source: frappe
 msgid "Allow Roles"
-msgstr "الصلاحيات المسموح بها"
+msgstr "الأدوار المسموح بها"
 
 #. source: erpnext
 msgid "Allow Sales"
@@ -8922,11 +8922,11 @@ msgstr "السماح بسعر صفر"
 
 #. source: erpnext
 msgid "Allow Zero Valuation Rate"
-msgstr "السماح بقيمة صفر"
+msgstr "السماح بسعر تقييم صفري"
 
 #. source: frappe
 msgid "Allow approval for creator of the document"
-msgstr "السماح بالموافقة على منشئ المستند"
+msgstr "السماح لمنشئ المستند بالموافقة عليه"
 
 #. source: frappe
 msgid "Allow bulk actions"
@@ -9094,7 +9094,7 @@ msgstr "السماح بإضافة نفس الصنف عدة مرات في الم�
 
 #. source: frappe
 msgid "Allow saving if mandatory fields are not filled"
-msgstr "يسمح بحفظ البيانات في حالة عدم ملئ الحقول الإلزامية"
+msgstr "السماح بالحفظ إذا لم تُملأ الحقول الإلزامية"
 
 #. source: frappe
 msgid "Allow sending usage data for improving applications"
@@ -9186,7 +9186,7 @@ msgstr ""
 
 #. source: frappe
 msgid "Allowed"
-msgstr "سمح"
+msgstr "مسموح"
 
 #. source: erpnext
 msgid "Allowed Companies"
@@ -9238,7 +9238,7 @@ msgstr "الأدوار المسموح بها"
 
 #. source: erpnext
 msgid "Allowed To Transact With"
-msgstr "سمح للاعتماد مع"
+msgstr "مسموح بالتعامل مع"
 
 #. source: erpnext
 msgid "Allowed Users"
@@ -9775,7 +9775,7 @@ msgstr "لا ينبغي أن يكون المبلغ أقل من الصفر"
 
 #. source: hrms
 msgid "Amount that has been paid against this advance"
-msgstr "المبلغ الذي تم دفعه مقابل هذا التقدم"
+msgstr "المبلغ المدفوع مقابل هذه السلفة"
 
 #. source: erpnext
 msgid "Amount to Bill"
@@ -9902,7 +9902,7 @@ msgstr "الترتيب قائمة من العناصر."
 msgid ""
 "An attendance record is linked to this checkin. Please cancel the attendance before "
 "modifying time."
-msgstr "يرتبط سجل الحضور بهذا الشيكات. يرجى إلغاء الحضور قبل تعديل الوقت."
+msgstr "يرتبط سجل حضور بتسجيل الحضور هذا. يرجى إلغاء الحضور قبل تعديل الوقت."
 
 #. source: erpnext
 msgid ""
@@ -10204,7 +10204,7 @@ msgid ""
 "Another Budget record '{0}' already exists against {1} '{2}' and account '{3}' with "
 "overlapping fiscal years."
 msgstr ""
-"يوجد بالفعل سجل موازنة آخر '{0}' مقابل {1} '{2}' والحساب '{3}' مع تداخل في السنوات "
+"يوجد بالفعل سجل ميزانية آخر '{0}' مقابل {1} '{2}' والحساب '{3}' مع تداخل في السنوات "
 "المالية."
 
 #. source: erpnext
@@ -10232,7 +10232,7 @@ msgstr "غيّرت معاملة أخرى المبلغ الملتزم به للم
 
 #. source: frappe
 msgid "Another transaction is blocking this one. Please try again in a few seconds."
-msgstr "معاملة أخرى يتم حظر هذه واحدة. يرجى المحاولة مرة أخرى في بضع ثوان."
+msgstr "توجد معاملة أخرى تحظر هذه المعاملة. يرجى المحاولة مرة أخرى بعد بضع ثوانٍ."
 
 #. source: frappe
 #, python-brace-format
@@ -10247,7 +10247,7 @@ msgstr ""
 #. source: frappe
 #, python-brace-format
 msgid "Another {0} with name {1} exists, select another name"
-msgstr "آخر {0} مع اسم {1} موجودا، حدد اسم آخر"
+msgstr "يوجد {0} آخر بالاسم {1}، يرجى اختيار اسم آخر"
 
 #. source: frappe
 msgid "Answer the approval before sending another message."
@@ -10299,10 +10299,10 @@ msgid ""
 "write their native commands. These commands are rendered on the server side using the"
 " Jinja Templating Language."
 msgstr ""
-"يمكن استخدام أي لغة الطابعة المستندة إلى سلسلة. تتطلب كتابة الأوامر الأولية معرفة "
-"اللغة الأصلية للطابعة التي توفرها الشركة المصنعة للطابعة. يرجى الرجوع إلى دليل المطور"
-" الذي توفره الشركة المصنعة للطابعة حول كيفية كتابة الأوامر الأصلية. يتم تقديم هذه "
-"الأوامر على جانب الخادم باستخدام Jinja Templating Language."
+"يمكن استخدام أي لغة طابعة نصية. تتطلب كتابة الأوامر الخام معرفة اللغة الأصلية للطابعة"
+" التي توفرها الشركة المصنّعة. يرجى الرجوع إلى دليل المطوّر الذي توفره الشركة المصنّعة"
+" لمعرفة كيفية كتابة أوامرها الأصلية. تُعرض هذه الأوامر على جانب الخادم باستخدام لغة "
+"قوالب Jinja."
 
 #. source: frappe
 msgid ""
@@ -10362,7 +10362,7 @@ msgstr "هوية العميل للتطبيق"
 
 #. source: frappe
 msgid "App Client Secret"
-msgstr "كلمة مرور التطبيق الثانوي"
+msgstr "المفتاح السري لعميل التطبيق"
 
 #. source: frappe
 msgid "App Home"
@@ -10554,7 +10554,7 @@ msgstr "قابلة للتطبيق على (الموظف)"
 
 #. source: erpnext
 msgid "Applicable To (Role)"
-msgstr "قابلة للتطبيق على (الدور الوظيفي)"
+msgstr "ينطبق على (الدور)"
 
 #. source: erpnext
 msgid "Applicable To (User)"
@@ -10606,7 +10606,7 @@ msgstr "ينطبق على أمر الشراء"
 
 #. source: erpnext
 msgid "Applicable on booking actual expenses"
-msgstr "ينطبق على الحجز النفقات الفعلية"
+msgstr "ينطبق على تسجيل المصروفات الفعلية"
 
 #. source: erpnext
 msgid "Applicable only on Transactions made using POS"
@@ -10781,7 +10781,7 @@ msgstr "تطبيق خصم إضافي على"
 #. source: frappe
 msgctxt "Button in list view actions menu"
 msgid "Apply Assignment Rule"
-msgstr "تطبيق قاعدة الواجب"
+msgstr "تطبيق قاعدة الإسناد"
 
 #. source: erpnext
 msgid "Apply Discount On"
@@ -10801,7 +10801,7 @@ msgstr "تطبيق عوامل التصفية"
 
 #. source: frappe
 msgid "Apply Module Export Filter"
-msgstr "تطبيق فلتر تصدير الوحدة"
+msgstr "تطبيق عامل تصفية تصدير الوحدة"
 
 #. source: erpnext
 msgid "Apply Multiple Pricing Rules"
@@ -11260,11 +11260,11 @@ msgstr "المخولون بالموافقة"
 
 #. source: erpnext
 msgid "Approving Role (above authorized value)"
-msgstr "الدور الوظيفي الذي لديه صلاحية الموافقة على قيمة أعلى من القيمة المرخص بها"
+msgstr "الدور المعتمِد (فوق القيمة المصرّح بها)"
 
 #. source: erpnext
 msgid "Approving Role cannot be same as role the rule is Applicable To"
-msgstr "لا يمكن أن يكون شرط الموافقة هو نفس الشرط الذي تنطبق عليه القاعدة"
+msgstr "لا يمكن أن يكون الدور المعتمِد هو نفسه الدور الذي تنطبق عليه القاعدة"
 
 #. source: erpnext
 msgid "Approving User  (above authorized value)"
@@ -11348,7 +11348,7 @@ msgstr "هل أنت متأكد أنك تريد مسح جميع بيانات ال
 
 #. source: frappe
 msgid "Are you sure you want to clear the assignments?"
-msgstr "هل أنت متأكد أنك تريد مسح التعيينات؟"
+msgstr "هل أنت متأكد من أنك تريد مسح الإسنادات؟"
 
 #. source: erpnext
 msgid "Are you sure you want to create Reposting Entries?"
@@ -11450,7 +11450,7 @@ msgstr "هل أنت متأكد أنك تريد تجاهل التغييرات؟"
 
 #. source: hrms
 msgid "Are you sure you want to email the selected salary slips?"
-msgstr "هل أنت متأكد من أنك تريد إرسال رواتب محددة بالبريد الإلكتروني؟"
+msgstr "هل أنت متأكد من أنك تريد إرسال قسائم الرواتب المحددة بالبريد الإلكتروني؟"
 
 #. source: hrms
 msgid "Are you sure you want to expire this allocation?"
@@ -11492,7 +11492,7 @@ msgstr "هل أنت متأكد أنك تريد رفض إحالة الموظف؟"
 #. source: frappe
 #, python-brace-format
 msgid "Are you sure you want to relink this communication to {0}?"
-msgstr "هل أنت متأكد أنك تريد إعادة ربط هذه الاتصالات إلى {0}؟"
+msgstr "هل أنت متأكد من أنك تريد إعادة ربط هذه المراسلة بـ {0}؟"
 
 #. source: frappe
 msgid "Are you sure you want to relink this communication?"
@@ -11550,7 +11550,7 @@ msgstr "هل أنت متأكد أنك تريد {0}؟"
 
 #. source: frappe
 msgid "Are you sure?"
-msgstr "هل أنت واثق؟"
+msgstr "هل أنت متأكد؟"
 
 #. source: erpnext
 msgid "Area"
@@ -11861,7 +11861,7 @@ msgstr "فئة الموجودات إلزامية لأصناف الموجودات
 
 #. source: erpnext
 msgid "Asset Depreciation Cost Center"
-msgstr "مركز تكلفة استهلاك الأصول"
+msgstr "مركز تكلفة إهلاك الأصول"
 
 #. source: erpnext
 msgid "Asset Depreciation Ledger"
@@ -11985,7 +11985,7 @@ msgstr "كمية الأصل"
 
 #. source: erpnext
 msgid "Asset Received But Not Billed"
-msgstr "أصل مستلم ولكن غير فاتورة"
+msgstr "أصل مستلم وغير مفوتر"
 
 #. source: hrms
 #, python-brace-format
@@ -12116,7 +12116,7 @@ msgstr "تم إنشاء الأصل"
 #. source: erpnext
 #, python-brace-format
 msgid "Asset created after being split from Asset {0}"
-msgstr "تم إنشاء الأصل بعد تقسيمة من الأصل {0}"
+msgstr "تم إنشاء الأصل بعد تقسيمه من الأصل {0}"
 
 #. source: erpnext
 msgid "Asset deleted"
@@ -12184,7 +12184,7 @@ msgstr "تم نقل الأصل إلى الموقع {0}"
 #. source: erpnext
 #, python-brace-format
 msgid "Asset updated after being split into Asset {0}"
-msgstr "تم تحديث الأصل بعد تقسيمة إلى الأصل {0}"
+msgstr "تم تحديث الأصل بعد تقسيمه إلى الأصل {0}"
 
 #. source: erpnext
 #, python-brace-format
@@ -12204,7 +12204,7 @@ msgstr "لا يمكن استعادة الأصل {0} لأنه غير مُخرَّ
 #. source: erpnext
 #, python-brace-format
 msgid "Asset {0} cannot be scrapped, as it is already {1}"
-msgstr "لا يمكن إلغاء الأصل {0}، كما هو بالفعل {1}"
+msgstr "لا يمكن تخريد الأصل {0}، لأنه {1} بالفعل"
 
 #. source: erpnext
 #, python-brace-format
@@ -12224,7 +12224,7 @@ msgstr "الأصل {0} لا ينتمي للشركة {1}"
 #. source: erpnext
 #, python-brace-format
 msgid "Asset {0} does not belong to the custodian {1}"
-msgstr "الأصل {0} لا ينتمي إلى العُهدة {1}"
+msgstr "الأصل {0} ليس في عهدة {1}"
 
 #. source: erpnext
 #, python-brace-format
@@ -12259,7 +12259,7 @@ msgstr "الأصل {0} غير مهيأ لحساب الإهلاك."
 #. source: erpnext
 #, python-brace-format
 msgid "Asset {0} is not submitted. Please submit the asset before proceeding."
-msgstr "الأصل {0} غير معتمد. يرجى اعتماد الأصل قبل المتابعة."
+msgstr "الأصل {0} غير مُرحَّل. يرجى ترحيل الأصل قبل المتابعة."
 
 #. source: erpnext
 #, python-brace-format
@@ -12336,7 +12336,7 @@ msgstr "الأصول والمطلوبات وحقوق الملكية في أي ت
 
 #. source: frappe
 msgid "Assign"
-msgstr "تعيين"
+msgstr "إسناد"
 
 #. source: hrms
 msgid "Assign By"
@@ -12344,11 +12344,11 @@ msgstr "الإسناد حسب"
 
 #. source: frappe
 msgid "Assign Condition"
-msgstr "تعيين الشرط"
+msgstr "شرط الإسناد"
 
 #. source: erpnext
 msgid "Assign Job to Employee"
-msgstr "تعيين مهمة عمل للموظف"
+msgstr "إسناد العمل إلى موظف"
 
 #. source: hrms
 msgid "Assign Salary Structure"
@@ -12373,20 +12373,20 @@ msgstr "تعيين هيكل"
 
 #. source: frappe
 msgid "Assign To"
-msgstr "تكليف إلى"
+msgstr "إسناد إلى"
 
 #. source: frappe
 msgctxt "Button in list view actions menu"
 msgid "Assign To"
-msgstr "تكليف إلى"
+msgstr "إسناد إلى"
 
 #. source: frappe
 msgid "Assign To User Group"
-msgstr "تعيين إلى مجموعة المستخدمين"
+msgstr "إسناد إلى مجموعة مستخدمين"
 
 #. source: frappe
 msgid "Assign To Users"
-msgstr "تخصيص للمستخدمين"
+msgstr "إسناد إلى المستخدمين"
 
 #. source: hrms
 msgid "Assign a shift"
@@ -12394,7 +12394,7 @@ msgstr "تعيين وردية"
 
 #. source: frappe
 msgid "Assign a user"
-msgstr "تعيين مستخدم"
+msgstr "إسناد إلى مستخدم"
 
 #. source: hrms
 msgid "Assign asset"
@@ -12406,7 +12406,7 @@ msgstr "تعيينه لموظف"
 
 #. source: frappe
 msgid "Assign one by one, in sequence"
-msgstr "تعيين واحد تلو الآخر، في التسلسل"
+msgstr "الإسناد واحدًا تلو الآخر بالتسلسل"
 
 #. source: erpnext
 msgid "Assign to Name"
@@ -12414,15 +12414,15 @@ msgstr "تعيين للاسم"
 
 #. source: frappe
 msgid "Assign to me"
-msgstr "تعيين لي"
+msgstr "إسناد إليّ"
 
 #. source: frappe
 msgid "Assign to the one who has the least assignments"
-msgstr "عيِّن للمستخدم صاحب أقل عدد من التعيينات"
+msgstr "الإسناد إلى المستخدم صاحب أقل عدد من الإسنادات"
 
 #. source: frappe
 msgid "Assign to the user set in this field"
-msgstr "تعيين المستخدم في هذا المجال"
+msgstr "الإسناد إلى المستخدم المحدد في هذا الحقل"
 
 #. source: frappe
 msgid "Assigned"
@@ -12430,11 +12430,11 @@ msgstr "تم تحديد المهمة"
 
 #. source: frappe
 msgid "Assigned By"
-msgstr "تعيين بواسطة"
+msgstr "أسنده"
 
 #. source: frappe
 msgid "Assigned By Full Name"
-msgstr "تعيين بواسطة الاسم كامل"
+msgstr "الاسم الكامل لمن أسنده"
 
 #. source: frappe
 msgid "Assigned To"
@@ -12500,7 +12500,7 @@ msgstr "تاريخ الإسناد: "
 
 #. source: frappe
 msgid "Assignment Days"
-msgstr "أيام الواجب"
+msgstr "أيام الإسناد"
 
 #. source: hrms
 msgid "Assignment Failed"
@@ -12512,16 +12512,16 @@ msgstr "قاعدة إسناد"
 
 #. source: frappe
 msgid "Assignment Rule Day"
-msgstr "يوم قاعدة الواجب"
+msgstr "يوم قاعدة الإسناد"
 
 #. source: frappe
 msgid "Assignment Rule User"
-msgstr "قاعدة مستخدم الاحالة"
+msgstr "مستخدم قاعدة الإسناد"
 
 #. source: frappe
 #, python-brace-format
 msgid "Assignment Rule is not allowed on document type {0}"
-msgstr "قاعدة التعيين غير مسموح بها على نوع المستند {0}"
+msgstr "قاعدة الإسناد غير مسموح بها على نوع المستند {0}"
 
 #. source: frappe
 msgid "Assignment Rules"
@@ -12534,7 +12534,7 @@ msgstr "يبدأ الإسناد من"
 #. source: frappe
 #, python-brace-format
 msgid "Assignment Update on {0}"
-msgstr "تحديث التكليف بتاريخ {0}"
+msgstr "تحديث الإسناد بتاريخ {0}"
 
 #. source: hrms
 msgid "Assignment based on"
@@ -12543,7 +12543,7 @@ msgstr "التعيين بناءً على"
 #. source: frappe
 #, python-brace-format
 msgid "Assignment for {0} {1}"
-msgstr "تعيين لـ {0} {1}"
+msgstr "إسناد لـ {0} {1}"
 
 #. source: hrms
 #, python-brace-format
@@ -12553,7 +12553,7 @@ msgstr "يجب أن يبدأ التعيين بين {0} و{1}"
 #. source: frappe
 #, python-brace-format
 msgid "Assignment of {0} removed by {1}"
-msgstr "تمت إزالة تعيين {0} بواسطة {1}"
+msgstr "أزال {1} إسناد {0}"
 
 #. source: hrms
 msgid "Assignment start date cannot be outside holiday list dates"
@@ -12561,7 +12561,7 @@ msgstr "لا يمكن أن يكون تاريخ بدء الإسناد خارج ن
 
 #. source: frappe
 msgid "Assignments"
-msgstr "تعيينات"
+msgstr "الإسنادات"
 
 #. source: erpnext
 msgid "Associate"
@@ -12657,7 +12657,7 @@ msgstr "يجب إدخال صنف واحد على الأقل بكمية سالب�
 
 #. source: erpnext
 msgid "At least one mode of payment is required for POS invoice."
-msgstr "يلزم وضع واحد نمط واحد للدفع لفاتورة نقطة البيع."
+msgstr "يلزم تحديد طريقة دفع واحدة على الأقل لفاتورة نقطة البيع."
 
 #. source: erpnext
 msgid "At least one of the Applicable Modules should be selected"
@@ -12665,7 +12665,7 @@ msgstr "يجب اختيار واحدة على الأقل من الوحدات ا�
 
 #. source: erpnext
 msgid "At least one of the Selling or Buying must be selected"
-msgstr "يجب تحديد البيع أو الشراء واحد على الأقل"
+msgstr "يجب تحديد البيع أو الشراء على الأقل"
 
 #. source: erpnext
 #, python-brace-format
@@ -12923,7 +12923,7 @@ msgstr "معرض المرفقات"
 
 #. source: frappe
 msgid "Attachment Gallery filters must target File."
-msgstr "يجب أن تستهدف مرشحات معرض المرفقات نوع المستند File."
+msgstr "يجب أن تستهدف عوامل تصفية معرض المرفقات نوع المستند File."
 
 #. source: frappe
 msgid "Attachment Indexing Failed"
@@ -13325,7 +13325,7 @@ msgstr "السماح بوصول جهات اتصال Google"
 
 #. source: frappe
 msgid "Authorize Google Drive Access"
-msgstr "تخويل Google Drive Access"
+msgstr "تخويل الوصول إلى Google Drive"
 
 #. source: frappe
 msgid "Authorize URL"
@@ -13373,7 +13373,7 @@ msgstr "إنشاء تلقائي لإعادة تقييم سعر الصرف"
 
 #. source: erpnext
 msgid "Auto Create Purchase Receipt"
-msgstr "إنشاء تلقائي لإيصال الشراء"
+msgstr "إنشاء تلقائي لإشعار استلام المشتريات"
 
 #. source: erpnext
 msgid "Auto Create Serial and Batch Bundle For Outward"
@@ -13566,7 +13566,7 @@ msgstr "خطأ في إنشاء المستخدم التلقائي"
 #. source: frappe
 #, python-brace-format
 msgid "Auto assignment failed: {0}"
-msgstr "فشل التخصيص التلقائي: {0}"
+msgstr "فشل الإسناد التلقائي: {0}"
 
 #. source: erpnext
 msgid "Auto close Opportunity Replied after the no. of days mentioned above"
@@ -13574,7 +13574,7 @@ msgstr "إغلاق تلقائي للفرصة التي تم الرد عليها �
 
 #. source: erpnext
 msgid "Auto create Purchase Receipt"
-msgstr "إنشاء إيصال شراء تلقائيًا"
+msgstr "إنشاء إشعار استلام مشتريات تلقائيًا"
 
 #. source: erpnext
 msgid "Auto create Serial and Batch Bundle for outward"
@@ -13594,7 +13594,7 @@ msgstr "جلب البيانات تلقائيًا عند التحميل"
 
 #. source: frappe
 msgid "Auto follow documents that are assigned to you"
-msgstr "متابعة المستندات المعينة إليك تلقائيًا"
+msgstr "متابعة المستندات المسندة إليك تلقائيًا"
 
 #. source: frappe
 msgid "Auto follow documents that are shared with you"
@@ -13728,7 +13728,7 @@ msgstr "إرسال رسائل البريد الإلكتروني تلقائياً
 
 #. source: erpnext
 msgid "Automatically Add Filtered Item To Cart"
-msgstr "إضافة الصنف المفلتر إلى السلة تلقائيًا"
+msgstr "إضافة الصنف المصفّى إلى السلة تلقائيًا"
 
 #. source: erpnext
 msgid "Automatically Add Taxes and Charges from Item Tax Template"
@@ -13736,7 +13736,7 @@ msgstr "إضافة الضرائب والرسوم تلقائيا من قالب ا
 
 #. source: frappe
 msgid "Automatically Assign Documents to Users"
-msgstr "تعيين المستندات تلقائيًا للمستخدمين"
+msgstr "إسناد المستندات إلى المستخدمين تلقائيًا"
 
 #. source: erpnext
 msgid "Automatically Create New Batch"
@@ -14669,7 +14669,7 @@ msgstr "القيد بتاريخ سابق غير مسموح"
 #. source: hrms
 #, python-brace-format
 msgid "Backdated Leave Application is restricted. Please set the {} in {}"
-msgstr "تطبيق الإجازة الخلفية مقيد. يرجى تعيين {} في {}"
+msgstr "طلبات الإجازة بأثر رجعي مقيدة. يرجى تعيين {} في {}"
 
 #. source: erpnext
 msgid "Backdated Stock Entry"
@@ -14953,7 +14953,7 @@ msgstr "الأرصدة حسب كشف الحساب البنكي قبل {0}"
 
 #. source: erpnext
 msgid "Bank"
-msgstr "مصرف"
+msgstr "بنك"
 
 #. source: erpnext
 msgid "Bank / Cash Account"
@@ -14961,11 +14961,11 @@ msgstr "حساب البنك / النقدية"
 
 #. source: erpnext
 msgid "Bank A/C No."
-msgstr "رقم الحساب المصرفي."
+msgstr "رقم الحساب البنكي."
 
 #. source: erpnext
 msgid "Bank Account"
-msgstr "حساب مصرفي"
+msgstr "حساب بنكي"
 
 #. source: erpnext
 msgid "Bank Account Balance"
@@ -14979,9 +14979,9 @@ msgstr "تفاصيل الحساب البنكي"
 msgid "Bank Account Info"
 msgstr "معلومات الحساب البنكي"
 
-#. source: hrms
+#. source: erpnext
 msgid "Bank Account No"
-msgstr "رقم الحساب المصرفي"
+msgstr "رقم الحساب البنكي"
 
 #. source: erpnext
 msgid "Bank Account Subtype"
@@ -14994,12 +14994,12 @@ msgstr "نوع حساب بنكي"
 #. source: erpnext
 #, python-brace-format
 msgid "Bank Account {0} does not belong to Company {1}"
-msgstr "الحساب المصرفي {0} لا ينتمي إلى الشركة {1}"
+msgstr "الحساب البنكي {0} لا ينتمي إلى الشركة {1}"
 
 #. source: erpnext
 #, python-brace-format
 msgid "Bank Account {0} does not belong to {1} {2}"
-msgstr "الحساب المصرفي {0} لا ينتمي إلى {1} {2}"
+msgstr "الحساب البنكي {0} لا ينتمي إلى {1} {2}"
 
 #. source: erpnext
 #, python-brace-format
@@ -15009,12 +15009,12 @@ msgstr "الحساب البنكي {0} في المعاملة البنكية {1} �
 #. source: erpnext
 #, python-brace-format
 msgid "Bank Account {0} is missing or disabled"
-msgstr "الحساب المصرفي {0} مفقود أو معطّل"
+msgstr "الحساب البنكي {0} مفقود أو معطّل"
 
 #. source: erpnext
 #, python-brace-format
 msgid "Bank Account {0} must be a company account belonging to {1}"
-msgstr "يجب أن يكون الحساب المصرفي {0} حساب شركة يتبع {1}"
+msgstr "يجب أن يكون الحساب البنكي {0} حساب شركة يتبع {1}"
 
 #. source: erpnext
 #, python-brace-format
@@ -15027,11 +15027,11 @@ msgstr "حسابات بنكية"
 
 #. source: erpnext
 msgid "Bank Balance"
-msgstr "الرصيد المصرفي"
+msgstr "الرصيد البنكي"
 
 #. source: erpnext
 msgid "Bank Charges"
-msgstr "الرسوم المصرفية"
+msgstr "الرسوم البنكية"
 
 #. source: erpnext
 msgid "Bank Charges Account"
@@ -15061,13 +15061,13 @@ msgstr "ملخص المقاصة البنكية"
 msgid "Bank Credit Balance"
 msgstr "الرصيد الدائن للبنك"
 
-#. source: hrms
+#. source: erpnext
 msgid "Bank Details"
-msgstr "تفاصيل المصرف"
+msgstr "تفاصيل البنك"
 
 #. source: hrms
 msgid "Bank Details Change Request"
-msgstr "طلب تغيير البيانات المصرفية"
+msgstr "طلب تغيير البيانات البنكية"
 
 #. source: erpnext
 msgid "Bank Draft"
@@ -15075,7 +15075,7 @@ msgstr "حوالة بنكية"
 
 #. source: hrms
 msgid "Bank Entries"
-msgstr "القيود المصرفية"
+msgstr "القيود البنكية"
 
 #. source: erpnext
 msgid "Bank Entries Created"
@@ -15107,11 +15107,11 @@ msgstr "رقم ضمان البنك"
 
 #. source: erpnext
 msgid "Bank Guarantee Type"
-msgstr "نوع الضمان المصرفي"
+msgstr "نوع الضمان البنكي"
 
 #. source: erpnext
 msgid "Bank Name"
-msgstr "اسم المصرف"
+msgstr "اسم البنك"
 
 #. source: erpnext
 msgid "Bank Overdraft Account"
@@ -15135,7 +15135,7 @@ msgstr "أداة تسوية بنكية"
 
 #. source: hrms
 msgid "Bank Remittance"
-msgstr "التحويلات المصرفية"
+msgstr "التحويلات البنكية"
 
 #. source: erpnext
 msgid "Bank Statement"
@@ -15159,7 +15159,7 @@ msgstr "خريطة أعمدة سجل استيراد كشف الحساب البن
 
 #. source: erpnext
 msgid "Bank Statement balance as per General Ledger"
-msgstr "كشف رصيد الحساب المصرفي وفقا لدفتر الأستاذ العام"
+msgstr "كشف رصيد الحساب البنكي وفقا لدفتر الأستاذ العام"
 
 #. source: erpnext
 msgid "Bank Transaction"
@@ -15167,11 +15167,11 @@ msgstr "معاملة بنكية"
 
 #. source: erpnext
 msgid "Bank Transaction Mapping"
-msgstr "رسم المعاملات المصرفية"
+msgstr "رسم المعاملات البنكية"
 
 #. source: erpnext
 msgid "Bank Transaction Payments"
-msgstr "مدفوعات المعاملات المصرفية"
+msgstr "مدفوعات المعاملات البنكية"
 
 #. source: erpnext
 msgid "Bank Transaction Rule"
@@ -15221,12 +15221,12 @@ msgstr "معاملات بنكية"
 
 #. source: hrms
 msgid "Bank account"
-msgstr "الحساب المصرفي"
+msgstr "الحساب البنكي"
 
 #. source: erpnext
 #, python-brace-format
 msgid "Bank account cannot be named as {0}"
-msgstr "لا يمكن تسمية الحساب المصرفي باسم {0}"
+msgstr "لا يمكن تسمية الحساب البنكي باسم {0}"
 
 #. source: erpnext
 msgid "Bank account credit for withdrawal"
@@ -15239,7 +15239,7 @@ msgstr "قيد الحساب البنكي مدينًا للإيداع"
 #. source: erpnext
 #, python-brace-format
 msgid "Bank account {0} already exists and could not be created again"
-msgstr "الحساب المصرفي {0} موجود بالفعل ولا يمكن إنشاؤه مرة أخرى"
+msgstr "الحساب البنكي {0} موجود بالفعل ولا يمكن إنشاؤه مرة أخرى"
 
 #. source: erpnext
 msgid "Bank accounts added"
@@ -15251,7 +15251,7 @@ msgstr "البنك والنقدية"
 
 #. source: hrms
 msgid "Bank details must be a set of fields"
-msgstr "يجب أن تكون البيانات المصرفية مجموعة من الحقول"
+msgstr "يجب أن تكون البيانات البنكية مجموعة من الحقول"
 
 #. source: erpnext
 msgid "Bank or cash account the money is paid from."
@@ -15280,11 +15280,11 @@ msgstr "حساب البنك/النقدية"
 
 #. source: hrms
 msgid "Bank/Cash Account Not Set"
-msgstr "الحساب المصرفي/النقدي غير معيّن"
+msgstr "الحساب البنكي/النقدي غير معيّن"
 
 #. source: hrms
 msgid "Bank/Cash Account Required"
-msgstr "الحساب المصرفي/النقدي مطلوب"
+msgstr "الحساب البنكي/النقدي مطلوب"
 
 #. source: erpnext
 #, python-brace-format
@@ -15294,7 +15294,7 @@ msgstr "حساب البنك/النقدية {0} لا ينتمي إلى الشرك
 #. source: hrms
 #, python-brace-format
 msgid "Bank/Cash Account {0} must be a {1} Bank or Cash account of company {2}"
-msgstr "يجب أن يكون حساب البنك/النقدية {0} حساب {1} مصرفيًا أو نقديًا للشركة {2}"
+msgstr "يجب أن يكون حساب البنك/النقدية {0} حساب {1} بنكيًا أو نقديًا للشركة {2}"
 
 #. source: frappe
 msgid "Banker's Rounding"
@@ -15310,7 +15310,7 @@ msgstr "خدمات بنكية"
 
 #. source: erpnext
 msgid "Banking Setup"
-msgstr "إعداد الخدمات المصرفية"
+msgstr "إعداد الخدمات البنكية"
 
 #. source: frappe
 msgid "Banner"
@@ -16044,7 +16044,7 @@ msgstr "الساعات المفوترة"
 
 #. source: hrms
 msgid "Billed Hours (B)"
-msgstr "الساعات المفوترة (ب)"
+msgstr "الساعات المفوترة (B)"
 
 #. source: erpnext
 msgid "Billed Items To Be Received"
@@ -16319,7 +16319,7 @@ msgstr "أمر توريد شامل"
 
 #. source: erpnext
 msgid "Blanket Order Allowance (%)"
-msgstr "نسبة السماح لأمر التوريد الشامل (٪)"
+msgstr "نسبة السماح لأمر التوريد الشامل (%)"
 
 #. source: erpnext
 msgid "Blanket Order Expired"
@@ -16732,14 +16732,18 @@ msgstr "نوع المستند والاسم كلاهما مطلوبان"
 msgid ""
 "Both Payable Account: {0} and Advance Account: {1} must be of same currency for "
 "company: {2}"
-msgstr "يجب أن يكون كل من حساب الدفع: {0} وحساب الدفعات المقدمة: {1} بنفس العملة للشركة: {2}"
+msgstr ""
+"يجب أن يكون حساب الذمم الدائنة: {0} وحساب الدفعات المقدمة: {1} بالعملة نفسها للشركة: "
+"{2}"
 
 #. source: erpnext
 #, python-brace-format
 msgid ""
 "Both Receivable Account: {0} and Advance Account: {1} must be of same currency for "
 "company: {2}"
-msgstr "يجب أن يكون كل من حساب القبض: {0} وحساب الدفعات المقدمة: {1} بنفس العملة للشركة: {2}"
+msgstr ""
+"يجب أن يكون حساب الذمم المدينة: {0} وحساب الدفعات المقدمة: {1} بالعملة نفسها للشركة: "
+"{2}"
 
 #. source: erpnext
 msgid "Both Trial Period Start Date and Trial Period End Date must be set"
@@ -16994,7 +16998,7 @@ msgstr "قيمة الميزانية"
 #. source: erpnext
 #, python-brace-format
 msgid "Budget Amount can not be {0}."
-msgstr "لا يمكن أن يكون مبلغ الموازنة {0}."
+msgstr "لا يمكن أن يكون مبلغ الميزانية {0}."
 
 #. source: erpnext
 msgid "Budget Detail"
@@ -17002,15 +17006,15 @@ msgstr "تفاصيل الميزانية"
 
 #. source: erpnext
 msgid "Budget Distribution"
-msgstr "توزيع الموازنة"
+msgstr "توزيع الميزانية"
 
 #. source: erpnext
 msgid "Budget Distribution Total"
-msgstr "إجمالي توزيع الموازنة"
+msgstr "إجمالي توزيع الميزانية"
 
 #. source: erpnext
 msgid "Budget End Date"
-msgstr "تاريخ نهاية الموازنة"
+msgstr "تاريخ نهاية الميزانية"
 
 #. source: erpnext
 msgid "Budget Exceeded"
@@ -17018,7 +17022,7 @@ msgstr "تم تجاوز الميزانية"
 
 #. source: erpnext
 msgid "Budget Limit Exceeded"
-msgstr "تم تجاوز حد الموازنة"
+msgstr "تم تجاوز حد الميزانية"
 
 #. source: erpnext
 msgid "Budget List"
@@ -17026,15 +17030,15 @@ msgstr "قائمة الميزانية"
 
 #. source: erpnext
 msgid "Budget Start Date"
-msgstr "تاريخ بداية الموازنة"
+msgstr "تاريخ بداية الميزانية"
 
 #. source: erpnext
 msgid "Budget Variance"
-msgstr "انحراف الموازنة"
+msgstr "انحراف الميزانية"
 
 #. source: erpnext
 msgid "Budget Variance Report"
-msgstr "تقرير إنحرافات الموازنة"
+msgstr "تقرير انحرافات الميزانية"
 
 #. source: erpnext
 msgid "Budget added"
@@ -17053,7 +17057,7 @@ msgstr "لا يمكن تعيين الميزانية مقابل {0}، حيث إن
 #. source: erpnext
 #, python-brace-format
 msgid "Budget cannot be assigned against {0}, as its Root Type is not of Income or Expense"
-msgstr "لا يمكن إسناد موازنة مقابل {0} لأن نوعه الجذري ليس إيرادًا أو مصروفًا"
+msgstr "لا يمكن إسناد ميزانية مقابل {0} لأن نوعه الجذري ليس إيرادًا أو مصروفًا"
 
 #. source: erpnext
 msgid "Budget left"
@@ -17077,11 +17081,11 @@ msgstr "الميزانية − المنفق − الملتزم به"
 
 #. source: erpnext
 msgid "Budgeting"
-msgstr "موازنات"
+msgstr "الميزانيات"
 
 #. source: erpnext
 msgid "Budgets"
-msgstr "موازنات"
+msgstr "ميزانيات"
 
 #. source: erpnext
 msgid "Buffer Time"
@@ -17733,7 +17737,7 @@ msgstr "رصيد كشف الحساب البنكي المحتسب"
 
 #. source: erpnext
 msgid "Calculated Bank Statement balance"
-msgstr "حساب رصيد الحساب المصرفي"
+msgstr "حساب رصيد الحساب البنكي"
 
 #. source: erpnext
 msgid "Calculated Discount Mismatch"
@@ -18048,7 +18052,7 @@ msgstr "لا يمكن التصفية بناءً على طريقة الدفع، �
 
 #. source: erpnext
 msgid "Can not filter based on Voucher No, if grouped by Voucher"
-msgstr "لا يمكن الفلترة على أساس (رقم السند)، إذا تم وضعه في مجموعة على أساس (سند)"
+msgstr "لا يمكن التصفية حسب رقم السند عند التجميع حسب السند"
 
 #. source: frappe
 #, python-brace-format
@@ -18919,7 +18923,7 @@ msgstr ""
 #. source: frappe
 #, python-brace-format
 msgid "Cannot create a {0} against a child document: {1}"
-msgstr "لا يمكن إنشاء {0} ضد مستند طفل: {1}"
+msgstr "لا يمكن إنشاء {0} مقابل مستند فرعي: {1}"
 
 #. source: erpnext
 #, python-brace-format
@@ -20427,7 +20431,7 @@ msgstr "الرسوم المتكبدة"
 
 #. source: erpnext
 msgid "Charges are updated in Purchase Receipt against each item"
-msgstr "يتم تحديث الرسوم في إيصال الشراء مقابل كل صنف"
+msgstr "يتم تحديث الرسوم في إشعار استلام المشتريات مقابل كل صنف"
 
 #. source: erpnext
 msgid ""
@@ -21358,7 +21362,7 @@ msgstr "مسح الكل"
 #. source: frappe
 msgctxt "Button in list view actions menu"
 msgid "Clear Assignment"
-msgstr "إلغاء التعيين"
+msgstr "إلغاء الإسناد"
 
 #. source: frappe
 msgid "Clear Cache"
@@ -21382,7 +21386,7 @@ msgstr "مسح سجلات الأخطاء"
 
 #. source: frappe
 msgid "Clear Filters"
-msgstr "مسح المرشحات"
+msgstr "مسح عوامل التصفية"
 
 #. source: frappe
 msgid "Clear Grouping"
@@ -21560,7 +21564,7 @@ msgstr ""
 
 #. source: frappe
 msgid "Click on <b>Authorize Google Drive Access</b> to authorize Google Drive Access."
-msgstr "انقر فوق <b>السماح لـ Google Drive Access</b> بتخويل <b>الوصول</b> إلى Google Drive."
+msgstr "انقر على <b>تخويل الوصول إلى Google Drive</b> لتخويل الوصول إلى Google Drive."
 
 #. source: erpnext
 msgid ""
@@ -21659,11 +21663,11 @@ msgstr ""
 
 #. source: frappe
 msgid "Click to Set Dynamic Filters"
-msgstr "انقر لتعيين المرشحات الديناميكية"
+msgstr "انقر لتعيين عوامل التصفية الديناميكية"
 
 #. source: frappe
 msgid "Click to Set Filters"
-msgstr "انقر لتعيين المرشحات"
+msgstr "انقر لتعيين عوامل التصفية"
 
 #. source: erpnext
 msgid "Click to add email / phone"
@@ -22055,7 +22059,7 @@ msgstr "تم تعيين الرصيد الختامي."
 
 #. source: erpnext
 msgid "Closing balances can only be recorded for company bank accounts."
-msgstr "لا يمكن تسجيل أرصدة الإقفال إلا للحسابات المصرفية للشركة."
+msgstr "لا يمكن تسجيل أرصدة الإقفال إلا للحسابات البنكية للشركة."
 
 #. source: hrms
 #, python-brace-format
@@ -22336,7 +22340,7 @@ msgstr "ادمج حسابين أو أكثر في حساب واحد."
 
 #. source: erpnext
 msgid "Combined invoice portion must equal 100%"
-msgstr "يجب أن يساوي جزء الفاتورة المجمع 100٪"
+msgstr "يجب أن يساوي جزء الفاتورة المجمع 100%"
 
 #. source: frappe
 msgid "Comes with an app, so greyed-out fields can't be changed."
@@ -22432,11 +22436,11 @@ msgstr "نسبة العمولة"
 
 #. source: erpnext
 msgid "Commission Rate %"
-msgstr "معدل العمولة ٪"
+msgstr "معدل العمولة %"
 
 #. source: erpnext
 msgid "Commission Rate (%)"
-msgstr "معدل العمولة (٪)"
+msgstr "معدل العمولة (%)"
 
 #. source: erpnext
 msgid "Commission on Sales"
@@ -24220,11 +24224,11 @@ msgstr "ساهم"
 
 #. source: erpnext
 msgid "Contribution %"
-msgstr "المساهمة ٪"
+msgstr "المساهمة %"
 
 #. source: erpnext
 msgid "Contribution (%)"
-msgstr "المساهمة (٪)"
+msgstr "المساهمة (%)"
 
 #. source: erpnext
 msgid "Contribution Amount"
@@ -25313,7 +25317,7 @@ msgid ""
 "the Accounting Entries below, or set a Default Cash Account in the {0} to avoid this "
 "next time."
 msgstr ""
-"تعذّر اختيار حساب مصرفي/نقدي تلقائيًا لهذا الإرجاع. يرجى تعيين حساب في القيود "
+"تعذّر اختيار حساب بنكي/نقدي تلقائيًا لهذا الإرجاع. يرجى تعيين حساب في القيود "
 "المحاسبية أدناه، أو تعيين حساب نقدي افتراضي في {0} لتجنّب ذلك في المرة القادمة."
 
 #. source: frappe
@@ -25405,7 +25409,7 @@ msgstr "عد التخصيصات"
 
 #. source: frappe
 msgid "Count Filter"
-msgstr "عد مرشح"
+msgstr "عامل تصفية العدّ"
 
 #. source: frappe
 msgid "Count of linked documents"
@@ -25953,7 +25957,7 @@ msgstr "إنشاء أمر شراء"
 
 #. source: erpnext
 msgid "Create Purchase Receipt"
-msgstr "إنشاء إيصال شراء"
+msgstr "إنشاء إشعار استلام مشتريات"
 
 #. source: erpnext
 msgid "Create Quality Goal"
@@ -26029,7 +26033,7 @@ msgstr "قم بإنشاء أوامر المبيعات لمساعدتك في تخ
 
 #. source: frappe
 msgid "Create Saved Filter"
-msgstr "إنشاء فلتر محفوظ"
+msgstr "إنشاء عامل تصفية محفوظ"
 
 #. source: hrms
 msgid "Create Separate Payment Entry Against Benefit Claim"
@@ -26542,7 +26546,7 @@ msgstr "إنشاء أمر شراء..."
 
 #. source: erpnext
 msgid "Creating Purchase Receipt ..."
-msgstr "جارٍ إنشاء إيصال شراء..."
+msgstr "جارٍ إنشاء إشعار استلام مشتريات..."
 
 #. source: erpnext
 msgid "Creating Return of Components ..."
@@ -26859,7 +26863,7 @@ msgstr "المعايير التي يُقدَّر الموظف على أساسه�
 
 #. source: erpnext
 msgid "Criteria weights must add up to 100%"
-msgstr "يجب أن تصل أوزان المعايير إلى 100٪"
+msgstr "يجب أن تصل أوزان المعايير إلى 100%"
 
 #. source: frappe
 msgid "Cron"
@@ -27227,7 +27231,7 @@ msgstr "التزامات الضريبة الحالية"
 
 #. source: erpnext
 msgid "Current Valuation Rate"
-msgstr "معدل التقييم الحالي"
+msgstr "سعر التقييم الحالي"
 
 #. source: frappe
 msgid "Current Value"
@@ -27294,7 +27298,7 @@ msgstr "منحنيات"
 
 #. source: erpnext
 msgid "Custodian"
-msgstr "وصي"
+msgstr "أمين العهدة"
 
 #. source: erpnext
 msgid "Custody"
@@ -27479,7 +27483,7 @@ msgstr "تقارير مخصصة"
 
 #. source: frappe
 msgid "Custom Role"
-msgstr "تخصيص صلاحية"
+msgstr "دور مخصص"
 
 #. source: frappe
 msgid "Custom SCSS"
@@ -28272,7 +28276,7 @@ msgstr "حد حجم صف جدول قاعدة البيانات"
 #. source: frappe
 #, python-brace-format
 msgid "Database Table Row Size Utilization: {0}%, this limits number of fields you can add."
-msgstr "استخدام حجم صف جدول قاعدة البيانات: {0}٪، هذا يحد من عدد الحقول التي يمكنك إضافتها."
+msgstr "استخدام حجم صف جدول قاعدة البيانات: {0}%، هذا يحد من عدد الحقول التي يمكنك إضافتها."
 
 #. source: frappe
 msgid "Database Version"
@@ -28936,7 +28940,7 @@ msgstr ""
 
 #. source: erpnext
 msgid "Default Bank Account"
-msgstr "حساب المصرف الافتراضي"
+msgstr "حساب البنك الافتراضي"
 
 #. source: hrms
 msgid "Default Base Pay"
@@ -29045,7 +29049,7 @@ msgstr "الدفتر المالي الافتراضي"
 
 #. source: erpnext
 msgid "Default Finished Goods Warehouse"
-msgstr "المخزن الافتراضي للبضائع التامة الصنع"
+msgstr "مستودع المنتجات النهائية الافتراضي"
 
 #. source: erpnext
 msgid "Default Holiday List"
@@ -29207,7 +29211,7 @@ msgstr "رابط إعادة التوجيه الافتراضي"
 
 #. source: frappe
 msgid "Default Role at Time of Signup"
-msgstr "الصلاحية الافتراضية وقت الاشتراك"
+msgstr "الدور الافتراضي عند التسجيل"
 
 #. source: frappe
 msgid "Default Role must be an enabled role without desk access"
@@ -29293,7 +29297,7 @@ msgstr "لم يُعثر على المورد الافتراضي لـ {0}"
 
 #. source: erpnext
 msgid "Default Target Warehouse"
-msgstr "المخزن الوجهة الافتراضي"
+msgstr "المستودع المستهدف الافتراضي"
 
 #. source: erpnext
 #, python-brace-format
@@ -30113,7 +30117,7 @@ msgstr "تمت إعادة تشغيل عملية الحذف"
 
 #. source: erpnext
 msgid "Deletion will start automatically after submission."
-msgstr "سيبدأ الحذف تلقائياً بعد الاعتماد."
+msgstr "سيبدأ الحذف تلقائيًا بعد الترحيل."
 
 #. source: frappe
 msgid "Delimiter Options"
@@ -30262,7 +30266,7 @@ msgstr "إشعار التسليم {0} مُغلق ولا يمكن فوترته"
 #. source: erpnext
 #, python-brace-format
 msgid "Delivery Note {0} is not submitted"
-msgstr "لم يتم اعتماد إشعار التسليم {0}"
+msgstr "إشعار التسليم {0} غير مُرحَّل"
 
 #. source: erpnext
 msgid "Delivery Notes"
@@ -30562,7 +30566,7 @@ msgstr "الإهلاك بناءً على الورديات"
 
 #. source: erpnext
 msgid "Depreciated Amount"
-msgstr "المبلغ المستهلك"
+msgstr "المبلغ المُهلَك"
 
 #. source: erpnext
 msgid "Depreciation"
@@ -31082,11 +31086,11 @@ msgstr "تفاصيل البعد"
 
 #. source: erpnext
 msgid "Dimension Filter"
-msgstr "مرشح البعد"
+msgstr "عامل تصفية البعد"
 
 #. source: erpnext
 msgid "Dimension Filter Help"
-msgstr "مساعدة مرشح البعد"
+msgstr "مساعدة عامل تصفية البعد"
 
 #. source: erpnext
 msgid "Dimension Name"
@@ -31143,7 +31147,7 @@ msgstr "تعطيل"
 
 #. source: erpnext
 msgid "Disable \"Consider Accounting Dimension\" Filter"
-msgstr "تعطيل مرشح \"مراعاة البعد المحاسبي\""
+msgstr "تعطيل عامل تصفية \"مراعاة البعد المحاسبي\""
 
 #. source: frappe
 #, python-brace-format
@@ -31156,7 +31160,7 @@ msgstr "تعطيل التحديث التلقائي"
 
 #. source: frappe
 msgid "Disable Automatic Recency Filters"
-msgstr "تعطيل مرشحات الحداثة التلقائية"
+msgstr "تعطيل عوامل تصفية الحداثة التلقائية"
 
 #. source: frappe
 msgid "Disable Automations"
@@ -31504,11 +31508,11 @@ msgstr "خصم"
 
 #. source: erpnext
 msgid "Discount (%)"
-msgstr "الخصم (٪)"
+msgstr "الخصم (%)"
 
 #. source: erpnext
 msgid "Discount (%) on Price List Rate with Margin"
-msgstr "الخصم (٪) على سعر قائمة الأسعار مع الهامش"
+msgstr "الخصم (%) على سعر قائمة الأسعار مع الهامش"
 
 #. source: erpnext
 msgid "Discount Account"
@@ -31568,11 +31572,11 @@ msgstr "الخصم المطبّق بعملة المستند المرجعي."
 
 #. source: erpnext
 msgid "Discount cannot be greater than 100%"
-msgstr "لا يمكن أن يكون الخصم أكبر من 100٪"
+msgstr "لا يمكن أن يكون الخصم أكبر من 100%"
 
 #. source: erpnext
 msgid "Discount cannot be greater than 100%."
-msgstr "لا يمكن أن يكون الخصم أكبر من 100٪."
+msgstr "لا يمكن أن يكون الخصم أكبر من 100%."
 
 #. source: erpnext
 msgid "Discount must be between 0 and 100"
@@ -31598,7 +31602,7 @@ msgstr "خصم على صنف آخر"
 
 #. source: erpnext
 msgid "Discount on Price List Rate (%)"
-msgstr "الخصم على سعر قائمة الأسعار (٪)"
+msgstr "الخصم على سعر قائمة الأسعار (%)"
 
 #. source: erpnext
 msgid "Discounted Amount"
@@ -32477,7 +32481,7 @@ msgstr "تم إلغاء قفل المستند"
 
 #. source: frappe
 msgid "Document cannot be used as a filter value"
-msgstr "لا يمكن استخدام المستند كقيمة فلتر"
+msgstr "لا يمكن استخدام المستند كقيمة عامل تصفية"
 
 #. source: frappe
 msgid "Document follow is not enabled for this user."
@@ -32656,8 +32660,8 @@ msgid ""
 "Don't HTML Encode HTML tags like &lt;script&gt; or just characters like &lt; or &gt;,"
 " as they could be intentionally used in this field"
 msgstr ""
-"لا علامات HTML شفر HTML مثل &lt;script&gt; أو مجرد شخصيات مثل &lt;أو&gt;، لأنها يمكن "
-"أن تستخدم عمدا في هذا المجال"
+"لا ترمّز وسوم HTML مثل &lt;script&gt; أو الأحرف مثل &lt; أو &gt;، لأنها قد تُستخدم "
+"عمدًا في هذا الحقل"
 
 #. source: frappe
 msgid "Don't Import"
@@ -33284,7 +33288,7 @@ msgstr "إدخال مكرر. يرجى التحقق من قاعدة التخوي�
 
 #. source: frappe
 msgid "Duplicate Filter Name"
-msgstr "تكرار اسم الفلتر"
+msgstr "تكرار اسم عامل التصفية"
 
 #. source: erpnext
 msgid "Duplicate Finance Book"
@@ -33523,15 +33527,15 @@ msgstr "خطأ في عامل التصفية الديناميكي"
 
 #. source: frappe
 msgid "Dynamic Filters"
-msgstr "مرشحات ديناميكية"
+msgstr "عوامل تصفية ديناميكية"
 
 #. source: frappe
 msgid "Dynamic Filters JSON"
-msgstr "المرشحات الديناميكية JSON"
+msgstr "عوامل التصفية الديناميكية JSON"
 
 #. source: frappe
 msgid "Dynamic Filters Section"
-msgstr "قسم المرشحات الديناميكية"
+msgstr "قسم عوامل التصفية الديناميكية"
 
 #. source: frappe
 msgid "Dynamic Filters label"
@@ -33543,7 +33547,7 @@ msgstr "الارتباط الحيوي"
 
 #. source: frappe
 msgid "Dynamic Report Filters"
-msgstr "مرشحات تقرير ديناميكي"
+msgstr "عوامل تصفية تقرير ديناميكي"
 
 #. source: frappe
 msgid "Dynamic Route"
@@ -33872,7 +33876,7 @@ msgstr "تعديل عامل التصفية"
 
 #. source: frappe
 msgid "Edit Filters"
-msgstr "تحرير المرشحات"
+msgstr "تحرير عوامل التصفية"
 
 #. source: frappe
 msgid "Edit Footer"
@@ -34496,7 +34500,7 @@ msgstr "قوالب بريد إلكتروني"
 
 #. source: frappe
 msgid "Email Threads on Assigned Document"
-msgstr "سلاسل البريد الإلكتروني على المستند المعين"
+msgstr "سلاسل البريد الإلكتروني على المستند المسند"
 
 #. source: frappe
 msgid "Email To"
@@ -36019,8 +36023,8 @@ msgid ""
 "Enable this if you are experiencing issues with the new budget controller. Uses the "
 "older budget validation logic"
 msgstr ""
-"فعّل هذا الخيار إن كنت تواجه مشكلات مع وحدة التحكم الجديدة بالموازنة. يستخدم منطق "
-"التحقق القديم للموازنة"
+"فعّل هذا الخيار إن كنت تواجه مشكلات مع وحدة التحكم الجديدة بالميزانية. يستخدم منطق "
+"التحقق القديم للميزانية"
 
 #. source: erpnext
 msgid ""
@@ -36604,13 +36608,13 @@ msgid ""
 " the first one will be picked. These defaults are also used to set \"match\" "
 "permission rules. To see list of fields, go to \"Customize Form\"."
 msgstr ""
-"إدخال الحقول القيمة الافتراضية (مفاتيح) والقيم. إذا قمت بإضافة قيم متعددة للحقل، "
-"وسيتم اختيار أول واحد. وتستخدم هذه الافتراضات أيضا إلى وضع قواعد إذن \"مباراة\". "
-"لمشاهدة قائمة من المجالات، انتقل إلى \"نموذج تخصيص\"."
+"أدخل حقول القيم الافتراضية (المفاتيح) وقيمها. إذا أضفت عدة قيم لحقل واحد، فستُختار "
+"القيمة الأولى. تُستخدم هذه القيم الافتراضية أيضًا لتعيين قواعد إذن \"المطابقة\". لعرض"
+" قائمة الحقول، انتقل إلى \"تخصيص النموذج\"."
 
 #. source: erpnext
 msgid "Enter depreciation details"
-msgstr "أدخل تفاصيل الاستهلاك"
+msgstr "أدخل تفاصيل الإهلاك"
 
 #. source: erpnext
 msgid "Enter discount percentage."
@@ -37045,7 +37049,7 @@ msgstr "خطأ في {0}.get_list: {1}"
 #. source: frappe
 #, python-brace-format
 msgid "Error parsing nested filters: {0}. {1}"
-msgstr "خطأ في تحليل الفلاتر المتداخلة: {0}. {1}"
+msgstr "خطأ في تحليل عوامل التصفية المتداخلة: {0}. {1}"
 
 #. source: hrms
 #, python-brace-format
@@ -37601,7 +37605,7 @@ msgstr "استثناء"
 
 #. source: erpnext
 msgid "Exception Budget Approver Role"
-msgstr "دور المخول بالموافقة على الموازنة الاستثنائية"
+msgstr "دور المخول بالموافقة على الميزانية الاستثنائية"
 
 #. source: erpnext
 msgid "Excess Disassembly"
@@ -38431,7 +38435,7 @@ msgstr "تصدير 1 سجل"
 
 #. source: frappe
 msgid "Export Custom Permissions"
-msgstr "تصدير ضوابط مخصص"
+msgstr "تصدير الأذونات المخصصة"
 
 #. source: frappe
 msgid "Export Customizations"
@@ -38513,8 +38517,8 @@ msgid ""
 msgstr ""
 "تصدير التخصيصات المعينة للوحدة المختارة فقط.<br><span class='text-"
 "muted'><strong>ملاحظة:</strong> يجب عليك تعيين حقل <em>الوحدة (للتصدير)</em> في سجلات"
-" الحقول المخصصة ومعدلات الخصائص قبل تطبيق هذا الفلتر.</span><p class='alert alert-"
-"warning'> <strong>تحذير:</strong> سيتم استبعاد التخصيصات من الوحدات الأخرى.</p>"
+" الحقول المخصصة ومعدلات الخصائص قبل تطبيق هذا عامل التصفية.</span><p class='alert "
+"alert-warning'> <strong>تحذير:</strong> سيتم استبعاد التخصيصات من الوحدات الأخرى.</p>"
 
 #. source: frappe
 msgid "Export the data without any header notes and column descriptions"
@@ -39364,6 +39368,10 @@ msgid "Fetch Timesheet in Sales Invoice"
 msgstr "جلب جدول الدوام في فاتورة المبيعات"
 
 #. source: erpnext
+msgid "Fetch Valuation Rate for Internal Transaction"
+msgstr "جلب سعر التقييم للمعاملات الداخلية"
+
+#. source: erpnext
 msgid "Fetch Value From"
 msgstr "جلب القيمة من"
 
@@ -39549,7 +39557,7 @@ msgstr "حدود الحقول"
 
 #. source: erpnext
 msgid "Field in Bank Transaction"
-msgstr "الحقل في المعاملات المصرفية"
+msgstr "الحقل في المعاملات البنكية"
 
 #. source: frappe
 msgid "Field is required"
@@ -40037,7 +40045,7 @@ msgstr "تصفية"
 
 #. source: frappe
 msgid "Filter Area"
-msgstr "منطقة الفلترة"
+msgstr "منطقة التصفية"
 
 #. source: hrms
 msgid "Filter Based On"
@@ -40053,7 +40061,7 @@ msgstr "تصفية البيانات"
 
 #. source: erpnext
 msgid "Filter Duration (Months)"
-msgstr "مدة الفلتر (شهور)"
+msgstr "مدة عامل التصفية (شهور)"
 
 #. source: hrms
 msgid "Filter Employees"
@@ -40069,7 +40077,7 @@ msgstr "تصفية ميتا"
 
 #. source: frappe
 msgid "Filter Name"
-msgstr "اسم الفلتر"
+msgstr "اسم عامل التصفية"
 
 #. source: frappe
 msgid ""
@@ -40104,12 +40112,12 @@ msgstr "تصفية حسب حالة الفاتورة"
 #. source: frappe
 #, python-brace-format
 msgid "Filter condition missing after operator: {0}"
-msgstr "شرط الفلتر مفقود بعد المعامل: {0}"
+msgstr "شرط عامل التصفية مفقود بعد المعامل: {0}"
 
 #. source: frappe
 #, python-brace-format
 msgid "Filter fields have invalid backtick notation: {0}"
-msgstr "حقول الفلتر تحتوي على تدوين علامة اقتباس خلفية (backtick) غير صالح: {0}"
+msgstr "حقول عامل التصفية تحتوي على تدوين علامة اقتباس خلفية (backtick) غير صالح: {0}"
 
 #. source: frappe
 msgid "Filter import log"
@@ -40121,7 +40129,7 @@ msgstr "تصفية الأصناف..."
 
 #. source: erpnext
 msgid "Filter must be [field, operator, value]"
-msgstr "يجب أن يكون المرشح بالشكل [الحقل، المعامل، القيمة]"
+msgstr "يجب أن يكون عامل التصفية بالشكل [الحقل، المعامل، القيمة]"
 
 #. source: erpnext
 msgid "Filter must be [field, operator, value]."
@@ -40129,7 +40137,7 @@ msgstr "يجب أن يكون عامل التصفية [حقل، عامل، قيم
 
 #. source: erpnext
 msgid "Filter must be a list or dict"
-msgstr "يجب أن يكون المرشح قائمة أو قاموسًا"
+msgstr "يجب أن يكون عامل التصفية قائمة أو قاموسًا"
 
 #. source: erpnext
 msgid "Filter must be a list or dict."
@@ -40182,7 +40190,7 @@ msgstr "مُصفّى حسب: {0}."
 msgid "Filtered relationship queries require one target DocType"
 msgstr "تتطلب استعلامات العلاقات المصفّاة نوع مستند هدفًا واحدًا"
 
-#. source: hrms
+#. source: frappe
 msgid "Filters"
 msgstr "عوامل التصفية"
 
@@ -40192,23 +40200,23 @@ msgstr "التصفية والفرز"
 
 #. source: frappe
 msgid "Filters Configuration"
-msgstr "تكوين المرشحات"
+msgstr "تكوين عوامل التصفية"
 
 #. source: frappe
 msgid "Filters Display"
-msgstr "عرض المرشحات"
+msgstr "عرض عوامل التصفية"
 
 #. source: frappe
 msgid "Filters Editor"
-msgstr "محرر الفلاتر"
+msgstr "محرر عوامل التصفية"
 
 #. source: frappe
 msgid "Filters JSON"
-msgstr "مرشحات JSON"
+msgstr "عوامل تصفية JSON"
 
 #. source: frappe
 msgid "Filters Section"
-msgstr "قسم المرشحات"
+msgstr "قسم عوامل التصفية"
 
 #. source: frappe
 msgid "Filters applied"
@@ -40217,19 +40225,19 @@ msgstr "طُبّقت عوامل التصفية"
 #. source: frappe
 #, python-brace-format
 msgid "Filters applied for {0}"
-msgstr "المرشحات المطبقة على {0}"
+msgstr "عوامل التصفية المطبقة على {0}"
 
 #. source: frappe
 msgid "Filters applied to Link queries and Attachment Gallery files."
-msgstr "المرشحات المطبقة على استعلامات الربط وملفات معرض المرفقات."
+msgstr "عوامل التصفية المطبقة على استعلامات الربط وملفات معرض المرفقات."
 
 #. source: erpnext
 msgid "Filters for Material Requests"
-msgstr "فلاتر طلبات المواد"
+msgstr "عوامل تصفية طلبات المواد"
 
 #. source: erpnext
 msgid "Filters for Sales Orders"
-msgstr "فلاتر أوامر البيع"
+msgstr "عوامل تصفية أوامر البيع"
 
 #. source: erpnext
 msgid "Filters missing"
@@ -40245,7 +40253,9 @@ msgstr "يجب أن تكون عوامل التصفية كائنًا من أسم�
 
 #. source: frappe
 msgid "Filters must be four-value rows with string doctypes, fields, and operators."
-msgstr "يجب أن تكون المرشحات صفوفًا رباعية القيم تحتوي على أنواع مستندات وحقول ومعاملات نصية."
+msgstr ""
+"يجب أن تكون عوامل التصفية صفوفًا رباعية القيم تحتوي على أنواع مستندات وحقول ومعاملات "
+"نصية."
 
 #. source: frappe
 msgid "Filters must be valid JSON."
@@ -40253,7 +40263,7 @@ msgstr "يجب أن تكون عوامل التصفية JSON صالحًا."
 
 #. source: frappe
 msgid "Filters saved"
-msgstr "تم حفظ المرشحات"
+msgstr "تم حفظ عوامل التصفية"
 
 #. source: frappe
 msgid ""
@@ -40261,9 +40271,9 @@ msgid ""
 "<code>result = [result]</code>, or for old style <code>data = [columns], "
 "[result]</code>"
 msgstr ""
-"يمكن الوصول إلى <code>filters</code> عبر <code>filters</code>.<br><br> إرسال الإخراج "
-"<code>result = [result]</code>، أو <code>data = [columns], [result]</code> النمط "
-"القديم <code>data = [columns], [result]</code>"
+"يمكن الوصول إلى عوامل التصفية عبر <code>filters</code>. <br><br>أرسل المخرجات بالشكل "
+"<code>result = [result]</code>، أو بالنمط القديم <code>data = [columns], "
+"[result]</code>"
 
 #. source: frappe
 #, python-brace-format
@@ -41698,7 +41708,7 @@ msgstr ""
 
 #. source: frappe
 msgid "For comparison, use >5, <10 or =324. For ranges, use 5:10 (for values between 5 & 10)."
-msgstr "للمقارنة، استخدم> 5، <10 أو = 324. للنطاقات، استخدم 5:10 (للقيم بين 5 و 10)."
+msgstr "للمقارنة، استخدم >5 أو <10 أو =324. للنطاقات، استخدم 5:10 (للقيم بين 5 و10)."
 
 #. source: erpnext
 msgid "For dunning fee and interest"
@@ -42464,7 +42474,7 @@ msgstr "تكرار جمع التقدم"
 
 #. source: erpnext
 msgid "Frequency of Depreciation (Months)"
-msgstr "تواتر أو تكرار الإهلاك (أشهر)"
+msgstr "تكرار الإهلاك (بالأشهر)"
 
 #. source: erpnext
 msgid "Frequency to collect progress"
@@ -42758,7 +42768,7 @@ msgstr "من نوع السند"
 
 #. source: erpnext
 msgid "From Warehouse"
-msgstr "من المخزن"
+msgstr "من المستودع"
 
 #. source: erpnext
 msgid "From and To Dates are required."
@@ -43000,7 +43010,7 @@ msgstr "سلمت بالكامل"
 
 #. source: erpnext
 msgid "Fully Depreciated"
-msgstr "مستهلك بالكامل"
+msgstr "مُهلَك بالكامل"
 
 #. source: erpnext
 msgid "Fully Paid"
@@ -43386,7 +43396,7 @@ msgstr "إنشاء جدول"
 
 #. source: frappe
 msgid "Generate Separate Documents For Each Assignee"
-msgstr "إنشاء مستندات منفصلة لكل شخص معين له"
+msgstr "إنشاء مستندات منفصلة لكل مُسنَد إليه"
 
 #. source: erpnext
 msgid "Generate Stock Closing Entry"
@@ -43543,7 +43553,7 @@ msgstr "الحصول على الفواتير"
 
 #. source: erpnext
 msgid "Get Invoices based on Filters"
-msgstr "الحصول على الفواتير على أساس المرشحات"
+msgstr "الحصول على الفواتير على أساس عوامل التصفية"
 
 #. source: erpnext
 msgid "Get Item Locations"
@@ -43571,7 +43581,7 @@ msgstr "جلب الأصناف من قائمة المواد"
 
 #. source: erpnext
 msgid "Get Items from Material Requests against this Supplier"
-msgstr "الحصول على أصناف من طلبات المواد ضد هذا المورد"
+msgstr "جلب الأصناف من طلبات المواد الخاصة بهذا المورد"
 
 #. source: erpnext
 msgid "Get Items from Product Bundle"
@@ -43707,7 +43717,7 @@ msgstr "احصل على إشعار عندما يفتح المستلم رسالة
 
 #. source: frappe
 msgid "Get notified when an email is received on any of the documents assigned to you."
-msgstr "احصل على إشعار عند استلام بريد إلكتروني على أي من المستندات المعينة لك."
+msgstr "احصل على إشعار عند استلام بريد إلكتروني على أي من المستندات المسندة إليك."
 
 #. source: frappe
 msgid "Get notified when there's a new reply in an email thread you're part of."
@@ -43981,7 +43991,7 @@ msgstr "الهدف"
 
 #. source: hrms
 msgid "Goal Completion (%)"
-msgstr "إنجاز الهدف (٪)"
+msgstr "إنجاز الهدف (%)"
 
 #. source: hrms
 msgid "Goal Score"
@@ -43989,7 +43999,7 @@ msgstr "درجة الهدف"
 
 #. source: hrms
 msgid "Goal Score (%)"
-msgstr "درجة الهدف (٪)"
+msgstr "درجة الهدف (%)"
 
 #. source: hrms
 msgid "Goal Score (weighted)"
@@ -44484,7 +44494,7 @@ msgstr "هامش الربح الإجمالي"
 
 #. source: erpnext
 msgid "Gross Margin %"
-msgstr "هامش الربح الإجمالي ٪"
+msgstr "هامش الربح الإجمالي %"
 
 #. source: erpnext
 #, python-brace-format
@@ -45044,7 +45054,7 @@ msgstr "له أولوية"
 
 #. source: frappe
 msgid "Has Role"
-msgstr "له صلاحية"
+msgstr "له دور"
 
 #. source: erpnext
 msgid "Has Serial No"
@@ -46554,7 +46564,7 @@ msgstr "إذا كان المالك"
 
 #. source: frappe
 msgid "If a Role does not have access at Level 0, then higher levels are meaningless."
-msgstr "إذا لم يكن للدور صلاحية وصول في المستوى 0، فإن المستويات الأعلى لا معنى لها."
+msgstr "إذا لم يكن للدور وصول في المستوى 0، فلا معنى للمستويات الأعلى."
 
 #. source: erpnext
 msgid ""
@@ -46588,7 +46598,9 @@ msgstr "إذا تم تحديده، سيتم تسجيل الرواتب المست
 msgid ""
 "If checked, Rejected Quantity will be included while making Purchase Invoice from "
 "Purchase Receipt."
-msgstr "إذا تم تحديده، سيتم تضمين الكمية المرفوضة عند إنشاء فاتورة شراء من إيصال الشراء."
+msgstr ""
+"إذا تم تحديده، سيتم تضمين الكمية المرفوضة عند إنشاء فاتورة شراء من إشعار استلام "
+"المشتريات."
 
 #. source: erpnext
 msgid "If checked, Stock will be reserved on <b>Submit</b>"
@@ -46698,7 +46710,7 @@ msgid ""
 "Leave unchecked if a Purchase Receipt is created separately."
 msgstr ""
 "عند التحديد، يُحدَّث المخزون؛ وتُنشأ قيود المخزون والمحاسبة معاً. اتركه غير محدد إذا "
-"كان إيصال الشراء يُنشأ بشكل منفصل."
+"كان إشعار استلام المشتريات يُنشأ بشكل منفصل."
 
 #. source: frappe
 msgid "If checked, users will not see the Confirm Access dialog."
@@ -47006,8 +47018,8 @@ msgid ""
 "If enabled, the system will allow negative stock entries for the batch, but this "
 "could calculate the valuation rate incorrectly, so avoid using this option."
 msgstr ""
-"في حالة التفعيل، سيسمح النظام بقيود مخزون سالبة للدفعة، ولكن هذا قد يؤدي إلى حساب "
-"معدل التقييم بشكل غير صحيح، لذا يفضل تجنب هذا الخيار."
+"في حالة التفعيل، سيسمح النظام بقيود مخزون سالبة للدفعة، ولكن هذا قد يؤدي إلى حساب سعر"
+" التقييم بشكل غير صحيح، لذا يفضل تجنب هذا الخيار."
 
 #. source: erpnext
 msgid ""
@@ -47059,7 +47071,9 @@ msgstr ""
 msgid ""
 "If enabled, the system will generate an accounting entry for materials rejected in "
 "the Purchase Receipt."
-msgstr "إذا تم تمكينه، سيقوم النظام بإنشاء قيد محاسبي للمواد المرفوضة في إيصال الشراء."
+msgstr ""
+"إذا تم تمكينه، سيقوم النظام بإنشاء قيد محاسبي للمواد المرفوضة في إشعار استلام "
+"المشتريات."
 
 #. source: erpnext
 msgid ""
@@ -47075,7 +47089,7 @@ msgid ""
 "valuation rate for the batched items and will not consider the individual batch-wise "
 "incoming rate."
 msgstr ""
-"إذا تم تمكينه، سيستخدم النظام طريقة تقييم المتوسط المتحرك لحساب معدل التقييم للأصناف "
+"إذا تم تمكينه، سيستخدم النظام طريقة تقييم المتوسط المتحرك لحساب سعر التقييم للأصناف "
 "المجمعة ولن يأخذ في الاعتبار معدل الدخول الفردي حسب الدفعة."
 
 #. source: hrms
@@ -47484,9 +47498,9 @@ msgid ""
 "overridden for a particular supplier by enabling the 'Allow Purchase Invoice Creation"
 " Without Purchase Receipt' checkbox in the Supplier master."
 msgstr ""
-"إذا تم تكوين هذا الخيار \"نعم\"، سيمنعك ERPNext من إنشاء فاتورة شراء دون إنشاء إيصال "
-"شراء أولاً. يمكن تجاوز هذا التكوين لمورد معين عن طريق تمكين مربع الاختيار \"السماح "
-"بإنشاء فاتورة الشراء بدون إيصال شراء\" في مدير المورد."
+"إذا تم تكوين هذا الخيار \"نعم\"، سيمنعك ERPNext من إنشاء فاتورة شراء دون إنشاء إشعار "
+"استلام مشتريات أولاً. يمكن تجاوز هذا التكوين لمورد معين عن طريق تمكين مربع الاختيار "
+"\"السماح بإنشاء فاتورة الشراء بدون إشعار استلام مشتريات\" في مدير المورد."
 
 #. source: frappe
 msgid "If this was a mistake or you need access again, please reach out to your team."
@@ -47513,7 +47527,7 @@ msgid ""
 "If ticked, the BOM cost will be automatically updated based on Valuation Rate / Price"
 " List Rate / last purchase rate of raw materials."
 msgstr ""
-"إذا تم تحديدها، فسيتم تحديث تكلفة قائمة مكونات الصنف تلقائيًا استنادًا إلى معدل "
+"إذا تم تحديدها، فسيتم تحديث تكلفة قائمة مكونات الصنف تلقائيًا استنادًا إلى سعر "
 "التقييم / سعر قائمة الأسعار / معدل الشراء الأخير للمواد الخام."
 
 #. source: erpnext
@@ -47801,7 +47815,7 @@ msgstr "تجاهل تداخل وقت المستخدم"
 
 #. source: erpnext
 msgid "Ignore Voucher Type filter and Select Vouchers Manually"
-msgstr "تجاهل مرشح نوع السند وحدد السندات يدويًا"
+msgstr "تجاهل عامل تصفية نوع السند وحدد السندات يدويًا"
 
 #. source: erpnext
 msgid "Ignore Workstation Time Overlap"
@@ -47809,7 +47823,7 @@ msgstr "تجاهل تداخل وقت محطة العمل"
 
 #. source: frappe
 msgid "Ignore XSS Filter"
-msgstr "تجاهل فلتر XSS"
+msgstr "تجاهل عامل تصفية XSS"
 
 #. source: frappe
 msgid "Ignore attachments over this size"
@@ -49034,7 +49048,7 @@ msgstr "نوع الدفع غير صحيح"
 
 #. source: erpnext
 msgid "Incorrect Reference Document (Purchase Receipt Item)"
-msgstr "مستند مرجعي غير صحيح (صنف إيصال الشراء)"
+msgstr "مستند مرجعي غير صحيح (صنف إشعار استلام المشتريات)"
 
 #. source: erpnext
 msgid "Incorrect Serial No Valuation"
@@ -50366,7 +50380,7 @@ msgstr "رابط ملف غير صالح"
 
 #. source: frappe
 msgid "Invalid Filter"
-msgstr "فلتر غير صالح"
+msgstr "عامل تصفية غير صالح"
 
 #. source: frappe
 #, python-brace-format
@@ -50391,13 +50405,13 @@ msgid ""
 "Invalid Filters for field {0}. Filters must be a list of filters, where each filter "
 "is a list with four values: doctype, fieldname, operator, and value."
 msgstr ""
-"مرشحات غير صالحة للحقل {0}. يجب أن تكون المرشحات قائمة من المرشحات، كل مرشح منها "
-"قائمة من أربع قيم: نوع المستند، واسم الحقل، والمعامل، والقيمة."
+"عوامل تصفية غير صالحة للحقل {0}. يجب أن تكون عوامل التصفية قائمة من عوامل التصفية، كل"
+" عامل تصفية منها قائمة من أربع قيم: نوع المستند، واسم الحقل، والمعامل، والقيمة."
 
 #. source: frappe
 #, python-brace-format
 msgid "Invalid Filters for field {0}. Filters must be valid JSON."
-msgstr "مرشحات غير صالحة للحقل {0}. يجب أن تكون المرشحات بصيغة JSON صالحة."
+msgstr "عوامل تصفية غير صالحة للحقل {0}. يجب أن تكون عوامل التصفية بصيغة JSON صالحة."
 
 #. source: erpnext
 msgid "Invalid Formula"
@@ -51090,7 +51104,7 @@ msgstr "تعبير شرط غير صالح"
 #. source: frappe
 #, python-brace-format
 msgid "Invalid condition type in nested filters: {0}"
-msgstr "نوع شرط غير صالح في الفلاتر المتداخلة: {0}"
+msgstr "نوع شرط غير صالح في عوامل التصفية المتداخلة: {0}"
 
 #. source: frappe
 msgid "Invalid copied file."
@@ -51241,14 +51255,16 @@ msgstr "عامل تصفية غير صالح"
 #. source: frappe
 #, python-brace-format
 msgid "Invalid filter condition: {0}. Expected a list or tuple."
-msgstr "شرط فلتر غير صالح: {0}. المتوقع قائمة (list) أو صف (tuple)."
+msgstr "شرط عامل تصفية غير صالح: {0}. المتوقع قائمة (list) أو صف (tuple)."
 
 #. source: frappe
 #, python-brace-format
 msgid ""
 "Invalid filter field format: {0}. Use 'fieldname' or "
 "'link_fieldname.target_fieldname'."
-msgstr "تنسيق حقل فلتر غير صالح: {0}. استخدم 'fieldname' أو 'link_fieldname.target_fieldname'."
+msgstr ""
+"تنسيق حقل عامل تصفية غير صالح: {0}. استخدم 'fieldname' أو "
+"'link_fieldname.target_fieldname'."
 
 #. source: erpnext
 msgid "Invalid filter formula. Please check the syntax."
@@ -51257,7 +51273,7 @@ msgstr "صيغة تصفية غير صالحة. يرجى التحقق من الق
 #. source: frappe
 #, python-brace-format
 msgid "Invalid filter: {0}"
-msgstr "مرشح غير صالح: {0}"
+msgstr "عامل تصفية غير صالح: {0}"
 
 #. source: frappe
 #, python-brace-format
@@ -51479,7 +51495,7 @@ msgstr "عامل تصفية ورديات غير صالح: {0}"
 #. source: frappe
 #, python-brace-format
 msgid "Invalid simple filter format: {0}"
-msgstr "تنسيق فلتر بسيط غير صالح: {0}"
+msgstr "تنسيق عامل تصفية بسيط غير صالح: {0}"
 
 #. source: frappe
 #, python-brace-format
@@ -51497,7 +51513,7 @@ msgstr "ترتيب فرز غير صالح"
 #. source: frappe
 #, python-brace-format
 msgid "Invalid start for filter condition: {0}. Expected a list or tuple."
-msgstr "بداية غير صالحة لشرط الفلتر: {0}. المتوقع قائمة أو صف."
+msgstr "بداية غير صالحة لشرط عامل التصفية: {0}. المتوقع قائمة أو صف."
 
 #. source: erpnext
 #, python-brace-format
@@ -51807,7 +51823,7 @@ msgstr "جزء الفاتورة"
 
 #. source: erpnext
 msgid "Invoice Portion (%)"
-msgstr "جزء الفاتورة (٪)"
+msgstr "جزء الفاتورة (%)"
 
 #. source: erpnext
 msgid "Invoice Posting Date"
@@ -51945,7 +51961,7 @@ msgstr "قيد تسوية"
 
 #. source: erpnext
 msgid "Is Advance"
-msgstr "مقدم"
+msgstr "دفعة مقدمة"
 
 #. source: hrms
 msgid "Is Allocated"
@@ -52313,11 +52329,11 @@ msgstr "هل أمر الشراء مطلوب لإنشاء فاتورة الشرا
 
 #. source: erpnext
 msgid "Is Purchase Receipt Required for Purchase Invoice Creation?"
-msgstr "هل إيصال الشراء مطلوب لإنشاء فاتورة الشراء؟"
+msgstr "هل إشعار استلام المشتريات مطلوب لإنشاء فاتورة الشراء؟"
 
 #. source: erpnext
 msgid "Is Purchase Receipt required for Purchase Invoice creation?"
-msgstr "هل إيصال الشراء مطلوب لإنشاء فاتورة الشراء؟"
+msgstr "هل إشعار استلام المشتريات مطلوب لإنشاء فاتورة الشراء؟"
 
 #. source: frappe
 msgid "Is Query Report"
@@ -55062,7 +55078,7 @@ msgstr "صنف تكاليف الشحن"
 
 #. source: erpnext
 msgid "Landed Cost Purchase Receipt"
-msgstr "إيصال شراء تكاليف الشحن"
+msgstr "إشعار استلام مشتريات لتكاليف الشحن"
 
 #. source: erpnext
 msgid "Landed Cost Report"
@@ -57688,7 +57704,7 @@ msgstr "عروض أسعار خاسرة"
 
 #. source: erpnext
 msgid "Lost Quotations %"
-msgstr "عروض الأسعار المفقودة ٪"
+msgstr "عروض الأسعار المفقودة %"
 
 #. source: erpnext
 msgid "Lost Reason"
@@ -57712,7 +57728,7 @@ msgstr "القيمة المفقودة"
 
 #. source: erpnext
 msgid "Lost Value %"
-msgstr "القيمة المفقودة ٪"
+msgstr "القيمة المفقودة %"
 
 #. source: erpnext
 msgid "Lost in this stage"
@@ -58011,7 +58027,7 @@ msgstr "صيانة مطلوبة"
 
 #. source: erpnext
 msgid "Maintenance Role"
-msgstr "صلاحية الصيانة"
+msgstr "دور الصيانة"
 
 #. source: erpnext
 msgid "Maintenance Schedule"
@@ -58034,7 +58050,7 @@ msgstr "لم يتم إنشاء جدول الصيانة لجميع الأصناف
 #. source: erpnext
 #, python-brace-format
 msgid "Maintenance Schedule {0} exists against {1}"
-msgstr "جدول الصيانة {0} موجود ضد {1}"
+msgstr "يوجد جدول الصيانة {0} مقابل {1}"
 
 #. source: erpnext
 msgid "Maintenance Schedules"
@@ -58131,7 +58147,7 @@ msgstr "جعل المرفقات عامة بشكل افتراضي"
 
 #. source: hrms
 msgid "Make Bank Entry"
-msgstr "إنشاء قيد مصرفي"
+msgstr "إنشاء قيد بنكي"
 
 #. source: erpnext
 msgid "Make Depreciation Entry"
@@ -58395,7 +58411,7 @@ msgstr "أمر شراء إلزامي"
 
 #. source: erpnext
 msgid "Mandatory Purchase Receipt"
-msgstr "إيصال الشراء الإلزامي"
+msgstr "إشعار استلام المشتريات الإلزامي"
 
 #. source: erpnext
 msgid "Mandatory Section"
@@ -58463,7 +58479,7 @@ msgstr "تصنيع"
 
 #. source: erpnext
 msgid "Manufacture against Material Request"
-msgstr "تصنيع ضد طلب مواد"
+msgstr "التصنيع مقابل طلب مواد"
 
 #. source: erpnext
 #, python-brace-format
@@ -59248,7 +59264,7 @@ msgstr "الحد الأقصى لعمليات التصدير المجمّع ال�
 
 #. source: erpnext
 msgid "Max Discount (%)"
-msgstr "الحد الأقصى للخصم (٪)"
+msgstr "الحد الأقصى للخصم (%)"
 
 #. source: hrms
 msgid "Max Exemption Amount"
@@ -59338,7 +59354,7 @@ msgstr "يجب أن تكون الفوائد القصوى أكبر من الصف�
 #. source: erpnext
 #, python-brace-format
 msgid "Max discount allowed for item: {0} is {1}%"
-msgstr "الحد الأقصى للخصم المسموح به للصنف: {0} هو {1}٪"
+msgstr "الحد الأقصى للخصم المسموح به للصنف: {0} هو {1}%"
 
 #. source: frappe
 msgid ""
@@ -59537,7 +59553,7 @@ msgstr ""
 #. source: erpnext
 #, python-brace-format
 msgid "Maximum discount for Item {0} is {1}%"
-msgstr "الحد الأقصى للخصم للصنف {0} هو {1}٪"
+msgstr "الحد الأقصى للخصم للصنف {0} هو {1}%"
 
 #. source: hrms
 #, python-brace-format
@@ -59719,15 +59735,15 @@ msgstr "أشير"
 
 #. source: erpnext
 msgid "Mention Valuation Rate in the Item master."
-msgstr "اذكر معدل التقييم في مدير السلعة."
+msgstr "اذكر سعر التقييم في سجل الصنف."
 
 #. source: erpnext
 msgid "Mention if non-standard Receivable account"
-msgstr "اذكر إذا كان حساب القبض غير قياسي"
+msgstr "اذكر إذا كان حساب الذمم المدينة غير قياسي"
 
 #. source: erpnext
 msgid "Mention if non-standard payable account"
-msgstr "أذكر إذا كان الحساب غير القياسي مستحق الدفع"
+msgstr "اذكر إذا كان حساب الذمم الدائنة غير قياسي"
 
 #. source: erpnext
 msgid "Mention if non-standard receivable account applicable"
@@ -60494,7 +60510,7 @@ msgstr "حقول مفقودة"
 
 #. source: erpnext
 msgid "Missing Filters"
-msgstr "فلاتر مفقودة"
+msgstr "عوامل تصفية مفقودة"
 
 #. source: frappe
 msgid "Missing Filters Required"
@@ -61806,7 +61822,7 @@ msgstr "تقرير الدفعات السالبة"
 
 #. source: erpnext
 msgid "Negative Quantity is not allowed"
-msgstr "الكمية السلبية غير مسموح بها"
+msgstr "الكمية السالبة غير مسموح بها"
 
 #. source: erpnext
 msgid "Negative Stock"
@@ -61818,7 +61834,7 @@ msgstr "خطأ في المخزون السالب"
 
 #. source: erpnext
 msgid "Negative Valuation Rate is not allowed"
-msgstr "معدل التقييم السلبي غير مسموح به"
+msgstr "سعر التقييم السالب غير مسموح به"
 
 #. source: frappe
 msgid "Negative Value"
@@ -61838,7 +61854,7 @@ msgstr "حزمة منتجات متداخلة"
 
 #. source: frappe
 msgid "Nested filters must be provided as a list or tuple."
-msgstr "يجب تقديم الفلاتر المتداخلة كقائمة أو صف."
+msgstr "يجب تقديم عوامل التصفية المتداخلة كقائمة أو صف."
 
 #. source: frappe
 msgid "Nested set error. Please contact the Administrator."
@@ -61943,7 +61959,7 @@ msgstr "يجب أن يكون صافي مبلغ الشراء <b>مساوياً</b
 #. source: erpnext
 #, python-brace-format
 msgid "Net Purchase Amount {0} cannot be depreciated over {1} cycles."
-msgstr "لا يمكن استهلاك صافي مبلغ الشراء {0} على مدى {1} دورة."
+msgstr "لا يمكن إهلاك صافي مبلغ الشراء {0} على مدى {1} دورة."
 
 #. source: erpnext
 msgid "Net Purchases"
@@ -62060,7 +62076,7 @@ msgstr "توازن جديد بالعملة الأساسية"
 
 #. source: hrms
 msgid "New Bank Details"
-msgstr "البيانات المصرفية الجديدة"
+msgstr "البيانات البنكية الجديدة"
 
 #. source: erpnext
 msgid "New Batch ID (Optional)"
@@ -62343,7 +62359,7 @@ msgstr "دور جديد"
 
 #. source: frappe
 msgid "New Role Name"
-msgstr "اسم الصلاحية الجديدة"
+msgstr "اسم الدور الجديد"
 
 #. source: erpnext
 msgid "New Rule"
@@ -62407,7 +62423,7 @@ msgstr "إصدار جديد"
 
 #. source: erpnext
 msgid "New Warehouse Name"
-msgstr "اسم المخزن الجديد"
+msgstr "اسم المستودع الجديد"
 
 #. source: frappe
 msgid "New Workflow"
@@ -62733,7 +62749,7 @@ msgstr "العمليات القادمة HTML"
 
 #. source: erpnext
 msgid "Next Depreciation Date"
-msgstr "تاريخ الاستهلاك التالي"
+msgstr "تاريخ الإهلاك التالي"
 
 #. source: frappe
 msgid "Next Document"
@@ -62845,7 +62861,7 @@ msgstr "لم يتم العثور على صف <strong>بيانات الحساب</
 #. source: erpnext
 #, python-brace-format
 msgid "No Account matched these filters: {}"
-msgstr "لا يوجد حساب مطابق لهذه الفلاتر: {}"
+msgstr "لا يوجد حساب مطابق لهذه عوامل التصفية: {}"
 
 #. source: erpnext
 msgid "No Action"
@@ -62913,7 +62929,7 @@ msgstr "لم يتم تحديد إشعار التسليم للزبون {}"
 
 #. source: erpnext
 msgid "No DocTypes in To Delete list. Please generate or import the list before submitting."
-msgstr "لا توجد أنواع مستندات في قائمة الحذف. يرجى إنشاء أو استيراد القائمة قبل الاعتماد."
+msgstr "لا توجد أنواع مستندات في قائمة الحذف. يرجى إنشاء القائمة أو استيرادها قبل الترحيل."
 
 #. source: erpnext
 msgid "No Due Date"
@@ -62968,7 +62984,7 @@ msgstr "لا يوجد وقت متوقع للمقارنة"
 
 #. source: frappe
 msgid "No Filters Set"
-msgstr "لا توجد فلاتر"
+msgstr "لم تُعيَّن عوامل تصفية"
 
 #. source: frappe
 msgid "No Google Calendar Event to sync."
@@ -63127,7 +63143,7 @@ msgstr "لا الأذونات المحددة"
 
 #. source: frappe
 msgid "No Permissions set for this criteria."
-msgstr "لم يحدد ضوابط لهذه المعايير."
+msgstr "لم تُعيَّن أذونات لهذه المعايير."
 
 #. source: frappe
 msgid "No Permitted Charts"
@@ -63187,7 +63203,7 @@ msgstr "لم يتم العثور على نتائج"
 
 #. source: frappe
 msgid "No Role Profiles include this role."
-msgstr "لا توجد ملفات صلاحيات تتضمن هذه الصلاحية."
+msgstr "لا توجد ملفات أدوار تتضمن هذا الدور."
 
 #. source: frappe
 msgid "No Roles Specified"
@@ -63877,7 +63893,7 @@ msgstr "لم يتم العثور على موظفين للمعايير المحد
 
 #. source: hrms
 msgid "No employees found with selected filters and active salary structure"
-msgstr "لم يتم العثور على موظفين مع المرشحات المحددة وهيكل الرواتب النشط"
+msgstr "لم يتم العثور على موظفين مع عوامل التصفية المحددة وهيكل الرواتب النشط"
 
 #. source: erpnext
 msgid "No entries found"
@@ -64797,8 +64813,8 @@ msgid ""
 "No stock ledger entries were created. Please set the quantity or valuation rate for "
 "the items properly and try again."
 msgstr ""
-"لم يتم إنشاء قيود دفتر الأستاذ للمخزون. يرجى تعيين الكمية أو معدل التقييم للأصناف "
-"بشكل صحيح وحاول مرة أخرى."
+"لم يتم إنشاء قيود دفتر الأستاذ للمخزون. يرجى تعيين الكمية أو سعر التقييم للأصناف بشكل"
+" صحيح وحاول مرة أخرى."
 
 #. source: erpnext
 msgid "No stock movements"
@@ -65079,7 +65095,7 @@ msgstr "خالٍ من الألبان"
 
 #. source: frappe
 msgid "Non Negative"
-msgstr "غير سلبي"
+msgstr "غير سالب"
 
 #. source: erpnext
 msgid "Non Profit"
@@ -65627,7 +65643,7 @@ msgstr "غير مسموح بقراءة القيم الافتراضية للشر�
 
 #. source: hrms
 msgid "Not permitted to see this bank account"
-msgstr "غير مسموح لك برؤية هذا الحساب المصرفي"
+msgstr "غير مسموح لك برؤية هذا الحساب البنكي"
 
 #. source: erpnext
 msgid "Not permitted to update Serial No"
@@ -65774,7 +65790,7 @@ msgstr ""
 
 #. source: erpnext
 msgid "Note: Payment Entry will not be created since 'Cash or Bank Account' was not specified"
-msgstr "ملاحظة: لن يتم إنشاء قيد الدفع نظرا لأن \" حساب النقد أو المصرف\" لم يتم تحديده"
+msgstr "ملاحظة: لن يتم إنشاء قيد الدفع نظرا لأن \" حساب النقد أو البنك\" لم يتم تحديده"
 
 #. source: hrms
 msgid "Note: Shift will not be overwritten in existing attendance records"
@@ -67248,7 +67264,7 @@ msgstr "لا يمكن إرسال شكوى الموظف إلا إذا كانت ح
 
 #. source: hrms
 msgid "Only HR can approve or reject a Bank Details Change Request"
-msgstr "لا يمكن إلا للموارد البشرية الموافقة على طلب تغيير البيانات المصرفية أو رفضه"
+msgstr "لا يمكن إلا للموارد البشرية الموافقة على طلب تغيير البيانات البنكية أو رفضه"
 
 #. source: hrms
 msgid "Only HR can approve or reject an Asset Request"
@@ -67427,11 +67443,11 @@ msgstr "ينطبق فقط على المدفوعات العادية"
 
 #. source: hrms
 msgid "Only bank details and asset requests can be approved or rejected here"
-msgstr "لا يمكن هنا الموافقة أو الرفض إلا على طلبات البيانات المصرفية والأصول"
+msgstr "لا يمكن هنا الموافقة أو الرفض إلا على طلبات البيانات البنكية والأصول"
 
 #. source: hrms
 msgid "Only bank details and asset requests can be withdrawn here"
-msgstr "لا يمكن هنا سحب سوى طلبات البيانات المصرفية والأصول"
+msgstr "لا يمكن هنا سحب سوى طلبات البيانات البنكية والأصول"
 
 #. source: frappe
 msgid "Only change this if you want to use other S3 compatible object storage backends."
@@ -67678,7 +67694,7 @@ msgstr ""
 #. source: hrms
 #, python-brace-format
 msgid "Only users with the {0} role can create backdated leave applications"
-msgstr "يمكن فقط للمستخدمين الذين لديهم دور {0} إنشاء تطبيقات إجازة متأخرة"
+msgstr "لا يمكن إنشاء طلبات إجازة بأثر رجعي إلا للمستخدمين الذين لديهم الدور {0}"
 
 #. source: erpnext
 #, python-brace-format
@@ -67698,7 +67714,7 @@ msgstr ""
 
 #. source: erpnext
 msgid "Only works for Purchase Receipt, Purchase Invoice and Stock Entry"
-msgstr "يعمل فقط مع إيصال الشراء وفاتورة الشراء وقيد المخزون"
+msgstr "يعمل فقط مع إشعار استلام المشتريات وفاتورة الشراء وقيد المخزون"
 
 #. source: erpnext
 msgid ""
@@ -68255,7 +68271,7 @@ msgstr "فتح السيرة الذاتية في تبويب جديد"
 
 #. source: frappe
 msgid "Open Role Permissions Manager"
-msgstr "فتح مدير أذونات الصلاحيات"
+msgstr "فتح مدير أذونات الأدوار"
 
 #. source: hrms
 msgid "Open Salary Register"
@@ -69274,7 +69290,7 @@ msgstr "اختياري. لا تعمل الخطوة إلا إذا كان هذا �
 
 #. source: erpnext
 msgid "Optional. This setting will be used to filter in various transactions."
-msgstr "اختياري. سيتم استخدام هذا الإعداد لفلترت المعاملات المختلفة."
+msgstr "اختياري. سيُستخدم هذا الإعداد للتصفية في المعاملات المختلفة."
 
 #. source: erpnext
 msgid "Optional. Used with Financial Report Template"
@@ -69842,16 +69858,16 @@ msgstr "تخصيص زائد"
 
 #. source: erpnext
 msgid "Over Billing Allowance (%)"
-msgstr "بدل الفوترة الزائدة (٪)"
+msgstr "بدل الفوترة الزائدة (%)"
 
 #. source: erpnext
 #, python-brace-format
 msgid "Over Billing Allowance exceeded for Purchase Receipt Item {0} ({1}) by {2}%"
-msgstr "تم تجاوز بدل الفوترة الزائدة لصنف إيصال الشراء {0} ({1}) بنسبة {2}٪"
+msgstr "تم تجاوز بدل الفوترة الزائدة لصنف إشعار استلام المشتريات {0} ({1}) بنسبة {2}%"
 
 #. source: erpnext
 msgid "Over Delivery/Receipt Allowance (%)"
-msgstr "بدل التسليم/الاستلام الزائد (٪)"
+msgstr "بدل التسليم/الاستلام الزائد (%)"
 
 #. source: erpnext
 msgid "Over Order Allowance (%)"
@@ -69880,7 +69896,7 @@ msgstr "بدل النقل الزائد"
 
 #. source: erpnext
 msgid "Over Transfer Allowance (%)"
-msgstr "بدل النقل الزائد (٪)"
+msgstr "بدل النقل الزائد (%)"
 
 #. source: erpnext
 msgid "Over Withheld"
@@ -71386,7 +71402,7 @@ msgstr "تم التسليم جزئيًا"
 
 #. source: erpnext
 msgid "Partially Depreciated"
-msgstr "مستهلك جزئيًا"
+msgstr "مُهلَك جزئيًا"
 
 #. source: frappe
 msgid "Partially Failed"
@@ -72011,11 +72027,11 @@ msgstr "ادفع لمورّدك"
 
 #. source: erpnext
 msgid "Payable"
-msgstr "واجب الدفع"
+msgstr "ذمم دائنة"
 
 #. source: erpnext
 msgid "Payable Account"
-msgstr "حساب الدائنين"
+msgstr "حساب الذمم الدائنة"
 
 #. source: hrms
 msgid "Payable Account is mandatory to submit an Expense Claim"
@@ -72606,7 +72622,7 @@ msgstr "رقم الرواتب"
 
 #. source: erpnext
 msgid "Payroll Payable"
-msgstr "رواتب واجبة الدفع"
+msgstr "رواتب مستحقة الدفع"
 
 #. source: hrms
 msgid "Payroll Payable Account"
@@ -72674,7 +72690,7 @@ msgstr "نظرة خاطفة بنقاط توقف (اسحب المقبض بين ا
 
 #. source: erpnext
 msgid "Pegged Against"
-msgstr "مُثبّت ضد"
+msgstr "مربوط بـ"
 
 #. source: erpnext
 msgid "Pegged Currencies"
@@ -72896,7 +72912,7 @@ msgstr "النسبة المئوية"
 
 #. source: erpnext
 msgid "Percentage (%)"
-msgstr "النسبة المئوية (٪)"
+msgstr "النسبة المئوية (%)"
 
 #. source: erpnext
 msgid "Percentage Allocation"
@@ -72904,7 +72920,7 @@ msgstr "نسبة توزيع"
 
 #. source: erpnext
 msgid "Percentage Allocation should be equal to 100%"
-msgstr "يجب أن يكون تخصيص النسبة المئوية مساويًا لـ 100٪"
+msgstr "يجب أن يكون تخصيص النسبة المئوية مساويًا لـ 100%"
 
 #. source: erpnext
 msgid ""
@@ -72937,7 +72953,7 @@ msgid ""
 "allowed to transfer 110 units."
 msgstr ""
 "النسبة المئوية المسموح لك بنقلها أكثر من الكمية المطلوبة. على سبيل المثال: إذا طلبت "
-"100 وحدة. وكان بدل السماح الخاص بك هو 10٪، فيُسمح لك بنقل 110 وحدات."
+"100 وحدة. وكان بدل السماح الخاص بك هو 10%، فيُسمح لك بنقل 110 وحدات."
 
 #. source: erpnext
 msgid "Perception Analysis"
@@ -73812,7 +73828,7 @@ msgstr "اختر سجلًا في شريط الأدوات أعلاه لمعاين
 
 #. source: hrms
 msgid "Pick a role profile, or keep the current roles"
-msgstr "اختر ملف صلاحيات، أو أبقِ على الأدوار الحالية"
+msgstr "اختر ملف أدوار، أو أبقِ على الأدوار الحالية"
 
 #. source: frappe
 msgid "Pick a source table"
@@ -74597,7 +74613,7 @@ msgstr ""
 #. source: frappe
 #, python-brace-format
 msgid "Please check the filter values set for Dashboard Chart: {}"
-msgstr "يرجى التحقق من قيم المرشح المحددة لمخطط لوحة المعلومات: {}"
+msgstr "يرجى التحقق من قيم عامل التصفية المحددة لمخطط لوحة المعلومات: {}"
 
 #. source: frappe
 #, python-brace-format
@@ -74904,7 +74920,7 @@ msgstr "يرجى التأكد من أن الحساب {} هو حساب ميزان
 #. source: erpnext
 #, python-brace-format
 msgid "Please ensure {} account {} is a Receivable account."
-msgstr "يرجى التأكد من أن الحساب {} {} هو حساب مستحق القبض."
+msgstr "يرجى التأكد من أن الحساب {} {} حساب ذمم مدينة."
 
 #. source: erpnext
 #, python-brace-format
@@ -74927,7 +74943,7 @@ msgstr "الرجاء إدخال الحساب لمبلغ التغيير"
 
 #. source: erpnext
 msgid "Please enter Approving Role or Approving User"
-msgstr "الرجاء إدخال صلاحية المخول بالتصديق أو المستخدم المخول بالتصديق"
+msgstr "يرجى إدخال الدور المعتمِد أو المستخدم المعتمِد"
 
 #. source: frappe
 msgid "Please enter Authorize URL"
@@ -75000,7 +75016,7 @@ msgstr "الرجاء إدخال صنف الإنتاج أولا"
 
 #. source: erpnext
 msgid "Please enter Purchase Receipt first"
-msgstr "الرجاء إدخال إيصال الشراء أولا"
+msgstr "الرجاء إدخال إشعار استلام المشتريات أولا"
 
 #. source: erpnext
 msgid "Please enter Receipt Document"
@@ -75404,7 +75420,7 @@ msgstr "يرجى حفظ أمر المبيعات قبل إضافة جدول تس�
 
 #. source: frappe
 msgid "Please save the document before assignment"
-msgstr "الرجاء حفظ المستند قبل التعيين"
+msgstr "يرجى حفظ المستند قبل الإسناد"
 
 #. source: erpnext
 msgid "Please save the document before creating or updating the Print Format."
@@ -75657,7 +75673,7 @@ msgstr "يرجى اختيار إشعار التسليم"
 
 #. source: frappe
 msgid "Please select a DocType in options before setting filters"
-msgstr "يرجى تحديد نوع مستند في الخيارات قبل ضبط الفلاتر"
+msgstr "يرجى تحديد نوع مستند في الخيارات قبل ضبط عوامل التصفية"
 
 #. source: frappe
 msgid "Please select a Document Type first"
@@ -75798,7 +75814,7 @@ msgstr "يرجى تحديد ملف CSV ساري المفعول مع البيان
 
 #. source: frappe
 msgid "Please select a valid date filter"
-msgstr "الرجاء تحديد مرشح تاريخ صالح"
+msgstr "الرجاء تحديد عامل تصفية تاريخ صالح"
 
 #. source: erpnext
 msgid "Please select a valid document type."
@@ -75852,7 +75868,7 @@ msgstr "يرجى تحديد موظف واحد على الأقل لتنفيذ ه�
 
 #. source: erpnext
 msgid "Please select at least one filter: Item Code, Batch, or Serial No."
-msgstr "يرجى تحديد فلتر واحد على الأقل: رمز الصنف، أو رقم الدفعة، أو الرقم التسلسلي."
+msgstr "يرجى تحديد عامل تصفية واحد على الأقل: رمز الصنف، أو رقم الدفعة، أو الرقم التسلسلي."
 
 #. source: erpnext
 msgid "Please select at least one item to continue"
@@ -75919,7 +75935,7 @@ msgstr "يرجى اختيار التواريخ لعرض كشف التسوية ا
 msgid ""
 "Please select either the Item or Warehouse or Warehouse Type filter to generate the "
 "report."
-msgstr "يرجى تحديد مرشح الصنف أو المستودع أو نوع المستودع لإنشاء التقرير."
+msgstr "يرجى تحديد عامل تصفية الصنف أو المستودع أو نوع المستودع لإنشاء التقرير."
 
 #. source: hrms
 msgid "Please select employee first"
@@ -76020,7 +76036,7 @@ msgstr "يرجى تحديد الموظفين الذين تريد تسجيل حض
 
 #. source: erpnext
 msgid "Please select the required filters"
-msgstr "يرجى تحديد المرشحات المطلوبة"
+msgstr "يرجى تحديد عوامل التصفية المطلوبة"
 
 #. source: hrms
 msgid "Please select the salary slips to email"
@@ -76267,7 +76283,7 @@ msgstr "يرجى تعيين مركز تكلفة للأصل أو تعيين مر�
 #. source: hrms
 #, python-brace-format
 msgid "Please set a Default Bank/Cash Account in the Company {0}"
-msgstr "يرجى تعيين حساب مصرفي/نقدي افتراضي في الشركة {0}"
+msgstr "يرجى تعيين حساب بنكي/نقدي افتراضي في الشركة {0}"
 
 #. source: hrms
 msgid "Please set a Default Cash Account in Company defaults"
@@ -76328,7 +76344,7 @@ msgstr "يرجى تعيين ربط طابعة لتنسيق الطباعة هذا
 #. source: hrms
 #, python-brace-format
 msgid "Please set a {0} on this document, or a Default Bank/Cash Account in the Company {1}"
-msgstr "يرجى تعيين {0} في هذا المستند، أو حساب مصرفي/نقدي افتراضي في الشركة {1}"
+msgstr "يرجى تعيين {0} في هذا المستند، أو حساب بنكي/نقدي افتراضي في الشركة {1}"
 
 #. source: hrms
 #, python-brace-format
@@ -76394,7 +76410,7 @@ msgstr "يرجى تعيين حساب النقد أو البنك الافتراض
 #. source: erpnext
 #, python-brace-format
 msgid "Please set default Cash or Bank account in Mode of Payment {}"
-msgstr "الرجاء تعيين حساب نقدي أو مصرفي افتراضي في طريقة الدفع {}"
+msgstr "الرجاء تعيين حساب نقدي أو بنكي افتراضي في طريقة الدفع {}"
 
 #. source: erpnext
 #, python-brace-format
@@ -76404,7 +76420,7 @@ msgstr "يرجى تعيين الحساب النقدي أو البنكي الاف
 #. source: erpnext
 #, python-brace-format
 msgid "Please set default Cash or Bank account in Mode of Payments {}"
-msgstr "الرجاء تعيين حساب نقدي أو مصرفي افتراضي في طريقة الدفع {}"
+msgstr "الرجاء تعيين حساب نقدي أو بنكي افتراضي في طريقة الدفع {}"
 
 #. source: erpnext
 #, python-brace-format
@@ -76470,11 +76486,11 @@ msgstr "يرجى تعيين الحقول المراد جلبها لمصدر ال
 
 #. source: erpnext
 msgid "Please set filter based on Item or Warehouse"
-msgstr "يرجى ضبط الفلتر على أساس الصنف أو المخزن"
+msgstr "يرجى تعيين عامل التصفية حسب الصنف أو المستودع"
 
 #. source: frappe
 msgid "Please set filters"
-msgstr "يرجى تعيين المرشحات"
+msgstr "يرجى تعيين عوامل التصفية"
 
 #. source: frappe
 #, python-brace-format
@@ -78208,7 +78224,7 @@ msgstr "الاحتمالية"
 
 #. source: erpnext
 msgid "Probability (%)"
-msgstr "الاحتمالية (٪)"
+msgstr "الاحتمالية (%)"
 
 #. source: hrms
 msgid "Probation"
@@ -78776,7 +78792,7 @@ msgstr "يجب أن تكون نسبة الإنجاز للمهمة بين 0 و100
 
 #. source: erpnext
 msgid "Progress (%)"
-msgstr "التقدم (٪)"
+msgstr "التقدم (%)"
 
 #. source: frappe
 msgid "Progress summary"
@@ -79587,7 +79603,7 @@ msgstr "إشعار استلام مشتريات"
 
 #. source: erpnext
 msgid "Purchase Receipt (Draft) will be auto-created on submission of Subcontracting Receipt."
-msgstr "سيتم إنشاء إيصال الشراء (مسودة) تلقائيًا عند ترحيل إيصال التعاقد من الباطن."
+msgstr "سيتم إنشاء إشعار استلام المشتريات (مسودة) تلقائيًا عند ترحيل إيصال التعاقد من الباطن."
 
 #. source: erpnext
 msgid "Purchase Receipt Detail"
@@ -79607,7 +79623,7 @@ msgstr "لا شراء استلام"
 
 #. source: erpnext
 msgid "Purchase Receipt Required"
-msgstr "إيصال استلام المشتريات مطلوب"
+msgstr "إشعار استلام المشتريات مطلوب"
 
 #. source: erpnext
 msgid "Purchase Receipt Required for Purchase Invoice Creation"
@@ -79621,7 +79637,7 @@ msgstr "إشعار استلام المشتريات مطلوب للصنف {0}"
 #. source: erpnext
 #, python-brace-format
 msgid "Purchase Receipt Required for item {}"
-msgstr "إيصال الشراء مطلوب للصنف {}"
+msgstr "إشعار استلام المشتريات مطلوب للصنف {}"
 
 #. source: erpnext
 msgid "Purchase Receipt Trends"
@@ -79637,12 +79653,12 @@ msgstr "لا يحتوي إشعار استلام المشتريات على أي �
 
 #. source: erpnext
 msgid "Purchase Receipt doesn't have any Item for which Retain Sample is enabled."
-msgstr "لا يحتوي إيصال الشراء على أي صنف تم تمكين الاحتفاظ عينة به."
+msgstr "لا يحتوي إشعار استلام المشتريات على أي صنف تم تمكين الاحتفاظ عينة به."
 
 #. source: erpnext
 #, python-brace-format
 msgid "Purchase Receipt {0} created."
-msgstr "تم إنشاء إيصال الشراء {0}."
+msgstr "تم إنشاء إشعار استلام المشتريات {0}."
 
 #. source: erpnext
 #, python-brace-format
@@ -79657,7 +79673,7 @@ msgstr "إشعار استلام المشتريات {0} مُغلق ولا يمك�
 #. source: erpnext
 #, python-brace-format
 msgid "Purchase Receipt {0} is not submitted"
-msgstr "إيصال استلام المشتريات {0} لم يتم ترحيله"
+msgstr "إشعار استلام المشتريات {0} لم يتم ترحيله"
 
 #. source: erpnext
 msgid "Purchase Register"
@@ -81027,15 +81043,15 @@ msgstr "لا يمكن تغيير سعر أصناف '{}'"
 
 #. source: erpnext
 msgid "Rate of Depreciation"
-msgstr "معدل الاستهلاك"
+msgstr "معدل الإهلاك"
 
 #. source: erpnext
 msgid "Rate of Depreciation (%)"
-msgstr "معدل الاستهلاك (%)"
+msgstr "معدل الإهلاك (%)"
 
 #. source: erpnext
 msgid "Rate of Interest (%) Yearly"
-msgstr "معدل الفائدة (٪) سنويًا"
+msgstr "معدل الفائدة (%) سنويًا"
 
 #. source: erpnext
 msgid "Rate of Stock UOM"
@@ -81694,15 +81710,15 @@ msgstr "لا يمكن إرسال الإيصالات بالبريد الإلكت�
 
 #. source: erpnext
 msgid "Receivable"
-msgstr "مستحق"
+msgstr "ذمم مدينة"
 
 #. source: erpnext
 msgid "Receivable / Payable Account"
-msgstr "القبض / حساب الدائنة"
+msgstr "حساب الذمم المدينة / الدائنة"
 
 #. source: erpnext
 msgid "Receivable Account"
-msgstr "حساب مدين"
+msgstr "حساب الذمم المدينة"
 
 #. source: erpnext
 msgid "Receivable/Payable Account"
@@ -82496,7 +82512,7 @@ msgstr "رقم المرجع وتاريخه مطلوبان ل {0}"
 
 #. source: erpnext
 msgid "Reference No and Reference Date is mandatory for Bank transaction"
-msgstr "رقم المرجع و تاريخ المرجع إلزامي للمعاملة المصرفية"
+msgstr "رقم المرجع و تاريخ المرجع إلزامي للمعاملة البنكية"
 
 #. source: erpnext
 msgid "Reference No is mandatory if you entered Reference Date"
@@ -83312,7 +83328,7 @@ msgstr "الأيقونات المحذوفة"
 
 #. source: frappe
 msgid "Removed Roles"
-msgstr "الصلاحيات المُزالة"
+msgstr "الأدوار المُزالة"
 
 #. source: frappe
 msgid "Removed from agent memory."
@@ -83648,11 +83664,11 @@ msgstr "تكرار"
 
 #. source: frappe
 msgid "Replicate Role"
-msgstr "استنساخ الصلاحية"
+msgstr "استنساخ الدور"
 
 #. source: frappe
 msgid "Replicating Role..."
-msgstr "جارٍ استنساخ الصلاحية..."
+msgstr "جارٍ استنساخ الدور..."
 
 #. source: frappe
 msgid "Replicating..."
@@ -83738,7 +83754,7 @@ msgstr "عامل تصفية التقرير"
 
 #. source: frappe
 msgid "Report Filters"
-msgstr "مرشحات تقرير"
+msgstr "عوامل تصفية تقرير"
 
 #. source: frappe
 msgid "Report Hide"
@@ -83828,7 +83844,7 @@ msgstr "فشل إنشاء التقرير {0}"
 
 #. source: frappe
 msgid "Report has no data, please modify the filters or change the Report Name"
-msgstr "لا يحتوي التقرير على بيانات، يرجى تعديل الفلاتر أو تغيير اسم التقرير"
+msgstr "لا يحتوي التقرير على بيانات، يرجى تعديل عوامل التصفية أو تغيير اسم التقرير"
 
 #. source: frappe
 msgid "Report has no numeric fields, please change the Report Name"
@@ -85065,7 +85081,7 @@ msgstr "استعادة الأصل"
 
 #. source: frappe
 msgid "Restore Original Permissions"
-msgstr "استعادة ضوابط الأصل"
+msgstr "استعادة الأذونات الأصلية"
 
 #. source: frappe
 msgid "Restore Workspace"
@@ -85205,7 +85221,7 @@ msgstr "حقل معاينة النتيجة"
 
 #. source: erpnext
 msgid "Result Route Field"
-msgstr "النتيجة مجال التوجيه"
+msgstr "حقل مسار النتيجة"
 
 #. source: erpnext
 msgid "Result Title Field"
@@ -85395,11 +85411,11 @@ msgstr "مرتجع مقابل صنف معبأ"
 
 #. source: erpnext
 msgid "Return Against Purchase Invoice"
-msgstr "العودة ضد شراء فاتورة"
+msgstr "مرتجع مقابل فاتورة الشراء"
 
 #. source: erpnext
 msgid "Return Against Purchase Receipt"
-msgstr "العودة ضد شراء إيصال"
+msgstr "مرتجع مقابل إشعار استلام المشتريات"
 
 #. source: erpnext
 msgid "Return Against Subcontracting Receipt"
@@ -85882,7 +85898,7 @@ msgstr "قضيب"
 
 #. source: frappe
 msgid "Role"
-msgstr "صلاحية"
+msgstr "دور"
 
 #. source: hrms
 msgid "Role & Joining"
@@ -85906,7 +85922,7 @@ msgstr "الدور المسموح له بإقفال الدفاتر وإجراء 
 
 #. source: hrms
 msgid "Role Allowed to Create Backdated Leave Application"
-msgstr "الدور المسموح به لإنشاء تطبيق إجازة Backdated"
+msgstr "الدور المسموح له بإنشاء طلب إجازة بأثر رجعي"
 
 #. source: erpnext
 msgid "Role Allowed to Create/Edit Back-dated Transactions"
@@ -85934,7 +85950,7 @@ msgstr "الدور المسموح له بالفوترة الزائدة "
 
 #. source: frappe
 msgid "Role Managed by Role Profile"
-msgstr "صلاحية يديرها ملف صلاحيات"
+msgstr "دور يديره ملف أدوار"
 
 #. source: frappe
 msgid "Role Name"
@@ -85942,36 +85958,36 @@ msgstr "اسم الدور"
 
 #. source: frappe
 msgid "Role Permission for Page and Report"
-msgstr "إذن صلاحية لصفحة وتقرير"
+msgstr "أذونات الأدوار للصفحات والتقارير"
 
 #. source: frappe
 msgid "Role Permissions"
-msgstr "أذونات الصلاحيات"
+msgstr "أذونات الأدوار"
 
 #. source: frappe
 msgid "Role Permissions Activity Log"
-msgstr "سجل نشاط صلاحيات الأدوار"
+msgstr "سجل نشاط أذونات الأدوار"
 
 #. source: frappe
 msgid "Role Permissions Manager"
-msgstr "مدير أذونات الصلاحيات"
+msgstr "مدير أذونات الأدوار"
 
 #. source: frappe
 msgctxt "Button in list view menu"
 msgid "Role Permissions Manager"
-msgstr "مدير ضوابط الصلاحيات"
+msgstr "مدير أذونات الأدوار"
 
 #. source: frappe
 msgid "Role Profile"
-msgstr "ملف صلاحيات"
+msgstr "ملف الأدوار"
 
 #. source: frappe
 msgid "Role Profiles"
-msgstr "ملفات صلاحيات"
+msgstr "ملفات الأدوار"
 
 #. source: frappe
 msgid "Role Profiles that include this role."
-msgstr "ملفات الصلاحيات التي تتضمن هذه الصلاحية."
+msgstr "ملفات الأدوار التي تتضمن هذا الدور."
 
 #. source: frappe
 msgid "Role Replication"
@@ -86003,7 +86019,7 @@ msgstr "الدور المسموح له بتجاوز إجراء الإيقاف"
 
 #. source: frappe
 msgid "Role and Level"
-msgstr "مستوى الصلاحية"
+msgstr "الدور والمستوى"
 
 #. source: frappe
 #, python-brace-format
@@ -86017,7 +86033,7 @@ msgstr "تم تعيين الدور حسب نوع المستخدم {0}"
 
 #. source: hrms
 msgid "Role profiles replace all of the user's roles"
-msgstr "ملفات الصلاحيات تستبدل جميع أدوار المستخدم"
+msgstr "ملفات الأدوار تستبدل جميع أدوار المستخدم"
 
 #. source: frappe
 #, python-brace-format
@@ -86026,7 +86042,7 @@ msgstr "تمت إضافة إزالة الأدوار لـ {0} من المستخد
 
 #. source: erpnext
 msgid "Role to Notify on Depreciation Failure"
-msgstr "دور الإبلاغ عن فشل الاستهلاك"
+msgstr "الدور الذي يُبلَّغ عند فشل الإهلاك"
 
 #. source: hrms
 msgid "Role, pay, leave, probation and notice print from this offer."
@@ -86034,7 +86050,7 @@ msgstr "تُطبع المسمى الوظيفي والراتب والإجازات
 
 #. source: frappe
 msgid "Roles"
-msgstr "صلاحيات"
+msgstr "الأدوار"
 
 #. source: frappe
 msgid "Roles & Permissions"
@@ -86046,7 +86062,7 @@ msgstr "الأدوار المسموح لها بتعيين وتعديل قيود 
 
 #. source: frappe
 msgid "Roles Assigned"
-msgstr "الصلاحيات المسندة"
+msgstr "الأدوار المسندة"
 
 #. source: frappe
 msgid "Roles HTML"
@@ -86062,7 +86078,7 @@ msgstr "يمكن تعيين الأدوار للمستخدمين من صفحة ا
 
 #. source: frappe
 msgid "Roles granted access on top of the app-shipped roles."
-msgstr "صلاحيات مُنح لها الوصول إضافةً إلى الصلاحيات المُضمَّنة مع التطبيق."
+msgstr "أدوار مُنحت الوصول إضافةً إلى الأدوار المُضمَّنة مع التطبيق."
 
 #. source: frappe
 msgid "Roles must be a list of string identifiers."
@@ -86354,7 +86370,7 @@ msgstr "الصف رقم {0}"
 #. source: erpnext
 #, python-brace-format
 msgid "Row #{0} (Payment Table): Amount must be negative"
-msgstr "الصف # {0} (جدول الدفع): يجب أن يكون المبلغ سلبيًا"
+msgstr "الصف #{0} (جدول الدفع): يجب أن يكون المبلغ سالبًا"
 
 #. source: erpnext
 #, python-brace-format
@@ -86706,7 +86722,7 @@ msgstr "الصف #{0}: لا يمكن حذف الصنف {1} لأن له فاتو�
 #. source: erpnext
 #, python-brace-format
 msgid "Row #{0}: Cannot delete item {1} which has work order assigned to it."
-msgstr "الصف # {0}: لا يمكن حذف الصنف {1} الذي تم تعيين ترتيب العمل إليه."
+msgstr "الصف #{0}: لا يمكن حذف الصنف {1} المرتبط به أمر عمل."
 
 #. source: erpnext
 #, python-brace-format
@@ -87153,7 +87169,7 @@ msgstr "الصف رقم {0}: بالنسبة لـ {1}، يمكنك تحديد م�
 #. source: erpnext
 #, python-brace-format
 msgid "Row #{0}: Frequency of Depreciation must be greater than zero"
-msgstr "الصف #{0}: يجب أن يكون معدل الاستهلاك أكبر من الصفر"
+msgstr "الصف #{0}: يجب أن يكون تكرار الإهلاك أكبر من صفر"
 
 #. source: erpnext
 #, python-brace-format
@@ -88260,7 +88276,7 @@ msgstr ""
 #. source: erpnext
 #, python-brace-format
 msgid "Row #{0}: Total Number of Depreciations must be greater than zero"
-msgstr "الصف #{0}: يجب أن يكون إجمالي عدد الاستهلاكات أكبر من الصفر"
+msgstr "الصف #{0}: يجب أن يكون إجمالي عدد الإهلاكات أكبر من الصفر"
 
 #. source: erpnext
 #, python-brace-format
@@ -88360,7 +88376,7 @@ msgid ""
 " is intended solely for performing opening entries."
 msgstr ""
 "الصف رقم {0}: لا يمكنك استخدام بُعد المخزون '{1}' في تسوية المخزون لتعديل الكمية أو "
-"معدل التقييم. تسوية المخزون بأبعاد المخزون مخصصة فقط لإجراء قيود افتتاحية."
+"سعر التقييم. تسوية المخزون بأبعاد المخزون مخصصة فقط لإجراء قيود افتتاحية."
 
 #. source: erpnext
 #, python-brace-format
@@ -88622,7 +88638,7 @@ msgstr ""
 msgid ""
 "Row #{idx}: Item rate has been updated as per valuation rate since its an internal "
 "stock transfer."
-msgstr "الصف رقم #{idx}: تم تحديث سعر الصنف حسب معدل التقييم لأنه تحويل مخزون داخلي."
+msgstr "الصف رقم #{idx}: تم تحديث سعر الصنف حسب سعر التقييم لأنه تحويل مخزون داخلي."
 
 #. source: erpnext
 #, python-brace-format
@@ -88688,7 +88704,7 @@ msgstr "الصف رقم {}: فاتورة نقاط البيع {} كانت {}"
 #. source: erpnext
 #, python-brace-format
 msgid "Row #{}: POS Invoice {} is not against customer {}"
-msgstr "الصف رقم {}: فاتورة نقاط البيع {} ليست ضد الزبون {}"
+msgstr "الصف #{}: فاتورة نقطة البيع {} ليست مقابل الزبون {}"
 
 #. source: erpnext
 #, python-brace-format
@@ -88703,7 +88719,7 @@ msgstr "الصف رقم {}: معرّف الطرف مطلوب"
 #. source: erpnext
 #, python-brace-format
 msgid "Row #{}: Please assign task to a member."
-msgstr "الصف رقم #{}: يرجى تعيين المهمة لعضو."
+msgstr "الصف #{}: يرجى إسناد المهمة إلى عضو."
 
 #. source: erpnext
 #, python-brace-format
@@ -88937,7 +88953,7 @@ msgstr "الصف {0}: الحساب {1} مكرر. استخدم اسمًا أو ر
 #. source: erpnext
 #, python-brace-format
 msgid "Row {0}: Account {1} must be a ledger account of type Bank, Cash or Receivable."
-msgstr "الصف {0}: يجب أن يكون الحساب {1} حساب دفتر أستاذ من نوع مصرف أو نقد أو مستحق."
+msgstr "الصف {0}: يجب أن يكون الحساب {1} حساب دفتر أستاذ من نوع بنك أو نقد أو مستحق."
 
 #. source: erpnext
 #, python-brace-format
@@ -88966,12 +88982,12 @@ msgstr "الصف {0}: نوع النشاط {1} معطّل"
 #. source: erpnext
 #, python-brace-format
 msgid "Row {0}: Advance against Customer must be credit"
-msgstr "الصف {0}: الدفعة المقدمة مقابل الزبائن يجب أن تكون دائن"
+msgstr "الصف {0}: يجب أن تكون الدفعة المقدمة من الزبون دائنة"
 
 #. source: erpnext
 #, python-brace-format
 msgid "Row {0}: Advance against Supplier must be debit"
-msgstr "الصف {0}:المورد المقابل المتقدم يجب أن يكون مدين"
+msgstr "الصف {0}: يجب أن تكون الدفعة المقدمة للمورد مدينة"
 
 #. source: erpnext
 #, python-brace-format
@@ -89149,7 +89165,7 @@ msgid ""
 "in Purchase Receipt {2}"
 msgstr ""
 "الصف {0}: تم تغيير رأس المصروف إلى {1} لأنه تم تسجيل المصروف مقابل هذا الحساب في "
-"إيصال استلام المشتريات {2}"
+"إشعار استلام المشتريات {2}"
 
 #. source: erpnext
 #, python-brace-format
@@ -89226,7 +89242,7 @@ msgstr "الصف {0}: تم تحديث قالب ضريبة الصنف حسب ال
 msgid ""
 "Row {0}: Item rate has been updated as per valuation rate since its an internal stock"
 " transfer"
-msgstr "الصف {0}: تم تحديث سعر الصنف حسب معدل التقييم لأنه تحويل مخزون داخلي"
+msgstr "الصف {0}: تم تحديث سعر الصنف حسب سعر التقييم لأنه تحويل مخزون داخلي"
 
 #. source: erpnext
 #, python-brace-format
@@ -89332,7 +89348,7 @@ msgstr "الصف {0}: شرط الدفع إلزامي"
 #. source: erpnext
 #, python-brace-format
 msgid "Row {0}: Payment against Sales/Purchase Order should always be marked as advance"
-msgstr "الصف {0}: الدفع لطلب الشراء/البيع يجب أن يكون دائما معلم كمتقدم"
+msgstr "الصف {0}: يجب دائمًا تحديد الدفع مقابل أمر البيع/الشراء كدفعة مقدمة"
 
 #. source: erpnext
 #, python-brace-format
@@ -90671,7 +90687,7 @@ msgstr ""
 
 #. source: hrms
 msgid "Salary and bank"
-msgstr "الراتب والمصرف"
+msgstr "الراتب والبنك"
 
 #. source: hrms
 msgid "Salary breakup based on Earning and Deduction."
@@ -90779,7 +90795,7 @@ msgstr "فاتورة المبيعات (المستحقة)"
 
 #. source: erpnext
 msgid "Sales Invoice Advance"
-msgstr "فاتورة مبيعات المقدمة"
+msgstr "دفعة مقدمة لفاتورة المبيعات"
 
 #. source: erpnext
 msgid "Sales Invoice Item"
@@ -90963,7 +90979,7 @@ msgstr "أمر البيع {0} غير متاح للإنتاج"
 #. source: erpnext
 #, python-brace-format
 msgid "Sales Order {0} is not submitted"
-msgstr "لا يتم اعتماد أمر التوريد {0}"
+msgstr "أمر البيع {0} غير مُرحَّل"
 
 #. source: erpnext
 #, python-brace-format
@@ -91437,7 +91453,7 @@ msgstr "فشل الحفظ"
 
 #. source: frappe
 msgid "Save filters"
-msgstr "حفظ المرشحات"
+msgstr "حفظ عوامل التصفية"
 
 #. source: frappe
 msgid "Save first"
@@ -91533,7 +91549,7 @@ msgstr "حفظ"
 
 #. source: frappe
 msgid "Saved Filters"
-msgstr "المرشحات المحفوظة"
+msgstr "عوامل التصفية المحفوظة"
 
 #. source: frappe
 msgid "Saved Flow Agent driving this conversation."
@@ -91828,7 +91844,7 @@ msgstr "مجدول"
 
 #. source: frappe
 msgid "Scheduled Against"
-msgstr "مجدول ضد"
+msgstr "مجدول مقابل"
 
 #. source: erpnext
 msgid "Scheduled Date"
@@ -92742,7 +92758,7 @@ msgstr "اختر قائمة المواد والكمية للإنتاج"
 
 #. source: erpnext
 msgid "Select BOM, Qty and For Warehouse"
-msgstr "اختر قائمة المواد، الكمية، وإلى المخزن"
+msgstr "اختر قائمة المواد والكمية والمستودع"
 
 #. source: erpnext
 msgid "Select Batch No"
@@ -92770,7 +92786,7 @@ msgstr "تحديد الأعمدة"
 
 #. source: erpnext
 msgid "Select Columns and Filters"
-msgstr "حدد الأعمدة والفلاتر"
+msgstr "حدد الأعمدة وعوامل التصفية"
 
 #. source: erpnext
 msgid "Select Company"
@@ -92860,7 +92876,7 @@ msgstr "حدد الموظفين"
 
 #. source: frappe
 msgid "Select Field"
-msgstr "اختر المجال"
+msgstr "اختر الحقل"
 
 #. source: frappe
 msgid "Select Field..."
@@ -92885,7 +92901,7 @@ msgstr "حدد الحقول المراد تحديثها"
 
 #. source: frappe
 msgid "Select Filters"
-msgstr "اختر المرشحات"
+msgstr "اختر عوامل التصفية"
 
 #. source: erpnext
 msgid "Select Finished Good"
@@ -93304,7 +93320,7 @@ msgstr "اختر تطبيقًا للمتابعة"
 
 #. source: hrms
 msgid "Select an employee to get the employee advance."
-msgstr "حدد الموظف للحصول على تقدم الموظف."
+msgstr "حدد موظفًا لجلب سلفة الموظف."
 
 #. source: frappe
 msgid "Select an existing format to edit or start a new format."
@@ -93336,7 +93352,7 @@ msgstr "اختر حقلًا واحدًا على الأقل"
 
 #. source: hrms
 msgid "Select at least one role profile"
-msgstr "حدد ملف صلاحيات واحدًا على الأقل"
+msgstr "حدد ملف أدوار واحدًا على الأقل"
 
 #. source: erpnext
 msgid "Select at least one row"
@@ -93455,11 +93471,11 @@ msgstr "اختر الأولوية"
 
 #. source: frappe
 msgid "Select records for assignment"
-msgstr "اختر سجلات التعيين"
+msgstr "اختر السجلات للإسناد"
 
 #. source: frappe
 msgid "Select records for removing assignment"
-msgstr "اختر السجلات لإزالة التعيين"
+msgstr "اختر السجلات لإزالة الإسناد"
 
 #. source: frappe
 msgid "Select records to update roles"
@@ -95266,7 +95282,7 @@ msgstr "تعيين عوامل التصفية الديناميكية"
 
 #. source: frappe
 msgid "Set Filters"
-msgstr "ضبط المرشحات"
+msgstr "ضبط عوامل التصفية"
 
 #. source: frappe
 #, python-brace-format
@@ -95414,7 +95430,7 @@ msgstr "تعيين وقت الاستجابة للأولوية {0} في الصف 
 
 #. source: frappe
 msgid "Set Role For"
-msgstr "تعيين صلاحية لل"
+msgstr "تعيين الدور لـ"
 
 #. source: erpnext
 msgid "Set Serial and Batch Bundle Naming Based on Naming Series"
@@ -95422,7 +95438,7 @@ msgstr "تعيين تسمية حزمة الرقم التسلسلي والدفع�
 
 #. source: erpnext
 msgid "Set Source Warehouse"
-msgstr "تعيين المخزن المصدر"
+msgstr "تعيين المستودع المصدر"
 
 #. source: erpnext
 msgid "Set Supplier"
@@ -95434,7 +95450,7 @@ msgstr "تعيين المورد لجميع الأصناف"
 
 #. source: erpnext
 msgid "Set Target Warehouse"
-msgstr "حدد المخزن الوجهة"
+msgstr "تعيين المستودع المستهدف"
 
 #. source: frappe
 msgid "Set User Permissions"
@@ -95442,11 +95458,11 @@ msgstr "تعيين صلاحيات المستخدم"
 
 #. source: erpnext
 msgid "Set Valuation Rate Based on Source Warehouse"
-msgstr "تعيين معدل التقييم بناءً على مستودع المصدر"
+msgstr "تعيين سعر التقييم بناءً على مستودع المصدر"
 
 #. source: erpnext
 msgid "Set Valuation Rate for Rejected Materials"
-msgstr "تعيين معدل التقييم للمواد المرفوضة"
+msgstr "تعيين سعر التقييم للمواد المرفوضة"
 
 #. source: frappe
 msgid "Set Value"
@@ -95619,7 +95635,7 @@ msgstr "عيّن قيم عوامل التصفية الديناميكية كتع�
 
 #. source: frappe
 msgid "Set dynamic filter values in JavaScript for the required fields here."
-msgstr "قم بتعيين قيم المرشح الديناميكي في JavaScript للحقول المطلوبة هنا."
+msgstr "قم بتعيين قيم عامل التصفية الديناميكي في JavaScript للحقول المطلوبة هنا."
 
 #. source: erpnext
 msgid "Set estimate"
@@ -95748,7 +95764,7 @@ msgid ""
 "}]\n"
 "</code></pre>"
 msgstr ""
-"قم بتعيين المرشحات هنا. على سبيل المثال:\n"
+"قم بتعيين عوامل التصفية هنا. على سبيل المثال:\n"
 "<pre class=\"small text-muted\"><code>\n"
 "[{\n"
 "\tfieldname: \"company\",\n"
@@ -96173,7 +96189,7 @@ msgstr "إعداد المؤسسة"
 
 #. source: erpnext
 msgid "Setup Role Permissions"
-msgstr "إعداد صلاحيات الأدوار"
+msgstr "إعداد أذونات الأدوار"
 
 #. source: erpnext
 msgid "Setup Sales Taxes"
@@ -97061,7 +97077,7 @@ msgstr "إظهار إحصائيات النسبة المئوية"
 
 #. source: frappe
 msgid "Show Permissions"
-msgstr "مشاهدة ضوابط"
+msgstr "عرض الأذونات"
 
 #. source: frappe
 msgid "Show Preview"
@@ -97335,7 +97351,7 @@ msgstr "عرض في الموقع"
 
 #. source: frappe
 msgid "Show in filter"
-msgstr "اعرض في الفلتر"
+msgstr "اعرض في عامل التصفية"
 
 #. source: erpnext
 msgid "Show inclusive tax in print"
@@ -97973,9 +97989,9 @@ msgid ""
 "Numeric eg. 2: <b>mean &gt; 3.5</b> (mean of populated fields)<br>\n"
 "Value based eg.:  <b>reading_value in (\"A\", \"B\", \"C\")</b>"
 msgstr ""
-"صيغة Python بسيطة تطبق على حقول القراءة.<br> رقمي مثال 1: <b>reading_1 > 0.2 and "
-"reading_1 < 0.5</b><br>\n"
-"رقمي مثال 2: <b>mean > 3.5</b> (متوسط الحقول المملوءة)<br>\n"
+"صيغة Python بسيطة تطبق على حقول القراءة.<br> رقمي مثال 1: <b>reading_1 &gt; 0.2 and "
+"reading_1 &lt; 0.5</b><br>\n"
+"رقمي مثال 2: <b>mean &gt; 3.5</b> (متوسط الحقول المملوءة)<br>\n"
 "بناءً على القيمة مثال: <b>reading_value in (\"A\", \"B\", \"C\")</b>"
 
 #. source: erpnext
@@ -98284,8 +98300,8 @@ msgid ""
 "Skipping Salary Structure Assignment for the following employees, as Salary Structure"
 " Assignment records already exists against them. {0}"
 msgstr ""
-"تخطي تعيين هيكل الرواتب للموظفين التاليين، لأن سجلات تعيين هيكل الرواتب موجودة بالفعل"
-" ضدهم. {0}"
+"تم تخطي تعيين هيكل الراتب للموظفين التاليين، لأن لديهم سجلات تعيين هيكل راتب بالفعل. "
+"{0}"
 
 #. source: frappe
 msgid "Skipping Untitled Column"
@@ -99109,7 +99125,7 @@ msgstr "اكتشف الأكثر مبيعًا"
 
 #. source: erpnext
 msgid "Spreads a yearly budget or target across months for seasonal businesses."
-msgstr "يوزّع موازنة أو هدفًا سنويًا على الأشهر للأنشطة الموسمية."
+msgstr "يوزّع ميزانية أو هدفًا سنويًا على الأشهر للأنشطة الموسمية."
 
 #. source: frappe
 msgid "Square"
@@ -100607,7 +100623,7 @@ msgstr "لا يمكن حجز المخزون في مستودع المجموعة {
 #. source: erpnext
 #, python-brace-format
 msgid "Stock cannot be updated against Purchase Receipt {0}"
-msgstr "لا يمكن تحديث المخزون مقابل إيصال الشراء {0}"
+msgstr "لا يمكن تحديث المخزون مقابل إشعار استلام المشتريات {0}"
 
 #. source: erpnext
 #, python-brace-format
@@ -100629,8 +100645,9 @@ msgid ""
 "already been created for this transaction. Please disable the 'Update Stock' checkbox"
 " in the Purchase Invoice and save the invoice."
 msgstr ""
-"لا يمكن تحديث المخزون لفاتورة الشراء {0} لأنه تم بالفعل إنشاء إيصال شراء {1} لهذه "
-"المعاملة. يرجى إلغاء تحديد خانة 'تحديث المخزون' في فاتورة الشراء وحفظ الفاتورة."
+"لا يمكن تحديث المخزون لفاتورة الشراء {0} لأنه تم بالفعل إنشاء إشعار استلام مشتريات "
+"{1} لهذه المعاملة. يرجى إلغاء تحديد خانة 'تحديث المخزون' في فاتورة الشراء وحفظ "
+"الفاتورة."
 
 #. source: erpnext
 #, python-brace-format
@@ -100795,8 +100812,8 @@ msgid ""
 "Stock will be reserved on submission of <b>Purchase Receipt</b> created against "
 "Material Request for Sales Order."
 msgstr ""
-"سيتم حجز المخزون عند ترحيل <b>إيصال الشراء</b> الذي تم إنشاؤه مقابل طلب مواد لأمر "
-"المبيعات."
+"سيتم حجز المخزون عند ترحيل <b>إشعار استلام المشتريات</b> الذي تم إنشاؤه مقابل طلب "
+"مواد لأمر المبيعات."
 
 #. source: erpnext
 msgid ""
@@ -103352,9 +103369,9 @@ msgid ""
 " exchange rate of AED against USD."
 msgstr ""
 "سيقوم النظام بإجراء تحويل ضمني باستخدام العملة المربوطة. <br>\n"
-"مثال: بدلاً من درهم إماراتي -> روبية هندية، سيقوم النظام بتحويل درهم إماراتي -> دولار"
-" أمريكي -> روبية هندية باستخدام سعر الصرف المربوط للدرهم الإماراتي مقابل الدولار "
-"الأمريكي."
+"مثال: بدلاً من درهم إماراتي -&gt; روبية هندية، سيقوم النظام بتحويل درهم إماراتي -&gt;"
+" دولار أمريكي -&gt; روبية هندية باستخدام سعر الصرف المربوط للدرهم الإماراتي مقابل "
+"الدولار الأمريكي."
 
 #. source: erpnext
 msgid "System will fetch all the entries if limit value is zero."
@@ -103690,7 +103707,7 @@ msgstr "الكمية المستهدفة"
 
 #. source: erpnext
 msgid "Target Warehouse"
-msgstr "المخزن المستهدف"
+msgstr "المستودع المستهدف"
 
 #. source: erpnext
 msgid "Target Warehouse Address"
@@ -105767,12 +105784,12 @@ msgstr "شريط الإرساء كما يتركه هذا الترتيب."
 
 #. source: frappe
 msgid "The document could not be correctly assigned"
-msgstr "لا يمكن تعيين المستند بشكل صحيح"
+msgstr "تعذّر إسناد المستند بشكل صحيح"
 
 #. source: frappe
 #, python-brace-format
 msgid "The document has been assigned to {0}"
-msgstr "تم تعيين المستند إلى {0}"
+msgstr "تم إسناد المستند إلى {0}"
 
 #. source: erpnext
 msgid "The document has been created and reconciled. Uploading attachments..."
@@ -105812,7 +105829,7 @@ msgstr "زر البريد الإلكتروني مفعل للمستخدم في ا
 
 #. source: hrms
 msgid "The employee can send their bank details again."
-msgstr "يمكن للموظف إرسال بياناته المصرفية مرة أخرى."
+msgstr "يمكن للموظف إرسال بياناته البنكية مرة أخرى."
 
 #. source: hrms
 msgid "The employee sees this"
@@ -105977,7 +105994,7 @@ msgstr "أرقام الورقة غير متطابقة"
 #. source: frappe
 #, python-brace-format
 msgid "The following Assignment Days have been repeated: {0}"
-msgstr "تم تكرار أيام التعيين التالية: {0}"
+msgstr "تكررت أيام الإسناد التالية: {0}"
 
 #. source: frappe
 msgid ""
@@ -107116,7 +107133,7 @@ msgid ""
 "negative-stock'>documentation<a>."
 msgstr ""
 "كان مخزون الصنف {0} في المستودع {1} سالبًا في {2}. يجب عليك إنشاء قيد موجب {3} قبل "
-"التاريخ {4} والوقت {5} لترحيل معدل التقييم الصحيح. لمزيد من التفاصيل، يرجى قراءة <a "
+"التاريخ {4} والوقت {5} لترحيل سعر التقييم الصحيح. لمزيد من التفاصيل، يرجى قراءة <a "
 "href='https://docs.erpnext.com/docs/user/manual/en/stock-adjustment-cogs-with-"
 "negative-stock'>الوثائق<a>."
 
@@ -107209,8 +107226,8 @@ msgid ""
 "processing in background, the system will add a comment about the error on this Stock"
 " Reconciliation and revert to the Draft stage"
 msgstr ""
-"وقد تم إرساء المهمة كعمل خلفية. في حالة وجود أي مشكلة في المعالجة في الخلفية، سيقوم "
-"النظام بإضافة تعليق حول الخطأ في تسوية المخزون هذا والعودة إلى مرحلة المسودة"
+"تمت جدولة المهمة كعمل في الخلفية. إذا حدثت مشكلة أثناء المعالجة في الخلفية، فسيضيف "
+"النظام تعليقًا عن الخطأ على تسوية المخزون هذه ويعيدها إلى حالة المسودة"
 
 #. source: erpnext
 msgid ""
@@ -107670,7 +107687,7 @@ msgstr "نظرية"
 msgid ""
 "There are active maintenance or repairs against the asset. You must complete all of "
 "them before cancelling the asset."
-msgstr "هناك صيانة نشطة أو إصلاحات ضد الأصل. يجب عليك إكمالها جميعًا قبل إلغاء الأصل."
+msgstr "توجد عمليات صيانة أو إصلاح نشطة على الأصل. يجب إكمالها جميعًا قبل إلغاء الأصل."
 
 #. source: frappe
 msgid ""
@@ -107805,7 +107822,7 @@ msgstr "توجد {0} معاملة غير مسوّاة قبل {1}."
 #. source: frappe
 #, python-brace-format
 msgid "There are {0} with the same filters already in the queue:"
-msgstr "يوجد {0} بنفس المرشحات بالفعل في قائمة الانتظار:"
+msgstr "يوجد {0} بنفس عوامل التصفية بالفعل في قائمة الانتظار:"
 
 #. source: erpnext
 msgid "There aren't any item variants for the selected item"
@@ -107922,7 +107939,7 @@ msgstr "هناك بعض المشاكل مع رابط الملف: {0}"
 #. source: frappe
 #, python-brace-format
 msgid "There is {0} with the same filters already in the queue:"
-msgstr "يوجد {0} بنفس المرشحات بالفعل في قائمة الانتظار:"
+msgstr "يوجد {0} بنفس عوامل التصفية بالفعل في قائمة الانتظار:"
 
 #. source: erpnext
 msgid "There must be at least 1 Finished Good in this Stock Entry"
@@ -107946,7 +107963,7 @@ msgstr "حدث خطأ أثناء إنشاء حساب بنكي أثناء الر�
 
 #. source: frappe
 msgid "There was an error saving filters"
-msgstr "كان هناك خطأ في حفظ المرشحات"
+msgstr "كان هناك خطأ في حفظ عوامل التصفية"
 
 #. source: erpnext
 msgid "There was an error syncing transactions."
@@ -108310,7 +108327,7 @@ msgid ""
 "with your bank accounts. It cannot be undone. Are you certain ?"
 msgstr ""
 "سيؤدي هذا الإجراء إلى إلغاء ربط هذا الحساب بأي خدمة خارجية تدمج ERPNext مع حساباتك "
-"المصرفية. لا يمكن التراجع. هل أنت متأكد؟"
+"البنكية. لا يمكن التراجع. هل أنت متأكد؟"
 
 #. source: frappe
 msgid "This alias is not available at this step"
@@ -108534,7 +108551,7 @@ msgstr "هذا المستند مقفل"
 msgid ""
 "This document is over limit by {0} {1} for item {4}. Are you making another {3} "
 "against the same {2}?"
-msgstr "هذه الوثيقة هي على حد كتبها {0} {1} لمادة {4}. وجعل لكم آخر {3} ضد نفسه {2}؟"
+msgstr "هذا المستند يتجاوز الحد بمقدار {0} {1} للصنف {4}. هل تنشئ {3} آخر مقابل {2} نفسه؟"
 
 #. source: frappe
 #, python-brace-format
@@ -108685,7 +108702,7 @@ msgstr "هذا الملف عام. يمكن الوصول إليه بدون مصا
 
 #. source: erpnext
 msgid "This filter will be applied to Journal Entry."
-msgstr "سيتم تطبيق هذا الفلتر على قيد اليومية."
+msgstr "سيتم تطبيق هذا عامل التصفية على قيد اليومية."
 
 #. source: frappe
 msgid "This flow has no steps to run."
@@ -108745,7 +108762,7 @@ msgid ""
 " it local to this app, edit the component and uncheck \"Global Component\"."
 msgstr ""
 "لن يعمل هذا المكوّن العام في التطبيقات الأخرى. فهو يستخدم {0} من هذا التطبيق. لإبقائه"
-" محليًا لهذا التطبيق، عدّل المكوّن وألغِ تحديد \"Global Component\"."
+" محليًا لهذا التطبيق، عدّل المكوّن وألغِ تحديد \"مكوّن عام\"."
 
 #. source: frappe
 msgid "This goes above the slideshow."
@@ -108789,7 +108806,7 @@ msgstr "هذا تقرير يعمل في الخلفية"
 msgid ""
 "This is a background report. Please set the appropriate filters and then generate a "
 "new one."
-msgstr "هذا هو تقرير الخلفية. يرجى تعيين المرشحات المناسبة ثم إنشاء واحدة جديدة."
+msgstr "هذا تقرير يعمل في الخلفية. يرجى تعيين عوامل التصفية المناسبة ثم إنشاء تقرير جديد."
 
 #. source: erpnext
 msgid "This is a formula based value."
@@ -108901,7 +108918,7 @@ msgstr "ويستند هذا على حركة المخزون. راجع {0} لمز�
 
 #. source: erpnext
 msgid "This is based on the Time Sheets created against this project"
-msgstr "ويستند هذا على جداول زمنية خلق ضد هذا المشروع"
+msgstr "يستند هذا إلى سجلات الدوام المنشأة لهذا المشروع"
 
 #. source: hrms
 msgid "This is based on the attendance of this Employee"
@@ -108911,9 +108928,7 @@ msgstr "هذا يستند على حضور الموظف"
 msgid ""
 "This is based on transactions against this Sales Person. See timeline below for "
 "details"
-msgstr ""
-"هذا يعتمد على المعاملات ضد هذا المندوب المبيعات. انظر الجدول الزمني أدناه للحصول على "
-"التفاصيل"
+msgstr "يستند هذا إلى المعاملات الخاصة بمندوب المبيعات هذا. راجع الخط الزمني أدناه للتفاصيل"
 
 #. source: erpnext
 msgid "This is considered dangerous from accounting point of view."
@@ -108924,8 +108939,8 @@ msgid ""
 "This is done to handle accounting for cases when Purchase Receipt is created after "
 "Purchase Invoice"
 msgstr ""
-"يتم إجراء ذلك للتعامل مع محاسبة الحالات التي يتم فيها إنشاء إيصال الشراء بعد فاتورة "
-"الشراء"
+"يتم إجراء ذلك للتعامل مع محاسبة الحالات التي يتم فيها إنشاء إشعار استلام المشتريات "
+"بعد فاتورة الشراء"
 
 #. source: erpnext
 msgid ""
@@ -109005,7 +109020,7 @@ msgstr "هذا الصنف مأخوذ من قائمة المواد {0} ولا ي�
 #. source: erpnext
 #, python-brace-format
 msgid "This item filter has already been applied for the {0}"
-msgstr "تم تطبيق فلتر الصنف هذا بالفعل لـ {0}"
+msgstr "تم تطبيق عامل تصفية الصنف هذا بالفعل لـ {0}"
 
 #. source: erpnext
 msgid "This item requires serial numbers. Please scan a serial number."
@@ -111031,7 +111046,7 @@ msgstr "مجموع التكاليف الإضافية"
 
 #. source: erpnext
 msgid "Total Advance"
-msgstr "إجمالي المقدمة"
+msgstr "إجمالي الدفعات المقدمة"
 
 #. source: hrms
 msgid "Total Advance Amount"
@@ -111597,7 +111612,7 @@ msgstr "إجمالي عدد الإهلاكات المسجلة "
 
 #. source: erpnext
 msgid "Total Number of Depreciations"
-msgstr "إجمالي عدد التلفيات"
+msgstr "إجمالي عدد الإهلاكات"
 
 #. source: erpnext
 msgid "Total Only"
@@ -112632,7 +112647,7 @@ msgstr "تحويل من المستودعات"
 
 #. source: erpnext
 msgid "Transfer Material Against"
-msgstr "نقل المواد ضد"
+msgstr "نقل المواد مقابل"
 
 #. source: erpnext
 msgid "Transfer Materials"
@@ -114626,7 +114641,7 @@ msgstr "تحديث المبلغ المفوتر في أمر الشراء"
 
 #. source: erpnext
 msgid "Update Billed Amount in Purchase Receipt"
-msgstr "تحديث المبلغ المفوتر في إيصال الشراء"
+msgstr "تحديث المبلغ المفوتر في إشعار استلام المشتريات"
 
 #. source: erpnext
 msgid "Update Billed Amount in Sales Order"
@@ -115181,7 +115196,7 @@ msgstr ""
 
 #. source: erpnext
 msgid "Use <strong>Python</strong> filters to get Accounts"
-msgstr "استخدم مرشحات <strong>Python</strong> للحصول على الحسابات"
+msgstr "استخدم عوامل تصفية <strong>Python</strong> للحصول على الحسابات"
 
 #. source: frappe
 msgid "Use ASCII encoding for password"
@@ -115381,7 +115396,7 @@ msgstr "استخدم إذا كانت الإعدادات الافتراضية ل�
 
 #. source: erpnext
 msgid "Use legacy Budget Controller"
-msgstr "استخدام وحدة التحكم القديمة بالموازنة"
+msgstr "استخدام وحدة التحكم القديمة بالميزانية"
 
 #. source: erpnext
 msgid "Use legacy controller for Period Closing Voucher"
@@ -115686,7 +115701,7 @@ msgstr "أذونات المستخدمين"
 #. source: frappe
 msgctxt "Button in list view menu"
 msgid "User Permissions"
-msgstr "ضوابط المستخدم"
+msgstr "أذونات المستخدمين"
 
 #. source: frappe
 msgid "User Permissions are used to limit users to specific records."
@@ -116257,7 +116272,7 @@ msgstr "التحقق من صحة شهادة SSL"
 
 #. source: erpnext
 msgid "Validate Selling Price for Item Against Purchase Rate or Valuation Rate"
-msgstr "تحقق من صحة سعر البيع للسلعة مقابل معدل الشراء أو معدل التقييم"
+msgstr "التحقق من سعر بيع الصنف مقابل سعر الشراء أو سعر التقييم"
 
 #. source: erpnext
 msgid "Validate Stock on Save"
@@ -116353,7 +116368,7 @@ msgstr "سعر التقييم"
 
 #. source: erpnext
 msgid "Valuation Rate (In / Out)"
-msgstr "معدل التقييم (داخل / خارج)"
+msgstr "سعر التقييم (داخل / خارج)"
 
 #. source: erpnext
 msgid "Valuation Rate Breakdown"
@@ -116361,7 +116376,7 @@ msgstr "تفصيل سعر التقييم"
 
 #. source: erpnext
 msgid "Valuation Rate Missing"
-msgstr "معدل التقييم مفقود"
+msgstr "سعر التقييم مفقود"
 
 #. source: erpnext
 msgid ""
@@ -116390,16 +116405,16 @@ msgstr "لا يمكن أن يكون سعر التقييم سالبًا."
 #. source: erpnext
 #, python-brace-format
 msgid "Valuation Rate for the Item {0}, is required to do accounting entries for {1} {2}."
-msgstr "معدل التقييم للصنف {0}، مطلوب لإجراء إدخالات محاسبية لـ {1} {2}."
+msgstr "سعر التقييم للصنف {0}، مطلوب لإجراء إدخالات محاسبية لـ {1} {2}."
 
 #. source: erpnext
 msgid "Valuation Rate is mandatory if Opening Stock entered"
-msgstr "معدل التقييم إلزامي إذا ادخلت قيمة مبدئية للمخزون"
+msgstr "سعر التقييم إلزامي عند إدخال مخزون افتتاحي"
 
 #. source: erpnext
 #, python-brace-format
 msgid "Valuation Rate required for Item {0} at row {1}"
-msgstr "معدل التقييم مطلوب للصنف {0} في الصف {1}"
+msgstr "سعر التقييم مطلوب للصنف {0} في الصف {1}"
 
 #. source: erpnext
 msgid "Valuation Type"
@@ -116411,7 +116426,7 @@ msgstr "التقييم والمجموع"
 
 #. source: erpnext
 msgid "Valuation rate for customer provided items has been set to zero."
-msgstr "تم تعيين معدل التقييم للأصناف المقدمة من الزبون إلى صفر."
+msgstr "تم تعيين سعر التقييم للأصناف المقدمة من الزبون إلى صفر."
 
 #. source: erpnext
 msgid "Valuation rate for the item as per Sales Invoice (Only for Internal Transfers)"
@@ -116456,7 +116471,7 @@ msgstr "مبلغ تعديل القيمة"
 
 #. source: erpnext
 msgid "Value After Depreciation"
-msgstr "القيمة بعد الاستهلاك"
+msgstr "القيمة بعد الإهلاك"
 
 #. source: erpnext
 msgid "Value Based Inspection"
@@ -117916,8 +117931,8 @@ msgid ""
 "Warn or stop if Item rate is changed in Purchase Invoice or Purchase Receipt "
 "generated from a Purchase Order."
 msgstr ""
-"التحذير أو الإيقاف عند تغيير سعر الصنف في فاتورة الشراء أو إيصال الشراء المُنشأ من "
-"أمر شراء."
+"التحذير أو الإيقاف عند تغيير سعر الصنف في فاتورة الشراء أو إشعار استلام المشتريات "
+"المُنشأ من أمر شراء."
 
 #. source: frappe
 msgid "Warning"
@@ -118701,7 +118716,7 @@ msgstr "الوزن"
 
 #. source: hrms
 msgid "Weightage (%)"
-msgstr "الوزن النسبي (٪)"
+msgstr "الوزن النسبي (%)"
 
 #. source: frappe
 msgid "Weighted Distribution"
@@ -119505,7 +119520,7 @@ msgstr "يمكن تعيين العروض بالبكسل أو %."
 
 #. source: frappe
 msgid "Wildcard Filter"
-msgstr "مرشح البدل"
+msgstr "عامل تصفية بحرف بديل"
 
 #. source: frappe
 msgid "Will add \"%\" before and after the query"
@@ -120983,7 +120998,7 @@ msgstr "يمكنك إضافة الفاتورة الأصلية {} يدويًا ل
 
 #. source: hrms
 msgid "You can add your bank details again later."
-msgstr "يمكنك إضافة بياناتك المصرفية مرة أخرى لاحقًا."
+msgstr "يمكنك إضافة بياناتك البنكية مرة أخرى لاحقًا."
 
 #. source: frappe
 msgid "You can also access wkhtmltopdf variables (valid only in PDF print):"
@@ -122132,7 +122147,7 @@ msgstr "عليك أن تكون في وضع المطور لتعديل نموذج 
 
 #. source: frappe
 msgid "You need to be logged in and have System Manager Role to be able to access backups."
-msgstr "يتوجب عليك تسجيل الدخول بصلاحية مدير النظام حتي تتمكن من الوصول إلى النسخ الاحتياطية."
+msgstr "يجب أن تكون مسجّل الدخول ولديك دور مدير النظام لتتمكن من الوصول إلى النسخ الاحتياطية."
 
 #. source: frappe
 msgid "You need to be logged in to access this page"
@@ -122489,7 +122504,7 @@ msgstr "يجب أن يوافق المسؤول على Frappe أولًا."
 #. source: frappe
 #, python-brace-format
 msgid "Your assignment on {0} {1} has been removed by {2}"
-msgstr "تمت إزالة واجبك في {0} {1} بواسطة {2}"
+msgstr "أزال {2} إسنادك في {0} {1}"
 
 #. source: frappe
 msgid "Your authorization attempt is invalid or has expired. Please try again."
@@ -122509,7 +122524,7 @@ msgstr "متصفحك لا يدعم عنصر الفيديو."
 
 #. source: erpnext
 msgid "Your budgets against what you actually spent."
-msgstr "موازناتك مقابل ما أنفقته فعليًا."
+msgstr "ميزانياتك مقابل ما أنفقته فعليًا."
 
 #. source: erpnext
 msgid "Your calling preferences, like when you take calls."
@@ -124798,12 +124813,12 @@ msgstr "سيتم إنشاء {0} من قوائم المواد"
 #. source: erpnext
 #, python-brace-format
 msgid "{0} Budget for Account {1} against {2} {3} is {4}. It is already exceeded by {5}."
-msgstr "موازنة {0} للحساب {1} مقابل {2} {3} هي {4}. وقد تم تجاوزها بمقدار {5}."
+msgstr "ميزانية {0} للحساب {1} مقابل {2} {3} هي {4}. وقد تم تجاوزها بمقدار {5}."
 
 #. source: erpnext
 #, python-brace-format
 msgid "{0} Budget for Account {1} against {2} {3} is {4}. It will be exceeded by {5}."
-msgstr "موازنة {0} للحساب {1} مقابل {2} {3} هي {4}. وسيتم تجاوزها بمقدار {5}."
+msgstr "ميزانية {0} للحساب {1} مقابل {2} {3} هي {4}. وسيتم تجاوزها بمقدار {5}."
 
 #. source: frappe
 #, python-brace-format
@@ -125272,7 +125287,7 @@ msgstr "{0} خصص مهمة جديدة {1} {2} لك"
 #. source: frappe
 #, python-brace-format
 msgid "{0} assigned {1}: {2}"
-msgstr "{0} تعيين {1}: {2}"
+msgstr "أسند {0} إلى {1}: {2}"
 
 #. source: erpnext
 #, python-brace-format
@@ -126724,7 +126739,7 @@ msgstr "{0} ليس تنسيق طباعة كلاسيكيًا"
 #. source: erpnext
 #, python-brace-format
 msgid "{0} is not a company bank account"
-msgstr "{0} ليس حسابًا مصرفيًا للشركة"
+msgstr "{0} ليس حسابًا بنكيًا للشركة"
 
 #. source: frappe
 #, python-brace-format
@@ -128135,7 +128150,7 @@ msgstr "{0} بعد الموعد الموعود"
 #. source: erpnext
 #, python-brace-format
 msgid "{0} payment entries can not be filtered by {1}"
-msgstr "{0} لا يمكن فلترة المدفوعات المدخلة {1}"
+msgstr "لا يمكن تصفية قيود الدفع {0} حسب {1}"
 
 #. source: hrms
 #, python-brace-format
@@ -128286,7 +128301,7 @@ msgstr "أزال {0} الوسم {1}"
 #. source: frappe
 #, python-brace-format
 msgid "{0} removed their assignment."
-msgstr "أزال {0} تعيينهم."
+msgstr "أزال {0} إسناده."
 
 #. source: frappe
 #, python-brace-format
@@ -128428,7 +128443,7 @@ msgstr "تم تحديد {0}"
 #. source: frappe
 #, python-brace-format
 msgid "{0} self assigned this task: {1}"
-msgstr "{0} تم تعيين هذه المهمة بنفسها: {1}"
+msgstr "أسند {0} هذه المهمة إلى نفسه: {1}"
 
 #. source: frappe
 #, python-brace-format
@@ -128573,13 +128588,13 @@ msgstr "أرسل {0} بياناته ومستنداته"
 #. source: frappe
 #, python-brace-format
 msgid "{0} submitted this document"
-msgstr "أرسل {0} هذا المستند"
+msgstr "رحّل {0} هذا المستند"
 
 #. source: frappe
 #, python-brace-format
 msgctxt "Form timeline"
 msgid "{0} submitted this document {1}"
-msgstr "أرسل {0} هذا المستند {1}"
+msgstr "رحّل {0} هذا المستند {1}"
 
 #. source: erpnext
 #, python-brace-format
@@ -129335,7 +129350,7 @@ msgstr "يجب أن يكون {0} {1} عقدة مجموعة"
 #. source: erpnext
 #, python-brace-format
 msgid "{0} {1} must be submitted"
-msgstr "{0} {1} يجب أن يتم اعتماده"
+msgstr "يجب ترحيل {0} {1}"
 
 #. source: erpnext
 #, python-brace-format
@@ -129475,7 +129490,7 @@ msgstr "{0} {1}: لا يمكن حذف السجل المرحّل. يجب عليك
 #. source: erpnext
 #, python-brace-format
 msgid "{0} {1}: Supplier is required against Payable account {2}"
-msgstr "{0} {1}: المورد مطلوب لحساب الدفع {2}"
+msgstr "{0} {1}: المورد مطلوب لحساب الذمم الدائنة {2}"
 
 #. source: erpnext
 #, python-brace-format
@@ -129544,7 +129559,7 @@ msgstr "أصبح شريط إرساء {0} قياسيًا وصُدِّر إلى ا
 #. source: frappe
 #, python-brace-format
 msgid "{0}'s roles come from the Role Profile {1}. Edit that to change this."
-msgstr "تأتي صلاحيات {0} من ملف الصلاحيات {1}. عدّله لتغيير ذلك."
+msgstr "تأتي أدوار {0} من ملف الأدوار {1}. عدّله لتغيير ذلك."
 
 #. source: erpnext
 #, python-brace-format
@@ -129680,12 +129695,12 @@ msgstr "{0}: لا يمكن تعيين تعديل بدون إلغاء"
 #. source: frappe
 #, python-brace-format
 msgid "{0}: Cannot set Assign Amend if not Submittable"
-msgstr "{0}: لا يمكن تعيين معدل إذا لم يتم ترحيله"
+msgstr "{0}: لا يمكن تعيين إذن التعديل إذا لم يكن قابلًا للترحيل"
 
 #. source: frappe
 #, python-brace-format
 msgid "{0}: Cannot set Assign Submit if not Submittable"
-msgstr "{0}: لا يمكن تحديد تعيين الترحيل إذا لم يكن قابلاً للترحيل"
+msgstr "{0}: لا يمكن تعيين إذن الترحيل إذا لم يكن قابلًا للترحيل"
 
 #. source: frappe
 #, python-brace-format
@@ -129899,7 +129914,7 @@ msgstr "{0}: لا يمكن منح أذونات 'ترحيل' و 'إلغاء' و '
 msgid ""
 "{0}: Unreconcile the voucher from its Bank Transaction before changing the clearance "
 "date."
-msgstr "{0}: ألغِ تسوية السند من معاملته المصرفية قبل تغيير تاريخ المقاصة."
+msgstr "{0}: ألغِ تسوية السند من معاملته البنكية قبل تغيير تاريخ المقاصة."
 
 #. source: erpnext
 #, python-brace-format

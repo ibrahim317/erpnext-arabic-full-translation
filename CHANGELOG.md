@@ -2,6 +2,27 @@
 
 ## Unreleased
 
+- **Review fixes.** An outside review of the strings starting with A found
+  broken HTML, machine-translation errors and split terminology. All of it
+  is fixed, and each error pattern was swept across the whole catalog:
+  - Broken markup: an Arabic `؛` inside a CSS style, `table-border` and
+    `</h>` in the leave balance table, dropped `&gt;` / `&#8594;`, spaced
+    examples (`SAL- {first_name} -`), the `year` field name translated inside
+    a code example, and three more found by the same check (Google Drive,
+    Report Script `<code>`, filter syntax).
+  - Wrong meanings: checkin as الشيكات, advance as التقدم, Issue as الإصدار,
+    Role as شرط, field as المجال, To Date as حتى الآن, Assignment as الواجب,
+    Against as ضد, Negative as سلبي, Total Number of Depreciations as عدد
+    التلفيات, Custodian as وصي, Reconciled-style garbage such as سمح للاعتماد مع.
+  - One term each: Role = دور (Permission = إذن / أذونات), Depreciation =
+    إهلاك, Warehouse = مستودع, Filter = عامل تصفية, Valuation Rate = سعر
+    التقييم, Purchase Receipt = إشعار استلام المشتريات, Receivable / Payable =
+    ذمم مدينة / دائنة, Budget = ميزانية, Bank = بنكي, document assignment =
+    إسناد (structures and shifts keep تعيين), accounting submit = ترحيل,
+    `%` instead of `٪`, and Latin column letters (A), (B)… so they match the
+    formulas that reference them.
+- **`check_catalogs.py` now checks HTML**: a msgstr must keep its msgid's tags
+  and class/style/href/target/src values.
 - **3,087 new strings translated** against frappe v16.63.1, erpnext v16.62.0
   and hrms v16.60.2 (1,900 Frappe, 885 ERPNext, 302 HRMS). Frappe's share is
   mostly Flow, the new AI agent framework (agents, skills, knowledge bases,
