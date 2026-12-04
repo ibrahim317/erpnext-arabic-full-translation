@@ -20828,3 +20828,38 @@ msgstr "إجمالي صافي المستحقات"
 msgid "Total Gross Earnings"
 msgstr "إجمالي المستحقات"
 
+#. status badge: Frappe passes the DocType as context
+msgctxt "Training Event Employee"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Leave Application"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Job Opening"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Job Applicant"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Employee Grievance"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Bank Details Change Request"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Asset Request"
+msgid "Open"
+msgstr "مفتوح"
+

@@ -15916,7 +15916,7 @@ msgstr "تسجيل خسارة الضريبة على خصم السداد المب
 
 #. source: erpnext
 msgid "Booked"
-msgstr "حجز"
+msgstr "محجوز"
 
 #. source: erpnext
 msgid "Booked Fixed Asset"
@@ -21792,7 +21792,17 @@ msgstr "جمعت بنجاح"
 
 #. source: frappe
 msgid "Complete"
-msgstr "أكمال"
+msgstr "إكمال"
+
+#. source: erpnext
+msgctxt "Job Card Operation"
+msgid "Complete"
+msgstr "مكتمل"
+
+#. source: frappe
+msgctxt "Scheduled Job Log"
+msgid "Complete"
+msgstr "مكتمل"
 
 #. source: frappe
 msgid "Complete By"
@@ -23223,7 +23233,7 @@ msgstr "التحويل إلى المنشئ الجديد"
 
 #. source: erpnext
 msgid "Converted"
-msgstr "تحويل"
+msgstr "محوَّل"
 
 #. source: frappe
 msgid "Converted from the old Print Format Builder"
@@ -28626,7 +28636,7 @@ msgstr "حذف {0} {1}: {2}"
 
 #. source: frappe
 msgid "Deleted"
-msgstr "حذف"
+msgstr "محذوف"
 
 #. source: frappe
 msgid "Deleted DocType"
@@ -28772,7 +28782,7 @@ msgstr "تسليم الأصناف الثانوية"
 
 #. source: erpnext
 msgid "Delivered"
-msgstr "تسليم"
+msgstr "تم التسليم"
 
 #. source: erpnext
 msgid "Delivered Amount"
@@ -38632,7 +38642,7 @@ msgstr "أنهِ {0} لإنهاء هذه الخطوة."
 
 #. source: frappe
 msgid "Finished"
-msgstr "تم الانتهاء من"
+msgstr "منتهٍ"
 
 #. source: erpnext
 msgid "Finished 1 day after plan"
@@ -41047,7 +41057,7 @@ msgstr "سلمت بالكامل"
 
 #. source: erpnext
 msgid "Fully Depreciated"
-msgstr "استهلكت بالكامل"
+msgstr "مستهلك بالكامل"
 
 #. source: erpnext
 msgid "Fully Paid"
@@ -46345,7 +46355,7 @@ msgstr "وقت الحضور"
 
 #. source: erpnext
 msgid "In Transit"
-msgstr "في مرحلة انتقالية"
+msgstr "قيد النقل"
 
 #. source: erpnext
 msgid "In Transit Transfer"
@@ -47228,7 +47238,7 @@ msgstr "تهيئة جدول الملخص"
 
 #. source: erpnext
 msgid "Initiated"
-msgstr "بدأت"
+msgstr "تم البدء"
 
 #. source: frappe
 msgid "Inline"
@@ -50372,7 +50382,7 @@ msgstr "إصدار إشعار مدين بكمية 0 مقابل فاتورة مب
 
 #. source: erpnext
 msgid "Issued"
-msgstr "نشر"
+msgstr "صادر"
 
 #. source: erpnext
 msgid "Issued Items Against Work Order"
@@ -53897,6 +53907,11 @@ msgstr "دفاتر الأستاذ المرحَّلة"
 msgid "Left"
 msgstr "ترك"
 
+#. source: erpnext
+msgctxt "Driver"
+msgid "Left"
+msgstr "ترك العمل"
+
 #. source: hrms
 msgctxt "Employee"
 msgid "Left"
@@ -55240,7 +55255,7 @@ msgstr "فرصة ضائعة"
 
 #. source: erpnext
 msgid "Lost Quotation"
-msgstr "تسعيرة خسر"
+msgstr "عرض سعر خاسر"
 
 #. source: erpnext
 msgid "Lost Quotations"
@@ -56601,7 +56616,7 @@ msgstr "تم ترحيل طلب المواد {0}."
 
 #. source: erpnext
 msgid "Material Requested"
-msgstr "المواد المطلوبة"
+msgstr "تم طلب المواد"
 
 #. source: erpnext
 msgid "Material Requests"
@@ -56641,7 +56656,7 @@ msgstr "نقل المواد لتصنيع"
 
 #. source: erpnext
 msgid "Material Transferred"
-msgstr "نقل المواد"
+msgstr "تم نقل المواد"
 
 #. source: erpnext
 msgid "Material Transferred for Manufacture"
@@ -62533,7 +62548,7 @@ msgstr "لا أرى"
 
 #. source: frappe
 msgid "Not Sent"
-msgstr "لا ترسل"
+msgstr "لم يُرسَل"
 
 #. source: frappe
 msgid "Not Set"
@@ -64868,6 +64883,161 @@ msgctxt "Access"
 msgid "Open"
 msgstr "فتح"
 
+#. source: erpnext
+msgctxt "Appointment"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: hrms
+msgctxt "Asset Request"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: hrms
+msgctxt "Bank Details Change Request"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: frappe
+msgctxt "Communication"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: frappe
+msgctxt "Contact"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: hrms
+msgctxt "Employee Grievance"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: frappe
+msgctxt "Event"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: erpnext
+msgctxt "Issue"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: hrms
+msgctxt "Job Applicant"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: erpnext
+msgctxt "Job Card"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: hrms
+msgctxt "Job Opening"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: erpnext
+msgctxt "Lead"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: hrms
+msgctxt "Leave Application"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: erpnext
+msgctxt "Non Conformance"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: erpnext
+msgctxt "Opportunity"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: erpnext
+msgctxt "POS Opening Entry"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: erpnext
+msgctxt "Pick List"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: erpnext
+msgctxt "Project"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: erpnext
+msgctxt "Quality Action"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: erpnext
+msgctxt "Quality Action Resolution"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: erpnext
+msgctxt "Quality Meeting"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: erpnext
+msgctxt "Quality Review"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: erpnext
+msgctxt "Quality Review Objective"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: erpnext
+msgctxt "Quotation"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: erpnext
+msgctxt "Subcontracting Inward Order"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: erpnext
+msgctxt "Subcontracting Order"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: erpnext
+msgctxt "Task"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: frappe
+msgctxt "ToDo"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: hrms
+msgctxt "Training Event Employee"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: erpnext
+msgctxt "Warranty Claim"
+msgid "Open"
+msgstr "مفتوح"
+
+#. source: frappe
+msgctxt "Workflow Action"
+msgid "Open"
+msgstr "مفتوح"
+
 #. source: hrms
 msgid "Open & Approved"
 msgstr "مفتوح وموافق عليه"
@@ -66525,7 +66695,7 @@ msgstr "خارج عقد الصيانة السنوية"
 
 #. source: erpnext
 msgid "Out of Order"
-msgstr "خارج عن السيطرة"
+msgstr "معطّل"
 
 #. source: erpnext
 msgid "Out of Stock"
@@ -66821,7 +66991,7 @@ msgstr "المهام المتأخرة"
 
 #. source: erpnext
 msgid "Overdue and Discounted"
-msgstr "المتأخرة و مخفضة"
+msgstr "متأخر ومخصوم"
 
 #. source: erpnext
 #, python-brace-format
@@ -68167,7 +68337,7 @@ msgstr ""
 
 #. source: erpnext
 msgid "Partially Billed"
-msgstr "فاتورة جزئية"
+msgstr "تمت فوترته جزئيًا"
 
 #. source: erpnext
 msgid "Partially Completed"
@@ -68179,7 +68349,7 @@ msgstr "تم التسليم جزئيًا"
 
 #. source: erpnext
 msgid "Partially Depreciated"
-msgstr "استهلكت جزئيا"
+msgstr "مستهلك جزئيًا"
 
 #. source: frappe
 msgid "Partially Failed"
@@ -68191,7 +68361,7 @@ msgstr "تمت جزئيا"
 
 #. source: erpnext
 msgid "Partially Ordered"
-msgstr "طلبت جزئيًا"
+msgstr "تم طلبه جزئيًا"
 
 #. source: erpnext
 msgid "Partially Paid"
@@ -68199,7 +68369,7 @@ msgstr "مدفوعاً جزئياً"
 
 #. source: erpnext
 msgid "Partially Received"
-msgstr "تلقى جزئيا"
+msgstr "مُستلَم جزئيًا"
 
 #. source: erpnext
 msgid "Partially Reconciled"
@@ -68243,7 +68413,7 @@ msgstr "التفاصيل"
 
 #. source: erpnext
 msgid "Partly Billed"
-msgstr "تم فوترتها جزئيا"
+msgstr "تمت فوترته جزئيًا"
 
 #. source: hrms
 msgid "Partly Claimed and Returned"
@@ -68251,7 +68421,7 @@ msgstr "تمت المطالبة به جزئيًا وإعادته"
 
 #. source: erpnext
 msgid "Partly Delivered"
-msgstr "سلمت جزئيا"
+msgstr "تم التسليم جزئيًا"
 
 #. source: erpnext
 msgid "Partly Paid"
@@ -69004,7 +69174,7 @@ msgstr "نوع طلب الدفع"
 
 #. source: erpnext
 msgid "Payment Ordered"
-msgstr "دفع أمر"
+msgstr "تم طلب الدفع"
 
 #. source: erpnext
 msgid "Payment Period Based On Invoice Date"
@@ -74790,7 +74960,7 @@ msgstr "العمليات"
 
 #. source: frappe
 msgid "Processing"
-msgstr "معالجة"
+msgstr "قيد المعالجة"
 
 #. source: erpnext
 msgid "Processing Date"
@@ -77943,7 +78113,7 @@ msgstr "استلم بضائع من مورد"
 
 #. source: frappe
 msgid "Received"
-msgstr "تلقيت"
+msgstr "مُستلَم"
 
 #. source: erpnext
 msgid "Received Amount"
@@ -78181,7 +78351,7 @@ msgstr "التسوية مع {0} من الفواتير غير المدفوعة"
 
 #. source: erpnext
 msgid "Reconciled"
-msgstr "فرضت عليه"
+msgstr "تمت التسوية"
 
 #. source: erpnext
 msgid "Reconciled Entries"
@@ -80419,7 +80589,7 @@ msgstr "الطلب عبر نموذج ويب"
 
 #. source: erpnext
 msgid "Requested"
-msgstr "طلب"
+msgstr "مطلوب"
 
 #. source: hrms
 msgid "Requested By"
@@ -81792,7 +81962,7 @@ msgstr "سحب"
 
 #. source: frappe
 msgid "Revoked"
-msgstr "إلغاء"
+msgstr "مُبطَل"
 
 #. source: erpnext
 msgid "Rewards customers with points they can spend on later purchases."
@@ -89546,7 +89716,7 @@ msgstr "Sendgrid"
 
 #. source: frappe
 msgid "Sending"
-msgstr "إرسال"
+msgstr "جارٍ الإرسال"
 
 #. source: erpnext
 msgid "Sending Email"
@@ -95806,7 +95976,7 @@ msgstr "وقف المستخدمين من طلب إجازة في الأيام ا�
 
 #. source: frappe
 msgid "Stopped"
-msgstr "توقف"
+msgstr "متوقف"
 
 #. source: erpnext
 msgid "Stopped Work Order cannot be cancelled, Unstop it first to cancel"
@@ -104311,7 +104481,7 @@ msgstr "إلى المبلغ"
 
 #. source: erpnext
 msgid "To Bill"
-msgstr "على فاتورة"
+msgstr "للفوترة"
 
 #. source: erpnext
 msgid "To Currency"
@@ -104378,7 +104548,7 @@ msgstr "للتسليم"
 
 #. source: erpnext
 msgid "To Deliver and Bill"
-msgstr "للتسليم و الفوترة"
+msgstr "للتسليم والفوترة"
 
 #. source: erpnext
 msgid "To Delivery Date"
@@ -104454,11 +104624,11 @@ msgstr "تتراوح"
 
 #. source: erpnext
 msgid "To Receive"
-msgstr "للأستلام"
+msgstr "للاستلام"
 
 #. source: erpnext
 msgid "To Receive and Bill"
-msgstr "للأستلام و الفوترة"
+msgstr "للاستلام والفوترة"
 
 #. source: erpnext
 msgid "To Reference Date"
@@ -106840,7 +107010,7 @@ msgstr "انقل مواد أمر العمل {0} من بطاقات العمل ا�
 
 #. source: erpnext
 msgid "Transferred"
-msgstr "نقل"
+msgstr "تم النقل"
 
 #. source: erpnext
 msgid "Transferred Out"
@@ -108436,7 +108606,7 @@ msgstr "جارٍ إلغاء حجز المخزون..."
 
 #. source: erpnext
 msgid "Unresolved"
-msgstr "لم تحل"
+msgstr "لم يُحَل"
 
 #. source: frappe
 msgid "Unsafe SQL query"
@@ -108528,7 +108698,7 @@ msgstr "إلغاء الاشتراك في هذه الحملة"
 
 #. source: frappe
 msgid "Unsubscribed"
-msgstr "إلغاء اشتراكك"
+msgstr "غير مشترك"
 
 #. source: erpnext
 msgid "Unsupported Feature"
@@ -108652,7 +108822,7 @@ msgstr "ناتج غير مقيَّم"
 
 #. source: erpnext
 msgid "Unverified"
-msgstr "غير مثبت عليه"
+msgstr "غير متحقق منه"
 
 #. source: erpnext
 msgid "Unverified Webhook Data"
@@ -110972,7 +111142,7 @@ msgstr "انتهت صلاحية رابط التحقق."
 
 #. source: frappe
 msgid "Verified"
-msgstr "التحقق"
+msgstr "تم التحقق"
 
 #. source: erpnext
 msgid "Verified By"
@@ -116721,7 +116891,7 @@ msgstr "إلغاء"
 
 #. source: frappe
 msgid "canceled"
-msgstr "ألغيت"
+msgstr "ملغى"
 
 #. source: hrms
 msgid "cancellation"
@@ -117060,7 +117230,7 @@ msgstr "موقع التواصل الاجتماعي الفيسبوك"
 
 #. source: frappe
 msgid "failed"
-msgstr "باءت بالفشل"
+msgstr "فشل"
 
 #. source: frappe
 msgid "fairlogin"
@@ -117088,7 +117258,7 @@ msgstr "ملف"
 
 #. source: frappe
 msgid "finished"
-msgstr "تم الانتهاء من"
+msgstr "منتهٍ"
 
 #. source: frappe
 msgid "found"
@@ -117730,7 +117900,7 @@ msgstr "حفظ الإصدار {0}"
 
 #. source: frappe
 msgid "scheduled"
-msgstr "من المقرر"
+msgstr "مجدول"
 
 #. source: frappe
 msgid "scope must be 'agent' or 'user'."

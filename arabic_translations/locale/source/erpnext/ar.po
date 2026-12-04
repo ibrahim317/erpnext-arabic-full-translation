@@ -10135,7 +10135,7 @@ msgstr "احجز موعدًا"
 #: erpnext/stock/doctype/shipment/shipment.json
 #: erpnext/stock/doctype/shipment/shipment_list.js:5
 msgid "Booked"
-msgstr "حجز"
+msgstr "محجوز"
 
 #. Label of the booked_fixed_asset (Check) field in DocType 'Asset'
 #: erpnext/assets/doctype/asset/asset.json
@@ -13744,7 +13744,7 @@ msgstr "تحويل إلى تصنيف (غير المجموعة)"
 #: erpnext/crm/report/lead_details/lead_details.js:40
 #: erpnext/selling/page/sales_funnel/sales_funnel.py:58
 msgid "Converted"
-msgstr "تحويل"
+msgstr "محوَّل"
 
 #. Label of the copied_from (Data) field in DocType 'Project'
 #: erpnext/projects/doctype/project/project.json
@@ -17030,7 +17030,7 @@ msgstr "الحصول على أصناف الخردة"
 #: erpnext/stock/report/itemwise_recommended_reorder_level/itemwise_recommended_reorder_level.py:61
 #: erpnext/subcontracting/doctype/subcontracting_inward_order/subcontracting_inward_order.json
 msgid "Delivered"
-msgstr "تسليم"
+msgstr "تم التسليم"
 
 #: erpnext/stock/report/supplier_wise_sales_analytics/supplier_wise_sales_analytics.py:64
 msgid "Delivered Amount"
@@ -22031,7 +22031,7 @@ msgstr "سلمت بالكامل"
 #. Option for the 'Status' (Select) field in DocType 'Asset'
 #: erpnext/assets/doctype/asset/asset.json erpnext/assets/doctype/asset/asset_list.js:6
 msgid "Fully Depreciated"
-msgstr "استهلكت بالكامل"
+msgstr "مستهلك بالكامل"
 
 #. Option for the 'Advance Payment Status' (Select) field in DocType 'Purchase
 #. Order'
@@ -24256,7 +24256,7 @@ msgstr "الكمية المتوفرة في المخزون"
 #: erpnext/stock/doctype/material_request/material_request.json
 #: erpnext/stock/doctype/material_request/material_request_list.js:11
 msgid "In Transit"
-msgstr "في مرحلة انتقالية"
+msgstr "قيد النقل"
 
 #: erpnext/stock/doctype/material_request/material_request.js:499
 msgid "In Transit Transfer"
@@ -24878,7 +24878,7 @@ msgstr "تهيئة جدول الملخص"
 #: erpnext/accounts/doctype/payment_request/payment_request.json
 #: erpnext/buying/doctype/purchase_order/purchase_order.json
 msgid "Initiated"
-msgstr "بدأت"
+msgstr "تم البدء"
 
 #. Label of the inspected_by (Link) field in DocType 'Quality Inspection'
 #: erpnext/manufacturing/report/quality_inspection_summary/quality_inspection_summary.js:33
@@ -26306,7 +26306,7 @@ msgstr "إصدار إشعار مدين بكمية 0 مقابل فاتورة مب
 #: erpnext/stock/doctype/material_request/material_request.json
 #: erpnext/stock/doctype/material_request/material_request_list.js:44
 msgid "Issued"
-msgstr "نشر"
+msgstr "صادر"
 
 #. Name of a report
 #: erpnext/manufacturing/report/issued_items_against_work_order/issued_items_against_work_order.json
@@ -28964,7 +28964,7 @@ msgstr "فرصة ضائعة"
 #. Option for the 'Status' (Select) field in DocType 'Lead'
 #: erpnext/crm/doctype/lead/lead.json erpnext/crm/report/lead_details/lead_details.js:38
 msgid "Lost Quotation"
-msgstr "تسعيرة خسر"
+msgstr "عرض سعر خاسر"
 
 #. Name of a report
 #: erpnext/selling/report/lost_quotations/lost_quotations.json
@@ -30187,7 +30187,7 @@ msgstr "تم ترحيل طلب المواد {0}."
 #. Option for the 'Status' (Select) field in DocType 'Production Plan'
 #: erpnext/manufacturing/doctype/production_plan/production_plan.json
 msgid "Material Requested"
-msgstr "المواد المطلوبة"
+msgstr "تم طلب المواد"
 
 #. Label of the material_requests (Table) field in DocType 'Master Production
 #. Schedule'
@@ -30261,7 +30261,7 @@ msgstr "نقل المواد لتصنيع"
 #: erpnext/manufacturing/doctype/job_card/job_card.json
 #: erpnext/subcontracting/doctype/subcontracting_order/subcontracting_order.json
 msgid "Material Transferred"
-msgstr "نقل المواد"
+msgstr "تم نقل المواد"
 
 #. Option for the 'Backflush Raw Materials Based On' (Select) field in DocType
 #. 'Manufacturing Settings'
@@ -33745,7 +33745,7 @@ msgstr "خارج عقد الصيانة السنوية"
 #. Option for the 'Status' (Select) field in DocType 'Asset'
 #: erpnext/assets/doctype/asset/asset.json erpnext/assets/doctype/asset/asset_list.js:20
 msgid "Out of Order"
-msgstr "خارج عن السيطرة"
+msgstr "معطّل"
 
 #: erpnext/stock/doctype/pick_list/pick_list.py:568
 msgid "Out of Stock"
@@ -33958,7 +33958,7 @@ msgstr "المهام المتأخرة"
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.json
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.json
 msgid "Overdue and Discounted"
-msgstr "المتأخرة و مخفضة"
+msgstr "متأخر ومخصوم"
 
 #: erpnext/buying/doctype/supplier_scorecard/supplier_scorecard.py:70
 #, python-brace-format
@@ -34735,7 +34735,7 @@ msgstr ""
 #: erpnext/stock/doctype/delivery_note/delivery_note.json
 #: erpnext/stock/doctype/delivery_note/delivery_note_list.js:24
 msgid "Partially Billed"
-msgstr "فاتورة جزئية"
+msgstr "تمت فوترته جزئيًا"
 
 #. Option for the 'Completion Status' (Select) field in DocType 'Maintenance
 #. Schedule Detail'
@@ -34753,7 +34753,7 @@ msgstr "تم التسليم جزئيًا"
 #. Option for the 'Status' (Select) field in DocType 'Asset'
 #: erpnext/assets/doctype/asset/asset.json erpnext/assets/doctype/asset/asset_list.js:8
 msgid "Partially Depreciated"
-msgstr "استهلكت جزئيا"
+msgstr "مستهلك جزئيًا"
 
 #. Option for the 'Fulfilment Status' (Select) field in DocType 'Contract'
 #: erpnext/crm/doctype/contract/contract.json
@@ -34766,7 +34766,7 @@ msgstr "تمت جزئيا"
 #: erpnext/selling/doctype/quotation/quotation_list.js:32
 #: erpnext/stock/doctype/material_request/material_request.json
 msgid "Partially Ordered"
-msgstr "طلبت جزئيًا"
+msgstr "تم طلبه جزئيًا"
 
 #. Option for the 'Status' (Select) field in DocType 'Payment Request'
 #. Option for the 'Advance Payment Status' (Select) field in DocType 'Purchase
@@ -34786,7 +34786,7 @@ msgstr "مدفوعاً جزئياً"
 #: erpnext/stock/doctype/material_request/material_request_list.js:36
 #: erpnext/subcontracting/doctype/subcontracting_order/subcontracting_order.json
 msgid "Partially Received"
-msgstr "تلقى جزئيا"
+msgstr "مُستلَم جزئيًا"
 
 #. Option for the 'Status' (Select) field in DocType 'Process Payment
 #. Reconciliation'
@@ -34820,7 +34820,7 @@ msgstr "التفاصيل"
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.json
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt_list.js:23
 msgid "Partly Billed"
-msgstr "تم فوترتها جزئيا"
+msgstr "تمت فوترته جزئيًا"
 
 #. Option for the 'Delivery Status' (Select) field in DocType 'Sales Order'
 #. Option for the 'Status' (Select) field in DocType 'Pick List'
@@ -34828,7 +34828,7 @@ msgstr "تم فوترتها جزئيا"
 #: erpnext/selling/doctype/sales_order/sales_order.json
 #: erpnext/stock/doctype/pick_list/pick_list.json
 msgid "Partly Delivered"
-msgstr "سلمت جزئيا"
+msgstr "تم التسليم جزئيًا"
 
 #. Option for the 'Status' (Select) field in DocType 'POS Invoice'
 #. Option for the 'Status' (Select) field in DocType 'Purchase Invoice'
@@ -35516,7 +35516,7 @@ msgstr "نوع طلب الدفع"
 #: erpnext/accounts/doctype/payment_entry/payment_entry.json
 #: erpnext/accounts/doctype/payment_request/payment_request.json
 msgid "Payment Ordered"
-msgstr "دفع أمر"
+msgstr "تم طلب الدفع"
 
 #. Name of a report
 #. Label of a Link in the Financial Reports Workspace
@@ -42097,7 +42097,7 @@ msgstr "تسوية المعاملة البنكية"
 #: erpnext/accounts/doctype/process_payment_reconciliation_log/process_payment_reconciliation_log.json
 #: erpnext/accounts/doctype/process_payment_reconciliation_log_allocations/process_payment_reconciliation_log_allocations.json
 msgid "Reconciled"
-msgstr "فرضت عليه"
+msgstr "تمت التسوية"
 
 #. Label of the reconciled_entries (Int) field in DocType 'Process Payment
 #. Reconciliation Log'
@@ -43044,7 +43044,7 @@ msgstr "طلب المواد الخام"
 #: erpnext/accounts/doctype/payment_request/payment_request.json
 #: erpnext/selling/doctype/sales_order/sales_order.json
 msgid "Requested"
-msgstr "طلب"
+msgstr "مطلوب"
 
 #. Name of a report
 #. Label of a Link in the Stock Workspace
@@ -54267,7 +54267,7 @@ msgstr "فتحات الوقت"
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.json
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt_list.js:21
 msgid "To Bill"
-msgstr "على فاتورة"
+msgstr "للفوترة"
 
 #. Label of the to_currency (Link) field in DocType 'Currency Exchange'
 #: erpnext/setup/doctype/currency_exchange/currency_exchange.json
@@ -54325,7 +54325,7 @@ msgstr "للتسليم"
 #: erpnext/selling/doctype/sales_order/sales_order.json
 #: erpnext/selling/doctype/sales_order/sales_order_list.js:44
 msgid "To Deliver and Bill"
-msgstr "للتسليم و الفوترة"
+msgstr "للتسليم والفوترة"
 
 #. Label of the to_delivery_date (Date) field in DocType 'Production Plan'
 #: erpnext/manufacturing/doctype/production_plan/production_plan.json
@@ -54409,13 +54409,13 @@ msgstr "تتراوح"
 #: erpnext/buying/doctype/purchase_order/purchase_order.json
 #: erpnext/buying/doctype/purchase_order/purchase_order_list.js:32
 msgid "To Receive"
-msgstr "للأستلام"
+msgstr "للاستلام"
 
 #. Option for the 'Status' (Select) field in DocType 'Purchase Order'
 #: erpnext/buying/doctype/purchase_order/purchase_order.json
 #: erpnext/buying/doctype/purchase_order/purchase_order_list.js:26
 msgid "To Receive and Bill"
-msgstr "للأستلام و الفوترة"
+msgstr "للاستلام والفوترة"
 
 #. Label of the to_reference_date (Date) field in DocType 'Bank Reconciliation
 #. Tool'
@@ -55789,7 +55789,7 @@ msgstr "التحويل والإصدار"
 #: erpnext/stock/doctype/material_request/material_request.json
 #: erpnext/stock/doctype/material_request/material_request_list.js:42
 msgid "Transferred"
-msgstr "نقل"
+msgstr "تم النقل"
 
 #. Label of the transferred_qty (Float) field in DocType 'Job Card Item'
 #. Label of the transferred_qty (Float) field in DocType 'Work Order Item'
@@ -56538,7 +56538,7 @@ msgstr "جارٍ إلغاء حجز المخزون..."
 #: erpnext/accounts/doctype/dunning/dunning.json
 #: erpnext/accounts/doctype/dunning/dunning_list.js:6
 msgid "Unresolved"
-msgstr "لم تحل"
+msgstr "لم يُحَل"
 
 #. Option for the 'Maintenance Type' (Select) field in DocType 'Maintenance
 #. Visit'
@@ -56571,7 +56571,7 @@ msgstr "حتى"
 #. Option for the 'Status' (Select) field in DocType 'Appointment'
 #: erpnext/crm/doctype/appointment/appointment.json
 msgid "Unverified"
-msgstr "غير مثبت عليه"
+msgstr "غير متحقق منه"
 
 #: erpnext/erpnext_integrations/utils.py:22
 msgid "Unverified Webhook Data"
@@ -76440,6 +76440,116 @@ msgstr "تعذّر عرض نص خطاب المطالبة لنوع المطالب
 #, python-brace-format
 msgid "{0} cannot be used in Dunning Letter Text"
 msgstr "لا يمكن استخدام {0} في نص خطاب المطالبة"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Warranty Claim"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Issue"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Subcontracting Order"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Subcontracting Inward Order"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Pick List"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Quotation"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Quality Review Objective"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Quality Review"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Quality Meeting"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Quality Action Resolution"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Quality Action"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Non Conformance"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Task"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Project"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Job Card"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Opportunity"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Lead"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Appointment"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "POS Opening Entry"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Job Card Operation"
+msgid "Complete"
+msgstr "مكتمل"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Employee"
+msgid "Left"
+msgstr "ترك العمل"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Driver"
+msgid "Left"
+msgstr "ترك العمل"
 
 #~ msgid " Reserve Stock"
 #~ msgstr " حجز المخزون"

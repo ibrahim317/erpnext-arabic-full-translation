@@ -8468,7 +8468,7 @@ msgstr "جمعت بنجاح"
 #: frappe/core/doctype/scheduled_job_log/scheduled_job_log.json
 #: frappe/www/complete_signup.html:21
 msgid "Complete"
-msgstr "أكمال"
+msgstr "إكمال"
 
 #: frappe/public/js/frappe/form/sidebar/assign_to.js:203
 msgid "Complete By"
@@ -10290,7 +10290,7 @@ msgstr "حذف {0} العناصر نهائيا؟"
 #: frappe/website/doctype/personal_data_deletion_request/personal_data_deletion_request.json
 #: frappe/website/doctype/personal_data_deletion_step/personal_data_deletion_step.json
 msgid "Deleted"
-msgstr "حذف"
+msgstr "محذوف"
 
 #. Label of the deleted_doctype (Data) field in DocType 'Deleted Document'
 #: frappe/core/doctype/deleted_document/deleted_document.json
@@ -13862,7 +13862,7 @@ msgstr "البحث عن {0} في {1}"
 #. Option for the 'Status' (Select) field in DocType 'Submission Queue'
 #: frappe/core/doctype/submission_queue/submission_queue.json
 msgid "Finished"
-msgstr "تم الانتهاء من"
+msgstr "منتهٍ"
 
 #. Label of the report_end_time (Datetime) field in DocType 'Prepared Report'
 #: frappe/core/doctype/prepared_report/prepared_report.json
@@ -20873,7 +20873,7 @@ msgstr "لا أرى"
 #: frappe/email/doctype/email_queue_recipient/email_queue_recipient.json
 #: frappe/email/doctype/newsletter/newsletter_list.js:9
 msgid "Not Sent"
-msgstr "لا ترسل"
+msgstr "لم يُرسَل"
 
 #: frappe/public/js/frappe/list/list_sidebar_group_by.js:219
 msgid "Not Set"
@@ -23730,7 +23730,7 @@ msgstr "المتابعة على أية حال"
 
 #: frappe/public/js/frappe/form/controls/table.js:104
 msgid "Processing"
-msgstr "معالجة"
+msgstr "قيد المعالجة"
 
 #: frappe/email/doctype/email_queue/email_queue_list.js:52
 msgid "Processing..."
@@ -24364,7 +24364,7 @@ msgstr "إعادة بناء الشجرة غير مدعومة لـ {}"
 #. Option for the 'Sent or Received' (Select) field in DocType 'Communication'
 #: frappe/core/doctype/communication/communication.json
 msgid "Received"
-msgstr "تلقيت"
+msgstr "مُستلَم"
 
 #: frappe/integrations/doctype/token_cache/token_cache.py:49
 msgid "Received an invalid token type."
@@ -25569,7 +25569,7 @@ msgstr "سحب"
 #. Option for the 'Status' (Select) field in DocType 'OAuth Bearer Token'
 #: frappe/integrations/doctype/oauth_bearer_token/oauth_bearer_token.json
 msgid "Revoked"
-msgstr "إلغاء"
+msgstr "مُبطَل"
 
 #. Option for the 'Content Type' (Select) field in DocType 'Newsletter'
 #. Option for the 'Content Type' (Select) field in DocType 'Blog Post'
@@ -27172,7 +27172,7 @@ msgstr "Sendgrid"
 #: frappe/email/doctype/email_queue/email_queue.json
 #: frappe/email/doctype/newsletter/newsletter.js:201
 msgid "Sending"
-msgstr "إرسال"
+msgstr "جارٍ الإرسال"
 
 #: frappe/email/doctype/newsletter/newsletter.js:203
 msgid "Sending emails"
@@ -28781,7 +28781,7 @@ msgstr "إيقاف"
 #. Label of the stopped (Check) field in DocType 'Scheduled Job Type'
 #: frappe/core/doctype/scheduled_job_type/scheduled_job_type.json
 msgid "Stopped"
-msgstr "توقف"
+msgstr "متوقف"
 
 #. Label of the db_storage_usage (Float) field in DocType 'System Health
 #. Report'
@@ -31723,7 +31723,7 @@ msgstr "معلمات إلغاء الاشتراك"
 #: frappe/email/doctype/email_group_member/email_group_member.json
 #: frappe/email/queue.py:122
 msgid "Unsubscribed"
-msgstr "إلغاء اشتراكك"
+msgstr "غير مشترك"
 
 #: frappe/public/js/frappe/data_import/import_preview.js:72
 msgid "Untitled Column"
@@ -32678,7 +32678,7 @@ msgstr "تم إرسال رمز التحقق إلى عنوان بريدك الإ�
 #. 'Translation'
 #: frappe/core/doctype/translation/translation.json
 msgid "Verified"
-msgstr "التحقق"
+msgstr "تم التحقق"
 
 #: frappe/public/js/frappe/ui/messages.js:359 frappe/templates/includes/login/login.js:337
 msgid "Verify"
@@ -34452,7 +34452,7 @@ msgstr "إلغاء"
 #. Option for the 'Status' (Select) field in DocType 'RQ Job'
 #: frappe/core/doctype/rq_job/rq_job.json
 msgid "canceled"
-msgstr "ألغيت"
+msgstr "ملغى"
 
 #: frappe/templates/includes/list/filters.html:19
 msgid "clear"
@@ -34609,7 +34609,7 @@ msgstr "موقع التواصل الاجتماعي الفيسبوك"
 #. Option for the 'Status' (Select) field in DocType 'RQ Job'
 #: frappe/core/doctype/rq_job/rq_job.json
 msgid "failed"
-msgstr "باءت بالفشل"
+msgstr "فشل"
 
 #. Option for the 'Social Login Provider' (Select) field in DocType 'Social
 #. Login Key'
@@ -34620,7 +34620,7 @@ msgstr "fairlogin"
 #. Option for the 'Status' (Select) field in DocType 'RQ Job'
 #: frappe/core/doctype/rq_job/rq_job.json
 msgid "finished"
-msgstr "تم الانتهاء من"
+msgstr "منتهٍ"
 
 #. Option for the 'Indicator Color' (Select) field in DocType 'Workspace'
 #: frappe/desk/doctype/workspace/workspace.json
@@ -34923,7 +34923,7 @@ msgstr "s256"
 #. Option for the 'Status' (Select) field in DocType 'RQ Job'
 #: frappe/core/doctype/rq_job/rq_job.json
 msgid "scheduled"
-msgstr "من المقرر"
+msgstr "مجدول"
 
 #. Option for the 'Permission Type' (Select) field in DocType 'Permission
 #. Inspector'
@@ -52427,4 +52427,34 @@ msgstr ""
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Change and re-embed"
 msgstr "التغيير وإعادة التضمين"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Workflow Action"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "ToDo"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Event"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Communication"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Contact"
+msgid "Open"
+msgstr "مفتوح"
+
+#. status badge: Frappe passes the DocType as context
+msgctxt "Scheduled Job Log"
+msgid "Complete"
+msgstr "مكتمل"
 

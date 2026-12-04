@@ -28,6 +28,19 @@
   entries; the form button doesn't pass a context yet (frappe/frappe issue
   linked in the PR), so they take effect once it does. Leave Ledger Entry is
   left as a posting.
+- **Open status reads مفتوح, not فتح,** on the 31 DocTypes with an Open
+  status (Task, Project, Issue, Lead, Opportunity, Quotation, Leave
+  Application, Job Opening, ToDo, Event…). These are per-DocType context
+  entries, so the Open button keeps فتح. The same applies to Complete (مكتمل)
+  on Scheduled Job Log and Job Card Operation, and Left (ترك العمل) on
+  Employee and Driver. List views that build their own badge without context
+  (Issue, Task, Project, Lead, Opportunity, Leave Application, Job Applicant…)
+  still show the plain word.
+- **43 status words fixed** where the old translation read as a verb, noun or
+  something else entirely: Reconciled was فرضت عليه, Received تلقيت, Issued
+  نشر, Delivered تسليم, Transferred نقل, Converted تحويل, Revoked إلغاء, Out of
+  Order خارج عن السيطرة, Complete had the typo أكمال, plus the To Bill / To
+  Receive / Partially… family.
 - **Employee CTC Break-up**: the period cards (Monthly CTC, Monthly Gross Pay,
   Monthly Net Pay, and the other payroll frequencies) are built at runtime and
   are now translated. The row labels, the appraisal chart legend and the
