@@ -80,8 +80,7 @@ msgid ""
 msgstr ""
 "<a href=\"https://docs.frappe.io/framework/user/en/api/rest#1-token-based-"
 "authentication\" target=\"_blank\">\n"
-"  انقر هنا للتعرف على المصادقة القائمة على الرموز المميزة (Token-based "
-"authentication)\n"
+"  انقر هنا للتعرف على المصادقة عبر الرموز\n"
 "</a>"
 
 #. Introduction text of the request-data Web Form
@@ -301,7 +300,7 @@ msgstr ""
 "{% if address_line2 %}{{ address_line2 }}&lt;br&gt;{% endif -%}\n"
 "{{ city }}&lt;br&gt;\n"
 "{% if state %}{{ state }}&lt;br&gt;{% endif -%}\n"
-"{% if pincode %} PIN:  {{ pincode }}&lt;br&gt;{% endif -%}\n"
+"{% if pincode %} الرمز البريدي:  {{ pincode }}&lt;br&gt;{% endif -%}\n"
 "{{ country }}&lt;br&gt;\n"
 "{% if phone %}هاتف: {{ phone }}&lt;br&gt;{% endif -%}\n"
 "{% if fax %}فاكس: {{ fax }}&lt;br&gt;{% endif -%}\n"
@@ -3563,11 +3562,11 @@ msgstr ""
 "{% if address_line2 %}{{ address_line2 }}&lt;br&gt;{% endif -%}\n"
 "{{ city }}&lt;br&gt;\n"
 "{% if state %}{{ state }}&lt;br&gt;{% endif -%}\n"
-"{% if pincode %} PIN:  {{ pincode }}&lt;br&gt;{% endif -%}\n"
+"{% if pincode %} الرمز البريدي:  {{ pincode }}&lt;br&gt;{% endif -%}\n"
 "{{ country }}&lt;br&gt;\n"
-"{% if phone %}Phone: {{ phone }}&lt;br&gt;{% endif -%}\n"
-"{% if fax %}Fax: {{ fax }}&lt;br&gt;{% endif -%}\n"
-"{% if email_id %}Email: {{ email_id }}&lt;br&gt;{% endif -%}\n"
+"{% if phone %}هاتف: {{ phone }}&lt;br&gt;{% endif -%}\n"
+"{% if fax %}فاكس: {{ fax }}&lt;br&gt;{% endif -%}\n"
+"{% if email_id %}بريد إلكتروني: {{ email_id }}&lt;br&gt;{% endif -%}\n"
 "</code></pre>"
 
 #. Content of the 'Email Reply Help' (HTML) field in DocType 'Email Template'
@@ -4812,7 +4811,7 @@ msgstr "جميع الأحرف الكبيرة تكون سهلة التخمين ت
 #. Label of the allocated_to (Link) field in DocType 'ToDo'
 #: frappe/desk/doctype/todo/todo.json
 msgid "Allocated To"
-msgstr "المخصصة ل"
+msgstr "مخصَّص لـ"
 
 #. Label of the allow (Link) field in DocType 'User Permission'
 #. Option for the 'Sign ups' (Select) field in DocType 'Social Login Key'
@@ -4874,7 +4873,7 @@ msgstr "السماح بالوصول إلى Google Drive"
 #. Label of the allow_guest (Check) field in DocType 'Server Script'
 #: frappe/core/doctype/server_script/server_script.json
 msgid "Allow Guest"
-msgstr "اسمح للضيف"
+msgstr "السماح للضيف"
 
 #. Label of the allow_guest_to_view (Check) field in DocType 'DocType'
 #: frappe/core/doctype/doctype/doctype.json
@@ -4966,7 +4965,7 @@ msgstr "الأدوار المسموح بها"
 #. Transition'
 #: frappe/workflow/doctype/workflow_transition/workflow_transition.json
 msgid "Allow Self Approval"
-msgstr "اسمح بالموافقة الذاتية"
+msgstr "السماح بالموافقة الذاتية"
 
 #. Label of the enable_telemetry (Check) field in DocType 'System Settings'
 #: frappe/core/doctype/system_settings/system_settings.json
@@ -5404,12 +5403,12 @@ msgstr "إلحاق رسائل البريد الإلكتروني إلى مجلد 
 #: frappe/email/doctype/email_account/email_account.json
 #: frappe/email/doctype/imap_folder/imap_folder.json
 msgid "Append To"
-msgstr "إلحاق ل"
+msgstr "إلحاق بـ"
 
 #: frappe/email/doctype/email_account/email_account.py:201
 #, python-brace-format
 msgid "Append To can be one of {0}"
-msgstr "إلحاق يمكن أن يكون واحدا من {0}"
+msgstr "يمكن أن يكون \"إلحاق بـ\" أحد: {0}"
 
 #. Description of the 'Append To' (Link) field in DocType 'Email Account'
 #: frappe/email/doctype/email_account/email_account.json
@@ -5501,7 +5500,7 @@ msgstr "تطبيق أذونات المستند"
 #: frappe/core/doctype/custom_docperm/custom_docperm.json
 #: frappe/core/doctype/docperm/docperm.json
 msgid "Apply this rule if the User is the Owner"
-msgstr "تطبيق هذا الحكم إذا كان المستخدم هو مالك"
+msgstr "تطبيق هذه القاعدة إذا كان المستخدم هو المالك"
 
 #: frappe/core/doctype/user_permission/user_permission_list.js:75
 msgid "Apply to all Documents Types"
@@ -13061,7 +13060,7 @@ msgstr "تصدير كملف مضغوط"
 #: frappe/public/js/frappe/utils/tools.js:11
 #, python-brace-format
 msgid "Export not allowed. You need {0} role to export."
-msgstr "الصادرات غير مسموح به. تحتاج {0} صلاحية التصدير."
+msgstr "التصدير غير مسموح. تحتاج إلى الدور {0} للتصدير."
 
 #. Description of the 'Export without main header' (Check) field in DocType
 #. 'Data Export'
@@ -15792,7 +15791,7 @@ msgstr "إذا تم تحديدها، فلن يرى المستخدمون مربع
 #. Description of the 'Disabled' (Check) field in DocType 'Role'
 #: frappe/core/doctype/role/role.json
 msgid "If disabled, this role will be removed from all users."
-msgstr "إذا تعطيل، ستتم إزالة هذه الصلاحية من كافة المستخدمين."
+msgstr "عند التعطيل، سيُزال هذا الدور من جميع المستخدمين."
 
 #. Description of the 'Bypass Restricted IP Address Check If Two Factor Auth
 #. Enabled' (Check) field in DocType 'User'
@@ -28551,11 +28550,11 @@ msgstr "محرر نصوص منسقة قياسي مع عناصر تحكم"
 
 #: frappe/core/doctype/role/role.py:46
 msgid "Standard roles cannot be disabled"
-msgstr "الصلاحيات القياسية لا يمكن تعطيلها"
+msgstr "لا يمكن تعطيل الأدوار القياسية"
 
 #: frappe/core/doctype/role/role.py:32
 msgid "Standard roles cannot be renamed"
-msgstr "الصلاحيات القياسية لا يمكن إعادة تسميتها"
+msgstr "لا يمكن إعادة تسمية الأدوار القياسية"
 
 #: frappe/core/doctype/user_type/user_type.py:61
 #, python-brace-format
@@ -32466,7 +32465,7 @@ msgstr ""
 #: frappe/core/page/permission_manager/permission_manager.js:355
 #, python-brace-format
 msgid "Users with role {0}:"
-msgstr "المستخدمون ذوو الصلاحية {0}:"
+msgstr "المستخدمون ذوو الدور {0}:"
 
 #: frappe/public/js/frappe/ui/theme_switcher.js:70
 msgid "Uses system's theme to switch between light and dark mode"
@@ -36211,7 +36210,7 @@ msgid ""
 msgstr ""
 "<a href=\"https://docs.frappe.io/framework/user/en/api/rest#1-token-based-"
 "authentication\" target=\"_blank\">\n"
-"  اضغط هنا للتعرف على المصادقة عبر الرموز\n"
+"  انقر هنا للتعرف على المصادقة عبر الرموز\n"
 "</a>"
 
 msgid ""
@@ -38201,7 +38200,7 @@ msgid "Add new attachments"
 msgstr "إضافة مرفقات جديدة"
 
 msgid "Add role"
-msgstr "إضافة صلاحية"
+msgstr "إضافة دور"
 
 msgid "Add to the Sidebar"
 msgstr "إضافة إلى الشريط الجانبي"
@@ -38357,7 +38356,7 @@ msgid "App {0} is not installed, so a standard sidebar cannot be written to it."
 msgstr "التطبيق {0} غير مثبّت، لذا لا يمكن كتابة شريط جانبي قياسي فيه."
 
 msgid "App-shipped roles whose access is revoked on this site."
-msgstr "صلاحيات مُضمَّنة مع التطبيق أُلغي وصولها على هذا الموقع."
+msgstr "أدوار مُضمَّنة مع التطبيق أُلغي وصولها على هذا الموقع."
 
 msgid "Appearance"
 msgstr "المظهر"
@@ -38842,7 +38841,7 @@ msgstr "متابعة"
 
 #, python-brace-format
 msgid "Control who can access {0}, by role."
-msgstr "تحكّم في من يمكنه الوصول إلى {0}، حسب الصلاحية."
+msgstr "تحكّم في من يمكنه الوصول إلى {0}، حسب الدور."
 
 msgid "Control who can see this workspace and how it appears."
 msgstr "تحكّم في من يمكنه رؤية مساحة العمل هذه وكيف تظهر."
@@ -39266,7 +39265,7 @@ msgid "DocType {0} not found"
 msgstr "لم يُعثر على نوع المستند {0}"
 
 msgid "DocTypes this role can access."
-msgstr "أنواع المستندات التي يمكن لهذه الصلاحية الوصول إليها."
+msgstr "أنواع المستندات التي يمكن لهذا الدور الوصول إليها."
 
 msgid "Dock"
 msgstr "شريط الإرساء"
@@ -40575,7 +40574,7 @@ msgid "New login to the Administrator account"
 msgstr "تسجيل دخول جديد إلى حساب المسؤول"
 
 msgid "New role created successfully."
-msgstr "أُنشئت الصلاحية الجديدة بنجاح."
+msgstr "أُنشئ الدور الجديد بنجاح."
 
 msgid "Next Run"
 msgstr "التشغيل التالي"
@@ -40750,7 +40749,7 @@ msgid "No results"
 msgstr "لا توجد نتائج"
 
 msgid "No roles have access yet."
-msgstr "لا توجد صلاحيات لها وصول بعد."
+msgstr "لا توجد أدوار لها وصول بعد."
 
 msgid "No rows were imported"
 msgstr "لم يُستورد أي صف"
@@ -40787,7 +40786,7 @@ msgid "No user permissions yet."
 msgstr "لا توجد أذونات مستخدمين بعد."
 
 msgid "No users have this role."
-msgstr "لا يوجد مستخدمون لديهم هذه الصلاحية."
+msgstr "لا يوجد مستخدمون لديهم هذا الدور."
 
 msgid "No valid tree nodes found in the import file."
 msgstr "لم يُعثر على عقد شجرة صالحة في ملف الاستيراد."
@@ -41124,7 +41123,7 @@ msgid "Pages"
 msgstr "صفحات"
 
 msgid "Pages this role can access."
-msgstr "الصفحات التي يمكن لهذه الصلاحية الوصول إليها."
+msgstr "الصفحات التي يمكن لهذا الدور الوصول إليها."
 
 msgid "Paragraph"
 msgstr "فقرة"
@@ -41454,15 +41453,15 @@ msgstr "إزالة المحدد"
 
 #, python-brace-format
 msgid "Remove this role's access to {0}?"
-msgstr "إزالة وصول هذه الصلاحية إلى {0}؟"
+msgstr "إزالة وصول هذا الدور إلى {0}؟"
 
 #, python-brace-format
 msgid "Remove this role's permission on {0}?"
-msgstr "إزالة إذن هذه الصلاحية على {0}؟"
+msgstr "إزالة إذن هذا الدور على {0}؟"
 
 #, python-brace-format
 msgid "Remove {0} from this role?"
-msgstr "إزالة {0} من هذه الصلاحية؟"
+msgstr "إزالة {0} من هذا الدور؟"
 
 msgid "Removed Roles"
 msgstr "الأدوار المُزالة"
@@ -41502,7 +41501,7 @@ msgid "Reporting & Sharing"
 msgstr "التقارير والمشاركة"
 
 msgid "Reports this role can access."
-msgstr "التقارير التي يمكن لهذه الصلاحية الوصول إليها."
+msgstr "التقارير التي يمكن لهذا الدور الوصول إليها."
 
 msgid "Request read receipts for outgoing emails"
 msgstr "طلب إيصالات القراءة للرسائل الصادرة"
@@ -41770,7 +41769,7 @@ msgid "Save failed"
 msgstr "فشل الحفظ"
 
 msgid "Save the role first to view this information."
-msgstr "احفظ الصلاحية أولًا لعرض هذه المعلومات."
+msgstr "احفظ الدور أولًا لعرض هذه المعلومات."
 
 msgid "Save version"
 msgstr "حفظ الإصدار"
@@ -42870,13 +42869,13 @@ msgstr ""
 "المتابعة؟"
 
 msgid "This role does not have access to any pages."
-msgstr "ليس لهذه الصلاحية وصول إلى أي صفحات."
+msgstr "ليس لهذا الدور وصول إلى أي صفحات."
 
 msgid "This role does not have access to any reports."
-msgstr "ليس لهذه الصلاحية وصول إلى أي تقارير."
+msgstr "ليس لهذا الدور وصول إلى أي تقارير."
 
 msgid "This role does not have access to any workspaces."
-msgstr "ليس لهذه الصلاحية وصول إلى أي مساحات عمل."
+msgstr "ليس لهذا الدور وصول إلى أي مساحات عمل."
 
 msgid ""
 "This row *is* the entry, rather than an opinion about one a lower layer holds. Stored"
@@ -43218,10 +43217,10 @@ msgid "User permission added"
 msgstr "أُضيف إذن المستخدم"
 
 msgid "Users who have this role."
-msgstr "المستخدمون الذين لديهم هذه الصلاحية."
+msgstr "المستخدمون الذين لديهم هذا الدور."
 
 msgid "Users with any of these roles can see this workspace"
-msgstr "يمكن للمستخدمين الذين لديهم أي من هذه الصلاحيات رؤية مساحة العمل هذه"
+msgstr "يمكن للمستخدمين الذين لديهم أي من هذه الأدوار رؤية مساحة العمل هذه"
 
 msgid "Value Based On field is required to create a dashboard chart"
 msgstr "حقل «القيمة بناءً على» مطلوب لإنشاء مخطط لوحة معلومات"
@@ -43484,7 +43483,7 @@ msgid "Workspace {0} deleted"
 msgstr "حُذفت مساحة العمل {0}"
 
 msgid "Workspaces this role can access."
-msgstr "مساحات العمل التي يمكن لهذه الصلاحية الوصول إليها."
+msgstr "مساحات العمل التي يمكن لهذا الدور الوصول إليها."
 
 msgid ""
 "Workspaces this site edited before the upgrade, as recorded in their version history."
@@ -43588,25 +43587,25 @@ msgid "You have {0} pending {1} imports with files attached."
 msgstr "لديك {0} عمليات استيراد {1} معلقة مع ملفات مرفقة."
 
 msgid "You need the Workspace Manager role to create a workspace others can see."
-msgstr "تحتاج إلى صلاحية مدير مساحة العمل لإنشاء مساحة عمل يراها الآخرون."
+msgstr "تحتاج إلى دور مدير مساحة العمل لإنشاء مساحة عمل يراها الآخرون."
 
 msgid "You need the Workspace Manager role to delete this workspace."
-msgstr "تحتاج إلى صلاحية مدير مساحة العمل لحذف مساحة العمل هذه."
+msgstr "تحتاج إلى دور مدير مساحة العمل لحذف مساحة العمل هذه."
 
 msgid "You need the Workspace Manager role to make a workspace public."
-msgstr "تحتاج إلى صلاحية مدير مساحة العمل لجعل مساحة العمل عامة."
+msgstr "تحتاج إلى دور مدير مساحة العمل لجعل مساحة العمل عامة."
 
 msgid "You need the Workspace Manager role to manage this workspace."
-msgstr "تحتاج إلى صلاحية مدير مساحة العمل لإدارة مساحة العمل هذه."
+msgstr "تحتاج إلى دور مدير مساحة العمل لإدارة مساحة العمل هذه."
 
 msgid "You need the Workspace Manager role to move this workspace."
-msgstr "تحتاج إلى صلاحية مدير مساحة العمل لنقل مساحة العمل هذه."
+msgstr "تحتاج إلى دور مدير مساحة العمل لنقل مساحة العمل هذه."
 
 msgid "You need the Workspace Manager role to restore workspace edits."
-msgstr "تحتاج إلى صلاحية مدير مساحة العمل لاستعادة تعديلات مساحات العمل."
+msgstr "تحتاج إلى دور مدير مساحة العمل لاستعادة تعديلات مساحات العمل."
 
 msgid "You need the Workspace Manager role to see pre-upgrade workspace edits."
-msgstr "تحتاج إلى صلاحية مدير مساحة العمل لرؤية تعديلات مساحات العمل السابقة للترقية."
+msgstr "تحتاج إلى دور مدير مساحة العمل لرؤية تعديلات مساحات العمل السابقة للترقية."
 
 msgid "You need to be Workspace Manager to change the dock for everyone."
 msgstr "يجب أن تكون مدير مساحة عمل لتغيير شريط الإرساء للجميع."
@@ -44025,7 +44024,7 @@ msgstr "{0} يتطلب مستندًا هدفًا"
 
 #, python-brace-format
 msgid "{0} role changes"
-msgstr "{0} تغييرات في الصلاحيات"
+msgstr "{0} من تغييرات الأدوار"
 
 #, python-brace-format
 msgid "{0} rows"
@@ -52722,7 +52721,7 @@ msgstr ""
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "You need to be Workspace Manager to move this layer to another user."
-msgstr "يجب أن تكون مدير مساحة العمل لنقل هذه الطبقة إلى مستخدم آخر."
+msgstr "تحتاج إلى دور مدير مساحة العمل لنقل هذه الطبقة إلى مستخدم آخر."
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format

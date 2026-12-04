@@ -560,7 +560,7 @@ msgstr "لم يتم تعيين حسابات مكون الراتب {0}"
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.py:593
 #, python-brace-format
 msgid "Accrual Journal Entry for salaries from {0} to {1}"
-msgstr "قيد يومية تراكمية للرواتب من {0} إلى {1}"
+msgstr "قيد يومية استحقاق للرواتب من {0} إلى {1}"
 
 #. Label of the action (Select) field in DocType 'Full and Final Asset'
 #. Label of the action (Select) field in DocType 'Shift Assignment Tool'
@@ -1406,7 +1406,7 @@ msgstr "عنوان قالب التقييم"
 
 #: hrms/hr/doctype/appraisal_cycle/appraisal_cycle.py:135
 msgid "Appraisal Template not found for some designations."
-msgstr "قالب تقييم غير موجود لبعض التسميات."
+msgstr "لم يتم العثور على قالب تقييم لبعض المسميات الوظيفية."
 
 #: hrms/hr/doctype/appraisal_cycle/appraisal_cycle.py:125
 msgid "Appraisal creation is queued. It may take a few minutes."
@@ -9996,7 +9996,7 @@ msgstr "حساب الذمم الدائنة"
 
 #: hrms/hr/doctype/expense_claim/expense_claim.py:110
 msgid "Payable Account is mandatory to submit an Expense Claim"
-msgstr "حساب الدائنين إلزامي لإرسال مطالبة المصروفات"
+msgstr "حساب الذمم الدائنة إلزامي لإرسال مطالبة المصروفات"
 
 #. Label of the section_break_8 (Section Break) field in DocType 'Full and
 #. Final Statement'
@@ -12819,7 +12819,7 @@ msgstr "تفاصيل خطة التوظيف"
 #: hrms/hr/doctype/staffing_plan/staffing_plan.py:72
 #, python-brace-format
 msgid "Staffing Plan {0} already exist for designation {1}"
-msgstr "خطة التوظيف {0} موجودة بالفعل للتسمية {1}"
+msgstr "خطة التوظيف {0} موجودة بالفعل للمسمى الوظيفي {1}"
 
 #. Label of the standard_tax_exemption_amount (Currency) field in DocType
 #. 'Income Tax Slab'

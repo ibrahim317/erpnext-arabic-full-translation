@@ -429,7 +429,7 @@ msgstr "مدين/دائن"
 #. Settings'
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
 msgid "Drops existing SQL Procedures and Function setup by Accounts Receivable report"
-msgstr "حذف إجراءات ووظائف SQL الحالية المعدة بواسطة تقرير حسابات المدينين"
+msgstr "يحذف إجراءات ودوال SQL الحالية التي أعدّها تقرير الحسابات المدينة"
 
 #: erpnext/manufacturing/doctype/workstation/workstation.py:79
 #: erpnext/manufacturing/doctype/workstation_type/workstation_type.py:37
@@ -2546,7 +2546,7 @@ msgstr ""
 "المستند. يمكنك معرفة حقول أي مستندات عبر الإعداد &gt; تخصيص عرض النموذج واختيار نوع "
 "المستند (مثل فاتورة المبيعات)</p>\n"
 "\n"
-"<h4>القولبة</h4>\n"
+"<h4>القوالب</h4>\n"
 "\n"
 "<p>يتم تجميع القوالب باستخدام لغة قوالب Jinja. لمعرفة المزيد حول Jinja، <a "
 "class=\"strong\" href=\"http://jinja.pocoo.org/docs/dev/templates/\">اقرأ هذا "
@@ -2591,7 +2591,7 @@ msgstr ""
 "العقد الذي تقوم بإنشاء القالب له. يمكنك معرفة حقول أي مستندات عبر الإعداد &gt; تخصيص "
 "عرض النموذج واختيار نوع المستند (مثل العقد)</p>\n"
 "\n"
-"<h4>القولبة</h4>\n"
+"<h4>القوالب</h4>\n"
 "\n"
 "<p>يتم تجميع القوالب باستخدام لغة قوالب Jinja. لمعرفة المزيد حول Jinja، <a "
 "class=\"strong\" href=\"http://jinja.pocoo.org/docs/dev/templates/\">اقرأ هذا "
@@ -2636,7 +2636,7 @@ msgstr ""
 "الموجودة في المستند الذي ترسل منه البريد الإلكتروني. يمكنك معرفة حقول أي مستندات عبر "
 "الإعداد &gt; تخصيص عرض النموذج واختيار نوع المستند (مثل فاتورة المبيعات)</p>\n"
 "\n"
-"<h4>القولبة</h4>\n"
+"<h4>القوالب</h4>\n"
 "\n"
 "<p>يتم تجميع القوالب باستخدام لغة قوالب Jinja. لمعرفة المزيد حول Jinja، <a "
 "class=\"strong\" href=\"http://jinja.pocoo.org/docs/dev/templates/\">اقرأ هذا "
@@ -2957,13 +2957,13 @@ msgstr ""
 #: erpnext/stock/report/stock_ledger_invariant_check/stock_ledger_invariant_check.py:213
 #: erpnext/stock/report/stock_ledger_variance/stock_ledger_variance.py:116
 msgid "A - B"
-msgstr "أ - ب"
+msgstr "A - B"
 
 #: erpnext/stock/report/fifo_queue_vs_qty_after_transaction_comparison/fifo_queue_vs_qty_after_transaction_comparison.py:189
 #: erpnext/stock/report/stock_ledger_invariant_check/stock_ledger_invariant_check.py:228
 #: erpnext/stock/report/stock_ledger_variance/stock_ledger_variance.py:131
 msgid "A - C"
-msgstr "أ - ج"
+msgstr "A - C"
 
 #: erpnext/selling/doctype/customer/customer.py:353
 msgid ""
@@ -3411,7 +3411,7 @@ msgstr "رصيد الحساب دائن بالفعل، لا يمكنك تعيين
 msgid ""
 "Account balance already in Debit, you are not allowed to set 'Balance Must Be' as "
 "'Credit'"
-msgstr "رصيد الحساب رصيد مدين، لا يسمح لك بتغييره 'الرصيد يجب أن يكون دائن'"
+msgstr "رصيد الحساب مدين بالفعل، لا يمكنك تعيين \"يجب أن يكون الرصيد\" إلى \"دائن\""
 
 #. Label of the account_for_change_amount (Link) field in DocType 'POS Invoice'
 #. Label of the account_for_change_amount (Link) field in DocType 'POS Profile'
@@ -3446,7 +3446,7 @@ msgstr "لا يمكن تحويل الحساب إلى دفتر الأستاذ ل�
 
 #: erpnext/accounts/doctype/account/account.py:279
 msgid "Account with child nodes cannot be set as ledger"
-msgstr "الحساب لديه حسابات فرعية لا يمكن إضافته لدفتر الأستاذ."
+msgstr "لا يمكن تعيين حساب لديه حسابات فرعية كحساب دفتر أستاذ"
 
 #: erpnext/accounts/doctype/account/account.py:438
 msgid "Account with existing transaction can not be converted to group."
@@ -3459,7 +3459,7 @@ msgstr "لا يمكن حذف حساب عليه معاملات"
 #: erpnext/accounts/doctype/account/account.py:273
 #: erpnext/accounts/doctype/account/account.py:429
 msgid "Account with existing transaction cannot be converted to ledger"
-msgstr "لا يمكن تحويل الحساب مع الحركة الموجودة إلى دفتر الأستاذ"
+msgstr "لا يمكن تحويل حساب توجد عليه معاملات إلى حساب دفتر أستاذ"
 
 #: erpnext/accounts/doctype/tax_withholding_category/tax_withholding_category.py:79
 #, python-brace-format
@@ -3815,7 +3815,7 @@ msgstr "القيد المحاسبي للأصل"
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:1980
 #, python-brace-format
 msgid "Accounting Entry for LCV in Stock Entry {0}"
-msgstr "القيد المحاسبي لقسيمة تكاليف الشحن في قيد المخزون {0}"
+msgstr "القيد المحاسبي لسند تكاليف الشحن في قيد المخزون {0}"
 
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.py:873
 #, python-brace-format
@@ -4005,7 +4005,7 @@ msgstr "ملخص الحسابات المدينة"
 #. Discounting'
 #: erpnext/accounts/doctype/invoice_discounting/invoice_discounting.json
 msgid "Accounts Receivable Unpaid Account"
-msgstr "حساب الحسابات المدينة غير المدفوعة"
+msgstr "حساب الذمم المدينة غير المسددة"
 
 #. Label of the receivable_payable_remarks_length (Int) field in DocType
 #. 'Accounts Settings'
@@ -4458,7 +4458,7 @@ msgstr "كمية مخصصة"
 
 #: erpnext/stock/doctype/item/item.js:583 erpnext/stock/doctype/price_list/price_list.js:8
 msgid "Add / Edit Prices"
-msgstr "إضافة و تعديل الأسعار"
+msgstr "إضافة وتعديل الأسعار"
 
 #: erpnext/accounts/report/general_ledger/general_ledger.js:207
 msgid "Add Columns in Transaction Currency"
@@ -5020,7 +5020,7 @@ msgstr "اسم العنوان"
 #: erpnext/subcontracting/doctype/subcontracting_order/subcontracting_order.json
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.json
 msgid "Address and Contact"
-msgstr "العناوين و التواصل"
+msgstr "العنوان وجهة الاتصال"
 
 #. Label of the address_contacts (Section Break) field in DocType 'Shareholder'
 #. Label of the address_contacts (Section Break) field in DocType 'Supplier'
@@ -5740,7 +5740,7 @@ msgstr "تخصيص طلب الدفع"
 #: erpnext/accounts/doctype/payment_entry_reference/payment_entry_reference.json
 #: erpnext/accounts/doctype/process_payment_reconciliation_log/process_payment_reconciliation_log.json
 msgid "Allocated"
-msgstr "تخصيص"
+msgstr "مخصَّص"
 
 #. Label of the allocated_amount (Currency) field in DocType 'Bank Transaction'
 #. Label of the allocated_amount (Currency) field in DocType 'Bank Transaction
@@ -6256,9 +6256,7 @@ msgstr "يوجد سجل للصنف {0}"
 #: erpnext/accounts/doctype/pos_profile/pos_profile.py:133
 #, python-brace-format
 msgid "Already set default in pos profile {0} for user {1}, kindly disabled default"
-msgstr ""
-"تم تعيين الإعداد الافتراضي في الملف الشخصي لنقطة البيع {0} للمستخدم {1}، يرجى تعطيل "
-"الإعداد الافتراضي"
+msgstr "تم تعيين الافتراضي بالفعل في ملف نقطة البيع {0} للمستخدم {1}، يرجى تعطيل الافتراضي"
 
 #: erpnext/stock/doctype/item/item.js:20
 msgid ""
@@ -7323,7 +7321,7 @@ msgstr "اسم فئة الأصول"
 
 #: erpnext/stock/doctype/item/item.py:343
 msgid "Asset Category is mandatory for Fixed Asset item"
-msgstr "فئة الموجودات إلزامية لأصناف الموجودات الثابتة"
+msgstr "فئة الأصول إلزامية لصنف الأصل الثابت"
 
 #. Label of the depreciation_cost_center (Link) field in DocType 'Company'
 #: erpnext/setup/doctype/company/company.json
@@ -7584,7 +7582,7 @@ msgstr "تعديل قيمة الأصول"
 #: erpnext/assets/doctype/asset_value_adjustment/asset_value_adjustment.py:53
 #, python-brace-format
 msgid "Asset Value Adjustment cannot be posted before Asset's purchase date <b>{0}</b>."
-msgstr "لا يمكن نشر تسوية قيمة الأصل قبل تاريخ شراء الأصل <b>{0}</b> ."
+msgstr "لا يمكن ترحيل تسوية قيمة الأصل قبل تاريخ شراء الأصل <b>{0}</b>."
 
 #. Label of a chart in the Assets Workspace
 #: erpnext/assets/dashboard_fixtures.py:56 erpnext/assets/workspace/assets/assets.json
@@ -18899,7 +18897,7 @@ msgstr "تعديل الملاحظة"
 #: erpnext/stock/doctype/stock_reconciliation/stock_reconciliation.json
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.json
 msgid "Edit Posting Date and Time"
-msgstr "تحرير تاريخ النشر والوقت"
+msgstr "تعديل تاريخ ووقت الترحيل"
 
 #: erpnext/selling/page/point_of_sale/pos_past_order_summary.js:286
 msgid "Edit Receipt"
@@ -21813,7 +21811,7 @@ msgstr "من تاريخ الدفع"
 #: erpnext/manufacturing/report/job_card_summary/job_card_summary.js:36
 #: erpnext/manufacturing/report/work_order_summary/work_order_summary.js:22
 msgid "From Posting Date"
-msgstr "من تاريخ النشر"
+msgstr "من تاريخ الترحيل"
 
 #. Label of the from_range (Float) field in DocType 'Item Attribute'
 #. Label of the from_range (Float) field in DocType 'Item Variant Attribute'
@@ -23756,8 +23754,8 @@ msgid ""
 "If enabled, user will be alerted before resetting posting date to current date in "
 "relevant transactions"
 msgstr ""
-"في حال تفعيل هذه الخاصية، سيتم تنبيه المستخدم قبل إعادة تعيين تاريخ النشر إلى التاريخ"
-" الحالي في المعاملات ذات الصلة."
+"في حال تفعيل هذه الخاصية، سيتم تنبيه المستخدم قبل إعادة تعيين تاريخ الترحيل إلى "
+"التاريخ الحالي في المعاملات ذات الصلة."
 
 #. Description of the 'Variant Of' (Link) field in DocType 'Item'
 #: erpnext/stock/doctype/item/item.json
@@ -25358,7 +25356,7 @@ msgstr "رقم الجزء غير صالح"
 
 #: erpnext/utilities/transaction_base.py:34
 msgid "Invalid Posting Time"
-msgstr "وقت نشر غير صالح"
+msgstr "وقت ترحيل غير صالح"
 
 #: erpnext/accounts/doctype/party_link/party_link.py:30
 msgid "Invalid Primary Role"
@@ -30479,7 +30477,7 @@ msgstr "اذكر إذا كان حساب الذمم الدائنة غير قيا�
 #: erpnext/setup/doctype/customer_group/customer_group.json
 #: erpnext/setup/doctype/supplier_group/supplier_group.json
 msgid "Mention if non-standard receivable account applicable"
-msgstr "أذكر إذا كان حساب المدينين المطبق ليس حساب المدينين الافتراضي"
+msgstr "اذكر إذا كان حساب الذمم المدينة المطبق غير قياسي"
 
 #: erpnext/accounts/doctype/account/account.js:151
 msgid "Merge"
@@ -34405,16 +34403,16 @@ msgstr "قائمة التعبئة"
 #: erpnext/stock/doctype/packing_slip/packing_slip.json
 #: erpnext/stock/workspace/stock/stock.json
 msgid "Packing Slip"
-msgstr "قائمة تعبئة"
+msgstr "قسيمة تعبئة"
 
 #. Name of a DocType
 #: erpnext/stock/doctype/packing_slip_item/packing_slip_item.json
 msgid "Packing Slip Item"
-msgstr "مادة كشف التعبئة"
+msgstr "صنف قسيمة التعبئة"
 
 #: erpnext/stock/doctype/delivery_note/delivery_note.py:655
 msgid "Packing Slip(s) cancelled"
-msgstr "تم إلغاء قائمة الشحنة"
+msgstr "تم إلغاء قسيمة (قسائم) التعبئة"
 
 #. Label of the packing_unit (Int) field in DocType 'Item Price'
 #: erpnext/stock/doctype/item_price/item_price.json
@@ -37178,7 +37176,7 @@ msgstr "الرجاء اختيار شركة"
 #: erpnext/accounts/doctype/exchange_rate_revaluation/exchange_rate_revaluation.js:139
 #: erpnext/accounts/doctype/exchange_rate_revaluation/exchange_rate_revaluation.py:75
 msgid "Please select Company and Posting Date to getting entries"
-msgstr "يرجى تحديد الشركة وتاريخ النشر للحصول على إدخالات"
+msgstr "يرجى تحديد الشركة وتاريخ الترحيل لجلب القيود"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.js:736
 #: erpnext/manufacturing/doctype/plant_floor/plant_floor.js:28
@@ -37227,11 +37225,11 @@ msgstr "يرجى تحديد حساب فرق القيد المحاسبي الدو
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.js:517
 msgid "Please select Posting Date before selecting Party"
-msgstr "الرجاء تجديد تاريخ النشر قبل تحديد المستفيد"
+msgstr "يرجى تحديد تاريخ الترحيل قبل تحديد الطرف"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.js:737
 msgid "Please select Posting Date first"
-msgstr "الرجاء تحديد تاريخ النشر أولا"
+msgstr "الرجاء تحديد تاريخ الترحيل أولا"
 
 #: erpnext/manufacturing/doctype/bom/bom.py:1237
 msgid "Please select Price List"
@@ -38038,7 +38036,7 @@ msgstr "وراثة تاريخ الترحيل لمكاسب / خسائر الصر�
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.py:269
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.py:142
 msgid "Posting Date cannot be future date"
-msgstr "لا يمكن أن يكون تاريخ النشر تاريخا مستقبلا"
+msgstr "لا يمكن أن يكون تاريخ الترحيل تاريخًا مستقبليًا"
 
 #. Label of the posting_datetime (Datetime) field in DocType 'Serial and Batch
 #. Bundle'
@@ -38094,11 +38092,11 @@ msgstr "تاريخ ووقت الترحيل"
 #: erpnext/stock/report/stock_ledger_variance/stock_ledger_variance.py:41
 #: erpnext/subcontracting/doctype/subcontracting_receipt/subcontracting_receipt.json
 msgid "Posting Time"
-msgstr "نشر التوقيت"
+msgstr "وقت الترحيل"
 
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:2334
 msgid "Posting date and posting time is mandatory"
-msgstr "تاريخ النشر و وقت النشر إلزامي"
+msgstr "تاريخ الترحيل ووقته إلزاميان"
 
 #: erpnext/controllers/sales_and_purchase_return.py:66
 #, python-brace-format
@@ -45473,7 +45471,7 @@ msgstr "الصف {0}: لا يمكن أن تكون الكمية سالبة."
 msgid ""
 "Row {0}: Quantity not available for {4} in warehouse {1} at posting time of the entry"
 " ({2} {3})"
-msgstr "الصف {0}: الكمية غير متوفرة {4} في المستودع {1} في وقت نشر الإدخال ({2} {3})"
+msgstr "الصف {0}: الكمية غير متوفرة لـ {4} في المستودع {1} في وقت ترحيل القيد ({2} {3})"
 
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.py:884
 #, python-brace-format
@@ -48371,7 +48369,7 @@ msgstr "تعيين رقم الصف الأصلي في جدول الأصناف"
 #. Label of the set_posting_date (Check) field in DocType 'POS Opening Entry'
 #: erpnext/accounts/doctype/pos_opening_entry/pos_opening_entry.json
 msgid "Set Posting Date"
-msgstr "حدد تاريخ النشر"
+msgstr "حدد تاريخ الترحيل"
 
 #: erpnext/manufacturing/doctype/bom/bom.js:1004
 msgid "Set Process Loss Item Quantity"
@@ -60725,7 +60723,7 @@ msgid "Allow purchase invoice creation without purchase order"
 msgstr "السماح بإنشاء فاتورة شراء بدون أمر شراء"
 
 msgid "Allow purchase invoice creation without purchase receipt"
-msgstr "السماح بإنشاء فاتورة شراء بدون إيصال شراء"
+msgstr "السماح بإنشاء فاتورة شراء بدون إشعار استلام المشتريات"
 
 msgid "Allow sales invoice creation without delivery note"
 msgstr "السماح بإنشاء فاتورة مبيعات بدون إشعار تسليم"
@@ -67254,7 +67252,7 @@ msgstr ""
 
 #, python-brace-format
 msgid "Only users with the {0} role can repost GL entries"
-msgstr "لا يمكن إعادة ترحيل قيود دفتر الأستاذ العام إلا للمستخدمين الذين لديهم الصلاحية {0}"
+msgstr "لا يمكن إعادة ترحيل قيود دفتر الأستاذ العام إلا للمستخدمين الذين لديهم الدور {0}"
 
 msgid "Open Accounts"
 msgstr "فتح الحسابات"
@@ -70795,7 +70793,7 @@ msgstr "قائمة مواد خاصة"
 
 #, python-brace-format
 msgid "Packing Slip cannot be cancelled as Delivery Note {0} is already submitted."
-msgstr "لا يمكن إلغاء قائمة التعبئة لأن إشعار التسليم {0} مُرحَّل بالفعل."
+msgstr "لا يمكن إلغاء قسيمة التعبئة لأن إشعار التسليم {0} مُرحَّل بالفعل."
 
 msgid "Parent Node"
 msgstr "العقدة الأصل"
@@ -77489,7 +77487,7 @@ msgstr "يرجى التأكد من أن الحساب {0} من حسابات ال�
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
 msgid "Please ensure {0} account {1} is a Receivable account."
-msgstr "يرجى التأكد من أن حساب {0} {1} حساب مدينين."
+msgstr "يرجى التأكد من أن حساب {0} {1} حساب ذمم مدينة."
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
@@ -80728,7 +80726,7 @@ msgstr "حزمة المنتجات {0} معطّلة ولا يمكن استخدا�
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "A Packing Slip can only be created for a Draft Delivery Note."
-msgstr "لا يمكن إنشاء إيصال تعبئة إلا لإشعار تسليم في حالة مسودة."
+msgstr "لا يمكن إنشاء قسيمة تعبئة إلا لإشعار تسليم في حالة مسودة."
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "The 'From Package No.' field must not be empty or have a value less than 1."

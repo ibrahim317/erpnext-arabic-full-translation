@@ -22,6 +22,13 @@
     إسناد (structures and shifts keep تعيين), accounting submit = ترحيل,
     `%` instead of `٪`, and Latin column letters (A), (B)… so they match the
     formulas that reference them.
+- **Second review pass**: the leftovers it found are fixed. Role is دور in
+  the remaining 34 Frappe strings, Packing Slip is قسيمة تعبئة, Posting Date
+  and Time are تاريخ / وقت الترحيل in ERPNext (blog posts and Job Opening's
+  Posted On keep النشر), القولبة is القوالب, plus LCV, Asset Category,
+  Accrual, designations, rule, the A - B columns, the address template
+  labels and the token-auth link. Also fixed: awkward account and
+  allocation messages.
 - **`check_catalogs.py` now checks HTML**: a msgstr must keep its msgid's tags
   and class/style/href/target/src values.
 - **3,087 new strings translated** against frappe v16.63.1, erpnext v16.62.0

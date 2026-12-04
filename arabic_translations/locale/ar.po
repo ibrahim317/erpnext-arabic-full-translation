@@ -1454,7 +1454,7 @@ msgid ""
 msgstr ""
 "<a href=\"https://docs.frappe.io/framework/user/en/api/rest#1-token-based-"
 "authentication\" target=\"_blank\">\n"
-"  اضغط هنا للتعرف على المصادقة عبر الرموز\n"
+"  انقر هنا للتعرف على المصادقة عبر الرموز\n"
 "</a>"
 
 #. source: frappe
@@ -1466,8 +1466,7 @@ msgid ""
 msgstr ""
 "<a href=\"https://docs.frappe.io/framework/user/en/api/rest#1-token-based-"
 "authentication\" target=\"_blank\">\n"
-"  انقر هنا للتعرف على المصادقة القائمة على الرموز المميزة (Token-based "
-"authentication)\n"
+"  انقر هنا للتعرف على المصادقة عبر الرموز\n"
 "</a>"
 
 #. source: hrms
@@ -2176,7 +2175,7 @@ msgstr ""
 "المستند. يمكنك معرفة حقول أي مستندات عبر الإعداد &gt; تخصيص عرض النموذج واختيار نوع "
 "المستند (مثل فاتورة المبيعات)</p>\n"
 "\n"
-"<h4>القولبة</h4>\n"
+"<h4>القوالب</h4>\n"
 "\n"
 "<p>يتم تجميع القوالب باستخدام لغة قوالب Jinja. لمعرفة المزيد حول Jinja، <a "
 "class=\"strong\" href=\"http://jinja.pocoo.org/docs/dev/templates/\">اقرأ هذا "
@@ -2241,7 +2240,7 @@ msgstr ""
 "العقد الذي تقوم بإنشاء القالب له. يمكنك معرفة حقول أي مستندات عبر الإعداد &gt; تخصيص "
 "عرض النموذج واختيار نوع المستند (مثل العقد)</p>\n"
 "\n"
-"<h4>القولبة</h4>\n"
+"<h4>القوالب</h4>\n"
 "\n"
 "<p>يتم تجميع القوالب باستخدام لغة قوالب Jinja. لمعرفة المزيد حول Jinja، <a "
 "class=\"strong\" href=\"http://jinja.pocoo.org/docs/dev/templates/\">اقرأ هذا "
@@ -2271,11 +2270,11 @@ msgstr ""
 "{% if address_line2 %}{{ address_line2 }}&lt;br&gt;{% endif -%}\n"
 "{{ city }}&lt;br&gt;\n"
 "{% if state %}{{ state }}&lt;br&gt;{% endif -%}\n"
-"{% if pincode %} PIN:  {{ pincode }}&lt;br&gt;{% endif -%}\n"
+"{% if pincode %} الرمز البريدي:  {{ pincode }}&lt;br&gt;{% endif -%}\n"
 "{{ country }}&lt;br&gt;\n"
-"{% if phone %}Phone: {{ phone }}&lt;br&gt;{% endif -%}\n"
-"{% if fax %}Fax: {{ fax }}&lt;br&gt;{% endif -%}\n"
-"{% if email_id %}Email: {{ email_id }}&lt;br&gt;{% endif -%}\n"
+"{% if phone %}هاتف: {{ phone }}&lt;br&gt;{% endif -%}\n"
+"{% if fax %}فاكس: {{ fax }}&lt;br&gt;{% endif -%}\n"
+"{% if email_id %}بريد إلكتروني: {{ email_id }}&lt;br&gt;{% endif -%}\n"
 "</code></pre>"
 
 #. source: frappe
@@ -2302,7 +2301,7 @@ msgstr ""
 "{% if address_line2 %}{{ address_line2 }}&lt;br&gt;{% endif -%}\n"
 "{{ city }}&lt;br&gt;\n"
 "{% if state %}{{ state }}&lt;br&gt;{% endif -%}\n"
-"{% if pincode %} PIN:  {{ pincode }}&lt;br&gt;{% endif -%}\n"
+"{% if pincode %} الرمز البريدي:  {{ pincode }}&lt;br&gt;{% endif -%}\n"
 "{{ country }}&lt;br&gt;\n"
 "{% if phone %}هاتف: {{ phone }}&lt;br&gt;{% endif -%}\n"
 "{% if fax %}فاكس: {{ fax }}&lt;br&gt;{% endif -%}\n"
@@ -2397,7 +2396,7 @@ msgstr ""
 "الموجودة في المستند الذي ترسل منه البريد الإلكتروني. يمكنك معرفة حقول أي مستندات عبر "
 "الإعداد &gt; تخصيص عرض النموذج واختيار نوع المستند (مثل فاتورة المبيعات)</p>\n"
 "\n"
-"<h4>القولبة</h4>\n"
+"<h4>القوالب</h4>\n"
 "\n"
 "<p>يتم تجميع القوالب باستخدام لغة قوالب Jinja. لمعرفة المزيد حول Jinja، <a "
 "class=\"strong\" href=\"http://jinja.pocoo.org/docs/dev/templates/\">اقرأ هذا "
@@ -3046,11 +3045,11 @@ msgstr "@jane"
 
 #. source: erpnext
 msgid "A - B"
-msgstr "أ - ب"
+msgstr "A - B"
 
 #. source: erpnext
 msgid "A - C"
-msgstr "أ - ج"
+msgstr "A - C"
 
 #. source: frappe
 msgid ""
@@ -3137,7 +3136,7 @@ msgstr "لا يمكن إنشاء قسيمة تعبئة إلا لمسودة إش�
 
 #. source: erpnext
 msgid "A Packing Slip can only be created for a Draft Delivery Note."
-msgstr "لا يمكن إنشاء إيصال تعبئة إلا لإشعار تسليم في حالة مسودة."
+msgstr "لا يمكن إنشاء قسيمة تعبئة إلا لإشعار تسليم في حالة مسودة."
 
 #. source: erpnext
 #, python-brace-format
@@ -4866,7 +4865,7 @@ msgstr "رصيد الحساب دائن بالفعل، لا يمكنك تعيين
 msgid ""
 "Account balance already in Debit, you are not allowed to set 'Balance Must Be' as "
 "'Credit'"
-msgstr "رصيد الحساب رصيد مدين، لا يسمح لك بتغييره 'الرصيد يجب أن يكون دائن'"
+msgstr "رصيد الحساب مدين بالفعل، لا يمكنك تعيين \"يجب أن يكون الرصيد\" إلى \"دائن\""
 
 #. source: hrms
 msgid "Account change"
@@ -4969,7 +4968,7 @@ msgstr "لا يمكن تحويل الحساب إلى دفتر الأستاذ ل�
 
 #. source: erpnext
 msgid "Account with child nodes cannot be set as ledger"
-msgstr "الحساب لديه حسابات فرعية لا يمكن إضافته لدفتر الأستاذ."
+msgstr "لا يمكن تعيين حساب لديه حسابات فرعية كحساب دفتر أستاذ"
 
 #. source: erpnext
 msgid "Account with existing transaction can not be converted to group."
@@ -4981,7 +4980,7 @@ msgstr "لا يمكن حذف حساب عليه معاملات"
 
 #. source: erpnext
 msgid "Account with existing transaction cannot be converted to ledger"
-msgstr "لا يمكن تحويل الحساب مع الحركة الموجودة إلى دفتر الأستاذ"
+msgstr "لا يمكن تحويل حساب توجد عليه معاملات إلى حساب دفتر أستاذ"
 
 #. source: erpnext
 #, python-brace-format
@@ -5193,7 +5192,7 @@ msgstr "القيد المحاسبي للأصل"
 #. source: erpnext
 #, python-brace-format
 msgid "Accounting Entry for LCV in Stock Entry {0}"
-msgstr "القيد المحاسبي لقسيمة تكاليف الشحن في قيد المخزون {0}"
+msgstr "القيد المحاسبي لسند تكاليف الشحن في قيد المخزون {0}"
 
 #. source: erpnext
 #, python-brace-format
@@ -5326,7 +5325,7 @@ msgstr "ملخص الحسابات المدينة"
 
 #. source: erpnext
 msgid "Accounts Receivable Unpaid Account"
-msgstr "حساب الحسابات المدينة غير المدفوعة"
+msgstr "حساب الذمم المدينة غير المسددة"
 
 #. source: erpnext
 msgid "Accounts Receivable/Payable"
@@ -5401,7 +5400,7 @@ msgstr ""
 #. source: hrms
 #, python-brace-format
 msgid "Accrual Journal Entry for salaries from {0} to {1}"
-msgstr "قيد يومية تراكمية للرواتب من {0} إلى {1}"
+msgstr "قيد يومية استحقاق للرواتب من {0} إلى {1}"
 
 #. source: hrms
 msgid "Accrue and payout at end of payroll period"
@@ -5946,7 +5945,7 @@ msgstr "إضافة"
 
 #. source: erpnext
 msgid "Add / Edit Prices"
-msgstr "إضافة و تعديل الأسعار"
+msgstr "إضافة وتعديل الأسعار"
 
 #. source: frappe
 msgid "Add / Remove Columns"
@@ -6784,7 +6783,7 @@ msgstr "أضف المواد الخام إلى المنتج النهائي."
 
 #. source: frappe
 msgid "Add role"
-msgstr "إضافة صلاحية"
+msgstr "إضافة دور"
 
 #. source: frappe
 msgid "Add row"
@@ -7272,7 +7271,7 @@ msgstr "نوع العنوان"
 
 #. source: erpnext
 msgid "Address and Contact"
-msgstr "العناوين و التواصل"
+msgstr "العنوان وجهة الاتصال"
 
 #. source: erpnext
 msgid "Address and Contacts"
@@ -8425,7 +8424,7 @@ msgstr "التخصيص للفواتير"
 
 #. source: erpnext
 msgid "Allocated"
-msgstr "تخصيص"
+msgstr "مخصَّص"
 
 #. source: erpnext
 msgid "Allocated Amount"
@@ -8445,7 +8444,7 @@ msgstr "الإجازات المخصصة"
 
 #. source: frappe
 msgid "Allocated To"
-msgstr "المخصصة ل"
+msgstr "مخصَّص لـ"
 
 #. source: erpnext
 msgid "Allocated To:"
@@ -8630,7 +8629,7 @@ msgstr "السماح بالوصول إلى Google Drive"
 
 #. source: frappe
 msgid "Allow Guest"
-msgstr "اسمح للضيف"
+msgstr "السماح للضيف"
 
 #. source: frappe
 msgid "Allow Guest Access"
@@ -8862,7 +8861,7 @@ msgstr "السماح بأمر بيع بكمية صفرية"
 
 #. source: frappe
 msgid "Allow Self Approval"
-msgstr "اسمح بالموافقة الذاتية"
+msgstr "السماح بالموافقة الذاتية"
 
 #. source: frappe
 msgid "Allow Sending Usage Data for Improving Applications"
@@ -9066,7 +9065,7 @@ msgstr "السماح بإنشاء فاتورة شراء بدون أمر شراء
 
 #. source: erpnext
 msgid "Allow purchase invoice creation without purchase receipt"
-msgstr "السماح بإنشاء فاتورة شراء بدون إيصال شراء"
+msgstr "السماح بإنشاء فاتورة شراء بدون إشعار استلام المشتريات"
 
 #. source: frappe
 msgid "Allow recording my first session to improve user experience"
@@ -9521,9 +9520,7 @@ msgstr "يوجد سجل للصنف {0}"
 #. source: erpnext
 #, python-brace-format
 msgid "Already set default in pos profile {0} for user {1}, kindly disabled default"
-msgstr ""
-"تم تعيين الإعداد الافتراضي في الملف الشخصي لنقطة البيع {0} للمستخدم {1}، يرجى تعطيل "
-"الإعداد الافتراضي"
+msgstr "تم تعيين الافتراضي بالفعل في ملف نقطة البيع {0} للمستخدم {1}، يرجى تعطيل الافتراضي"
 
 #. source: frappe
 #, python-brace-format
@@ -10476,7 +10473,7 @@ msgstr "التطبيق {} غير مثبّت"
 
 #. source: frappe
 msgid "App-shipped roles whose access is revoked on this site."
-msgstr "صلاحيات مُضمَّنة مع التطبيق أُلغي وصولها على هذا الموقع."
+msgstr "أدوار مُضمَّنة مع التطبيق أُلغي وصولها على هذا الموقع."
 
 #. source: erpnext
 msgid "Apparel & Accessories"
@@ -10492,12 +10489,12 @@ msgstr "إلحاق رسائل البريد الإلكتروني إلى مجلد 
 
 #. source: frappe
 msgid "Append To"
-msgstr "إلحاق ل"
+msgstr "إلحاق بـ"
 
 #. source: frappe
 #, python-brace-format
 msgid "Append To can be one of {0}"
-msgstr "إلحاق يمكن أن يكون واحدا من {0}"
+msgstr "يمكن أن يكون \"إلحاق بـ\" أحد: {0}"
 
 #. source: frappe
 msgid ""
@@ -10898,7 +10895,7 @@ msgstr "تطبيق القالب <strong>{0}</strong>؟ سيؤدي ذلك إلى 
 
 #. source: frappe
 msgid "Apply this rule if the User is the Owner"
-msgstr "تطبيق هذا الحكم إذا كان المستخدم هو مالك"
+msgstr "تطبيق هذه القاعدة إذا كان المستخدم هو المالك"
 
 #. source: erpnext
 msgid "Apply to All Inventory Documents"
@@ -11116,7 +11113,7 @@ msgstr "عنوان قالب التقييم"
 
 #. source: hrms
 msgid "Appraisal Template not found for some designations."
-msgstr "قالب تقييم غير موجود لبعض التسميات."
+msgstr "لم يتم العثور على قالب تقييم لبعض المسميات الوظيفية."
 
 #. source: hrms
 msgid "Appraisal creation is queued. It may take a few minutes."
@@ -11857,7 +11854,7 @@ msgstr "اسم فئة الأصول"
 
 #. source: erpnext
 msgid "Asset Category is mandatory for Fixed Asset item"
-msgstr "فئة الموجودات إلزامية لأصناف الموجودات الثابتة"
+msgstr "فئة الأصول إلزامية لصنف الأصل الثابت"
 
 #. source: erpnext
 msgid "Asset Depreciation Cost Center"
@@ -12072,7 +12069,7 @@ msgstr "تعديل قيمة الأصول"
 #. source: erpnext
 #, python-brace-format
 msgid "Asset Value Adjustment cannot be posted before Asset's purchase date <b>{0}</b>."
-msgstr "لا يمكن نشر تسوية قيمة الأصل قبل تاريخ شراء الأصل <b>{0}</b> ."
+msgstr "لا يمكن ترحيل تسوية قيمة الأصل قبل تاريخ شراء الأصل <b>{0}</b>."
 
 #. source: erpnext
 #, python-brace-format
@@ -24269,7 +24266,7 @@ msgstr "تحكّم في مظهر هذا النموذج في نتائج البح�
 #. source: frappe
 #, python-brace-format
 msgid "Control who can access {0}, by role."
-msgstr "تحكّم في من يمكنه الوصول إلى {0}، حسب الصلاحية."
+msgstr "تحكّم في من يمكنه الوصول إلى {0}، حسب الدور."
 
 #. source: frappe
 msgid "Control who can see this workspace and how it appears."
@@ -32210,7 +32207,7 @@ msgstr "أنواع المستندات التي لن يتم حذفها."
 
 #. source: frappe
 msgid "DocTypes this role can access."
-msgstr "أنواع المستندات التي يمكن لهذه الصلاحية الوصول إليها."
+msgstr "أنواع المستندات التي يمكن لهذا الدور الوصول إليها."
 
 #. source: erpnext
 msgid "DocTypes with a company field:"
@@ -33112,7 +33109,7 @@ msgstr ""
 
 #. source: erpnext
 msgid "Drops existing SQL Procedures and Function setup by Accounts Receivable report"
-msgstr "حذف إجراءات ووظائف SQL الحالية المعدة بواسطة تقرير حسابات المدينين"
+msgstr "يحذف إجراءات ودوال SQL الحالية التي أعدّها تقرير الحسابات المدينة"
 
 #. source: frappe
 msgid "Drops the built-in guidance. Project context and skills stay."
@@ -33944,7 +33941,7 @@ msgstr "تحرير الإعداد الأولي"
 
 #. source: erpnext
 msgid "Edit Posting Date and Time"
-msgstr "تحرير تاريخ النشر والوقت"
+msgstr "تعديل تاريخ ووقت الترحيل"
 
 #. source: frappe
 msgid "Edit Print Format"
@@ -38495,7 +38492,7 @@ msgstr "تصدير في الخلفية"
 #. source: frappe
 #, python-brace-format
 msgid "Export not allowed. You need {0} role to export."
-msgstr "الصادرات غير مسموح به. تحتاج {0} صلاحية التصدير."
+msgstr "التصدير غير مسموح. تحتاج إلى الدور {0} للتصدير."
 
 #. source: frappe
 msgid ""
@@ -42700,7 +42697,7 @@ msgstr "من تاريخ الدفع"
 
 #. source: erpnext
 msgid "From Posting Date"
-msgstr "من تاريخ النشر"
+msgstr "من تاريخ الترحيل"
 
 #. source: erpnext
 msgid "From Range"
@@ -46738,7 +46735,7 @@ msgstr "إذا تم تعطيله، فلن يكون الحقل \"أجمالي ت�
 
 #. source: frappe
 msgid "If disabled, this role will be removed from all users."
-msgstr "إذا تعطيل، ستتم إزالة هذه الصلاحية من كافة المستخدمين."
+msgstr "عند التعطيل، سيُزال هذا الدور من جميع المستخدمين."
 
 #. source: erpnext
 msgid ""
@@ -47164,8 +47161,8 @@ msgid ""
 "If enabled, user will be alerted before resetting posting date to current date in "
 "relevant transactions"
 msgstr ""
-"في حال تفعيل هذه الخاصية، سيتم تنبيه المستخدم قبل إعادة تعيين تاريخ النشر إلى التاريخ"
-" الحالي في المعاملات ذات الصلة."
+"في حال تفعيل هذه الخاصية، سيتم تنبيه المستخدم قبل إعادة تعيين تاريخ الترحيل إلى "
+"التاريخ الحالي في المعاملات ذات الصلة."
 
 #. source: erpnext
 msgid ""
@@ -50679,7 +50676,7 @@ msgstr "تاريخ ووقت ترحيل غير صالحين"
 
 #. source: erpnext
 msgid "Invalid Posting Time"
-msgstr "وقت نشر غير صالح"
+msgstr "وقت ترحيل غير صالح"
 
 #. source: frappe
 msgid "Invalid Preference"
@@ -59747,7 +59744,7 @@ msgstr "اذكر إذا كان حساب الذمم الدائنة غير قيا�
 
 #. source: erpnext
 msgid "Mention if non-standard receivable account applicable"
-msgstr "أذكر إذا كان حساب المدينين المطبق ليس حساب المدينين الافتراضي"
+msgstr "اذكر إذا كان حساب الذمم المدينة المطبق غير قياسي"
 
 #. source: frappe
 msgid "Mentions"
@@ -62587,7 +62584,7 @@ msgstr "تم إعداد الميزانية الجديدة المعدلة بنج�
 
 #. source: frappe
 msgid "New role created successfully."
-msgstr "أُنشئت الصلاحية الجديدة بنجاح."
+msgstr "أُنشئ الدور الجديد بنجاح."
 
 #. source: hrms
 msgid "New shift assignments will be created after this date."
@@ -64670,7 +64667,7 @@ msgstr "لم يتم العثور على نتائج."
 
 #. source: frappe
 msgid "No roles have access yet."
-msgstr "لا توجد صلاحيات لها وصول بعد."
+msgstr "لا توجد أدوار لها وصول بعد."
 
 #. source: frappe
 msgid "No row and column layout was saved, so rows were grouped by position."
@@ -64921,7 +64918,7 @@ msgstr "لم يتم العثور على مستخدمين"
 
 #. source: frappe
 msgid "No users have this role."
-msgstr "لا يوجد مستخدمون لديهم هذه الصلاحية."
+msgstr "لا يوجد مستخدمون لديهم هذا الدور."
 
 #. source: hrms
 msgid "No valid shift found for log time"
@@ -67699,7 +67696,7 @@ msgstr "لا يمكن إنشاء طلبات إجازة بأثر رجعي إلا 
 #. source: erpnext
 #, python-brace-format
 msgid "Only users with the {0} role can repost GL entries"
-msgstr "لا يمكن إعادة ترحيل قيود دفتر الأستاذ العام إلا للمستخدمين الذين لديهم الصلاحية {0}"
+msgstr "لا يمكن إعادة ترحيل قيود دفتر الأستاذ العام إلا للمستخدمين الذين لديهم الدور {0}"
 
 #. source: erpnext
 #, python-brace-format
@@ -70777,20 +70774,20 @@ msgstr "قائمة التعبئة"
 
 #. source: erpnext
 msgid "Packing Slip"
-msgstr "قائمة تعبئة"
+msgstr "قسيمة تعبئة"
 
 #. source: erpnext
 msgid "Packing Slip Item"
-msgstr "مادة كشف التعبئة"
+msgstr "صنف قسيمة التعبئة"
 
 #. source: erpnext
 #, python-brace-format
 msgid "Packing Slip cannot be cancelled as Delivery Note {0} is already submitted."
-msgstr "لا يمكن إلغاء قائمة التعبئة لأن إشعار التسليم {0} مُرحَّل بالفعل."
+msgstr "لا يمكن إلغاء قسيمة التعبئة لأن إشعار التسليم {0} مُرحَّل بالفعل."
 
 #. source: erpnext
 msgid "Packing Slip(s) cancelled"
-msgstr "تم إلغاء قائمة الشحنة"
+msgstr "تم إلغاء قسيمة (قسائم) التعبئة"
 
 #. source: erpnext
 msgid "Packing Unit"
@@ -70946,7 +70943,7 @@ msgstr "صفحات"
 
 #. source: frappe
 msgid "Pages this role can access."
-msgstr "الصفحات التي يمكن لهذه الصلاحية الوصول إليها."
+msgstr "الصفحات التي يمكن لهذا الدور الوصول إليها."
 
 #. source: erpnext
 msgid "Paid"
@@ -72035,7 +72032,7 @@ msgstr "حساب الذمم الدائنة"
 
 #. source: hrms
 msgid "Payable Account is mandatory to submit an Expense Claim"
-msgstr "حساب الدائنين إلزامي لإرسال مطالبة المصروفات"
+msgstr "حساب الذمم الدائنة إلزامي لإرسال مطالبة المصروفات"
 
 #. source: erpnext
 msgid "Payable Amount"
@@ -74910,7 +74907,7 @@ msgstr "يرجى التأكد من أن الحساب {0} من حسابات ال�
 #. source: erpnext
 #, python-brace-format
 msgid "Please ensure {0} account {1} is a Receivable account."
-msgstr "يرجى التأكد من أن حساب {0} {1} حساب مدينين."
+msgstr "يرجى التأكد من أن حساب {0} {1} حساب ذمم مدينة."
 
 #. source: erpnext
 #, python-brace-format
@@ -75495,7 +75492,7 @@ msgstr "يرجى اختيار الشركة وتاريخ الترحيل لجلب 
 
 #. source: erpnext
 msgid "Please select Company and Posting Date to getting entries"
-msgstr "يرجى تحديد الشركة وتاريخ النشر للحصول على إدخالات"
+msgstr "يرجى تحديد الشركة وتاريخ الترحيل لجلب القيود"
 
 #. source: erpnext
 msgid "Please select Company first"
@@ -75580,11 +75577,11 @@ msgstr "يرجى تحديد حساب فرق القيد المحاسبي الدو
 
 #. source: erpnext
 msgid "Please select Posting Date before selecting Party"
-msgstr "الرجاء تجديد تاريخ النشر قبل تحديد المستفيد"
+msgstr "يرجى تحديد تاريخ الترحيل قبل تحديد الطرف"
 
 #. source: erpnext
 msgid "Please select Posting Date first"
-msgstr "الرجاء تحديد تاريخ النشر أولا"
+msgstr "الرجاء تحديد تاريخ الترحيل أولا"
 
 #. source: erpnext
 msgid "Please select Price List"
@@ -77110,7 +77107,7 @@ msgstr "لا يمكن أن يكون تاريخ الترحيل تاريخًا م�
 
 #. source: erpnext
 msgid "Posting Date cannot be future date"
-msgstr "لا يمكن أن يكون تاريخ النشر تاريخا مستقبلا"
+msgstr "لا يمكن أن يكون تاريخ الترحيل تاريخًا مستقبليًا"
 
 #. source: erpnext
 msgid "Posting Date inheritance for exchange gain / loss"
@@ -77130,7 +77127,7 @@ msgstr "تاريخ ووقت الترحيل"
 
 #. source: erpnext
 msgid "Posting Time"
-msgstr "نشر التوقيت"
+msgstr "وقت الترحيل"
 
 #. source: frappe
 msgid "Posting Timestamp"
@@ -77142,7 +77139,7 @@ msgstr "تاريخ الترحيل"
 
 #. source: erpnext
 msgid "Posting date and posting time is mandatory"
-msgstr "تاريخ النشر و وقت النشر إلزامي"
+msgstr "تاريخ الترحيل ووقته إلزاميان"
 
 #. source: erpnext
 #, python-brace-format
@@ -83278,12 +83275,12 @@ msgstr "إزالة هذا الملف من المراجعة؟"
 #. source: frappe
 #, python-brace-format
 msgid "Remove this role's access to {0}?"
-msgstr "إزالة وصول هذه الصلاحية إلى {0}؟"
+msgstr "إزالة وصول هذا الدور إلى {0}؟"
 
 #. source: frappe
 #, python-brace-format
 msgid "Remove this role's permission on {0}?"
-msgstr "إزالة إذن هذه الصلاحية على {0}؟"
+msgstr "إزالة إذن هذا الدور على {0}؟"
 
 #. source: frappe
 msgid "Remove trigger"
@@ -83297,7 +83294,7 @@ msgstr "إزالة {0}"
 #. source: frappe
 #, python-brace-format
 msgid "Remove {0} from this role?"
-msgstr "إزالة {0} من هذه الصلاحية؟"
+msgstr "إزالة {0} من هذا الدور؟"
 
 #. source: erpnext
 #, python-brace-format
@@ -83958,7 +83955,7 @@ msgstr ""
 
 #. source: frappe
 msgid "Reports this role can access."
-msgstr "التقارير التي يمكن لهذه الصلاحية الوصول إليها."
+msgstr "التقارير التي يمكن لهذا الدور الوصول إليها."
 
 #. source: erpnext
 msgid "Reports to"
@@ -89450,7 +89447,7 @@ msgstr "الصف {0}: يجب أن تكون الكمية أكبر من صفر."
 msgid ""
 "Row {0}: Quantity not available for {4} in warehouse {1} at posting time of the entry"
 " ({2} {3})"
-msgstr "الصف {0}: الكمية غير متوفرة {4} في المستودع {1} في وقت نشر الإدخال ({2} {3})"
+msgstr "الصف {0}: الكمية غير متوفرة لـ {4} في المستودع {1} في وقت ترحيل القيد ({2} {3})"
 
 #. source: erpnext
 #, python-brace-format
@@ -91525,7 +91522,7 @@ msgstr "احفظ التدفق قبل اختباره."
 
 #. source: frappe
 msgid "Save the role first to view this information."
-msgstr "احفظ الصلاحية أولًا لعرض هذه المعلومات."
+msgstr "احفظ الدور أولًا لعرض هذه المعلومات."
 
 #. source: erpnext
 msgid "Save the tasks you repeat on every job, and start the next project from them."
@@ -95383,7 +95380,7 @@ msgstr "تعيين أذونات"
 
 #. source: erpnext
 msgid "Set Posting Date"
-msgstr "حدد تاريخ النشر"
+msgstr "حدد تاريخ الترحيل"
 
 #. source: frappe
 msgid "Set Print Defaults"
@@ -99190,7 +99187,7 @@ msgstr "تفاصيل خطة التوظيف"
 #. source: hrms
 #, python-brace-format
 msgid "Staffing Plan {0} already exist for designation {1}"
-msgstr "خطة التوظيف {0} موجودة بالفعل للتسمية {1}"
+msgstr "خطة التوظيف {0} موجودة بالفعل للمسمى الوظيفي {1}"
 
 #. source: erpnext
 msgid "Stage"
@@ -99451,11 +99448,11 @@ msgstr "محرر نصوص منسقة قياسي مع عناصر تحكم"
 
 #. source: frappe
 msgid "Standard roles cannot be disabled"
-msgstr "الصلاحيات القياسية لا يمكن تعطيلها"
+msgstr "لا يمكن تعطيل الأدوار القياسية"
 
 #. source: frappe
 msgid "Standard roles cannot be renamed"
-msgstr "الصلاحيات القياسية لا يمكن إعادة تسميتها"
+msgstr "لا يمكن إعادة تسمية الأدوار القياسية"
 
 #. source: erpnext
 msgid ""
@@ -109244,15 +109241,15 @@ msgstr "لهذه المراجعة نفس أجزاء {0}."
 
 #. source: frappe
 msgid "This role does not have access to any pages."
-msgstr "ليس لهذه الصلاحية وصول إلى أي صفحات."
+msgstr "ليس لهذا الدور وصول إلى أي صفحات."
 
 #. source: frappe
 msgid "This role does not have access to any reports."
-msgstr "ليس لهذه الصلاحية وصول إلى أي تقارير."
+msgstr "ليس لهذا الدور وصول إلى أي تقارير."
 
 #. source: frappe
 msgid "This role does not have access to any workspaces."
-msgstr "ليس لهذه الصلاحية وصول إلى أي مساحات عمل."
+msgstr "ليس لهذا الدور وصول إلى أي مساحات عمل."
 
 #. source: frappe
 msgid ""
@@ -116041,16 +116038,16 @@ msgstr "يجب أن يكون المستخدمون قائمة من المعرّف
 
 #. source: frappe
 msgid "Users who have this role."
-msgstr "المستخدمون الذين لديهم هذه الصلاحية."
+msgstr "المستخدمون الذين لديهم هذا الدور."
 
 #. source: frappe
 msgid "Users with any of these roles can see this workspace"
-msgstr "يمكن للمستخدمين الذين لديهم أي من هذه الصلاحيات رؤية مساحة العمل هذه"
+msgstr "يمكن للمستخدمين الذين لديهم أي من هذه الأدوار رؤية مساحة العمل هذه"
 
 #. source: frappe
 #, python-brace-format
 msgid "Users with role {0}:"
-msgstr "المستخدمون ذوو الصلاحية {0}:"
+msgstr "المستخدمون ذوو الدور {0}:"
 
 #. source: erpnext
 msgid "Users with this role are allowed to over bill above the allowance percentage"
@@ -120252,7 +120249,7 @@ msgstr "مساحات العمل"
 
 #. source: frappe
 msgid "Workspaces this role can access."
-msgstr "مساحات العمل التي يمكن لهذه الصلاحية الوصول إليها."
+msgstr "مساحات العمل التي يمكن لهذا الدور الوصول إليها."
 
 #. source: frappe
 msgid ""
@@ -122057,11 +122054,11 @@ msgstr "تحتاج إلى إذن '{0}' على {1} {2} لتنفيذ هذا الإ
 
 #. source: frappe
 msgid "You need the Workspace Manager role to create a workspace others can see."
-msgstr "تحتاج إلى صلاحية مدير مساحة العمل لإنشاء مساحة عمل يراها الآخرون."
+msgstr "تحتاج إلى دور مدير مساحة العمل لإنشاء مساحة عمل يراها الآخرون."
 
 #. source: frappe
 msgid "You need the Workspace Manager role to delete this workspace."
-msgstr "تحتاج إلى صلاحية مدير مساحة العمل لحذف مساحة العمل هذه."
+msgstr "تحتاج إلى دور مدير مساحة العمل لحذف مساحة العمل هذه."
 
 #. source: frappe
 msgid "You need the Workspace Manager role to edit this workspace."
@@ -122069,23 +122066,23 @@ msgstr "تحتاج إلى دور مدير مساحات العمل لتعديل �
 
 #. source: frappe
 msgid "You need the Workspace Manager role to make a workspace public."
-msgstr "تحتاج إلى صلاحية مدير مساحة العمل لجعل مساحة العمل عامة."
+msgstr "تحتاج إلى دور مدير مساحة العمل لجعل مساحة العمل عامة."
 
 #. source: frappe
 msgid "You need the Workspace Manager role to manage this workspace."
-msgstr "تحتاج إلى صلاحية مدير مساحة العمل لإدارة مساحة العمل هذه."
+msgstr "تحتاج إلى دور مدير مساحة العمل لإدارة مساحة العمل هذه."
 
 #. source: frappe
 msgid "You need the Workspace Manager role to move this workspace."
-msgstr "تحتاج إلى صلاحية مدير مساحة العمل لنقل مساحة العمل هذه."
+msgstr "تحتاج إلى دور مدير مساحة العمل لنقل مساحة العمل هذه."
 
 #. source: frappe
 msgid "You need the Workspace Manager role to restore workspace edits."
-msgstr "تحتاج إلى صلاحية مدير مساحة العمل لاستعادة تعديلات مساحات العمل."
+msgstr "تحتاج إلى دور مدير مساحة العمل لاستعادة تعديلات مساحات العمل."
 
 #. source: frappe
 msgid "You need the Workspace Manager role to see pre-upgrade workspace edits."
-msgstr "تحتاج إلى صلاحية مدير مساحة العمل لرؤية تعديلات مساحات العمل السابقة للترقية."
+msgstr "تحتاج إلى دور مدير مساحة العمل لرؤية تعديلات مساحات العمل السابقة للترقية."
 
 #. source: frappe
 #, python-brace-format
@@ -122115,7 +122112,7 @@ msgstr "يجب أن تكون مدير مساحة العمل لتعديل هذا 
 
 #. source: frappe
 msgid "You need to be Workspace Manager to move this layer to another user."
-msgstr "يجب أن تكون مدير مساحة العمل لنقل هذه الطبقة إلى مستخدم آخر."
+msgstr "تحتاج إلى دور مدير مساحة العمل لنقل هذه الطبقة إلى مستخدم آخر."
 
 #. source: frappe
 msgid "You need to be Workspace Manager to reset a workspace."
@@ -128361,7 +128358,7 @@ msgstr "تم العثور على {0} نتيجة"
 #. source: frappe
 #, python-brace-format
 msgid "{0} role changes"
-msgstr "{0} تغييرات في الصلاحيات"
+msgstr "{0} من تغييرات الأدوار"
 
 #. source: frappe
 #, python-brace-format
