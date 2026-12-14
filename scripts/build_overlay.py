@@ -13,7 +13,9 @@ from babel.messages.catalog import Catalog
 from babel.messages.pofile import read_po, write_po
 
 # Later apps win on conflict; ERPNext/HRMS wording is more domain-correct.
-ORDER = ("frappe", "erpnext", "hrms")
+# Wiki (frappe/wiki) ships no Arabic of its own: overlay only, before ERPNext/HRMS so their wording of a
+# shared msgid stays.
+ORDER = ("frappe", "wiki", "erpnext", "hrms")
 
 
 def main():

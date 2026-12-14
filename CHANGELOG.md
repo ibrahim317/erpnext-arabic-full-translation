@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- **Frappe Wiki (v3.x) in Arabic.** A new source catalog,
+  `locale/source/wiki/ar.po`, with 1,009 of the 1,019 strings of frappe/wiki
+  v3.7.0 (its app, editor, reader, change requests, settings and messages);
+  185 of them reuse this package's existing wording. Overlay mode only, merged
+  after Frappe and before ERPNext/HRMS, so no existing translation changes.
+  Terms: Space = مساحة, Change Request = طلب تغيير, Merge = دمج,
+  Sync = مزامنة, Revision = نسخة.
 - **Review fixes.** An outside review of the strings starting with A found
   broken HTML, machine-translation errors and split terminology. All of it
   is fixed, and each error pattern was swept across the whole catalog:
