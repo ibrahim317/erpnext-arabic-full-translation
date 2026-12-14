@@ -1326,7 +1326,7 @@ msgstr "% من المواد المسلَّمة مقابل أمر البيع هذ
 msgid "&copy; Frappe Technologies Pvt. Ltd. and contributors"
 msgstr "&copy; شركة Frappe Technologies المحدودة والمساهمون"
 
-#. source: frappe
+#. source: wiki
 msgid "&lt;head&gt; HTML"
 msgstr "HTML في &lt;head&gt;"
 
@@ -5907,13 +5907,13 @@ msgstr "مستودع القبول"
 msgid "Accepting the suggestion will reconcile both transactions."
 msgstr "قبول الاقتراح سيؤدي إلى تسوية المعاملتين."
 
-#. source: frappe
+#. source: wiki
 msgid "Access"
 msgstr "الوصول"
 
-#. source: wiki
+#. source: frappe
 msgid "Access Control"
-msgstr "إعدادات التحكم"
+msgstr "التحكم في الوصول"
 
 #. source: wiki
 msgid "Access Denied"
@@ -5940,7 +5940,7 @@ msgstr "مفتاح الوصول مطلوب لمقدم الخدمة: {0}"
 msgid "Access Log"
 msgstr "سجل الوصول"
 
-#. source: frappe
+#. source: wiki
 msgid "Access Token"
 msgstr "رمز وصول"
 
@@ -6933,7 +6933,7 @@ msgstr "اكتمل الإجراء {0} بنجاح على {1} {2}. اعرضه {3}"
 msgid "Action {0} failed on {1} {2}. View it {3}"
 msgstr "فشل الإجراء {0} على {1} {2}. اعرضه {3}"
 
-#. source: frappe
+#. source: wiki
 msgid "Actions"
 msgstr "الإجراءات"
 
@@ -7253,7 +7253,7 @@ msgstr "لا يمكن تضمين ضريبة من النوع الفعلي في س
 msgid "Ad-hoc Qty"
 msgstr "كمية مخصصة"
 
-#. source: frappe
+#. source: wiki
 msgid "Add"
 msgstr "إضافة"
 
@@ -9010,7 +9010,7 @@ msgstr "الفضاء الجوي"
 msgid "Affected Transactions"
 msgstr "المعاملات المتأثرة"
 
-#. source: frappe
+#. source: wiki
 msgid "After"
 msgstr "بعد"
 
@@ -9386,7 +9386,7 @@ msgstr "محاذاة لليمين"
 msgid "Alignment"
 msgstr "المحاذاة"
 
-#. source: frappe
+#. source: wiki
 msgid "All"
 msgstr "الكل"
 
@@ -10046,9 +10046,9 @@ msgstr "السماح بالوصول إلى جهات اتصال Google"
 msgid "Allow Google Drive Access"
 msgstr "السماح بالوصول إلى Google Drive"
 
-#. source: wiki
+#. source: frappe
 msgid "Allow Guest"
-msgstr "اسمح للضيف"
+msgstr "السماح للضيف"
 
 #. source: frappe
 msgid "Allow Guest Access"
@@ -11083,7 +11083,7 @@ msgstr "إعدادات تسمية المستندات المعدلة"
 msgid "Amended Documents"
 msgstr "المستندات المعدلة"
 
-#. source: frappe
+#. source: wiki
 msgid "Amended From"
 msgstr "معدَّل من"
 
@@ -11543,7 +11543,7 @@ msgstr "محلل"
 msgid "Analytical Accounting"
 msgstr "المحاسبة التحليلية"
 
-#. source: frappe
+#. source: wiki
 msgid "Analytics"
 msgstr "التحليلات"
 
@@ -11844,7 +11844,7 @@ msgstr "المفتاح السري لعميل التطبيق"
 msgid "App Home"
 msgstr "الصفحة الرئيسية للتطبيق"
 
-#. source: frappe
+#. source: wiki
 msgid "App ID"
 msgstr "معرف التطبيق"
 
@@ -11852,7 +11852,7 @@ msgstr "معرف التطبيق"
 msgid "App Logo"
 msgstr "شعار التطبيق"
 
-#. source: frappe
+#. source: wiki
 msgid "App Name"
 msgstr "اسم التطبيق"
 
@@ -11880,7 +11880,7 @@ msgstr "المفتاح السري للتطبيق"
 msgid "App Switcher Logo"
 msgstr "شعار مبدّل التطبيقات"
 
-#. source: frappe
+#. source: wiki
 msgid "App Title"
 msgstr "عنوان التطبيق"
 
@@ -12712,7 +12712,7 @@ msgstr "يجب أن يكون وضع الموافقة: اسأل، أو تلقائ
 msgid "Approval mode: {0}"
 msgstr "وضع الموافقة: {0}"
 
-#. source: hrms
+#. source: frappe
 msgid "Approve"
 msgstr "موافقة"
 
@@ -12808,7 +12808,7 @@ msgstr ""
 msgid "Approximately match the description/party name against parties"
 msgstr "مطابقة الوصف/اسم الطرف تقريبًا مع الأطراف"
 
-#. source: frappe
+#. source: wiki
 msgid "Apps"
 msgstr "التطبيقات"
 
@@ -12849,7 +12849,7 @@ msgstr ""
 "أرشيف التنقل السابق. لا يقرؤه شيء أثناء التشغيل؛ يُحتفظ به مصدرًا للترحيل كي يمكن "
 "إعادة التحويل إلى أشرطة الوحدات الجانبية."
 
-#. source: frappe
+#. source: wiki
 msgid "Archived"
 msgstr "مؤرشف"
 
@@ -13936,9 +13936,9 @@ msgstr "الأصول والمطلوبات وحقوق الملكية في أي ت
 msgid "Asset{is_plural} {assets_link} created for {item_code}"
 msgstr "أُنشئ الأصل{is_plural} {assets_link} للصنف {item_code}"
 
-#. source: wiki
+#. source: frappe
 msgid "Assign"
-msgstr "تعيين"
+msgstr "إسناد"
 
 #. source: hrms
 msgid "Assign By"
@@ -14922,7 +14922,7 @@ msgstr "فشلت المصادقة"
 msgid "Authentication failed while receiving emails from Email Account: {0}."
 msgstr "فشلت المصادقة أثناء تلقي رسائل البريد الإلكتروني من حساب البريد الإلكتروني: {0}."
 
-#. source: frappe
+#. source: wiki
 msgid "Author"
 msgstr "مؤلف"
 
@@ -15702,7 +15702,7 @@ msgstr "{0} المتاح"
 msgid "Available-for-use Date should be after purchase date"
 msgstr "يجب أن يكون تاريخ الإتاحة للاستخدام بعد تاريخ الشراء"
 
-#. source: frappe
+#. source: wiki
 msgid "Avatar"
 msgstr "الصورة الرمزية"
 
@@ -17531,7 +17531,7 @@ msgstr "تشترك الدفعات في قيمة واحدة"
 msgid "Batchwise Valuation"
 msgstr "التقييم حسب الدفعة"
 
-#. source: frappe
+#. source: wiki
 msgid "Before"
 msgstr "قبل"
 
@@ -17705,7 +17705,7 @@ msgstr ""
 msgid "Benefits"
 msgstr "المزايا"
 
-#. source: frappe
+#. source: wiki
 msgid "Beta"
 msgstr "بيتا"
 
@@ -18547,7 +18547,7 @@ msgstr "مرتجع"
 msgid "Box"
 msgstr "صندوق"
 
-#. source: frappe
+#. source: wiki
 msgid "Branch"
 msgstr "فرع"
 
@@ -19893,7 +19893,7 @@ msgstr "لا يمكن إعادة تسمية {0} إلى {1} لأن {0} غير م�
 msgid "Can't scan the code?"
 msgstr "لا يمكنك مسح الرمز؟"
 
-#. source: frappe
+#. source: wiki
 msgid "Cancel"
 msgstr "إلغاء"
 
@@ -22250,7 +22250,7 @@ msgstr "غُيِّر {0} بمقدار {1}"
 msgid "Changelog Feed"
 msgstr "موجز سجل التغييرات"
 
-#. source: frappe
+#. source: wiki
 msgid "Changes"
 msgstr "التغييرات"
 
@@ -23416,7 +23416,7 @@ msgstr "مسح ذاكرة التخزين المؤقت وإعادة التحمي�
 msgid "Clear grouping"
 msgstr "مسح التجميع"
 
-#. source: frappe
+#. source: wiki
 msgid "Clear search"
 msgstr "مسح البحث"
 
@@ -23740,9 +23740,9 @@ msgstr "رمز العميل"
 msgid "Client Credentials"
 msgstr "بيانات اعتماد العميل"
 
-#. source: wiki
+#. source: frappe
 msgid "Client ID"
-msgstr "رمز العميل"
+msgstr "معرّف العميل"
 
 #. source: frappe
 msgid "Client ID copied"
@@ -23764,7 +23764,7 @@ msgstr "بيانات العميل التعريفية"
 msgid "Client Script"
 msgstr "سكربت عميل"
 
-#. source: frappe
+#. source: wiki
 msgid "Client Secret"
 msgstr "سر العميل"
 
@@ -23882,7 +23882,7 @@ msgstr "إغلاق اللوحة"
 msgid "Close properties"
 msgstr "إغلاق الخصائص"
 
-#. source: frappe
+#. source: wiki
 msgid "Close sidebar"
 msgstr "إغلاق الشريط الجانبي"
 
@@ -23894,7 +23894,7 @@ msgstr "إغلاق نقطة البيع"
 msgid "Close version history"
 msgstr "إغلاق سجل النسخ"
 
-#. source: frappe
+#. source: wiki
 msgid "Closed"
 msgstr "مغلق"
 
@@ -24147,7 +24147,7 @@ msgstr "Cmd+Enter لإضافة تعليق"
 msgid "Co-Product"
 msgstr "منتج مشترك"
 
-#. source: frappe
+#. source: wiki
 msgid "Code"
 msgstr "رمز"
 
@@ -24197,7 +24197,7 @@ msgstr "الرمز المرجعي لهذا السطر في الصيغ (مثل: R
 msgid "Cold Calling"
 msgstr "الاتصال البارد"
 
-#. source: frappe
+#. source: wiki
 msgid "Collapse"
 msgstr "طي"
 
@@ -26276,7 +26276,7 @@ msgstr "يحتوي على {0} إصلاح أمني"
 msgid "Contains {0} security fixes"
 msgstr "يحتوي على {0} إصلاحات أمنية"
 
-#. source: frappe
+#. source: wiki
 msgid "Content"
 msgstr "محتوى"
 
@@ -26300,11 +26300,11 @@ msgstr "حقول المحتوى"
 msgid "Content Fields is required for a DocType source."
 msgstr "حقول المحتوى مطلوبة لمصدر من نوع DocType."
 
-#. source: frappe
+#. source: wiki
 msgid "Content Hash"
 msgstr "تجزئة المحتوى"
 
-#. source: frappe
+#. source: wiki
 msgid "Content Type"
 msgstr "نوع المحتوى"
 
@@ -26708,7 +26708,7 @@ msgstr "تم نسخ {0} {1} إلى الحافظة"
 msgid "Copied!"
 msgstr "تم النسخ!"
 
-#. source: frappe
+#. source: wiki
 msgid "Copy"
 msgstr "نسخ"
 
@@ -26772,7 +26772,7 @@ msgstr "نسخ الخطأ إلى الحافظة"
 msgid "Copy file URL to clipboard"
 msgstr "نسخ رابط الملف إلى الحافظة"
 
-#. source: frappe
+#. source: wiki
 msgid "Copy link"
 msgstr "نسخ الرابط"
 
@@ -27800,7 +27800,7 @@ msgctxt "Number system"
 msgid "Cr"
 msgstr "كرور"
 
-#. source: frappe
+#. source: wiki
 msgid "Create"
 msgstr "إنشاء"
 
@@ -28882,17 +28882,17 @@ msgstr ""
 "\n"
 "{2}"
 
-#. source: wiki
-msgid "Created"
-msgstr "أنشأ"
-
 #. source: frappe
+msgid "Created"
+msgstr "أُنشئ"
+
+#. source: wiki
 msgid "Created At"
 msgstr "أنشئ في"
 
-#. source: wiki
+#. source: frappe
 msgid "Created By"
-msgstr "منشئه بواسطة"
+msgstr "أنشأه"
 
 #. source: erpnext
 msgid "Created By Migration"
@@ -29767,7 +29767,7 @@ msgstr "القيمة الحالية"
 msgid "Current values"
 msgstr "القيم الحالية"
 
-#. source: frappe
+#. source: wiki
 msgid "Current version"
 msgstr "الإصدار الحالي"
 
@@ -30647,7 +30647,7 @@ msgstr "العائد اليومي (%)"
 msgid "Daily time to send"
 msgstr "وقت الإرسال اليومي"
 
-#. source: frappe
+#. source: wiki
 msgid "Danger"
 msgstr "خطر"
 
@@ -32243,7 +32243,7 @@ msgstr "تقرير الطلبات المتأخرة"
 msgid "Delayed Tasks Summary"
 msgstr "ملخص المهام المتأخرة"
 
-#. source: frappe
+#. source: wiki
 msgid "Delete"
 msgstr "حذف"
 
@@ -32580,9 +32580,9 @@ msgstr "حذف {0} من الصفوف"
 msgid "Delete {0} {1}: {2}"
 msgstr "حذف {0} {1}: {2}"
 
-#. source: wiki
+#. source: frappe
 msgid "Deleted"
-msgstr "حذف"
+msgstr "محذوف"
 
 #. source: frappe
 msgid "Deleted DocType"
@@ -33325,7 +33325,7 @@ msgstr "صف التغيير"
 msgid "Describe what you want instead…"
 msgstr "صِف ما تريده بدلًا من ذلك…"
 
-#. source: frappe
+#. source: wiki
 msgid "Description"
 msgstr "وصف"
 
@@ -33428,9 +33428,9 @@ msgstr "المسمى الوظيفي: {0}"
 msgid "Designer"
 msgstr "مصمم"
 
-#. source: wiki
+#. source: frappe
 msgid "Desk"
-msgstr "مكتب"
+msgstr "المكتب"
 
 #. source: frappe
 msgid "Desk Access"
@@ -33493,7 +33493,7 @@ msgstr "تفصيلي"
 msgid "Detailed Reason"
 msgstr "سبب مفصل"
 
-#. source: frappe
+#. source: wiki
 msgid "Details"
 msgstr "تفاصيل"
 
@@ -34102,7 +34102,7 @@ msgctxt "Invoice Discounting"
 msgid "Disbursed"
 msgstr "تم الصرف"
 
-#. source: frappe
+#. source: wiki
 msgid "Discard"
 msgstr "تجاهل"
 
@@ -35469,9 +35469,9 @@ msgstr "انقر نقرًا مزدوجًا لتحرير التسمية"
 msgid "Down"
 msgstr "لأسفل"
 
-#. source: wiki
+#. source: frappe
 msgid "Download"
-msgstr "تحميل"
+msgstr "تنزيل"
 
 #. source: frappe
 msgctxt "Export report"
@@ -35603,7 +35603,7 @@ msgstr "د."
 msgid "Dr/Cr"
 msgstr "مدين/دائن"
 
-#. source: frappe
+#. source: wiki
 msgid "Draft"
 msgstr "مسودة"
 
@@ -36619,7 +36619,7 @@ msgstr "المستحقات"
 msgid "Earnings & Deductions"
 msgstr "المستحقات والاستقطاعات"
 
-#. source: frappe
+#. source: wiki
 msgid "Edit"
 msgstr "تعديل"
 
@@ -37270,7 +37270,7 @@ msgstr "البريد الإلكتروني"
 msgid "Email IDs"
 msgstr "عناوين البريد الإلكتروني"
 
-#. source: frappe
+#. source: wiki
 msgid "Email Id"
 msgstr "البريد الإلكتروني"
 
@@ -39898,7 +39898,7 @@ msgstr "حساب حقوق الملكية / الالتزامات"
 msgid "Erg"
 msgstr "إرغ"
 
-#. source: frappe
+#. source: wiki
 msgid "Error"
 msgstr "خطأ"
 
@@ -40334,7 +40334,7 @@ msgstr ""
 "حتى لو وجد أكثر من قاعدة تسعير بنفس الأولوية القصوى، يتم تطبيق الأولويات الداخلية "
 "التالية:"
 
-#. source: frappe
+#. source: wiki
 msgid "Event"
 msgstr "حدث"
 
@@ -41096,7 +41096,7 @@ msgstr "الخروج من ملء الشاشة"
 msgid "Exits (This Month)"
 msgstr "المغادرون (هذا الشهر)"
 
-#. source: frappe
+#. source: wiki
 msgid "Expand"
 msgstr "توسيع"
 
@@ -41772,7 +41772,7 @@ msgstr "أُعيد تحميل الإضافات: {0}"
 msgid "External"
 msgstr "خارجي"
 
-#. source: frappe
+#. source: wiki
 msgid "External Link"
 msgstr "رابط خارجي"
 
@@ -42431,7 +42431,7 @@ msgstr "قَامَة"
 msgid "FavIcon"
 msgstr "أيقونة الموقع"
 
-#. source: frappe
+#. source: wiki
 msgid "Favicon"
 msgstr "أيقونة الموقع"
 
@@ -42447,7 +42447,7 @@ msgstr "متميز"
 msgid "Feb"
 msgstr "فبراير"
 
-#. source: frappe
+#. source: wiki
 msgid "Feedback"
 msgstr "ملاحظات"
 
@@ -43220,7 +43220,7 @@ msgstr "رفع ملف"
 msgid "File upload failed."
 msgstr "فشل رفع الملف."
 
-#. source: frappe
+#. source: wiki
 #, python-brace-format
 msgid "File {0} does not exist"
 msgstr "الملف {0} غير موجود"
@@ -43730,7 +43730,7 @@ msgstr "انتهى بعد الخطة بيوم واحد"
 msgid "Finished 1 day ahead of plan"
 msgstr "انتهى قبل الخطة بيوم واحد"
 
-#. source: frappe
+#. source: wiki
 msgid "Finished At"
 msgstr "انتهى في"
 
@@ -46654,7 +46654,7 @@ msgstr "نسبة التنوع بين الجنسين"
 msgid "Genderqueer"
 msgstr "جندر كوير"
 
-#. source: frappe
+#. source: wiki
 msgid "General"
 msgstr "عام"
 
@@ -47520,7 +47520,7 @@ msgstr "تم تحديث الأهداف بنجاح"
 msgid "Going to Projects"
 msgstr "جارٍ الانتقال إلى المشاريع"
 
-#. source: frappe
+#. source: wiki
 msgid "Good"
 msgstr "جيد"
 
@@ -48060,7 +48060,7 @@ msgstr ""
 msgid "Gross margin"
 msgstr "هامش الربح الإجمالي"
 
-#. source: frappe
+#. source: wiki
 msgid "Group"
 msgstr "مجموعة"
 
@@ -50019,7 +50019,7 @@ msgstr "ISSN"
 msgid "Iches Of Water"
 msgstr "بوصة ماء"
 
-#. source: frappe
+#. source: wiki
 msgid "Icon"
 msgstr "أيقونة"
 
@@ -50051,7 +50051,7 @@ msgstr "ستظهر الأيقونة على الزر"
 msgid "Icon-only pills (label becomes the accessible name)"
 msgstr "أزرار بأيقونات فقط (تصبح التسمية الاسم المتاح لقارئات الشاشة)"
 
-#. source: frappe
+#. source: wiki
 msgid "Icons"
 msgstr "الأيقونات"
 
@@ -51495,7 +51495,7 @@ msgstr "استعلام SQL غير صالح"
 msgid "Illegal template"
 msgstr "قالب غير صالح"
 
-#. source: frappe
+#. source: wiki
 msgid "Image"
 msgstr "صورة"
 
@@ -52998,9 +52998,9 @@ msgstr "تم البدء"
 msgid "Injected into the <head> of all public wiki pages"
 msgstr "تُضاف إلى <head> في كل صفحات الويكي العامة"
 
-#. source: wiki
+#. source: frappe
 msgid "Inline"
-msgstr "ضمن السطر"
+msgstr "مضمّن"
 
 #. source: frappe
 msgid ""
@@ -55958,7 +55958,7 @@ msgstr "مهلك بالكامل"
 msgid "Is Global"
 msgstr "عالمي"
 
-#. source: frappe
+#. source: wiki
 msgid "Is Group"
 msgstr "مجموعة"
 
@@ -57745,7 +57745,7 @@ msgstr "جافا سكريبت"
 msgid "JavaScript Format: frappe.query_reports['REPORTNAME'] = {}"
 msgstr "صيغة JavaScript: frappe.query_reports['REPORTNAME'] = {}"
 
-#. source: frappe
+#. source: wiki
 msgid "Javascript"
 msgstr "جافا سكريبت"
 
@@ -59298,7 +59298,7 @@ msgstr "آخر معاملة تمت مزامنتها"
 msgid "Last Task Type"
 msgstr "آخر نوع مهمة"
 
-#. source: frappe
+#. source: wiki
 msgid "Last Updated"
 msgstr "آخر تحديث"
 
@@ -59358,7 +59358,7 @@ msgstr "الصفحة الأخيرة فقط"
 msgid "Last synced"
 msgstr "آخر مزامنة"
 
-#. source: frappe
+#. source: wiki
 #, python-brace-format
 msgid "Last synced {0}"
 msgstr "آخر مزامنة {0}"
@@ -60281,7 +60281,7 @@ msgstr "دفاتر الأستاذ"
 msgid "Ledgers Posted"
 msgstr "دفاتر الأستاذ المرحَّلة"
 
-#. source: hrms
+#. source: frappe
 msgid "Left"
 msgstr "يسار"
 
@@ -61023,7 +61023,7 @@ msgstr "عنوان رابط {0}"
 msgid "Linked"
 msgstr "مرتبط"
 
-#. source: frappe
+#. source: wiki
 msgid "Linked Documents"
 msgstr "المستندات المرتبطة"
 
@@ -61257,7 +61257,7 @@ msgstr "تحميل النظرة العامة"
 msgid "Load a document to see live status"
 msgstr "حمّل مستندًا لرؤية الحالة المباشرة"
 
-#. source: frappe
+#. source: wiki
 msgid "Load more"
 msgstr "تحميل المزيد"
 
@@ -61359,7 +61359,7 @@ msgstr "جارٍ تحميل الإصدارات..."
 msgid "Loading..."
 msgstr "تحميل..."
 
-#. source: frappe
+#. source: wiki
 msgid "Loading…"
 msgstr "جارٍ التحميل…"
 
@@ -61462,7 +61462,7 @@ msgstr "خطوات مقفلة"
 msgid "Lodging Required"
 msgstr "الإقامة مطلوبة"
 
-#. source: frappe
+#. source: wiki
 msgid "Log"
 msgstr "سجل"
 
@@ -61539,7 +61539,7 @@ msgstr "سجّل الدخول لتخصيص هذا الشريط الجانبي."
 msgid "Log in to {0}"
 msgstr "تسجيل الدخول إلى {0}"
 
-#. source: frappe
+#. source: wiki
 msgid "Log out"
 msgstr "تسجيل الخروج"
 
@@ -62674,7 +62674,7 @@ msgstr "الحقول الإلزامية مطلوبة:"
 msgid "Mandatory:"
 msgstr "إلزامي:"
 
-#. source: frappe
+#. source: wiki
 msgid "Manual"
 msgstr "يدوي"
 
@@ -63079,9 +63079,9 @@ msgstr "هل تريد تحديد {0} كمكتمل؟"
 msgid "Mark {0} {1} as {2}?"
 msgstr "هل تريد تحديد {0} {1} كـ {2}؟"
 
-#. source: wiki
+#. source: frappe
 msgid "Markdown"
-msgstr "مصغر"
+msgstr "Markdown"
 
 #. source: frappe
 msgid "Markdown Editor"
@@ -64010,7 +64010,7 @@ msgstr "اذكر إذا كان حساب الذمم المدينة المطبق �
 msgid "Mentions"
 msgstr "الإشارات"
 
-#. source: frappe
+#. source: wiki
 msgid "Menu"
 msgstr "القائمة"
 
@@ -64121,7 +64121,7 @@ msgstr ""
 msgid "Merging {0} of {1}"
 msgstr "جارٍ دمج {0} من {1}"
 
-#. source: frappe
+#. source: wiki
 msgid "Message"
 msgstr "رسالة"
 
@@ -64235,31 +64235,31 @@ msgstr "حملة المراسلة في إدارة علاقات الزبائن"
 msgid "Meta"
 msgstr "البيانات الوصفية (Meta)"
 
-#. source: wiki
+#. source: frappe
 msgid "Meta Description"
-msgstr "ميتا الوصف"
-
-#. source: wiki
-msgid "Meta Image"
-msgstr "صورة ميتا"
-
-#. source: wiki
-msgid "Meta Tags"
-msgstr "العلامات الفوقية"
-
-#. source: wiki
-msgid "Meta Title"
-msgstr "عنوان الفوقية"
-
-#. source: wiki
-msgid "Meta description"
-msgstr "وصف الميتا"
+msgstr "الوصف التعريفي (Meta)"
 
 #. source: frappe
+msgid "Meta Image"
+msgstr "الصورة التعريفية (Meta)"
+
+#. source: frappe
+msgid "Meta Tags"
+msgstr "الوسوم التعريفية (Meta)"
+
+#. source: frappe
+msgid "Meta Title"
+msgstr "العنوان التعريفي (Meta)"
+
+#. source: frappe
+msgid "Meta description"
+msgstr "الوصف التعريفي (Meta)"
+
+#. source: wiki
 msgid "Meta image"
 msgstr "صورة البيانات الوصفية (Meta)"
 
-#. source: frappe
+#. source: wiki
 msgid "Meta title"
 msgstr "عنوان البيانات الوصفية (Meta)"
 
@@ -64267,7 +64267,7 @@ msgstr "عنوان البيانات الوصفية (Meta)"
 msgid "Meta title for SEO"
 msgstr "عنوان Meta لـ SEO"
 
-#. source: frappe
+#. source: wiki
 msgid "Metadata"
 msgstr "البيانات الوصفية"
 
@@ -65060,7 +65060,7 @@ msgstr "النماذج"
 msgid "Modes of Payment"
 msgstr "طرق الدفع"
 
-#. source: frappe
+#. source: wiki
 msgid "Modified"
 msgstr "التعديل"
 
@@ -65326,7 +65326,7 @@ msgstr "المزيد من المعلومات"
 msgid "More Options"
 msgstr "المزيد من الخيارات"
 
-#. source: frappe
+#. source: wiki
 msgid "More actions"
 msgstr "إجراءات أخرى"
 
@@ -65857,7 +65857,7 @@ msgid ""
 "settings"
 msgstr "ملاحظة: هذا المربع قيد الإيقاف. يرجى إعادة إعداد LDAP للعمل مع الإعدادات الأحدث"
 
-#. source: hrms
+#. source: frappe
 msgid "Name"
 msgstr "الاسم"
 
@@ -66072,7 +66072,7 @@ msgstr "ضيّق القائمة."
 msgid "Natural Gas"
 msgstr "غاز طبيعي"
 
-#. source: frappe
+#. source: wiki
 msgid "Navbar"
 msgstr "شريط التنقل"
 
@@ -66389,7 +66389,7 @@ msgstr "فقدان دقة حساب الإجمالي الصافي"
 msgid "Network Printer Settings"
 msgstr "إعدادات طابعة الشبكة"
 
-#. source: frappe
+#. source: wiki
 msgid "Never"
 msgstr "أبداً"
 
@@ -66401,7 +66401,7 @@ msgstr "لم يتأخر عن الخطة قط"
 msgid "Never synced"
 msgstr "لم تتم المزامنة قط"
 
-#. source: frappe
+#. source: wiki
 msgid "New"
 msgstr "جديد"
 
@@ -68676,9 +68676,9 @@ msgstr "لم يُعيَّن حقل مرتبط"
 msgid "No login methods are available. Please contact your administrator."
 msgstr "لا توجد طرق تسجيل دخول متاحة. يرجى التواصل مع مسؤول النظام."
 
-#. source: wiki
+#. source: frappe
 msgid "No matches"
-msgstr "لا توجد نتائج مطابقة"
+msgstr "لا توجد مطابقات"
 
 #. source: erpnext
 msgid "No matches occurred via auto reconciliation"
@@ -69223,7 +69223,7 @@ msgstr "لا يوجد مخزون محجوز لإلغاء الحجز."
 msgid "No result"
 msgstr "لا توجد نتيجة"
 
-#. source: frappe
+#. source: wiki
 msgid "No results"
 msgstr "لا توجد نتائج"
 
@@ -70234,7 +70234,7 @@ msgstr "ليست على شريط الإرساء هذا"
 msgid "Not ordered by this customer yet"
 msgstr "لم يطلبه هذا الزبون بعد"
 
-#. source: frappe
+#. source: wiki
 msgid "Not permitted"
 msgstr "غير مسموح به"
 
@@ -70339,7 +70339,7 @@ msgstr "لا يُطبع: لا توجد قيم لهذا السجل"
 msgid "Not scheduled yet"
 msgstr "لم تتم الجدولة بعد"
 
-#. source: frappe
+#. source: wiki
 msgid "Not set"
 msgstr "غير معيّن"
 
@@ -72609,7 +72609,7 @@ msgstr "عفوًا! حدث خطأ ما."
 msgid "Opacity"
 msgstr "العتامة"
 
-#. source: frappe
+#. source: wiki
 msgid "Open"
 msgstr "فتح"
 
@@ -74260,7 +74260,7 @@ msgstr "أو تخطَّ الصفوف بدلًا من ذلك"
 msgid "Orange"
 msgstr "برتقالي"
 
-#. source: frappe
+#. source: wiki
 msgid "Order"
 msgstr "طلب"
 
@@ -75101,7 +75101,7 @@ msgstr "نوع العمل الإضافي"
 msgid "Overtime earnings will be booked under this salary component for payout."
 msgstr "ستُسجّل مستحقات العمل الإضافي تحت مكوّن الراتب هذا للصرف."
 
-#. source: frappe
+#. source: wiki
 msgid "Overview"
 msgstr "نظرة عامة"
 
@@ -75749,7 +75749,7 @@ msgstr "تحتفظ خطوط التعبئة برسمها الخاص."
 msgid "Padding"
 msgstr "الحشوة"
 
-#. source: frappe
+#. source: wiki
 msgid "Page"
 msgstr "صفحة"
 
@@ -75857,7 +75857,7 @@ msgstr "انتهت صلاحية الصفحة!"
 msgid "Page height and width cannot be zero"
 msgstr "لا يمكن أن يكون ارتفاع الصفحة وعرضها صفرًا"
 
-#. source: frappe
+#. source: wiki
 msgid "Page not found"
 msgstr "لم يتم العثور على الصفحة"
 
@@ -75917,12 +75917,12 @@ msgstr "توجد صفحة بالعنوان {0} بالفعل."
 msgid "Page {0}"
 msgstr "الصفحة {0}"
 
-#. source: frappe
+#. source: wiki
 #, python-brace-format
 msgid "Page {0} of {1}"
 msgstr "الصفحة {0} من {1}"
 
-#. source: frappe
+#. source: wiki
 msgid "Pages"
 msgstr "صفحات"
 
@@ -76178,9 +76178,9 @@ msgstr "الصنف الأب {0} يجب ألا يكون صنف مخزون"
 msgid "Parent Key"
 msgstr "مفتاح الأصل"
 
-#. source: wiki
+#. source: frappe
 msgid "Parent Label"
-msgstr "الاسم الأصل"
+msgstr "التسمية الأصل"
 
 #. source: erpnext
 msgid "Parent Location"
@@ -77776,7 +77776,7 @@ msgstr "عملات مربوطة"
 msgid "Pegged Currency Details"
 msgstr "تفاصيل العملات المربوطة"
 
-#. source: frappe
+#. source: wiki
 msgid "Pending"
 msgstr "معلق"
 
@@ -78580,9 +78580,9 @@ msgstr "خطأ في الإذن"
 msgid "Permission Inspector"
 msgstr "مفتش أذونات"
 
-#. source: wiki
+#. source: frappe
 msgid "Permission Level"
-msgstr "مستوى الصلاحيات"
+msgstr "مستوى الإذن"
 
 #. source: frappe
 msgid "Permission Levels"
@@ -82199,7 +82199,7 @@ msgstr "مستخدمو البوابة"
 msgid "Portrait"
 msgstr "عمودي"
 
-#. source: frappe
+#. source: wiki
 msgid "Position"
 msgstr "موضع"
 
@@ -82683,7 +82683,7 @@ msgstr ""
 "يمنع النظام من استخدام سعر آخر معاملة شراء تلقائياً عند إنشاء أوامر أو معاملات شراء "
 "جديدة."
 
-#. source: frappe
+#. source: wiki
 msgid "Preview"
 msgstr "معاينة"
 
@@ -84545,7 +84545,7 @@ msgstr "الملف الشخصي العام"
 msgid "Publications"
 msgstr "المنشورات"
 
-#. source: frappe
+#. source: wiki
 msgid "Publish"
 msgstr "نشر"
 
@@ -84569,9 +84569,9 @@ msgstr "نشر كصفحة ويب"
 msgid "Publish on website"
 msgstr "نشر على الموقع الإلكتروني"
 
-#. source: wiki
+#. source: frappe
 msgid "Published"
-msgstr "نشرت"
+msgstr "منشور"
 
 #. source: erpnext
 msgid "Published Date"
@@ -86408,7 +86408,7 @@ msgstr "النسب والحدود الدنيا للضريبة المستقطعة
 msgid "Rates cannot be modified for quoted items"
 msgstr "لا يمكن تعديل الأسعار للأصناف المسعّرة"
 
-#. source: wiki
+#. source: hrms
 msgid "Rating"
 msgstr "التقدير"
 
@@ -86685,7 +86685,7 @@ msgstr "رد: {0}"
 msgid "Reached Root"
 msgstr "تم الوصول إلى الجذر"
 
-#. source: frappe
+#. source: wiki
 msgid "Read"
 msgstr "قراءة"
 
@@ -86915,7 +86915,7 @@ msgstr "مزامنة فورية"
 msgid "Realtime (SocketIO)"
 msgstr "الوقت الحقيقي (SocketIO)"
 
-#. source: frappe
+#. source: wiki
 msgid "Reason"
 msgstr "السبب"
 
@@ -87266,7 +87266,7 @@ msgstr "معامل المستلم"
 msgid "Receiving"
 msgstr "جارٍ الاستلام"
 
-#. source: frappe
+#. source: wiki
 msgid "Recent"
 msgstr "الأخيرة"
 
@@ -88096,7 +88096,7 @@ msgstr "تحديث رابط Plaid"
 msgid "Refresh Print Preview"
 msgstr "تحديث معاينة الطباعة"
 
-#. source: frappe
+#. source: wiki
 msgid "Refresh Token"
 msgstr "رمز التحديث"
 
@@ -88193,7 +88193,7 @@ msgstr ""
 "زيارات خدمة دورية للمعدات التي بعتها، مخططة مسبقًا لكامل مدة العقد. راجع [جدول "
 "الصيانة](https://docs.frappe.io/erpnext/user/manual/en/maintenance-schedule)."
 
-#. source: frappe
+#. source: wiki
 msgid "Reject"
 msgstr "رفض"
 
@@ -88217,7 +88217,7 @@ msgstr "رفض هذا التغيير؟"
 msgid "Reject to connect your own provider instead."
 msgstr "ارفض لربط مزوّدك الخاص بدلًا من ذلك."
 
-#. source: frappe
+#. source: wiki
 msgid "Rejected"
 msgstr "مرفوض"
 
@@ -88562,7 +88562,7 @@ msgstr "تذكيرات"
 msgid "Remote file exceeds the size limit."
 msgstr "الملف البعيد يتجاوز حد الحجم."
 
-#. source: frappe
+#. source: wiki
 msgid "Remove"
 msgstr "إزالة"
 
@@ -88840,7 +88840,7 @@ msgstr "يزيل تغييرات الموقع والتغييرات الشخصية
 msgid "Removing rows without exchange gain or loss"
 msgstr "إزالة الصفوف التي ليس فيها أرباح أو خسائر صرف"
 
-#. source: frappe
+#. source: wiki
 msgid "Rename"
 msgstr "إعادة تسمية"
 
@@ -90655,7 +90655,7 @@ msgstr "تُنشئ إعادة التشغيل قيد وقت توقف للمدة �
 msgid "Restates foreign currency balances at today's exchange rate."
 msgstr "يعيد تقييم أرصدة العملات الأجنبية بسعر صرف اليوم."
 
-#. source: frappe
+#. source: wiki
 msgid "Restore"
 msgstr "استعادة"
 
@@ -90795,7 +90795,7 @@ msgctxt "Title of message showing restrictions in list view"
 msgid "Restrictions"
 msgstr "قيود"
 
-#. source: frappe
+#. source: wiki
 msgid "Result"
 msgstr "النتيجة"
 
@@ -91285,7 +91285,7 @@ msgstr ""
 "إعادة الطول إلى {0} لـ \"{1}\" في \"{2}\". تعيين الطول كـ {3} سيؤدي إلى اقتطاع "
 "البيانات."
 
-#. source: erpnext
+#. source: frappe
 msgid "Review"
 msgstr "مراجعة"
 
@@ -91511,7 +91511,7 @@ msgstr "نص منسق"
 msgid "Rich rows: avatar, description, badge, disabled"
 msgstr "صفوف غنية: صورة رمزية، ووصف، وشارة، وتعطيل"
 
-#. source: hrms
+#. source: frappe
 msgid "Right"
 msgstr "يمين"
 
@@ -91564,7 +91564,7 @@ msgstr "ملف robots.txt"
 msgid "Rod"
 msgstr "قضيب"
 
-#. source: hrms
+#. source: frappe
 msgid "Role"
 msgstr "دور"
 
@@ -91720,9 +91720,9 @@ msgstr "الدور الذي يُبلَّغ عند فشل الإهلاك"
 msgid "Role, pay, leave, probation and notice print from this offer."
 msgstr "تُطبع المسمى الوظيفي والراتب والإجازات وفترة التجربة وفترة الإشعار من هذا العرض."
 
-#. source: wiki
+#. source: frappe
 msgid "Roles"
-msgstr "صلاحيات"
+msgstr "الأدوار"
 
 #. source: frappe
 msgid "Roles & Permissions"
@@ -91922,7 +91922,7 @@ msgstr "طريقة التقريب"
 msgid "Rounding gain/loss Entry for Stock Transfer"
 msgstr "قيد ربح/خسارة التقريب لتحويل المخزون"
 
-#. source: frappe
+#. source: wiki
 msgid "Route"
 msgstr "مسار"
 
@@ -95904,7 +95904,7 @@ msgstr "يعمل عندما يطلق التطبيق حدثًا مسمّى تخت
 msgid "Run your first payroll"
 msgstr "شغّل أول دورة رواتب"
 
-#. source: frappe
+#. source: wiki
 msgid "Running"
 msgstr "قيد التشغيل"
 
@@ -97157,7 +97157,7 @@ msgstr "لا يمكن أن يكون المبلغ الموافق عليه أكب�
 msgid "Saturday"
 msgstr "السبت"
 
-#. source: frappe
+#. source: wiki
 msgid "Save"
 msgstr "حفظ"
 
@@ -97465,7 +97465,7 @@ msgstr "جارٍ الحفظ..."
 msgid "Savings"
 msgstr "المدخرات"
 
-#. source: frappe
+#. source: wiki
 msgid "Saving…"
 msgstr "جارٍ الحفظ…"
 
@@ -97658,7 +97658,7 @@ msgstr "جدولة الإرسال"
 msgid "Schedule sending at a later time"
 msgstr "جدولة الإرسال في وقت لاحق"
 
-#. source: frappe
+#. source: wiki
 msgid "Scheduled"
 msgstr "مجدول"
 
@@ -97984,7 +97984,7 @@ msgstr "السكريبتات"
 msgid "Scroll to bottom"
 msgstr "التمرير إلى الأسفل"
 
-#. source: frappe
+#. source: wiki
 msgid "Search"
 msgstr "البحث"
 
@@ -98324,7 +98324,7 @@ msgstr "جارٍ البحث في الوثائق"
 msgid "Searching the web"
 msgstr "جارٍ البحث في الويب"
 
-#. source: frappe
+#. source: wiki
 msgid "Searching…"
 msgstr "جارٍ البحث…"
 
@@ -102022,7 +102022,7 @@ msgstr "إعداد النظام الخاص بك"
 msgid "Setting {0} is required"
 msgstr "الإعداد {0} مطلوب"
 
-#. source: frappe
+#. source: wiki
 msgid "Settings"
 msgstr "إعدادات"
 
@@ -103411,7 +103411,7 @@ msgstr "إظهار رسالة مع رابط"
 msgid "Show mobile"
 msgstr "إظهار الجوال"
 
-#. source: frappe
+#. source: wiki
 msgid "Show more"
 msgstr "عرض المزيد"
 
@@ -103913,7 +103913,7 @@ msgstr "تم إلغاء تسجيل الدخول."
 msgid "Signatory Position"
 msgstr "منصب المُوقِّع"
 
-#. source: frappe
+#. source: wiki
 msgid "Signature"
 msgstr "توقيع"
 
@@ -104173,7 +104173,7 @@ msgstr ""
 "الموقع يعمل في وضع القراءة فقط للصيانة أو تحديث الموقع، لا يمكن تنفيذ هذا الإجراء "
 "الآن. يرجى المحاولة مرة أخرى لاحقًا."
 
-#. source: frappe
+#. source: wiki
 msgid "Size"
 msgstr "حجم"
 
@@ -104429,7 +104429,7 @@ msgstr "توجد فترة متاحة — ابدأ عملًا من قائمة ا�
 msgid "Slow"
 msgstr "بطيء"
 
-#. source: frappe
+#. source: wiki
 msgid "Slug"
 msgstr "المعرف اللطيف"
 
@@ -104790,7 +104790,7 @@ msgstr "حقل الفرز"
 msgid "Sort Options"
 msgstr "خيارات الفرز"
 
-#. source: frappe
+#. source: wiki
 msgid "Sort Order"
 msgstr "ترتيب الفرز"
 
@@ -104803,7 +104803,7 @@ msgstr "الفرز حسب"
 msgid "Sort field {0} must be a valid fieldname"
 msgstr "يجب أن يكون حقل الفرز {0} اسم حقل صالحًا"
 
-#. source: frappe
+#. source: wiki
 msgid "Source"
 msgstr "المصدر"
 
@@ -105914,7 +105914,7 @@ msgstr "StartTLS"
 msgid "Started"
 msgstr "بدأ"
 
-#. source: frappe
+#. source: wiki
 msgid "Started At"
 msgstr "بدأ في"
 
@@ -106075,7 +106075,7 @@ msgstr "إحصاءات مبنية على أداء الشهر الماضي (من 
 msgid "Stats based on last week's performance (from {0} to {1})"
 msgstr "إحصاءات مبنية على أداء الأسبوع الماضي (من {0} إلى {1})"
 
-#. source: frappe
+#. source: wiki
 msgid "Status"
 msgstr "الحالة"
 
@@ -106138,7 +106138,7 @@ msgstr "لا يمكن تعيين الحالة {0} يدويًا."
 msgid "Status {0} is set from the Opportunity's Quotations"
 msgstr "تُعيَّن الحالة {0} من عروض أسعار فرصة البيع"
 
-#. source: frappe
+#. source: wiki
 #, python-brace-format
 msgid "Status: {0}"
 msgstr "الحالة: {0}"
@@ -107639,7 +107639,7 @@ msgstr "تقسيم فرعي"
 msgid "Subdomain"
 msgstr "النطاق الفرعي"
 
-#. source: frappe
+#. source: wiki
 msgid "Subject"
 msgstr "الموضوع"
 
@@ -107690,7 +107690,7 @@ msgstr "مهلة قائمة انتظار الترحيل"
 msgid "Submission of {0} before {1} is not allowed"
 msgstr "لا يُسمح باعتماد {0} قبل {1}"
 
-#. source: frappe
+#. source: wiki
 msgid "Submit"
 msgstr "ترحيل"
 
@@ -108612,7 +108612,7 @@ msgstr "نجح"
 msgid "Succeeded Entries"
 msgstr "القيود الناجحة"
 
-#. source: frappe
+#. source: wiki
 msgid "Success"
 msgstr "نجاح"
 
@@ -109637,7 +109637,7 @@ msgstr "النظام قيد الاستخدام"
 msgid "System Logs"
 msgstr "سجلات النظام"
 
-#. source: frappe
+#. source: wiki
 msgid "System Manager"
 msgstr "مدير النظام"
 
@@ -115721,7 +115721,7 @@ msgstr "ينشئ هذا قيد مخزون يضع {0} المُنتَج في بط�
 msgid "This may get printed on multiple pages"
 msgstr "قد تتم طباعة هذا على صفحات متعددة"
 
-#. source: erpnext
+#. source: frappe
 msgid "This method is only meant for developer mode"
 msgstr "هذه الطريقة مخصصة لوضع المطوّر فقط"
 
@@ -116744,7 +116744,7 @@ msgstr "تلميح: حدد سطور التقرير لعرض حساباتها"
 msgid "Tip: Try the new dropdown console using"
 msgstr "نصيحة: جرب الكونسول المنسدل الجديد باستخدام"
 
-#. source: frappe
+#. source: wiki
 msgid "Title"
 msgstr "العنوان"
 
@@ -117408,7 +117408,7 @@ msgstr "لا يمكن أن تكون سنة \"إلى (سنة)\" أقل من \"م�
 msgid "ToDo"
 msgstr "مهمة"
 
-#. source: frappe
+#. source: wiki
 msgid "Today"
 msgstr "اليوم"
 
@@ -117486,7 +117486,7 @@ msgctxt "Button in list view menu"
 msgid "Toggle Sidebar"
 msgstr "تبديل الشريط الجانبي"
 
-#. source: frappe
+#. source: wiki
 msgid "Toggle Theme"
 msgstr "تبديل السمة"
 
@@ -117551,7 +117551,7 @@ msgstr "رمز مفقود"
 msgid "Token is required."
 msgstr "الرمز مطلوب."
 
-#. source: frappe
+#. source: wiki
 msgid "Tokens"
 msgstr "الرموز"
 
@@ -119805,7 +119805,7 @@ msgstr "فترة تجريبية"
 msgid "Trialling"
 msgstr "فترة تجريبية"
 
-#. source: frappe
+#. source: wiki
 msgid "Trigger"
 msgstr "المشغّل"
 
@@ -120007,7 +120007,7 @@ msgstr "عمودان مرتبطان بالحقل نفسه. أصلح الربط �
 msgid "Two-way"
 msgstr "في اتجاهين"
 
-#. source: frappe
+#. source: wiki
 msgid "Type"
 msgstr "النوع"
 
@@ -120267,7 +120267,7 @@ msgstr ""
 "<br>مثال: "
 "http://hostname/api/method/frappe.integrations.oauth2_logins.login_via_facebook"
 
-#. source: frappe
+#. source: wiki
 msgid "URL"
 msgstr "رابط الإنترنت"
 
@@ -120291,7 +120291,7 @@ msgstr "الرابط بلا مضيف"
 msgid "URL has no host."
 msgstr "عنوان URL ليس له مضيف."
 
-#. source: frappe
+#. source: wiki
 msgid "URL is required"
 msgstr "الرابط مطلوب"
 
@@ -121123,7 +121123,7 @@ msgstr "إلغاء التثبيت في الأعلى"
 msgid "Unplanned machine maintenance"
 msgstr "صيانة الآلة غير المخطط لها"
 
-#. source: frappe
+#. source: wiki
 msgid "Unpublish"
 msgstr "إلغاء النشر"
 
@@ -121246,7 +121246,7 @@ msgstr "غير محفوظ"
 msgid "Unsaved Changes"
 msgstr "تغييرات غير محفوظة"
 
-#. source: frappe
+#. source: wiki
 msgid "Unsaved changes"
 msgstr "تغييرات غير محفوظة"
 
@@ -121511,7 +121511,7 @@ msgstr "الورديات القادمة"
 msgid "Upcoming events"
 msgstr "الأحداث القادمة"
 
-#. source: frappe
+#. source: wiki
 msgid "Update"
 msgstr "تحديث"
 
@@ -121777,7 +121777,7 @@ msgstr ""
 "\n"
 "{3}"
 
-#. source: frappe
+#. source: wiki
 msgid "Updated"
 msgstr "محدّث"
 
@@ -121949,9 +121949,9 @@ msgstr "ترقية الخطة"
 msgid "Upgrade your support experience with Frappe Helpdesk"
 msgstr "طوّر تجربة الدعم الخاصة بك باستخدام Frappe Helpdesk"
 
-#. source: wiki
+#. source: frappe
 msgid "Upload"
-msgstr "تحميل"
+msgstr "رفع"
 
 #. source: hrms
 msgid "Upload Attendance"
@@ -122015,7 +122015,7 @@ msgstr "رفع ملفات لـ {0}"
 msgid "Upload for them"
 msgstr "الرفع نيابةً عنه"
 
-#. source: frappe
+#. source: wiki
 msgid "Upload image"
 msgstr "رفع صورة"
 
@@ -122530,7 +122530,7 @@ msgstr ""
 msgid "Used with Financial Report Template"
 msgstr "يُستخدم مع قالب التقرير المالي"
 
-#. source: frappe
+#. source: wiki
 msgid "User"
 msgstr "مستخدم"
 
@@ -124010,7 +124010,7 @@ msgstr "حُدّث الإصدار"
 msgid "Version deleted"
 msgstr "حُذف الإصدار"
 
-#. source: frappe
+#. source: wiki
 msgid "Version history"
 msgstr "سجل الإصدارات"
 
@@ -124455,7 +124455,7 @@ msgstr "عرض {0} ({1}). التعديل متوقف."
 msgid "Viewing {0}. Editing is off."
 msgstr "عرض {0}. التعديل متوقف."
 
-#. source: frappe
+#. source: wiki
 msgid "Views"
 msgstr "عروض"
 
@@ -125040,7 +125040,7 @@ msgstr ""
 "التحذير أو الإيقاف عند تغيير سعر الصنف في فاتورة الشراء أو إشعار استلام المشتريات "
 "المُنشأ من أمر شراء."
 
-#. source: frappe
+#. source: wiki
 msgid "Warning"
 msgstr "تحذير"
 
@@ -125567,7 +125567,7 @@ msgstr "البحث في الويب"
 msgid "Web search saved"
 msgstr "تم حفظ البحث في الويب"
 
-#. source: frappe
+#. source: wiki
 msgid "Webhook"
 msgstr "خطاف ويب (Webhook)"
 
@@ -125591,7 +125591,7 @@ msgstr "طلب خطاف الويب"
 msgid "Webhook Request Log"
 msgstr "سجل طلبات خطاف الويب"
 
-#. source: frappe
+#. source: wiki
 msgid "Webhook Secret"
 msgstr "سر خطاف الويب"
 
@@ -127678,7 +127678,7 @@ msgstr "التفاف النص"
 msgid "Wrapping up"
 msgstr "تغليف"
 
-#. source: frappe
+#. source: wiki
 msgid "Write"
 msgstr "كتابة"
 
@@ -127940,7 +127940,7 @@ msgstr "نعم"
 msgid "Yes, Proceed"
 msgstr "نعم، تابع"
 
-#. source: frappe
+#. source: wiki
 msgid "Yesterday"
 msgstr "أمس"
 
@@ -130343,7 +130343,7 @@ msgstr "action"
 msgid "active"
 msgstr "نشط"
 
-#. source: frappe
+#. source: wiki
 msgid "added"
 msgstr "أُضيف"
 
@@ -131445,7 +131445,7 @@ msgstr "من 5"
 msgid "output"
 msgstr "المخرجات"
 
-#. source: frappe
+#. source: wiki
 msgid "page"
 msgstr "صفحة"
 
@@ -131977,11 +131977,11 @@ msgstr "عنوان"
 msgid "to"
 msgstr "إلى"
 
-#. source: frappe
+#. source: wiki
 msgid "to close"
 msgstr "للإغلاق"
 
-#. source: frappe
+#. source: wiki
 msgid "to navigate"
 msgstr "للتنقل"
 
@@ -131997,7 +131997,7 @@ msgstr "لفتح شريط Awesome Bar"
 msgid "to open Global Search"
 msgstr "لفتح البحث الشامل"
 
-#. source: frappe
+#. source: wiki
 msgid "to select"
 msgstr "للاختيار"
 
@@ -132733,10 +132733,10 @@ msgstr "لم يُعثر على الحساب {0} أثناء ترحيل إشعار
 msgid "{0} account {1} does not belong to company {2}"
 msgstr "حساب {0} {1} لا ينتمي إلى الشركة {2}"
 
-#. source: wiki
+#. source: frappe
 #, python-brace-format
 msgid "{0} added"
-msgstr "{0} أضيف"
+msgstr "أُضيف {0}"
 
 #. source: frappe
 #, python-brace-format
@@ -138137,7 +138137,7 @@ msgstr "{} معلق"
 msgid "{} Possibly invalid python code. <br>{}"
 msgstr "{} ربما كود بايثون غير صالح. <br>{}"
 
-#. source: frappe
+#. source: wiki
 #, python-brace-format
 msgid "{} Published"
 msgstr "{} نشرت"

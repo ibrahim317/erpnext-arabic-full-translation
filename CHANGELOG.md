@@ -6,7 +6,8 @@
   `locale/source/wiki/ar.po`, with 1,009 of the 1,019 strings of frappe/wiki
   v3.7.0 (its app, editor, reader, change requests, settings and messages);
   185 of them reuse this package's existing wording. Overlay mode only, merged
-  after Frappe and before ERPNext/HRMS, so no existing translation changes.
+  first so it only fills gaps: Frappe, ERPNext and HRMS keep their wording of
+  any shared string, on every site, with or without Wiki.
   Terms: Space = مساحة, Change Request = طلب تغيير, Merge = دمج,
   Sync = مزامنة, Revision = نسخة.
 - **Review fixes.** An outside review of the strings starting with A found
