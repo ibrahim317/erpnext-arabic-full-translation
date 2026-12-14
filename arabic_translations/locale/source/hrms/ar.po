@@ -2750,7 +2750,7 @@ msgstr "تأكيد {0}"
 #: hrms/hr/doctype/job_requisition/job_requisition.json
 #: hrms/payroll/doctype/payroll_entry/payroll_entry.json
 msgid "Connections"
-msgstr "الروابط"
+msgstr "الارتباطات"
 
 #: hrms/hr/report/shift_attendance/shift_attendance.js:58
 msgid "Consider Grace Period"
@@ -3829,7 +3829,7 @@ msgstr "تعطيل"
 #. Settings'
 #: hrms/payroll/doctype/payroll_settings/payroll_settings.json
 msgid "Disable Rounded Total"
-msgstr "تعطيل الإجمالي المقرب"
+msgstr "تعطيل الإجمالي المقرّب"
 
 #: hrms/payroll/doctype/salary_structure/salary_structure.py:111
 #, python-brace-format
@@ -3853,7 +3853,7 @@ msgstr "عطّل {0} أو {1} للمتابعة."
 #: hrms/payroll/doctype/salary_component/salary_component.json
 #: hrms/payroll/doctype/salary_slip/salary_slip.js:286
 msgid "Disabled"
-msgstr "معطل"
+msgstr "معطّل"
 
 #: frontend/src/views/AppSettings.vue:40
 msgid "Disabling Push Notifications..."
@@ -4136,7 +4136,7 @@ msgstr "قالب البريد الإلكتروني"
 #: hrms/hr/doctype/leave_application/leave_application.py:703
 #, python-brace-format
 msgid "Email sent to {0}"
-msgstr "تم إرسال البريد الإلكتروني إلى {0}"
+msgstr "أُرسل البريد الإلكتروني إلى {0}"
 
 #. Description of the 'Email Salary Slip to Employee' (Check) field in DocType
 #. 'Payroll Settings'
@@ -5906,7 +5906,7 @@ msgstr "تم الملء"
 
 #: hrms/hr/report/vehicle_expenses/vehicle_expenses.js:7
 msgid "Filter Based On"
-msgstr "التصفية على أساس"
+msgstr "التصفية بناءً على"
 
 #. Label of the section_break_17 (Section Break) field in DocType 'Payroll
 #. Entry'
@@ -6865,7 +6865,7 @@ msgstr "الصفحة الرئيسية"
 #: hrms/payroll/doctype/salary_slip/salary_slip.json
 #: hrms/payroll/doctype/salary_structure/salary_structure.json
 msgid "Hour Rate"
-msgstr "أجر الساعة"
+msgstr "سعر الساعة"
 
 #. Label of the base_hour_rate (Currency) field in DocType 'Salary Slip'
 #: hrms/payroll/doctype/salary_slip/salary_slip.json
@@ -8426,12 +8426,12 @@ msgstr ""
 #: hrms/hr/report/employee_leave_balance_summary/employee_leave_balance_summary.js:43
 #: hrms/hr/report/leave_ledger/leave_ledger.js:41
 msgid "Left"
-msgstr "ترك"
+msgstr "يسار"
 
 #: hrms/hr/report/employee_leave_balance/employee_leave_balance.js:47
 msgctxt "Employee"
 msgid "Left"
-msgstr "ترك"
+msgstr "ترك العمل"
 
 #. Label of the letter_head (Link) field in DocType 'Job Offer'
 #. Label of the letter_head (Link) field in DocType 'Leave Application'
@@ -8558,7 +8558,7 @@ msgstr "نوع السجل مطلوب لتسجيلات الحضور الواقع�
 
 #: frontend/src/views/Login.vue:34
 msgid "Login"
-msgstr "دخول"
+msgstr "تسجيل الدخول"
 
 #: frontend/src/views/InvalidEmployee.vue:7
 msgid "Login Failed"
@@ -9072,7 +9072,7 @@ msgstr "طلباتي"
 #: hrms/payroll/doctype/bulk_salary_structure_assignment/bulk_salary_structure_assignment.js:166
 #: hrms/payroll/doctype/salary_component/salary_component.json
 msgid "Name"
-msgstr "اسم"
+msgstr "الاسم"
 
 #: hrms/payroll/doctype/salary_slip/salary_slip.py:1225
 #: hrms/payroll/doctype/salary_slip/salary_slip.py:2205
@@ -10237,7 +10237,7 @@ msgstr "المبلغ المعلق (غير المدفوع) من السلف الس
 #. Label of the pending_amount (Currency) field in DocType 'Employee Advance'
 #: hrms/hr/doctype/employee_advance/employee_advance.json
 msgid "Pending Amount"
-msgstr "المبلغ المعلق"
+msgstr "المبلغ المعلّق"
 
 #: hrms/hr/doctype/full_and_final_statement/full_and_final_statement.py:69
 msgid "Pending Asset Returns"
@@ -13534,7 +13534,7 @@ msgstr "يستند هذا إلى حضور هذا الموظف"
 
 #: hrms/www/hrms.py:19
 msgid "This method is only meant for developer mode"
-msgstr "هذه الطريقة مخصصة لوضع المطور فقط"
+msgstr "هذه الطريقة مخصصة لوضع المطوّر فقط"
 
 #: hrms/payroll/doctype/additional_salary/additional_salary.py:154
 #, python-brace-format
@@ -17500,7 +17500,7 @@ msgid "Failed to download PDF"
 msgstr "فشل تنزيل ملف PDF"
 
 msgid "Failed to personalize your setup"
-msgstr "فشل تخصيص الإعداد الخاص بك"
+msgstr "أخفقت تهيئة إعداداتك الشخصية"
 
 msgid "Fixed Components"
 msgstr "المكونات الثابتة"

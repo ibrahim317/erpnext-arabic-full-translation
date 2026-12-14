@@ -4730,7 +4730,7 @@ msgstr "محاذاة"
 #. Label of the align_labels_right (Check) field in DocType 'Print Format'
 #: frappe/printing/doctype/print_format/print_format.json
 msgid "Align Labels to the Right"
-msgstr "محاذاة العناوين إلى اليمين"
+msgstr "محاذاة التسميات إلى اليمين"
 
 #. Label of the right (Check) field in DocType 'Top Bar Item'
 #: frappe/website/doctype/top_bar_item/top_bar_item.json
@@ -5275,7 +5275,7 @@ msgstr "الإعلانات"
 #. Option for the 'Frequency' (Select) field in DocType 'Scheduled Job Type'
 #: frappe/core/doctype/scheduled_job_type/scheduled_job_type.json
 msgid "Annual"
-msgstr "سنوي"
+msgstr "حولي"
 
 #. Label of the anonymization_matrix (Code) field in DocType 'Personal Data
 #. Deletion Request'
@@ -7576,7 +7576,7 @@ msgstr "فاصل بطاقة"
 
 #: frappe/public/js/frappe/views/reports/query_report.js:263
 msgid "Card Label"
-msgstr "عنوان البطاقة"
+msgstr "تسمية البطاقة"
 
 #: frappe/public/js/frappe/widgets/widget_dialog.js:262
 msgid "Card Links"
@@ -7650,7 +7650,7 @@ msgstr "تغيير الصورة"
 #. Label of the label (Data) field in DocType 'Customize Form'
 #: frappe/custom/doctype/customize_form/customize_form.json
 msgid "Change Label (via Custom Translation)"
-msgstr "تغيير العنوان (عبر ترجمة مخصصة)"
+msgstr "تغيير التسمية (عبر ترجمة مخصصة)"
 
 #: frappe/public/js/print_format_builder/LetterHeadEditor.vue:45
 #: frappe/public/js/print_format_builder/LetterHeadEditor.vue:141
@@ -8262,7 +8262,7 @@ msgstr "فاصل عمودي"
 
 #: frappe/core/doctype/data_export/exporter.py:140
 msgid "Column Labels:"
-msgstr "تسميات العمود:"
+msgstr "تسميات الأعمدة:"
 
 #. Label of the column_name (Data) field in DocType 'Kanban Board Column'
 #: frappe/core/doctype/data_export/exporter.py:25
@@ -8705,7 +8705,7 @@ msgstr "انقطع الاتصال. قد لا تعمل بعض الميزات."
 #: frappe/core/doctype/doctype/doctype.json frappe/core/doctype/module_def/module_def.json
 #: frappe/core/doctype/user/user.json frappe/public/js/frappe/form/dashboard.js:54
 msgid "Connections"
-msgstr "الروابط"
+msgstr "الارتباطات"
 
 #. Label of the console (Code) field in DocType 'System Console'
 #: frappe/desk/doctype/system_console/system_console.json
@@ -8741,7 +8741,7 @@ msgstr "تفاصيل جهة الاتصال"
 #. Name of a DocType
 #: frappe/contacts/doctype/contact_email/contact_email.json
 msgid "Contact Email"
-msgstr "بريد جهة الاتصال"
+msgstr "البريد الإلكتروني لجهة الاتصال"
 
 #. Label of the phone_nos (Table) field in DocType 'Contact'
 #: frappe/contacts/doctype/contact/contact.json
@@ -9934,7 +9934,7 @@ msgstr "حدث جمود (Deadlock)"
 
 #: frappe/templates/emails/password_reset.html:1
 msgid "Dear"
-msgstr "العزيز"
+msgstr "عزيزي"
 
 #: frappe/templates/emails/administrator_logged_in.html:1
 msgid "Dear System Manager,"
@@ -13019,7 +13019,7 @@ msgstr "تصدير البيانات"
 #: frappe/core/doctype/data_import/data_import.js:86
 #: frappe/public/js/frappe/data_import/import_preview.js:199
 msgid "Export Errored Rows"
-msgstr "تصدير الصفوف الخطأ"
+msgstr "تصدير الصفوف التي بها أخطاء"
 
 #. Label of the export_from (Data) field in DocType 'Access Log'
 #: frappe/core/doctype/access_log/access_log.json
@@ -14542,7 +14542,7 @@ msgstr "الدالة {0} ليست مدرجة في القائمة البيضاء.
 
 #: frappe/public/js/frappe/views/treeview.js:419
 msgid "Further nodes can be only created under 'Group' type nodes"
-msgstr "العقد الإضافية التي يمكن أن تنشأ إلا في ظل العقد نوع ' المجموعة '"
+msgstr "لا يمكن إنشاء عقد إضافية إلا تحت عقد من نوع 'مجموعة'"
 
 #: frappe/core/doctype/communication/communication.js:291
 #, python-brace-format
@@ -17274,7 +17274,7 @@ msgstr "حذف هذا الملف محفوف بالمخاطر: {0}. يرجى ال
 #. Label of the item_label (Data) field in DocType 'Navbar Item'
 #: frappe/core/doctype/navbar_item/navbar_item.json
 msgid "Item Label"
-msgstr "عنوان العنصر"
+msgstr "تسمية العنصر"
 
 #. Label of the item_type (Select) field in DocType 'Navbar Item'
 #: frappe/core/doctype/navbar_item/navbar_item.json
@@ -17698,19 +17698,19 @@ msgstr "إعدادات LDAP غير صحيحة. كان رد التحقق: {0}"
 #: frappe/website/doctype/top_bar_item/top_bar_item.json
 #: frappe/website/doctype/web_template_field/web_template_field.json
 msgid "Label"
-msgstr "العنوان"
+msgstr "التسمية"
 
 #. Label of the label_help (HTML) field in DocType 'Custom Field'
 #: frappe/custom/doctype/custom_field/custom_field.json
 msgid "Label Help"
-msgstr "مساعدة العنوان"
+msgstr "مساعدة التسمية"
 
 #. Label of the label_and_type (Section Break) field in DocType 'Customize
 #. Form
 #. Field'
 #: frappe/custom/doctype/customize_form_field/customize_form_field.json
 msgid "Label and Type"
-msgstr "العنوان والنوع"
+msgstr "التسمية والنوع"
 
 #: frappe/custom/doctype/custom_field/custom_field.py:145
 msgid "Label is mandatory"
@@ -17940,12 +17940,12 @@ msgstr "يسار"
 #: frappe/public/js/print_format_builder/PrintFormatControls.vue:155
 msgctxt "alignment"
 msgid "Left"
-msgstr "ترك"
+msgstr "يسار"
 
 #. Option for the 'Position' (Select) field in DocType 'Form Tour Step'
 #: frappe/desk/doctype/form_tour_step/form_tour_step.json
 msgid "Left Bottom"
-msgstr "أسفل اليسار"
+msgstr "يسار من الأسفل"
 
 #. Option for the 'Position' (Select) field in DocType 'Form Tour Step'
 #: frappe/desk/doctype/form_tour_step/form_tour_step.json
@@ -18029,7 +18029,7 @@ msgstr "رسالة"
 #: frappe/public/js/frappe/list/bulk_operations.js:52
 #: frappe/public/js/print_format_builder/LetterHeadEditor.vue:144
 msgid "Letter Head"
-msgstr "ترويسة رسالة"
+msgstr "ترويسة"
 
 #. Label of the source (Select) field in DocType 'Letter Head'
 #: frappe/printing/doctype/letter_head/letter_head.json
@@ -19608,7 +19608,7 @@ msgstr "شهري (طويل)"
 #: frappe/templates/includes/list/list.html:25
 #: frappe/templates/includes/search_template.html:13
 msgid "More"
-msgstr "أكثر"
+msgstr "المزيد"
 
 #. Label of the section_break_6gd5 (Section Break) field in DocType
 #. 'Permission
@@ -20439,7 +20439,7 @@ msgstr "لم يتم العثور على مستخدم LDAP للبريد الإل�
 #: frappe/public/js/workflow_builder/components/StateNode.vue:47
 #: frappe/public/js/workflow_builder/store.js:51
 msgid "No Label"
-msgstr "لا يوجد تصنيف"
+msgstr "بلا تسمية"
 
 #: frappe/printing/page/print/print.js:703 frappe/printing/page/print/print.js:784
 #: frappe/public/js/frappe/list/bulk_operations.js:98
@@ -22170,7 +22170,7 @@ msgstr "الصفحة {0} من {1}"
 #. Label of the parameter (Data) field in DocType 'SMS Parameter'
 #: frappe/core/doctype/sms_parameter/sms_parameter.json
 msgid "Parameter"
-msgstr "المعامل"
+msgstr "المعلمة"
 
 #: frappe/public/js/frappe/model/model.js:142
 #: frappe/public/js/frappe/views/workspace/workspace.js:434
@@ -22216,7 +22216,7 @@ msgstr "يجب أن يكون الحقل الأصل اسم حقل صالحًا"
 #. Label of the parent_label (Select) field in DocType 'Top Bar Item'
 #: frappe/website/doctype/top_bar_item/top_bar_item.json
 msgid "Parent Label"
-msgstr "الاسم الأصل"
+msgstr "التسمية الأصل"
 
 #: frappe/core/doctype/doctype/doctype.py:1196
 msgid "Parent Missing"
@@ -23740,7 +23740,7 @@ msgstr "الملف الشخصي"
 
 #: frappe/public/js/frappe/socketio_client.js:82
 msgid "Progress"
-msgstr "التقدم"
+msgstr "التقدّم"
 
 #: frappe/public/js/frappe/views/kanban/kanban_view.js:407
 msgid "Project"
@@ -24339,7 +24339,7 @@ msgstr "الوقت الحقيقي (SocketIO)"
 #. Label of the reason (Long Text) field in DocType 'Unhandled Email'
 #: frappe/email/doctype/unhandled_email/unhandled_email.json
 msgid "Reason"
-msgstr "سبب"
+msgstr "السبب"
 
 #: frappe/public/js/frappe/views/reports/query_report.js:889
 msgid "Rebuild"
@@ -25592,7 +25592,7 @@ msgstr "حق"
 #. Option for the 'Position' (Select) field in DocType 'Form Tour Step'
 #: frappe/desk/doctype/form_tour_step/form_tour_step.json
 msgid "Right Bottom"
-msgstr "أسفل اليمين"
+msgstr "يمين من الأسفل"
 
 #. Option for the 'Position' (Select) field in DocType 'Form Tour Step'
 #: frappe/desk/doctype/form_tour_step/form_tour_step.json
@@ -27126,7 +27126,7 @@ msgstr "مرسل"
 #: frappe/email/doctype/newsletter/newsletter.json
 #: frappe/email/doctype/notification/notification.json
 msgid "Sender Email"
-msgstr "بريد المرسل"
+msgstr "البريد الإلكتروني للمرسل"
 
 #. Label of the sender_field (Data) field in DocType 'DocType'
 #. Label of the sender_field (Data) field in DocType 'Customize Form'
@@ -27195,7 +27195,7 @@ msgstr "اسم مجلد المرسلة"
 #. Label of the sent_on (Date) field in DocType 'SMS Log'
 #: frappe/core/doctype/sms_log/sms_log.json
 msgid "Sent On"
-msgstr "أرسل في"
+msgstr "أُرسل في"
 
 #. Label of the read_receipt (Check) field in DocType 'Communication'
 #: frappe/core/doctype/communication/communication.json
@@ -27205,7 +27205,7 @@ msgstr "تم إرسال إشعار القراءة"
 #. Label of the sent_to (Code) field in DocType 'SMS Log'
 #: frappe/core/doctype/sms_log/sms_log.json
 msgid "Sent To"
-msgstr "أرسل إلى"
+msgstr "أُرسل إلى"
 
 #. Label of the sent_or_received (Select) field in DocType 'Communication'
 #: frappe/core/doctype/communication/communication.json
@@ -29747,7 +29747,7 @@ msgstr "محرر النصوص"
 
 #: frappe/templates/emails/password_reset.html:5
 msgid "Thank you"
-msgstr "شكرا"
+msgstr "شكرًا"
 
 #: frappe/www/contact.py:39
 #, python-brace-format
@@ -34619,7 +34619,7 @@ msgstr "أخضر"
 #. Option for the 'Indicator Color' (Select) field in DocType 'Workspace'
 #: frappe/desk/doctype/workspace/workspace.json
 msgid "grey"
-msgstr "رمادي"
+msgstr "رصاصي"
 
 #: frappe/utils/backups.py:399
 msgid "gzip not found in PATH! This is required to take a backup."
@@ -49939,7 +49939,7 @@ msgid "This mailbox needs to be reconnected"
 msgstr "يجب إعادة ربط صندوق البريد هذا"
 
 msgid "This method is only meant for developer mode"
-msgstr "هذه الطريقة مخصصة لوضع المطور فقط"
+msgstr "هذه الطريقة مخصصة لوضع المطوّر فقط"
 
 msgid "This page has not been built"
 msgstr "لم تُبنَ هذه الصفحة"

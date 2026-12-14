@@ -5754,7 +5754,7 @@ msgstr "أيام الغياب"
 msgid "Absent Records"
 msgstr "سجلات الغياب"
 
-#. source: hrms
+#. source: erpnext
 msgid "Academics User"
 msgstr "مستخدم أكاديمي"
 
@@ -7410,9 +7410,9 @@ msgstr "إضافة مادة"
 msgid "Add More"
 msgstr "إضافة المزيد"
 
-#. source: erpnext
+#. source: frappe
 msgid "Add Multiple"
-msgstr "إضافة عدة"
+msgstr "إضافة متعددة"
 
 #. source: erpnext
 msgid "Add Multiple Tasks"
@@ -8207,7 +8207,7 @@ msgstr ""
 "إضافة HTML في قسم &lt;head&gt; من صفحة الويب، تُستخدم في المقام الأول للتحقق من "
 "الموقع وتحسين محركات البحث (SEO)"
 
-#. source: hrms
+#. source: erpnext
 msgid "Added On"
 msgstr "تاريخ الإضافة"
 
@@ -9239,7 +9239,7 @@ msgstr "محاذاة"
 
 #. source: frappe
 msgid "Align Labels to the Right"
-msgstr "محاذاة العناوين إلى اليمين"
+msgstr "محاذاة التسميات إلى اليمين"
 
 #. source: frappe
 msgid "Align Right"
@@ -11420,7 +11420,7 @@ msgstr "الإعلانات"
 
 #. source: frappe
 msgid "Annual"
-msgstr "سنوي"
+msgstr "حولي"
 
 #. source: hrms
 msgid "Annual Allocation"
@@ -17288,7 +17288,7 @@ msgstr "قبل التسوية"
 msgid "Before the first step"
 msgstr "قبل الخطوة الأولى"
 
-#. source: hrms
+#. source: erpnext
 msgid "Begin On (Days)"
 msgstr "البدء بعد (أيام)"
 
@@ -17979,7 +17979,7 @@ msgstr "حُفظت إعدادات اللوحة"
 msgid "Boarding Status"
 msgstr "حالة الالتحاق"
 
-#. source: hrms
+#. source: erpnext
 msgid "Body"
 msgstr "المتن"
 
@@ -18172,9 +18172,9 @@ msgstr "الحدود"
 msgid "Bot"
 msgstr "آلي"
 
-#. source: erpnext
+#. source: frappe
 msgid "Both"
-msgstr "على حد سواء"
+msgstr "كلاهما"
 
 #. source: frappe
 msgid "Both DocType and Name required"
@@ -21413,7 +21413,7 @@ msgstr "حقول البطاقة"
 
 #. source: frappe
 msgid "Card Label"
-msgstr "عنوان البطاقة"
+msgstr "تسمية البطاقة"
 
 #. source: frappe
 msgid "Card Links"
@@ -21717,7 +21717,7 @@ msgstr "تغيير الصورة"
 
 #. source: frappe
 msgid "Change Label (via Custom Translation)"
-msgstr "تغيير العنوان (عبر ترجمة مخصصة)"
+msgstr "تغيير التسمية (عبر ترجمة مخصصة)"
 
 #. source: frappe
 msgid "Change Language"
@@ -23862,7 +23862,7 @@ msgstr "حقل العمود"
 
 #. source: frappe
 msgid "Column Labels:"
-msgstr "تسميات العمود:"
+msgstr "تسميات الأعمدة:"
 
 #. source: erpnext
 msgid "Column Mapping"
@@ -24676,7 +24676,7 @@ msgstr "أكمل بواسطة الدور"
 msgid "Completed By User"
 msgstr "أكمل بواسطة المستخدم"
 
-#. source: hrms
+#. source: erpnext
 msgid "Completed On"
 msgstr "اكتمل في"
 
@@ -25393,7 +25393,7 @@ msgstr "انقطع الاتصال. قد لا تعمل بعض الميزات."
 
 #. source: frappe
 msgid "Connections"
-msgstr "الروابط"
+msgstr "الارتباطات"
 
 #. source: frappe
 msgid "Consecutive failures after which a flow is auto-disabled and its owner notified."
@@ -25654,7 +25654,7 @@ msgstr "وصف جهة الاتصال"
 msgid "Contact Details"
 msgstr "تفاصيل جهة الاتصال"
 
-#. source: hrms
+#. source: frappe
 msgid "Contact Email"
 msgstr "البريد الإلكتروني لجهة الاتصال"
 
@@ -25686,7 +25686,7 @@ msgstr "رقم جوال جهة الاتصال"
 msgid "Contact Name"
 msgstr "اسم جهة الاتصال"
 
-#. source: hrms
+#. source: erpnext
 msgid "Contact No."
 msgstr "رقم الاتصال"
 
@@ -26322,7 +26322,7 @@ msgstr "مفتاح الربط"
 msgid "Cosmetics"
 msgstr "مستحضرات التجميل"
 
-#. source: hrms
+#. source: frappe
 msgid "Cost"
 msgstr "التكلفة"
 
@@ -26550,7 +26550,7 @@ msgstr "التكلفة حتى تاريخه"
 msgid "Cost, Insurance and Freight"
 msgstr "التكلفة والتأمين والشحن"
 
-#. source: hrms
+#. source: erpnext
 msgid "Costing"
 msgstr "التكاليف"
 
@@ -27482,7 +27482,7 @@ msgstr "إنشاء شاغر وظيفي"
 msgid "Create Journal Entries"
 msgstr "إنشاء قيود يومية"
 
-#. source: hrms
+#. source: erpnext
 msgid "Create Journal Entry"
 msgstr "إنشاء قيد يومية"
 
@@ -27632,7 +27632,7 @@ msgstr "إنشاء قيد افتتاح نقطة بيع"
 msgid "Create Payment Entries"
 msgstr "إنشاء قيود الدفع"
 
-#. source: hrms
+#. source: erpnext
 msgid "Create Payment Entry"
 msgstr "إنشاء قيد دفع"
 
@@ -28466,9 +28466,9 @@ msgstr "جارٍ إنشاء {0}..."
 msgid "Creating {} out of {} {}"
 msgstr "جارٍ إنشاء {} من {} {}"
 
-#. source: erpnext
+#. source: frappe
 msgid "Creation"
-msgstr "إنشاء"
+msgstr "الإنشاء"
 
 #. source: hrms
 msgid "Creation Date"
@@ -30287,7 +30287,7 @@ msgstr "تاريخ التأسيس"
 
 #. source: erpnext
 msgid "Date of Incorporation"
-msgstr "تاريخ التأسيس"
+msgstr "تاريخ التسجيل"
 
 #. source: erpnext
 msgid "Date of Issue"
@@ -30464,7 +30464,7 @@ msgstr "مالك الصفقة"
 msgid "Dealer"
 msgstr "تاجر"
 
-#. source: erpnext
+#. source: frappe
 msgid "Dear"
 msgstr "عزيزي"
 
@@ -33167,9 +33167,9 @@ msgstr "تعطيل اقتراحات المنتجات"
 msgid "Disable Report"
 msgstr "تعطيل التقرير"
 
-#. source: hrms
+#. source: erpnext
 msgid "Disable Rounded Total"
-msgstr "تعطيل الإجمالي المقرب"
+msgstr "تعطيل الإجمالي المقرّب"
 
 #. source: frappe
 msgid "Disable SMTP server authentication"
@@ -33249,9 +33249,9 @@ msgstr ""
 msgid "Disable {0} or {1} to proceed."
 msgstr "عطّل {0} أو {1} للمتابعة."
 
-#. source: hrms
+#. source: frappe
 msgid "Disabled"
-msgstr "معطل"
+msgstr "معطّل"
 
 #. source: erpnext
 msgctxt "Batch"
@@ -36693,10 +36693,10 @@ msgstr "تم إرسال البريد الإلكتروني بنجاح."
 msgid "Email sent to"
 msgstr "أُرسل البريد الإلكتروني إلى"
 
-#. source: hrms
+#. source: erpnext
 #, python-brace-format
 msgid "Email sent to {0}"
-msgstr "تم إرسال البريد الإلكتروني إلى {0}"
+msgstr "أُرسل البريد الإلكتروني إلى {0}"
 
 #. source: frappe
 #, python-brace-format
@@ -39749,7 +39749,7 @@ msgstr "يتجاوز الكمية المعلقة"
 
 #. source: erpnext
 msgid "Exceeds Requested Qty"
-msgstr "يتجاوز الكمية المطلوبة"
+msgstr "يتجاوز الكمية في طلبات المواد"
 
 #. source: frappe
 msgid "Excel"
@@ -40645,7 +40645,7 @@ msgstr "تصدير البيانات"
 msgid "Export E-Invoices"
 msgstr "تصدير الفواتير الإلكترونية"
 
-#. source: erpnext
+#. source: frappe
 msgid "Export Errored Rows"
 msgstr "تصدير الصفوف التي بها أخطاء"
 
@@ -41196,9 +41196,9 @@ msgstr "فشل تحسين الصورة: {0}"
 msgid "Failed to parse MT940 format. Error: {0}"
 msgstr "فشل تحليل تنسيق MT940. الخطأ: {0}"
 
-#. source: hrms
+#. source: erpnext
 msgid "Failed to personalize your setup"
-msgstr "فشل تخصيص الإعداد الخاص بك"
+msgstr "أخفقت تهيئة إعداداتك الشخصية"
 
 #. source: erpnext
 msgid "Failed to post depreciation entries"
@@ -42260,9 +42260,9 @@ msgstr "تصفية"
 msgid "Filter Area"
 msgstr "منطقة التصفية"
 
-#. source: hrms
+#. source: erpnext
 msgid "Filter Based On"
-msgstr "التصفية على أساس"
+msgstr "التصفية بناءً على"
 
 #. source: frappe
 msgid "Filter By"
@@ -45388,7 +45388,7 @@ msgstr ""
 "يمكن إنشاء مراكز تكلفة أخرى تحت المجموعات، لكن لا تُسجَّل القيود إلا على المراكز غير "
 "التجميعية"
 
-#. source: erpnext
+#. source: frappe
 msgid "Further nodes can be only created under 'Group' type nodes"
 msgstr "لا يمكن إنشاء عقد إضافية إلا تحت عقد من نوع 'مجموعة'"
 
@@ -46988,9 +46988,9 @@ msgstr "إجراءات المجموعة"
 msgid "Group and sort"
 msgstr "التجميع والفرز"
 
-#. source: erpnext
+#. source: frappe
 msgid "Group by"
-msgstr "المجموعة حسب"
+msgstr "التجميع حسب"
 
 #. source: erpnext
 msgid "Group by Dimension"
@@ -48099,7 +48099,7 @@ msgstr "عدد التعيينات مقابل حالات ترك العمل"
 msgid "History In Company"
 msgstr "الحركة التاريخية في الشركة"
 
-#. source: hrms
+#. source: erpnext
 msgid "Hold"
 msgstr "تعليق"
 
@@ -48250,9 +48250,9 @@ msgstr "حصان بخاري-ساعة"
 msgid "Hour"
 msgstr "ساعة"
 
-#. source: hrms
+#. source: erpnext
 msgid "Hour Rate"
-msgstr "أجر الساعة"
+msgstr "سعر الساعة"
 
 #. source: hrms
 msgid "Hour Rate (Company Currency)"
@@ -48677,7 +48677,7 @@ msgstr "فهمت، متابعة"
 
 #. source: erpnext
 msgid "IBAN"
-msgstr "رقم الحساب المصرفي"
+msgstr "رقم الآيبان (IBAN)"
 
 #. source: frappe
 msgid "ID"
@@ -50509,7 +50509,7 @@ msgstr "تقدم الاستيراد"
 msgid "Import Subscribers"
 msgstr "استيراد المشتركين"
 
-#. source: hrms
+#. source: erpnext
 msgid "Import Successful"
 msgstr "تم الاستيراد بنجاح"
 
@@ -50798,7 +50798,7 @@ msgstr "بالنسبة المئوية"
 msgid "In Preview"
 msgstr "في المعاينة"
 
-#. source: hrms
+#. source: erpnext
 msgid "In Process"
 msgstr "قيد المعالجة"
 
@@ -51175,7 +51175,7 @@ msgstr "تضمين قيود إعادة التقييم"
 
 #. source: erpnext
 msgid "Include Safety Stock in Required Qty Calculation"
-msgstr "تضمين مخزون الأمان في حساب الكمية المطلوبة"
+msgstr "تضمين مخزون الأمان في حساب الكمية اللازمة"
 
 #. source: frappe
 msgid "Include Search in Top Bar"
@@ -55447,7 +55447,7 @@ msgstr "معلومات الصنف"
 
 #. source: frappe
 msgid "Item Label"
-msgstr "عنوان العنصر"
+msgstr "تسمية العنصر"
 
 #. source: erpnext
 msgid "Item Lead Time"
@@ -57581,7 +57581,7 @@ msgstr ""
 
 #. source: frappe
 msgid "Label"
-msgstr "العنوان"
+msgstr "التسمية"
 
 #. source: frappe
 msgid "Label Color"
@@ -57589,11 +57589,11 @@ msgstr "لون التسمية"
 
 #. source: frappe
 msgid "Label Help"
-msgstr "مساعدة العنوان"
+msgstr "مساعدة التسمية"
 
 #. source: frappe
 msgid "Label and Type"
-msgstr "العنوان والنوع"
+msgstr "التسمية والنوع"
 
 #. source: frappe
 msgid "Label color"
@@ -58903,28 +58903,28 @@ msgstr "دفاتر الأستاذ"
 msgid "Ledgers Posted"
 msgstr "دفاتر الأستاذ المرحَّلة"
 
-#. source: hrms
+#. source: frappe
 msgid "Left"
-msgstr "ترك"
+msgstr "يسار"
 
 #. source: erpnext
 msgctxt "Driver"
 msgid "Left"
 msgstr "ترك العمل"
 
-#. source: hrms
+#. source: erpnext
 msgctxt "Employee"
 msgid "Left"
-msgstr "ترك"
+msgstr "ترك العمل"
 
 #. source: frappe
 msgctxt "alignment"
 msgid "Left"
-msgstr "ترك"
+msgstr "يسار"
 
 #. source: frappe
 msgid "Left Bottom"
-msgstr "أسفل اليسار"
+msgstr "يسار من الأسفل"
 
 #. source: frappe
 msgid "Left Center"
@@ -59166,7 +59166,7 @@ msgstr "نص الخطاب"
 msgid "Letter Date"
 msgstr "تاريخ الخطاب"
 
-#. source: hrms
+#. source: frappe
 msgid "Letter Head"
 msgstr "ترويسة"
 
@@ -60173,9 +60173,9 @@ msgstr "يجب أن تكون المعاملات المنطقية 'and' أو 'or'
 msgid "Logical operators must be 'and' or 'or'."
 msgstr "يجب أن تكون العوامل المنطقية 'and' أو 'or'."
 
-#. source: hrms
+#. source: frappe
 msgid "Login"
-msgstr "دخول"
+msgstr "تسجيل الدخول"
 
 #. source: frappe
 msgid "Login Activity"
@@ -61480,9 +61480,9 @@ msgstr "يُطابق إلى"
 msgid "Mar"
 msgstr "مارس"
 
-#. source: erpnext
+#. source: frappe
 msgid "Margin"
-msgstr "هامش"
+msgstr "الهامش"
 
 #. source: frappe
 msgid "Margin Bottom"
@@ -61743,7 +61743,7 @@ msgstr "جدول إنتاج رئيسي"
 msgid "Master Production Schedule Item"
 msgstr "صنف جدول الإنتاج الرئيسي"
 
-#. source: hrms
+#. source: erpnext
 msgid "Masters"
 msgstr "البيانات الرئيسية"
 
@@ -63840,7 +63840,7 @@ msgstr "شهريًا، بعد خصم المرتجعات"
 msgid "Months"
 msgstr "الشهور"
 
-#. source: hrms
+#. source: frappe
 msgid "More"
 msgstr "المزيد"
 
@@ -64375,9 +64375,9 @@ msgid ""
 "settings"
 msgstr "ملاحظة: هذا المربع قيد الإيقاف. يرجى إعادة إعداد LDAP للعمل مع الإعدادات الأحدث"
 
-#. source: hrms
+#. source: frappe
 msgid "Name"
-msgstr "اسم"
+msgstr "الاسم"
 
 #. source: frappe
 msgid "Name (Doc Name)"
@@ -65958,7 +65958,7 @@ msgstr "لم يتم العثور على مستخدم LDAP للبريد الإل�
 
 #. source: frappe
 msgid "No Label"
-msgstr "لا يوجد تصنيف"
+msgstr "بلا تسمية"
 
 #. source: hrms
 msgid "No Leave Period Found"
@@ -71276,7 +71276,7 @@ msgstr "فتح الجودة"
 
 #. source: erpnext
 msgid "Open Quality Actions"
-msgstr "إجراءات الجودة المفتوحة"
+msgstr "الإجراءات التصحيحية/الوقائية المفتوحة"
 
 #. source: erpnext
 msgid "Open Quality Reviews"
@@ -72783,9 +72783,9 @@ msgstr "قديم"
 msgid "Outdated POS Opening Entry"
 msgstr "قيد افتتاح نقطة البيع منتهي الصلاحية"
 
-#. source: erpnext
+#. source: frappe
 msgid "Outgoing"
-msgstr "صادر"
+msgstr "الصادر"
 
 #. source: frappe
 msgid "Outgoing (SMTP) Settings"
@@ -74138,7 +74138,7 @@ msgstr "حجم الورق"
 msgid "Paragraph"
 msgstr "فقرة"
 
-#. source: hrms
+#. source: frappe
 msgid "Parameter"
 msgstr "المعلمة"
 
@@ -74286,7 +74286,7 @@ msgstr "الصنف الأب {0} يجب ألا يكون صنف مخزون"
 
 #. source: frappe
 msgid "Parent Label"
-msgstr "الاسم الأصل"
+msgstr "التسمية الأصل"
 
 #. source: erpnext
 msgid "Parent Location"
@@ -74717,7 +74717,7 @@ msgstr "آيبان الطرف"
 
 #. source: erpnext
 msgid "Party IBAN (Bank Statement)"
-msgstr "رقم IBAN للطرف (كشف حساب مصرفي)"
+msgstr "آيبان الطرف (كشف الحساب المصرفي)"
 
 #. source: erpnext
 msgid "Party ID"
@@ -75883,9 +75883,9 @@ msgstr "معلق / قيد التنفيذ"
 msgid "Pending Activities"
 msgstr "الأنشطة المعلقة"
 
-#. source: hrms
+#. source: erpnext
 msgid "Pending Amount"
-msgstr "المبلغ المعلق"
+msgstr "المبلغ المعلّق"
 
 #. source: frappe
 msgid "Pending Approval"
@@ -78685,9 +78685,9 @@ msgstr "يرجى تحديد التصنيف أولا"
 msgid "Please select Charge Type first"
 msgstr "يرجى تحديد نوع الرسوم أولا"
 
-#. source: erpnext
+#. source: frappe
 msgid "Please select Company"
-msgstr "يرجى اختيار شركة"
+msgstr "يرجى اختيار الشركة"
 
 #. source: hrms
 msgid "Please select Company and Designation"
@@ -82050,7 +82050,7 @@ msgstr "ملف PDF للفاتورة المبدئية"
 msgid "Proforma emailed"
 msgstr "تم إرسال الفاتورة المبدئية بالبريد الإلكتروني"
 
-#. source: hrms
+#. source: frappe
 msgid "Progress"
 msgstr "التقدّم"
 
@@ -83499,11 +83499,11 @@ msgstr "جودة"
 
 #. source: erpnext
 msgid "Quality Action"
-msgstr "إجراء جودة"
+msgstr "إجراء تصحيحي/وقائي"
 
 #. source: erpnext
 msgid "Quality Action Resolution"
-msgstr "حل إجراء الجودة"
+msgstr "حل الإجراء التصحيحي/الوقائي"
 
 #. source: erpnext
 msgid "Quality Check"
@@ -84205,7 +84205,7 @@ msgstr "إنشاء طلب مواد عند وصول المخزون إلى مست�
 msgid "Raise money against unpaid sales invoices."
 msgstr "احصل على تمويل مقابل فواتير مبيعات غير مسددة."
 
-#. source: hrms
+#. source: erpnext
 msgid "Raised By"
 msgstr "مقدَّم من"
 
@@ -84870,7 +84870,7 @@ msgstr "العقارات"
 msgid "Realtime (SocketIO)"
 msgstr "الوقت الحقيقي (SocketIO)"
 
-#. source: hrms
+#. source: frappe
 msgid "Reason"
 msgstr "السبب"
 
@@ -87576,7 +87576,7 @@ msgstr "مطلوب بحلول تاريخ"
 
 #. source: erpnext
 msgid "Reqd Qty (BOM)"
-msgstr "الكمية المطلوبة (قائمة المواد)"
+msgstr "الكمية اللازمة (قائمة المواد)"
 
 #. source: erpnext
 msgid "Reqd by date"
@@ -87584,7 +87584,7 @@ msgstr "مطلوب بحلول تاريخ"
 
 #. source: erpnext
 msgid "Reqired Qty"
-msgstr "الكمية المطلوبة"
+msgstr "الكمية اللازمة"
 
 #. source: hrms
 msgid "Request"
@@ -87777,7 +87777,7 @@ msgstr "الأرقام المطلوبة"
 
 #. source: erpnext
 msgid "Requested Qty"
-msgstr "الكمية المطلوبة"
+msgstr "الكمية في طلبات المواد"
 
 #. source: erpnext
 msgid "Requested Qty: Quantity requested for purchase, but not ordered."
@@ -87785,7 +87785,7 @@ msgstr "الكمية المطلوبة: الكمية المطلوبة للشرا�
 
 #. source: erpnext
 msgid "Requested Quantity"
-msgstr "الكمية المطلوبة"
+msgstr "الكمية في طلبات المواد"
 
 #. source: erpnext
 msgid "Requesting Site"
@@ -87838,11 +87838,11 @@ msgstr "مطلوب في تاريخ"
 
 #. source: erpnext
 msgid "Required Qty"
-msgstr "الكمية المطلوبة"
+msgstr "الكمية اللازمة"
 
 #. source: erpnext
 msgid "Required Quantity"
-msgstr "الكمية المطلوبة"
+msgstr "الكمية اللازمة"
 
 #. source: hrms
 msgid "Required Skills"
@@ -88275,7 +88275,7 @@ msgstr "إعادة تعيين أذونات {0} إلى الافتراضية؟ س�
 msgid "Resetting Service Level Agreement."
 msgstr "جارٍ إعادة ضبط اتفاقية مستوى الخدمة."
 
-#. source: hrms
+#. source: erpnext
 msgid "Resignation Letter Date"
 msgstr "تاريخ خطاب الاستقالة"
 
@@ -88324,7 +88324,7 @@ msgctxt "Dunning"
 msgid "Resolved"
 msgstr "تم الحل"
 
-#. source: hrms
+#. source: erpnext
 msgid "Resolved By"
 msgstr "تم الحل بواسطة"
 
@@ -89201,9 +89201,9 @@ msgstr "المراجع"
 msgid "Reviewer Name"
 msgstr "اسم المراجع"
 
-#. source: erpnext
+#. source: frappe
 msgid "Reviews"
-msgstr "مراجعات"
+msgstr "المراجعات"
 
 #. source: erpnext
 msgid "Revise Budget"
@@ -89288,7 +89288,7 @@ msgstr "حق"
 
 #. source: frappe
 msgid "Right Bottom"
-msgstr "أسفل اليمين"
+msgstr "يمين من الأسفل"
 
 #. source: frappe
 msgid "Right Center"
@@ -89640,11 +89640,11 @@ msgstr "تقريب مبلغ الضريبة على مستوى الصف"
 msgid "Round to the Nearest Integer"
 msgstr "التقريب إلى أقرب عدد صحيح"
 
-#. source: hrms
+#. source: erpnext
 msgid "Rounded Total"
 msgstr "الإجمالي المقرّب"
 
-#. source: hrms
+#. source: erpnext
 msgid "Rounded Total (Company Currency)"
 msgstr "الإجمالي المقرّب (بعملة الشركة)"
 
@@ -97799,7 +97799,7 @@ msgstr "مرسل"
 msgid "Sender Copy"
 msgstr "نسخة المرسِل"
 
-#. source: hrms
+#. source: frappe
 msgid "Sender Email"
 msgstr "البريد الإلكتروني للمرسل"
 
@@ -97856,7 +97856,7 @@ msgstr "مُرسَل"
 msgid "Sent Folder Name"
 msgstr "اسم مجلد المرسلة"
 
-#. source: erpnext
+#. source: frappe
 msgid "Sent On"
 msgstr "أُرسل في"
 
@@ -97869,7 +97869,7 @@ msgstr "تم إرسال إشعار القراءة"
 msgid "Sent Successfully: {0}"
 msgstr "تم الإرسال بنجاح: {0}"
 
-#. source: erpnext
+#. source: frappe
 msgid "Sent To"
 msgstr "أُرسل إلى"
 
@@ -106843,7 +106843,7 @@ msgstr "مبلغ الخصم المشتبه به"
 msgid "Suspend Sending"
 msgstr "تعليق الإرسال"
 
-#. source: hrms
+#. source: erpnext
 msgid "Suspended"
 msgstr "موقوف"
 
@@ -108304,7 +108304,7 @@ msgstr "الشروط والأحكام"
 msgid "Terms Template"
 msgstr "قالب شروط"
 
-#. source: hrms
+#. source: erpnext
 msgid "Terms and Conditions"
 msgstr "الشروط والأحكام"
 
@@ -108489,7 +108489,7 @@ msgstr "نمط النص"
 msgid "Text to match, % as wildcard"
 msgstr "النص المراد مطابقته، و% كحرف بدل"
 
-#. source: hrms
+#. source: frappe
 msgid "Thank you"
 msgstr "شكرًا"
 
@@ -113058,9 +113058,9 @@ msgstr "ينشئ هذا قيد مخزون يضع {0} المُنتَج في بط�
 msgid "This may get printed on multiple pages"
 msgstr "قد تتم طباعة هذا على صفحات متعددة"
 
-#. source: hrms
+#. source: frappe
 msgid "This method is only meant for developer mode"
-msgstr "هذه الطريقة مخصصة لوضع المطور فقط"
+msgstr "هذه الطريقة مخصصة لوضع المطوّر فقط"
 
 #. source: frappe
 msgid "This module has nothing to arrange"
@@ -114474,7 +114474,7 @@ msgstr "لا يمكن أن يكون تاريخ الانتهاء قبل تاري�
 msgid "To date can not greater than employee's relieving date"
 msgstr "لا يمكن أن يكون تاريخ الانتهاء بعد تاريخ ترك الموظف العمل"
 
-#. source: hrms
+#. source: erpnext
 msgid "To date cannot be before from date"
 msgstr "لا يمكن أن يكون تاريخ الانتهاء قبل تاريخ البدء"
 
@@ -116115,7 +116115,7 @@ msgstr "لا يمكن أن يكون إجمالي مبلغ الدفعات أكب�
 msgid "Total payments amount can't be greater than {}"
 msgstr "لا يمكن أن يكون إجمالي المدفوعات أكبر من {}"
 
-#. source: hrms
+#. source: erpnext
 msgid "Total percentage against cost centers should be 100"
 msgstr "يجب أن يكون إجمالي النسبة المئوية مقابل مراكز التكلفة 100"
 
@@ -119666,9 +119666,9 @@ msgstr "استخدم {0} للقيم المأخوذة من المستند."
 msgid "Use “{0}”"
 msgstr "استخدام “{0}”"
 
-#. source: erpnext
+#. source: frappe
 msgid "Used"
-msgstr "مستخدم"
+msgstr "مستخدَم"
 
 #. source: erpnext
 msgid "Used In"
@@ -122920,9 +122920,9 @@ msgstr "الوقت الأسبوعي للإرسال"
 msgid "Weekly time to send"
 msgstr "وقت الإرسال الأسبوعي"
 
-#. source: erpnext
+#. source: frappe
 msgid "Weight"
-msgstr "وزن"
+msgstr "الوزن"
 
 #. source: erpnext
 msgid "Weight (kg)"
@@ -127864,7 +127864,7 @@ msgstr "أخضر"
 
 #. source: frappe
 msgid "grey"
-msgstr "رمادي"
+msgstr "رصاصي"
 
 #. source: frappe
 msgid "gzip not found in PATH! This is required to take a backup."

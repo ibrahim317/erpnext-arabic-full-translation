@@ -3130,7 +3130,7 @@ msgstr "أكثر من 120 يومًا"
 #. Name of a role
 #: erpnext/setup/doctype/department/department.json
 msgid "Academics User"
-msgstr "المستخدمون الأكاديميون"
+msgstr "مستخدم أكاديمي"
 
 #. Label of the acceptance_formula (Code) field in DocType 'Item Quality
 #. Inspection Parameter'
@@ -4519,7 +4519,7 @@ msgstr "إضافة يدوياً"
 
 #: erpnext/projects/doctype/task/task_tree.js:42
 msgid "Add Multiple"
-msgstr "إضافة عدة"
+msgstr "إضافة متعددة"
 
 #: erpnext/projects/doctype/task/task_tree.js:49
 msgid "Add Multiple Tasks"
@@ -4675,7 +4675,7 @@ msgstr "أُضيف بواسطة"
 #. Label of the added_on (Datetime) field in DocType 'CRM Note'
 #: erpnext/crm/doctype/crm_note/crm_note.json
 msgid "Added On"
-msgstr "أضيف في"
+msgstr "تاريخ الإضافة"
 
 #: erpnext/buying/doctype/supplier/supplier.py:135
 #, python-brace-format
@@ -9661,7 +9661,7 @@ msgstr "قبل التسوية"
 #. Label of the start (Int) field in DocType 'Task'
 #: erpnext/projects/doctype/task/task.json
 msgid "Begin On (Days)"
-msgstr "ابدأ (بالأيام)"
+msgstr "البدء بعد (أيام)"
 
 #. Option for the 'Generate Invoice At' (Select) field in DocType
 #. 'Subscription'
@@ -10053,7 +10053,7 @@ msgstr "فصيلة الدم"
 #. Accounts'
 #: erpnext/accounts/doctype/process_statement_of_accounts/process_statement_of_accounts.json
 msgid "Body"
-msgstr "الجسم"
+msgstr "المتن"
 
 #. Label of the body_text (Text Editor) field in DocType 'Dunning'
 #. Label of the body_text (Text Editor) field in DocType 'Dunning Letter Text'
@@ -10148,7 +10148,7 @@ msgstr "تم إقفال الدفاتر حتى الفترة المنتهية في
 #. Dimension'
 #: erpnext/stock/doctype/inventory_dimension/inventory_dimension.json
 msgid "Both"
-msgstr "على حد سواء"
+msgstr "كلاهما"
 
 #: erpnext/setup/doctype/supplier_group/supplier_group.py:57
 #, python-brace-format
@@ -12997,7 +12997,7 @@ msgstr "اكتمل بواسطة"
 #. Label of the completed_on (Date) field in DocType 'Task'
 #: erpnext/projects/doctype/task/task.json
 msgid "Completed On"
-msgstr "تم الإكمال في"
+msgstr "اكتمل في"
 
 #: erpnext/projects/doctype/task/task.py:185
 msgid "Completed On cannot be greater than Today"
@@ -13469,7 +13469,7 @@ msgstr "اسم جهة الاتصال"
 #. Label of the contact_no (Data) field in DocType 'Sales Team'
 #: erpnext/selling/doctype/sales_team/sales_team.json
 msgid "Contact No."
-msgstr "الاتصال رقم"
+msgstr "رقم الاتصال"
 
 #. Label of the contact_person (Link) field in DocType 'Dunning'
 #. Label of the contact_person (Link) field in DocType 'POS Invoice'
@@ -13794,7 +13794,7 @@ msgstr "مستحضرات التجميل"
 #. Label of the cost (Currency) field in DocType 'Subscription Plan'
 #: erpnext/accounts/doctype/subscription_plan/subscription_plan.json
 msgid "Cost"
-msgstr "كلفة"
+msgstr "التكلفة"
 
 #. Label of the cost_center (Link) field in DocType 'Account Closing Balance'
 #. Label of the cost_center (Link) field in DocType 'Advance Taxes and Charges'
@@ -14119,7 +14119,7 @@ msgstr "التكلفة والتأمين والشحن"
 #: erpnext/manufacturing/doctype/bom_operation/bom_operation.json
 #: erpnext/projects/doctype/task/task.json
 msgid "Costing"
-msgstr "تكلف"
+msgstr "التكاليف"
 
 #. Label of the costing_amount (Currency) field in DocType 'Timesheet Detail'
 #. Label of the base_costing_amount (Currency) field in DocType 'Timesheet
@@ -14301,7 +14301,7 @@ msgstr "إنشاء قيود يومية"
 
 #: erpnext/accounts/doctype/share_transfer/share_transfer.js:18
 msgid "Create Journal Entry"
-msgstr "إنشاء قيد اليومية"
+msgstr "إنشاء قيد يومية"
 
 #: erpnext/utilities/activation.py:79
 msgid "Create Lead"
@@ -14357,7 +14357,7 @@ msgstr "إنشاء قيد افتتاح نقطة بيع"
 
 #: erpnext/accounts/doctype/payment_request/payment_request.js:66
 msgid "Create Payment Entry"
-msgstr "إنشاء قيد الدفع"
+msgstr "إنشاء قيد دفع"
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.py:859
 msgid "Create Payment Entry for Consolidated POS Invoices."
@@ -14571,7 +14571,7 @@ msgstr "جارٍ إنشاء {} من {} {}"
 #: erpnext/stock/report/stock_ledger_invariant_check/stock_ledger_invariant_check.py:154
 #: erpnext/stock/report/stock_ledger_variance/stock_ledger_variance.py:46
 msgid "Creation"
-msgstr "إنشاء"
+msgstr "الإنشاء"
 
 #: erpnext/utilities/bulk_transaction.py:210
 #, python-brace-format
@@ -15994,7 +15994,7 @@ msgstr "تاريخ التأسيس"
 #. Label of the date_of_incorporation (Date) field in DocType 'Company'
 #: erpnext/setup/doctype/company/company.json
 msgid "Date of Incorporation"
-msgstr "تاريخ التأسيس"
+msgstr "تاريخ التسجيل"
 
 #. Label of the date_of_issue (Date) field in DocType 'Employee'
 #: erpnext/setup/doctype/employee/employee.json
@@ -17818,7 +17818,7 @@ msgstr "تعطيل آخر سعر شراء"
 #: erpnext/stock/doctype/delivery_note/delivery_note.json
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.json
 msgid "Disable Rounded Total"
-msgstr "تعطيل الإجمالي المُقرَّب"
+msgstr "تعطيل الإجمالي المقرّب"
 
 #. Label of the disable_serial_no_and_batch_selector (Check) field in DocType
 #. 'Stock Settings'
@@ -22862,7 +22862,7 @@ msgstr "لا يمكن استخدام مستودعات المجموعة في ال
 
 #: erpnext/accounts/report/pos_register/pos_register.js:56
 msgid "Group by"
-msgstr "المجموعة حسب"
+msgstr "التجميع حسب"
 
 #: erpnext/buying/report/requested_items_to_order_and_receive/requested_items_to_order_and_receive.js:61
 msgid "Group by Material Request"
@@ -23261,7 +23261,7 @@ msgstr "الحركة التاريخية في الشركة"
 #: erpnext/buying/doctype/purchase_order/purchase_order.js:338
 #: erpnext/selling/doctype/sales_order/sales_order.js:989
 msgid "Hold"
-msgstr "معلق"
+msgstr "تعليق"
 
 #. Label of the sb_14 (Section Break) field in DocType 'Purchase Invoice'
 #. Label of the on_hold (Check) field in DocType 'Purchase Invoice'
@@ -23336,7 +23336,7 @@ msgstr "ساعة"
 #: erpnext/manufacturing/doctype/job_card/job_card.json
 #: erpnext/manufacturing/doctype/work_order_operation/work_order_operation.json
 msgid "Hour Rate"
-msgstr "سعرالساعة"
+msgstr "سعر الساعة"
 
 #. Label of the hours (Float) field in DocType 'Workstation Working Hour'
 #: erpnext/manufacturing/doctype/workstation_working_hour/workstation_working_hour.json
@@ -23408,7 +23408,7 @@ msgstr "ط - ك"
 #: erpnext/accounts/doctype/payment_request/payment_request.json
 #: erpnext/setup/doctype/employee/employee.json
 msgid "IBAN"
-msgstr "رقم الحساب المصرفي"
+msgstr "رقم الآيبان (IBAN)"
 
 #: erpnext/setup/doctype/transaction_deletion_record/transaction_deletion_record.js:93
 msgid "IMPORTANT: Create a backup before proceeding!"
@@ -24133,7 +24133,7 @@ msgstr "استيراد صيغة MT940"
 
 #: erpnext/accounts/doctype/chart_of_accounts_importer/chart_of_accounts_importer.js:144
 msgid "Import Successful"
-msgstr "نجح الاستيراد"
+msgstr "تم الاستيراد بنجاح"
 
 #: erpnext/setup/doctype/transaction_deletion_record/transaction_deletion_record.py:562
 msgid "Import Summary"
@@ -24208,7 +24208,7 @@ msgstr "بالنسبة المئوية"
 #: erpnext/manufacturing/doctype/work_order/work_order.json
 #: erpnext/stock/doctype/quality_inspection/quality_inspection.json
 msgid "In Process"
-msgstr "في عملية"
+msgstr "قيد المعالجة"
 
 #: erpnext/stock/report/item_variant_details/item_variant_details.py:107
 msgid "In Production"
@@ -24513,7 +24513,7 @@ msgstr "تضمين القيود المُسوّاة"
 #. Label of the include_safety_stock (Check) field in DocType 'Production Plan'
 #: erpnext/manufacturing/doctype/production_plan/production_plan.json
 msgid "Include Safety Stock in Required Qty Calculation"
-msgstr "تضمين مخزون الأمان في حساب الكمية المطلوبة"
+msgstr "تضمين مخزون الأمان في حساب الكمية اللازمة"
 
 #: erpnext/manufacturing/report/production_planning_report/production_planning_report.js:87
 msgid "Include Sub-assembly Raw Materials"
@@ -29839,7 +29839,7 @@ msgstr "جارٍ تعيين {0} ..."
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.json
 #: erpnext/projects/doctype/project/project.json
 msgid "Margin"
-msgstr "هامش"
+msgstr "الهامش"
 
 #. Label of the margin_money (Currency) field in DocType 'Bank Guarantee'
 #: erpnext/accounts/doctype/bank_guarantee/bank_guarantee.json
@@ -29963,7 +29963,7 @@ msgstr "صنف جدول الإنتاج الرئيسي"
 #. Label of a Card Break in the CRM Workspace
 #: erpnext/crm/workspace/crm/crm.json
 msgid "Masters"
-msgstr "الرئيسية"
+msgstr "البيانات الرئيسية"
 
 #: erpnext/projects/doctype/project/project_dashboard.py:14
 msgid "Material"
@@ -34969,7 +34969,7 @@ msgstr "الاسم الكامل للطرف"
 #. Label of the bank_party_iban (Data) field in DocType 'Bank Transaction'
 #: erpnext/accounts/doctype/bank_transaction/bank_transaction.json
 msgid "Party IBAN (Bank Statement)"
-msgstr "رقم IBAN للطرف (كشف حساب مصرفي)"
+msgstr "آيبان الطرف (كشف الحساب المصرفي)"
 
 #. Label of the section_break_7 (Section Break) field in DocType 'Pricing Rule'
 #. Label of the section_break_8 (Section Break) field in DocType 'Promotional
@@ -37138,7 +37138,7 @@ msgstr "يرجى تحديد نوع الرسوم أولا"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.js:494
 msgid "Please select Company"
-msgstr "يرجى اختيار شركة"
+msgstr "يرجى اختيار الشركة"
 
 #: erpnext/accounts/doctype/exchange_rate_revaluation/exchange_rate_revaluation.js:139
 #: erpnext/accounts/doctype/exchange_rate_revaluation/exchange_rate_revaluation.py:75
@@ -40567,12 +40567,12 @@ msgstr "جودة"
 #: erpnext/quality_management/doctype/quality_meeting_minutes/quality_meeting_minutes.json
 #: erpnext/quality_management/workspace/quality/quality.json
 msgid "Quality Action"
-msgstr "إجراء جودة"
+msgstr "إجراء تصحيحي/وقائي"
 
 #. Name of a DocType
 #: erpnext/quality_management/doctype/quality_action_resolution/quality_action_resolution.json
 msgid "Quality Action Resolution"
-msgstr "حل إجراء الجودة"
+msgstr "حل الإجراء التصحيحي/الوقائي"
 
 #. Name of a DocType
 #. Option for the 'Document Type' (Select) field in DocType 'Quality Meeting
@@ -41212,7 +41212,7 @@ msgstr "رفع طلب المواد عندما يصل المخزون إلى مس�
 #. Label of the complaint_raised_by (Data) field in DocType 'Warranty Claim'
 #: erpnext/support/doctype/warranty_claim/warranty_claim.json
 msgid "Raised By"
-msgstr "التي أثارها"
+msgstr "مقدَّم من"
 
 #. Label of the raised_by (Data) field in DocType 'Issue'
 #: erpnext/support/doctype/issue/issue.json
@@ -42937,7 +42937,7 @@ msgstr "مطلوب بحلول تاريخ"
 #. Plan Item'
 #: erpnext/manufacturing/doctype/material_request_plan_item/material_request_plan_item.json
 msgid "Reqd Qty (BOM)"
-msgstr "الكمية المطلوبة (قائمة المواد)"
+msgstr "الكمية اللازمة (قائمة المواد)"
 
 #: erpnext/public/js/utils.js:804
 msgid "Reqd by date"
@@ -42945,7 +42945,7 @@ msgstr "مطلوب بحلول تاريخ"
 
 #: erpnext/manufacturing/doctype/workstation/workstation.js:489
 msgid "Reqired Qty"
-msgstr "الكمية المطلوبة"
+msgstr "الكمية اللازمة"
 
 #: erpnext/crm/doctype/opportunity/opportunity.js:89
 msgid "Request For Quotation"
@@ -43038,7 +43038,7 @@ msgstr "أصناف مطلوبة للطلب والاستلام"
 #: erpnext/stock/doctype/bin/bin.json
 #: erpnext/stock/report/stock_projected_qty/stock_projected_qty.py:155
 msgid "Requested Qty"
-msgstr "الكمية المطلوبة"
+msgstr "الكمية في طلبات المواد"
 
 #: erpnext/manufacturing/doctype/production_plan/production_plan.js:179
 msgid "Requested Qty: Quantity requested for purchase, but not ordered."
@@ -43127,12 +43127,12 @@ msgstr "مطلوب في تاريخ"
 #: erpnext/subcontracting/doctype/subcontracting_order_supplied_item/subcontracting_order_supplied_item.json
 #: erpnext/subcontracting/doctype/subcontracting_receipt_supplied_item/subcontracting_receipt_supplied_item.json
 msgid "Required Qty"
-msgstr "الكمية المطلوبة"
+msgstr "الكمية اللازمة"
 
 #: erpnext/buying/report/subcontracted_item_to_be_received/subcontracted_item_to_be_received.py:44
 #: erpnext/buying/report/subcontracted_raw_materials_to_be_transferred/subcontracted_raw_materials_to_be_transferred.py:37
 msgid "Required Quantity"
-msgstr "الكمية المطلوبة"
+msgstr "الكمية اللازمة"
 
 #. Label of the requirement (Data) field in DocType 'Contract Fulfilment
 #. Checklist'
@@ -43420,7 +43420,7 @@ msgstr "جارٍ إعادة ضبط اتفاقية مستوى الخدمة."
 #. Label of the resignation_letter_date (Date) field in DocType 'Employee'
 #: erpnext/setup/doctype/employee/employee.json
 msgid "Resignation Letter Date"
-msgstr "تاريخ رسالة الإستقالة"
+msgstr "تاريخ خطاب الاستقالة"
 
 #. Label of the sb_00 (Section Break) field in DocType 'Quality Action'
 #. Label of the resolution (Text Editor) field in DocType 'Quality Action
@@ -43492,7 +43492,7 @@ msgstr "تم الحل"
 #. Label of the resolved_by (Link) field in DocType 'Warranty Claim'
 #: erpnext/support/doctype/warranty_claim/warranty_claim.json
 msgid "Resolved By"
-msgstr "حلها عن طريق"
+msgstr "تم الحل بواسطة"
 
 #. Label of the response_by (Datetime) field in DocType 'Issue'
 #: erpnext/support/doctype/issue/issue.json
@@ -43888,7 +43888,7 @@ msgstr "مراجعة والعمل"
 #: erpnext/quality_management/doctype/quality_procedure/quality_procedure.json
 #: erpnext/quality_management/doctype/quality_review/quality_review.json
 msgid "Reviews"
-msgstr "مراجعات"
+msgstr "المراجعات"
 
 #: erpnext/accounts/doctype/budget/budget.js:37
 msgid "Revise Budget"
@@ -44095,7 +44095,7 @@ msgstr "تقريب مبلغ الضريبة لكل صف"
 #: erpnext/stock/doctype/delivery_note/delivery_note.json
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.json
 msgid "Rounded Total"
-msgstr "الإجمالي المُقرَّب"
+msgstr "الإجمالي المقرّب"
 
 #. Label of the base_rounded_total (Currency) field in DocType 'POS Invoice'
 #. Label of the base_rounded_total (Currency) field in DocType 'Supplier
@@ -44105,7 +44105,7 @@ msgstr "الإجمالي المُقرَّب"
 #: erpnext/buying/doctype/supplier_quotation/supplier_quotation.json
 #: erpnext/stock/doctype/delivery_note/delivery_note.json
 msgid "Rounded Total (Company Currency)"
-msgstr "الإجمالي المقرّب (عملة الشركة)"
+msgstr "الإجمالي المقرّب (بعملة الشركة)"
 
 #. Label of the rounding_adjustment (Currency) field in DocType 'POS Invoice'
 #. Label of the base_rounding_adjustment (Currency) field in DocType 'Purchase
@@ -51859,7 +51859,7 @@ msgstr "مبلغ الخصم المشتبه به"
 #. Option for the 'Status' (Select) field in DocType 'Employee'
 #: erpnext/setup/doctype/driver/driver.json erpnext/setup/doctype/employee/employee.json
 msgid "Suspended"
-msgstr "معلق"
+msgstr "موقوف"
 
 #: erpnext/selling/page/point_of_sale/pos_payment.js:442
 msgid "Switch Between Payment Modes"
@@ -52881,7 +52881,7 @@ msgstr "قالب شروط"
 #: erpnext/setup/doctype/terms_and_conditions/terms_and_conditions.json
 #: erpnext/stock/doctype/purchase_receipt/purchase_receipt.json
 msgid "Terms and Conditions"
-msgstr "شروط وأحكام"
+msgstr "الشروط والأحكام"
 
 #. Label of the terms (Text Editor) field in DocType 'Material Request'
 #: erpnext/stock/doctype/material_request/material_request.json
@@ -55417,7 +55417,7 @@ msgstr "لا يمكن أن يكون إجمالي المدفوعات أكبر م�
 
 #: erpnext/accounts/doctype/cost_center_allocation/cost_center_allocation.py:66
 msgid "Total percentage against cost centers should be 100"
-msgstr "يجب أن تكون النسبة المئوية الإجمالية مقابل مراكز التكلفة 100"
+msgstr "يجب أن يكون إجمالي النسبة المئوية مقابل مراكز التكلفة 100"
 
 #: erpnext/selling/doctype/sales_order/sales_order.js:665
 msgid "Total quantity in delivery schedule cannot be greater than the item quantity"
@@ -56941,7 +56941,7 @@ msgstr "الاستخدام لسلة التسوق"
 #. Label of the used (Int) field in DocType 'Coupon Code'
 #: erpnext/accounts/doctype/coupon_code/coupon_code.json
 msgid "Used"
-msgstr "مستخدم"
+msgstr "مستخدَم"
 
 #. Description of the 'Sales Order Date' (Date) field in DocType 'Sales Order
 #. Item'
@@ -58371,7 +58371,7 @@ msgstr "الوقت الأسبوعي للإرسال"
 #: erpnext/projects/doctype/task/task.json
 #: erpnext/projects/doctype/task_type/task_type.json
 msgid "Weight"
-msgstr "وزن"
+msgstr "الوزن"
 
 #. Label of the weight (Float) field in DocType 'Shipment Parcel'
 #. Label of the weight (Float) field in DocType 'Shipment Parcel Template'
@@ -67258,7 +67258,7 @@ msgid "Open Quality"
 msgstr "فتح الجودة"
 
 msgid "Open Quality Actions"
-msgstr "إجراءات الجودة المفتوحة"
+msgstr "الإجراءات التصحيحية/الوقائية المفتوحة"
 
 msgid "Open Quality Reviews"
 msgstr "مراجعات الجودة المفتوحة"
@@ -70105,7 +70105,7 @@ msgid "Exceeds Pending Qty"
 msgstr "يتجاوز الكمية المعلقة"
 
 msgid "Exceeds Requested Qty"
-msgstr "يتجاوز الكمية المطلوبة"
+msgstr "يتجاوز الكمية في طلبات المواد"
 
 msgid "Excess Return"
 msgstr "مرتجع زائد"
@@ -71089,7 +71089,7 @@ msgid "Request Missing Materials"
 msgstr "طلب المواد المفقودة"
 
 msgid "Requested Quantity"
-msgstr "الكمية المطلوبة"
+msgstr "الكمية في طلبات المواد"
 
 #, python-brace-format
 msgid "Reserved Qty ({0}) cannot be a fraction. To allow this, disable '{1}' in UOM {2}."
@@ -83557,7 +83557,7 @@ msgid "Order in which sections should appear. 0 is first, 1 is second and so on.
 msgstr "ترتيب ظهور الأقسام. 0 هو الأول، و1 هو الثاني، وهكذا."
 
 msgid "Outgoing"
-msgstr "صادر"
+msgstr "الصادر"
 
 #, python-brace-format
 msgid "POS invoice {0} created succesfully"
@@ -83917,7 +83917,7 @@ msgid "Timesheets help keep track of time, cost and billing for activites done b
 msgstr "تساعد سجلات الدوام على تتبع الوقت والتكلفة والفوترة للأنشطة التي ينجزها فريقك"
 
 msgid "To date cannot be before from date"
-msgstr "لا يمكن أن يكون تاريخ النهاية قبل تاريخ البداية"
+msgstr "لا يمكن أن يكون تاريخ الانتهاء قبل تاريخ البدء"
 
 msgid "Toggle Recent Orders"
 msgstr "إظهار/إخفاء الطلبات الأخيرة"
