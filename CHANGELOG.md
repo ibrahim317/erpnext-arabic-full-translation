@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+- **Source catalogs can no longer lose entries silently.** Step 1 of
+  `scripts/README_locale.md` ran `msgmerge -U` on the source catalogs. That
+  turns every entry the POT lacks (the per-DocType contexts, the fixture
+  labels) into an obsolete `#~` entry, and `build_overlay.py` skips obsolete
+  entries. The step now uses `extract_todo.py`, which merges into a temporary
+  file, and `check_catalogs.py` fails on obsolete entries in `locale/source/`.
+  The 612 obsolete entries already in the ERPNext source are removed: 469 are
+  live in the Frappe or HRMS source, and 143 are strings ERPNext v16 no longer
+  has. One of them, Lead Type "Client", still reached the v16 ERPNext bundle
+  because msgmerge reuses obsolete translations, so it becomes a live entry
+  instead (the v15 ERPNext CSV gains it too). Apart from that, nothing that
+  ships changes.
 - **Review fixes.** An outside review of the strings starting with A found
   broken HTML, machine-translation errors and split terminology. All of it
   is fixed, and each error pattern was swept across the whole catalog:
