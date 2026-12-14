@@ -1,5 +1,98 @@
 # Changelog
 
+## Unreleased
+
+- **Review fixes.** An outside review of the strings starting with A found
+  broken HTML, machine-translation errors and split terminology. All of it
+  is fixed, and each error pattern was swept across the whole catalog:
+  - Broken markup: an Arabic `؛` inside a CSS style, `table-border` and
+    `</h>` in the leave balance table, dropped `&gt;` / `&#8594;`, spaced
+    examples (`SAL- {first_name} -`), the `year` field name translated inside
+    a code example, and three more found by the same check (Google Drive,
+    Report Script `<code>`, filter syntax).
+  - Wrong meanings: checkin as الشيكات, advance as التقدم, Issue as الإصدار,
+    Role as شرط, field as المجال, To Date as حتى الآن, Assignment as الواجب,
+    Against as ضد, Negative as سلبي, Total Number of Depreciations as عدد
+    التلفيات, Custodian as وصي, Reconciled-style garbage such as سمح للاعتماد مع.
+  - One term each: Role = دور (Permission = إذن / أذونات), Depreciation =
+    إهلاك, Warehouse = مستودع, Filter = عامل تصفية, Valuation Rate = سعر
+    التقييم, Purchase Receipt = إشعار استلام المشتريات, Receivable / Payable =
+    ذمم مدينة / دائنة, Budget = ميزانية, Bank = مصرف / مصرفي (the Arabic word
+    rather than the loanword بنك), document assignment =
+    إسناد (structures and shifts keep تعيين), accounting submit = ترحيل,
+    `%` instead of `٪`, and Latin column letters (A), (B)… so they match the
+    formulas that reference them.
+- **Second review pass**: the leftovers it found are fixed. Role is دور in
+  the remaining 34 Frappe strings, Packing Slip is قسيمة تعبئة, Posting Date
+  and Time are تاريخ / وقت الترحيل in ERPNext (blog posts and Job Opening's
+  Posted On keep النشر), القولبة is القوالب, plus LCV, Asset Category,
+  Accrual, designations, rule, the A - B columns, the address template
+  labels and the token-auth link. Also fixed: awkward account and
+  allocation messages.
+- **`check_catalogs.py` now checks HTML**: a msgstr must keep its msgid's tags
+  and class/style/href/target/src values.
+- **3,087 new strings translated** against frappe v16.63.1, erpnext v16.62.0
+  and hrms v16.60.2 (1,900 Frappe, 885 ERPNext, 302 HRMS). Frappe's share is
+  mostly Flow, the new AI agent framework (agents, skills, knowledge bases,
+  model providers), plus the email account setup and Studio. ERPNext adds the
+  project overview and costing dashboards, the valuation rate breakdown and
+  Standard Cost. HRMS adds the employee profile, the org chart directory, and
+  asset and bank-details requests.
+- **About 410 strings the code already uses but no POT contains yet**: the
+  Vue islands, which the extractor skips entirely (the HRMS onboarding
+  checklist, ERPNext's BOM browser and project overview), the Frappe
+  automation builder and data import wizard, and strings added after the POTs
+  were last regenerated.
+- **HRMS no longer says ترحيل for submit.** ترحيل is the accounting
+  sense (posting). HR documents are sent: leave applications, salary slips,
+  promotions, transfers, appraisals and job offers now use إرسال (65
+  entries). Declarations and proofs keep تقديم. The plain "Submit" and
+  "Submitted" stay ترحيل / مُرحَّل, because HRMS wins in the overlay and would
+  otherwise relabel ERPNext's Sales Invoice too.
+- **The Submitted badge on HR documents reads مُرسَل.** Frappe already passes
+  the DocType as translation context for status badges, so each of the 53
+  HRMS submittable DocTypes gets its own "Submitted" (مُرسَل; مُقدَّم for the
+  tax exemption declaration and proof), and every other DocType falls back to
+  مُرحَّل. "Submit" and "Permanently Submit {0}?" get the same per-DocType
+  entries; the form button doesn't pass a context yet (frappe/frappe issue
+  linked in the PR), so they take effect once it does. Leave Ledger Entry is
+  left as a posting.
+- **Open status reads مفتوح, not فتح,** on the 31 DocTypes with an Open
+  status (Task, Project, Issue, Lead, Opportunity, Quotation, Leave
+  Application, Job Opening, ToDo, Event…). These are per-DocType context
+  entries, so the Open button keeps فتح. The same applies to Complete (مكتمل)
+  on Scheduled Job Log and Job Card Operation, and Left (ترك العمل) on
+  Employee and Driver. List views that build their own badge without context
+  (Issue, Task, Project, Lead, Opportunity, Leave Application, Job Applicant…)
+  still show the plain word.
+- **43 status words fixed** where the old translation read as a verb, noun or
+  something else entirely: Reconciled was فرضت عليه, Received تلقيت, Issued
+  نشر, Delivered تسليم, Transferred نقل, Converted تحويل, Revoked إلغاء, Out of
+  Order خارج عن السيطرة, Complete had the typo أكمال, plus the To Bill / To
+  Receive / Partially… family.
+- **77 more strings the released versions use but no POT contains**: Frappe's
+  form templates (Save as Template), the Print Designer migration page, the
+  background tasks panel and new validation messages, plus a few ERPNext stock
+  entry and HRMS profile strings.
+- **1,340 develop strings translated ahead of the next release** (frappe
+  develop 955ec58: 351, erpnext develop f08d20b: 989; hrms develop had none
+  missing). ERPNext's share is mostly the new manufacturing screens (Plant
+  Builder, process stages and formulas, Production Plan scheduling, the Shop
+  Floor and operator view), the redesigned Payment Entry, bulk payments,
+  financial report formulas and the inline Serial / Batch editor. Frappe adds
+  the Print Designer converter, the dock and sidebar editor, file storage v2,
+  OAuth app authorization and new filter validation. They resolve by msgid
+  as soon as a site runs that code.
+- **Employee CTC Break-up**: the period cards (Monthly CTC, Monthly Gross Pay,
+  Monthly Net Pay, and the other payroll frequencies) are built at runtime and
+  are now translated. The row labels, the appraisal chart legend and the
+  Reschedule button are translated ahead of the HRMS fixes that wrap them.
+- **Screenshot fixes**: the employee overview period picker (Current Fiscal
+  Year, Last 12 Months), the employee profile page, the Leave Control Panel
+  filters (Add filter, Clear all, Where), the project overview cards and task
+  dialog. Condition was الحالة (status) and is now الشرط; Priority is
+  الأولوية, the Working task status is قيد العمل and Overdue is متأخر.
+
 ## 0.3.5
 
 - **1,333 new strings translated** against frappe v16.55.2, erpnext v16.53.0 and
