@@ -2407,8 +2407,19 @@ msgstr "تاريخ المقاصة"
 
 #. Option for the 'Status' (Select) field in DocType 'Interview'
 #. Option for the 'Result' (Select) field in DocType 'Interview Feedback'
+#. plain msgid: ERPNext bank clearance wording; Interview and Interview Feedback get theirs via context
 #: hrms/hr/doctype/interview/interview.json
 #: hrms/hr/doctype/interview_feedback/interview_feedback.json
+msgid "Cleared"
+msgstr "تمت المقاصة"
+
+#. select option: Frappe passes the DocType as context
+msgctxt "Interview"
+msgid "Cleared"
+msgstr "تم الاجتياز"
+
+#. select option: Frappe passes the DocType as context
+msgctxt "Interview Feedback"
 msgid "Cleared"
 msgstr "تم الاجتياز"
 
@@ -10592,7 +10603,13 @@ msgid "Please update your status for this training event"
 msgstr "يرجى تحديث حالتك لهذا الحدث التدريبي"
 
 #. Label of the posted_on (Datetime) field in DocType 'Job Opening'
+#. plain msgid: ERPNext bank reconciliation wording; Job Opening gets its own via context
 #: hrms/hr/doctype/job_opening/job_opening.json
+msgid "Posted On"
+msgstr "تاريخ الترحيل"
+
+#. field label: Frappe passes the DocType as context
+msgctxt "Job Opening"
 msgid "Posted On"
 msgstr "تاريخ النشر"
 

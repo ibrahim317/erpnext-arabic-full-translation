@@ -11846,7 +11846,7 @@ msgstr "الشيكات مطلوبة"
 #. Name of a report
 #: erpnext/accounts/report/cheques_and_deposits_incorrectly_cleared/cheques_and_deposits_incorrectly_cleared.json
 msgid "Cheques and Deposits Incorrectly cleared"
-msgstr "الشيكات والإيداعات التي تم تسويتها بشكل غير صحيح"
+msgstr "الشيكات والإيداعات التي تمت مقاصتها بشكل غير صحيح"
 
 #: erpnext/accounts/report/bank_reconciliation_statement/bank_reconciliation_statement.js:50
 #: erpnext/accounts/report/bank_reconciliation_statement/bank_reconciliation_statement.py:50
@@ -11971,7 +11971,7 @@ msgstr "لم يُذكر تاريخ المقاصة"
 
 #: erpnext/accounts/doctype/bank_clearance/bank_clearance.py:177
 msgid "Clearance Date updated"
-msgstr "تم تحديث تاريخ التخليص"
+msgstr "تم تحديث تاريخ المقاصة"
 
 #: erpnext/public/js/utils/demo.js:21
 msgid "Clearing Demo Data..."
@@ -61218,7 +61218,7 @@ msgid "Check if this tax is not applicable to items (distinct from 0% rate)"
 msgstr "حدّد إن كانت هذه الضريبة غير مطبّقة على الأصناف (وهذا يختلف عن نسبة 0%)"
 
 msgid "Checks and Deposits incorrectly cleared"
-msgstr "تمت تسوية الشيكات والإيداعات بشكل غير صحيح"
+msgstr "الشيكات والإيداعات التي تمت مقاصتها بشكل غير صحيح"
 
 msgid "Cheque/Reference Number"
 msgstr "رقم الشيك/المرجع"
@@ -61235,10 +61235,10 @@ msgid "Clear Last Scanned Warehouse"
 msgstr "مسح آخر مستودع تم مسحه ضوئياً"
 
 msgid "Clearance date updated"
-msgstr "تم تحديث تاريخ التسوية"
+msgstr "تم تحديث تاريخ المقاصة"
 
 msgid "Cleared"
-msgstr "تمت التسوية"
+msgstr "تمت المقاصة"
 
 msgid "Click to pay in full."
 msgstr "اضغط للدفع بالكامل."
@@ -61899,7 +61899,7 @@ msgstr "أدخل الرصيد الختامي الظاهر في كشف حسابك
 
 #, python-brace-format
 msgid "Entries below have a posting date after {0} but the clearance date is before {1}."
-msgstr "القيود أدناه لها تاريخ ترحيل بعد {0} لكن تاريخ التسوية قبل {1}."
+msgstr "القيود أدناه لها تاريخ ترحيل بعد {0} لكن تاريخ المقاصة قبل {1}."
 
 msgid "Error uploading attachments"
 msgstr "خطأ في رفع المرفقات"
@@ -62343,10 +62343,10 @@ msgid "Incorrect Stock Asset Account in {0}"
 msgstr "حساب أصل مخزون غير صحيح في {0}"
 
 msgid "Incorrectly Cleared Entries"
-msgstr "قيود مسوّاة بشكل غير صحيح"
+msgstr "قيود تمت مقاصتها بشكل غير صحيح"
 
 msgid "Incorrectly cleared entries as per the report."
-msgstr "القيود المسوّاة بشكل غير صحيح وفقاً للتقرير."
+msgstr "القيود التي تمت مقاصتها بشكل غير صحيح وفقاً للتقرير."
 
 msgid "Internal Supplier Details"
 msgstr "تفاصيل المورّد الداخلي"
@@ -62782,7 +62782,7 @@ msgid "Normal Balances"
 msgstr "الأرصدة الطبيعية"
 
 msgid "Not Cleared"
-msgstr "لم تتم التسوية"
+msgstr "لم تتم المقاصة"
 
 msgid "Not Reconciled"
 msgstr "غير مسوّى"
@@ -63079,7 +63079,7 @@ msgid "Please select a Holiday List to enable Appointment Scheduling."
 msgstr "يرجى اختيار قائمة عطلات لتفعيل جدولة المواعيد."
 
 msgid "Please select a bank account to view the bank clearance summary."
-msgstr "يرجى اختيار حساب مصرفي لعرض ملخص التسوية المصرفية."
+msgstr "يرجى اختيار حساب مصرفي لعرض ملخص المقاصة المصرفية."
 
 msgid "Please select a bank account to view the bank reconciliation statement."
 msgstr "يرجى اختيار حساب مصرفي لعرض كشف التسوية المصرفية."
@@ -63100,7 +63100,7 @@ msgid "Please select at least one schedule."
 msgstr "يرجى اختيار جدول واحد على الأقل."
 
 msgid "Please select dates to view the bank clearance summary."
-msgstr "يرجى اختيار التواريخ لعرض ملخص التسوية المصرفية."
+msgstr "يرجى اختيار التواريخ لعرض ملخص المقاصة المصرفية."
 
 msgid "Please select dates to view the bank reconciliation statement."
 msgstr "يرجى اختيار التواريخ لعرض كشف التسوية المصرفية."
@@ -63742,7 +63742,7 @@ msgid "Set incoming rate as zero for expired Batch"
 msgstr "تعيين سعر الوارد بصفر للدفعة منتهية الصلاحية"
 
 msgid "Set the clearance date for this voucher without reconciling with a bank transaction."
-msgstr "تعيين تاريخ التسوية لهذا السند دون تسويته مع معاملة مصرفية."
+msgstr "تعيين تاريخ المقاصة لهذا السند دون تسويته مع معاملة مصرفية."
 
 msgid "Set this value to 0 to disable the feature."
 msgstr "عيّن هذه القيمة إلى 0 لتعطيل الخاصية."
@@ -64122,7 +64122,7 @@ msgstr "لا توجد قيود محاسبية في النظام للحساب و�
 msgid ""
 "There are no entries in the system where the clearance date is before the posting "
 "date."
-msgstr "لا توجد قيود في النظام يكون فيها تاريخ التسوية قبل تاريخ الترحيل."
+msgstr "لا توجد قيود في النظام يكون فيها تاريخ المقاصة قبل تاريخ الترحيل."
 
 msgid ""
 "There are no transactions in the system for the selected bank account and dates that "
@@ -64234,7 +64234,7 @@ msgid ""
 "This report shows all entries in the system where the <strong>clearance date is "
 "before the posting date</strong> which is incorrect."
 msgstr ""
-"يعرض هذا التقرير جميع القيود في النظام التي يكون فيها <strong>تاريخ التسوية قبل تاريخ"
+"يعرض هذا التقرير جميع القيود في النظام التي يكون فيها <strong>تاريخ المقاصة قبل تاريخ"
 " الترحيل</strong> وهو أمر غير صحيح."
 
 msgid "This screen is not supported on mobile devices."

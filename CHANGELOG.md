@@ -14,6 +14,17 @@
   because msgmerge reuses obsolete translations, so it becomes a live entry
   instead (the v15 ERPNext CSV gains it too). Apart from that, nothing that
   ships changes.
+- **Bank screens no longer use HR wording.** Cleared and Posted On carried
+  the HRMS meanings (تم الاجتياز, تاريخ النشر) everywhere, so v16's bank
+  clearance and Match and Reconcile screens read "passed" and "publication
+  date". The plain msgids now use the banking terms (تمت المقاصة, تاريخ
+  الترحيل, matching Clearance Date and Posting Date), and Interview, Interview
+  Feedback and Job Opening keep the HR wording through DocType context. Bank
+  clearance now reads مقاصة everywhere, as Clearance Date and Bank Clearance
+  already did: 13 strings said تسوية (reconciliation, which keeps that word)
+  and one said تخليص (customs clearance). Also: the print-format alignment
+  option Right is يمين instead of حق, and the confirmations read
+  «ترحيل {0} نهائيًا؟» / «إلغاء {0} نهائيًا؟».
 - **Review fixes.** An outside review of the strings starting with A found
   broken HTML, machine-translation errors and split terminology. All of it
   is fixed, and each error pattern was swept across the whole catalog:
