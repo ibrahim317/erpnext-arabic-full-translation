@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.4.0
 
 - **Source catalogs can no longer lose entries silently.** Step 1 of
   `scripts/README_locale.md` ran `msgmerge -U` on the source catalogs. That
@@ -88,19 +88,21 @@
   automation builder and data import wizard, and strings added after the POTs
   were last regenerated.
 - **HRMS no longer says ترحيل for submit.** ترحيل is the accounting
-  sense (posting). HR documents are sent: leave applications, salary slips,
-  promotions, transfers, appraisals and job offers now use إرسال (65
-  entries). Declarations and proofs keep تقديم. The plain "Submit" and
+  sense (posting). HR documents are approved by HR staff: leave applications,
+  salary slips, expense claims, gratuity, promotions, transfers, appraisals and
+  job offers now use اعتماد (مُعتمَد, اعتُمد). Tax exemption declarations and
+  proofs keep تقديم. إرسال stays for real sending: interview and training
+  feedback, the preboarding page and emails. The plain "Submit" and
   "Submitted" stay ترحيل / مُرحَّل, because HRMS wins in the overlay and would
-  otherwise relabel ERPNext's Sales Invoice too.
-- **The Submitted badge on HR documents reads مُرسَل.** Frappe already passes
-  the DocType as translation context for status badges, so each of the 53
-  HRMS submittable DocTypes gets its own "Submitted" (مُرسَل; مُقدَّم for the
-  tax exemption declaration and proof), and every other DocType falls back to
+  otherwise relabel ERPNext's Sales Invoice too. Approve is موافقة everywhere,
+  so اعتماد never means approve.
+- **The Submitted badge on HR documents reads مُعتمَد.** Frappe already passes
+  the DocType as translation context for status badges, so the HRMS
+  submittable DocTypes get their own "Submitted": مُعتمَد on 52, مُقدَّم on the
+  tax exemption declaration and proof. Every other DocType falls back to
   مُرحَّل. "Submit" and "Permanently Submit {0}?" get the same per-DocType
-  entries; the form button doesn't pass a context yet (frappe/frappe issue
-  linked in the PR), so they take effect once it does. Leave Ledger Entry is
-  left as a posting.
+  entries; the form button doesn't pass a context yet (frappe/frappe#48965),
+  so they take effect once it does. Leave Ledger Entry is left as a posting.
 - **Open status reads مفتوح, not فتح,** on the 31 DocTypes with an Open
   status (Task, Project, Issue, Lead, Opportunity, Quotation, Leave
   Application, Job Opening, ToDo, Event…). These are per-DocType context
