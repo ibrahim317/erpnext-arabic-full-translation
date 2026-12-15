@@ -159,7 +159,7 @@ msgstr "السماح بتحرير الأصناف والكميات في أمر ا
 #. 'Accounts Settings'
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.json
 msgid "Allow Implicit Pegged Currency Conversion"
-msgstr "السماح بتحويل العملات المربوطة ضمنياً"
+msgstr "السماح بتحويل العملات المربوطة ضمنيًا"
 
 #. Description of the 'Allow Partial Payment' (Check) field in DocType 'POS
 #. Profile'
@@ -222,7 +222,7 @@ msgid ""
 "Cannot add child table {0} to deletion list. Child tables are automatically deleted "
 "with their parent DocTypes."
 msgstr ""
-"لا يمكن إضافة الجدول الفرعي {0} إلى قائمة الحذف. يتم حذف الجداول الفرعية تلقائياً مع "
+"لا يمكن إضافة الجدول الفرعي {0} إلى قائمة الحذف. يتم حذف الجداول الفرعية تلقائيًا مع "
 "أنواع المستندات الأصلية."
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:140
@@ -232,7 +232,7 @@ msgid ""
 "Please cancel the work order first or unreserved the stock"
 msgstr ""
 "لا يمكن إلغاء قيد حجز المخزون {0} لأنه مستخدم في أمر العمل {1}. يرجى إلغاء أمر العمل "
-"أولاً أو إلغاء حجز المخزون"
+"أولًا أو إلغاء حجز المخزون"
 
 #: erpnext/controllers/subcontracting_inward_controller.py:587
 msgid ""
@@ -256,7 +256,7 @@ msgid ""
 "the company {0}. Please cancel the stock transactions first and try again."
 msgstr ""
 "لا يمكن تعطيل المخزون المستمر، لوجود قيود دفتر أستاذ المخزون للشركة {0}. يرجى إلغاء "
-"معاملات المخزون أولاً ثم المحاولة مرة أخرى."
+"معاملات المخزون أولًا ثم المحاولة مرة أخرى."
 
 #: erpnext/setup/doctype/company/company.py:221
 #, python-brace-format
@@ -266,7 +266,7 @@ msgid ""
 "transactions first and try again."
 msgstr ""
 "لا يمكن تفعيل حساب المخزون حسب الصنف، لوجود قيود دفتر أستاذ المخزون للشركة {0} بحساب "
-"المخزون حسب المستودع. يرجى إلغاء معاملات المخزون أولاً ثم المحاولة مرة أخرى."
+"المخزون حسب المستودع. يرجى إلغاء معاملات المخزون أولًا ثم المحاولة مرة أخرى."
 
 #: erpnext/accounts/party.py:1073
 #, python-brace-format
@@ -274,12 +274,12 @@ msgid ""
 "Cannot merge {0} '{1}' into '{2}' as both have existing accounting entries in "
 "different currencies for company '{3}'."
 msgstr ""
-"لا يمكن دمج {0} '{1}' في '{2}' لأن لكليهما قيوداً محاسبية قائمة بعملات مختلفة للشركة "
+"لا يمكن دمج {0} '{1}' في '{2}' لأن لكليهما قيودًا محاسبية قائمة بعملات مختلفة للشركة "
 "'{3}'."
 
 #: erpnext/accounts/doctype/pos_opening_entry/pos_opening_entry.py:77
 msgid "Cashier is currently assigned to another POS."
-msgstr "أمين الصندوق معين حالياً لنقطة بيع أخرى."
+msgstr "أمين الصندوق معين حاليًا لنقطة بيع أخرى."
 
 #: erpnext/accounts/doctype/journal_entry_template/journal_entry_template.py:65
 #, python-brace-format
@@ -290,7 +290,7 @@ msgstr "تحقق من الصف {0} للحساب {1}: الطرف مسموح به 
 #. 'Transaction Deletion Record To Delete'
 #: erpnext/setup/doctype/transaction_deletion_record_to_delete/transaction_deletion_record_to_delete.json
 msgid "Child tables that will also be deleted"
-msgstr "الجداول الفرعية التي سيتم حذفها أيضاً"
+msgstr "الجداول الفرعية التي سيتم حذفها أيضًا"
 
 #: erpnext/accounts/doctype/bank_clearance/bank_clearance.py:156
 #: erpnext/accounts/doctype/bank_clearance/bank_clearance.py:171
@@ -306,7 +306,7 @@ msgid ""
 " The system will fetch the available serials or batches automatically."
 msgstr ""
 "انقر فوق هذا الزر إذا واجهت خطأ في المخزون السالب لصنف تسلسلي أو دفعة. سيقوم النظام "
-"بجلب الأرقام التسلسلية أو الدفعات المتاحة تلقائياً."
+"بجلب الأرقام التسلسلية أو الدفعات المتاحة تلقائيًا."
 
 #. Description of the 'Line Reference' (Data) field in DocType 'Financial
 #. Report Row'
@@ -331,7 +331,7 @@ msgstr "عنوان الشركة مفقود. ليس لديك صلاحية لتح�
 msgid ""
 "Company link field name used for filtering (optional - leave empty to delete all "
 "records)"
-msgstr "اسم حقل ربط الشركة المستخدم للتصفية (اختياري - اتركه فارغاً لحذف كافة السجلات)"
+msgstr "اسم حقل ربط الشركة المستخدم للتصفية (اختياري - اتركه فارغًا لحذف كافة السجلات)"
 
 #. Label of the confirm_before_resetting_posting_date (Check) field in DocType
 #. 'Accounts Settings'
@@ -352,7 +352,7 @@ msgstr "تعذر إنشاء ميزان مراجعة مجمع لعدم توفر �
 
 #: erpnext/accounts/doctype/financial_report_template/financial_report_engine.py:232
 msgid "Currency filters are currently unsupported in Custom Financial Report."
-msgstr "عوامل تصفية العملة غير مدعومة حالياً في التقارير المالية المخصصة."
+msgstr "عوامل تصفية العملة غير مدعومة حاليًا في التقارير المالية المخصصة."
 
 #. Label of the daily_yield (Percent) field in DocType 'Item Lead Time'
 #: erpnext/stock/doctype/item_lead_time/item_lead_time.json
@@ -546,7 +546,7 @@ msgstr "دفتر الأستاذ العام"
 
 #: erpnext/setup/doctype/transaction_deletion_record/transaction_deletion_record.py:470
 msgid "Generate To Delete list first"
-msgstr "أنشئ قائمة الحذف أولاً"
+msgstr "أنشئ قائمة الحذف أولًا"
 
 #: erpnext/manufacturing/doctype/master_production_schedule/master_production_schedule.js:56
 msgid "Generating Master Production Schedule..."
@@ -591,8 +591,8 @@ msgid ""
 "If enabled, system will set incoming rate as zero for stand-alone credit notes with "
 "expired batch item."
 msgstr ""
-"عند التفعيل، سيعيّن النظام سعر الوارد صفرًا للإشعارات الدائنة المستقلة التي تحتوي على "
-"صنف بدفعة منتهية الصلاحية."
+"عند التفعيل، سيعيّن النظام سعر الوارد صفرًا للإشعارات الدائنة المستقلة التي تحتوي على"
+" صنف بدفعة منتهية الصلاحية."
 
 #. Description of the 'Deliver Scrap Items' (Check) field in DocType 'Selling
 #. Settings'
@@ -601,7 +601,7 @@ msgid ""
 "If enabled, the Scrap Item generated against a Finished Good will also be added in "
 "the Stock Entry when delivering that Finished Good."
 msgstr ""
-"في حالة التفعيل، سيتم أيضاً إضافة صنف الخردة الناتج مقابل منتج نهائي في قيد المخزون "
+"في حالة التفعيل، سيتم أيضًا إضافة صنف الخردة الناتج مقابل منتج نهائي في قيد المخزون "
 "عند تسليم ذلك المنتج النهائي."
 
 #. Description of the 'Validate Material Transfer Warehouses' (Check) field in
@@ -659,7 +659,7 @@ msgid ""
 "If multiple Pricing Rules continue to prevail, users are asked to set Priority "
 "manually to resolve conflict."
 msgstr ""
-"إذا استمر وجود عدة قواعد تسعير منطبقة، سيُطلب من المستخدمين تحديد الأولوية يدوياً لحل"
+"إذا استمر وجود عدة قواعد تسعير منطبقة، سيُطلب من المستخدمين تحديد الأولوية يدويًا لحل"
 " التعارض."
 
 #. Description of the 'Automatically Add Taxes from Taxes and Charges Template'
@@ -669,7 +669,7 @@ msgid ""
 "If no taxes are set, and Taxes and Charges Template is selected, the system will "
 "automatically apply the taxes from the chosen template."
 msgstr ""
-"إذا لم يتم تحديد ضرائب وتم اختيار قالب الضرائب والرسوم، سيقوم النظام تلقائياً بتطبيق "
+"إذا لم يتم تحديد ضرائب وتم اختيار قالب الضرائب والرسوم، سيقوم النظام تلقائيًا بتطبيق "
 "الضرائب من القالب المختار."
 
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.js:40
@@ -681,7 +681,7 @@ msgid ""
 msgstr ""
 "إذا تم تحديد قاعدة التسعير لـ 'السعر'، فستتجاوز قائمة الأسعار. سعر قاعدة التسعير هو "
 "السعر النهائي، لذا لا ينبغي تطبيق أي خصم إضافي. وبالتالي في معاملات مثل أمر البيع "
-"وأمر الشراء وغيرها، سيتم جلبها في حقل 'السعر' بدلاً من حقل 'سعر قائمة الأسعار'."
+"وأمر الشراء وغيرها، سيتم جلبها في حقل 'السعر' بدلًا من حقل 'سعر قائمة الأسعار'."
 
 #. Description of the 'Fixed Outgoing Email Account' (Link) field in DocType
 #. 'Buying Settings'
@@ -942,7 +942,7 @@ msgid ""
 "POS Profile - {0} is currently open. Please close the POS or cancel the existing POS "
 "Opening Entry before cancelling this POS Closing Entry."
 msgstr ""
-"ملف تعريف نقطة البيع - {0} مفتوح حالياً. يرجى إغلاق نقطة البيع أو إلغاء قيد الافتتاح "
+"ملف تعريف نقطة البيع - {0} مفتوح حاليًا. يرجى إغلاق نقطة البيع أو إلغاء قيد الافتتاح "
 "الحالي قبل إلغاء قيد الإغلاق هذا."
 
 #: erpnext/accounts/doctype/pos_profile/pos_profile.py:114
@@ -967,7 +967,7 @@ msgid ""
 "Per Day\n"
 "Shift Time (In Hours) * No of Workstations * No of Shift"
 msgstr ""
-"يومياً\n"
+"يوميًا\n"
 "وقت الوردية (بالساعات) * عدد محطات العمل * عدد الورديات"
 
 #. Option for the 'Balance Type' (Select) field in DocType 'Financial Report
@@ -989,7 +989,7 @@ msgstr "يرجى حفظ أمر البيع قبل إضافة جدول تسليم.
 
 #: erpnext/regional/united_arab_emirates/utils.py:26
 msgid "Please set Customer Address to determine if the transaction is an export."
-msgstr "يرجى تحديد عنوان الزبون لتحديد ما إذا كانت المعاملة تصديراً."
+msgstr "يرجى تحديد عنوان الزبون لتحديد ما إذا كانت المعاملة تصديرًا."
 
 #: erpnext/manufacturing/doctype/master_production_schedule/master_production_schedule.js:68
 msgid ""
@@ -1014,7 +1014,7 @@ msgid ""
 "Pricing Rule is first selected based on 'Apply On' field, which can be Item, Item "
 "Group or Brand."
 msgstr ""
-"يتم اختيار قاعدة التسعير أولاً بناءً على حقل 'تطبيق على'، والذي يمكن أن يكون صنفاً أو"
+"يتم اختيار قاعدة التسعير أولًا بناءً على حقل 'تطبيق على'، والذي يمكن أن يكون صنفًا أو"
 " مجموعة أصناف أو علامة تجارية."
 
 #: erpnext/accounts/doctype/pricing_rule/pricing_rule.js:40
@@ -1029,7 +1029,7 @@ msgstr "يتم تصفية قواعد التسعير بشكل إضافي بناء
 
 #: erpnext/accounts/doctype/process_statement_of_accounts/process_statement_of_accounts.py:127
 msgid "Print Format must be an enabled Report Print Format matching the selected Report."
-msgstr "يجب أن يكون تنسيق الطباعة تنسيق تقرير مفعلاً يطابق التقرير المحدد."
+msgstr "يجب أن يكون تنسيق الطباعة تنسيق تقرير مفعلًا يطابق التقرير المحدد."
 
 #: erpnext/manufacturing/doctype/job_card/job_card.py:251
 #, python-brace-format
@@ -1081,7 +1081,7 @@ msgid ""
 "Row #{0}: Batch No(s) {1} is not a part of the linked Subcontracting Inward Order. "
 "Please select valid Batch No(s)."
 msgstr ""
-"الصف #{0}: رقم/أرقام الدفعة {1} ليست جزءاً من أمر التعاقد الوارد من الباطن المرتبط. "
+"الصف #{0}: رقم/أرقام الدفعة {1} ليست جزءًا من أمر التعاقد الوارد من الباطن المرتبط. "
 "يرجى اختيار أرقام دفعات صالحة."
 
 #: erpnext/controllers/subcontracting_inward_controller.py:631
@@ -1166,7 +1166,7 @@ msgstr ""
 #: erpnext/controllers/subcontracting_inward_controller.py:312
 #, python-brace-format
 msgid "Row #{0}: Customer Provided Item {1} is not a part of Subcontracting Inward Order {2}"
-msgstr "الصف #{0}: الصنف المقدم من الزبون {1} ليس جزءاً من أمر التعاقد من الباطن الوارد {2}."
+msgstr "الصف #{0}: الصنف المقدم من الزبون {1} ليس جزءًا من أمر التعاقد من الباطن الوارد {2}."
 
 #: erpnext/assets/doctype/asset_repair/asset_repair.py:146
 #, python-brace-format
@@ -1188,7 +1188,7 @@ msgid ""
 "Row #{0}: Item {1} mismatch. Changing of item code is not permitted, add another row "
 "instead."
 msgstr ""
-"الصف #{0}: عدم تطابق في الصنف {1}. تغيير رمز الصنف غير مسموح به، أضف صفاً آخر بدلاً "
+"الصف #{0}: عدم تطابق في الصنف {1}. تغيير رمز الصنف غير مسموح به، أضف صفًا آخر بدلًا "
 "من ذلك."
 
 #: erpnext/controllers/subcontracting_inward_controller.py:206
@@ -1207,8 +1207,8 @@ msgid ""
 "Row #{0}: Please select the Finished Good Item against which this Customer Provided "
 "Item will be used."
 msgstr ""
-"الصف #{0}: يرجى تحديد صنف المنتج النهائي الذي سيتم استخدام هذا الصنف المقدم من الزبون "
-"مقابله."
+"الصف #{0}: يرجى تحديد صنف المنتج النهائي الذي سيتم استخدام هذا الصنف المقدم من الزبون"
+" مقابله."
 
 #: erpnext/assets/doctype/asset_repair/asset_repair.py:164
 #, python-brace-format
@@ -1223,7 +1223,7 @@ msgid ""
 "Row #{0}: Serial No(s) {1} are not a part of the linked Subcontracting Inward Order. "
 "Please select valid Serial No(s)."
 msgstr ""
-"الصف #{0}: الأرقام التسلسلية {1} ليست جزءاً من أمر التعاقد من الباطن الوارد المرتبط. "
+"الصف #{0}: الأرقام التسلسلية {1} ليست جزءًا من أمر التعاقد من الباطن الوارد المرتبط. "
 "يرجى اختيار أرقام تسلسلية صالحة."
 
 #: erpnext/manufacturing/doctype/production_plan/production_plan.py:1059
@@ -1348,7 +1348,7 @@ msgid ""
 "an operation."
 msgstr ""
 "بما أنك قمت بتفعيل 'تتبع السلع شبه المصنعة'، يجب أن يكون لعملية واحدة على الأقل خيار "
-"'هل هو منتج نهائي' مفعلاً. لذلك عيّن صنف المنتج النهائي / شبه النهائي كـ {0} مقابل "
+"'هل هو منتج نهائي' مفعلًا. لذلك عيّن صنف المنتج النهائي / شبه النهائي كـ {0} مقابل "
 "العملية."
 
 #: erpnext/stock/doctype/repost_item_valuation/repost_item_valuation.py:111
@@ -1415,7 +1415,7 @@ msgid ""
 " exchange rate of AED against USD."
 msgstr ""
 "سيقوم النظام بإجراء تحويل ضمني باستخدام العملة المربوطة. <br>\n"
-"مثال: بدلاً من درهم إماراتي -&gt; روبية هندية، سيقوم النظام بتحويل درهم إماراتي -&gt;"
+"مثال: بدلًا من درهم إماراتي -&gt; روبية هندية، سيقوم النظام بتحويل درهم إماراتي -&gt;"
 " دولار أمريكي -&gt; روبية هندية باستخدام سعر الصرف المربوط للدرهم الإماراتي مقابل "
 "الدولار الأمريكي."
 
@@ -1443,7 +1443,7 @@ msgstr ""
 msgid ""
 "Text displayed on the financial statement (e.g., 'Total Revenue', 'Cash and Cash "
 "Equivalents')"
-msgstr "النص المعروض في القائمة المالية (مثلاً: 'إجمالي الإيرادات'، 'النقد وما في حكمه')"
+msgstr "النص المعروض في القائمة المالية (مثلًا: 'إجمالي الإيرادات'، 'النقد وما في حكمه')"
 
 #: erpnext/stock/serial_batch_bundle.py:1518
 #, python-brace-format
@@ -1471,8 +1471,8 @@ msgid ""
 "The batch {0} is already reserved in {1} {2}. So, cannot proceed with the {3} {4}, "
 "which is created against the {5} {6}."
 msgstr ""
-"الدفعة {0} محجوزة بالفعل في {1} {2}. لذا لا يمكن المتابعة في {3} {4} الذي أُنشئ مقابل "
-"{5} {6}."
+"الدفعة {0} محجوزة بالفعل في {1} {2}. لذا لا يمكن المتابعة في {3} {4} الذي أُنشئ مقابل"
+" {5} {6}."
 
 #: erpnext/selling/page/point_of_sale/pos_controller.js:209
 msgid "The current POS opening entry is outdated. Please close it and create a new one."
@@ -1491,7 +1491,7 @@ msgstr ""
 msgid ""
 "The last scanned warehouse has been cleared and won't be set in the subsequently "
 "scanned items"
-msgstr "تم مسح آخر مستودع ممسوح ضوئياً ولن يتم تعيينه في الأصناف الممسوحة لاحقاً."
+msgstr "تم مسح آخر مستودع ممسوح ضوئيًا ولن يتم تعيينه في الأصناف الممسوحة لاحقًا."
 
 #: erpnext/controllers/accounts_controller.py:202
 #, python-brace-format
@@ -1550,8 +1550,8 @@ msgid ""
 "This module is scheduled for deprecation and will be completely removed in version "
 "17, please use <a href=\"https://frappe.io/crm\">Frappe CRM</a> instead."
 msgstr ""
-"هذه الوحدة من المقرر إيقافها وسيتم إزالتها تماماً في الإصدار 17، يرجى استخدام <a "
-"href=\"https://frappe.io/crm\">Frappe CRM</a> بدلاً منها."
+"هذه الوحدة من المقرر إيقافها وسيتم إزالتها تمامًا في الإصدار 17، يرجى استخدام <a "
+"href=\"https://frappe.io/crm\">Frappe CRM</a> بدلًا منها."
 
 #. Header text in the Support Workspace
 #: erpnext/support/workspace/support/support.json
@@ -1559,8 +1559,8 @@ msgid ""
 "This module is scheduled for deprecation and will be completely removed in version "
 "17, please use <a href=\"https://frappe.io/helpdesk\">Frappe Helpdesk</a> instead."
 msgstr ""
-"هذه الوحدة من المقرر إيقافها وسيتم إزالتها تماماً في الإصدار 17، يرجى استخدام <a "
-"href=\"https://frappe.io/helpdesk\">Frappe Helpdesk</a> بدلاً منها."
+"هذه الوحدة من المقرر إيقافها وسيتم إزالتها تمامًا في الإصدار 17، يرجى استخدام <a "
+"href=\"https://frappe.io/helpdesk\">Frappe Helpdesk</a> بدلًا منها."
 
 #: erpnext/setup/doctype/transaction_deletion_record/transaction_deletion_record.js:118
 #, python-brace-format
@@ -1592,7 +1592,7 @@ msgstr "إجمالي المبلغ الموزع {0} يجب أن يساوي مبل
 msgid ""
 "Transaction Deletion Record {0} is currently deleting {1}. Cannot save documents "
 "until deletion completes."
-msgstr "سجل حذف المعاملات {0} يقوم حالياً بحذف {1}. لا يمكن حفظ المستندات حتى يكتمل الحذف."
+msgstr "سجل حذف المعاملات {0} يقوم حاليًا بحذف {1}. لا يمكن حفظ المستندات حتى يكتمل الحذف."
 
 #. Description of the 'Applicable For' (Section Break) field in DocType 'Tax
 #. Withholding Entry'
@@ -1712,7 +1712,7 @@ msgid ""
 "When checked, the system will use the posting datetime of the document for naming the"
 " document instead of the creation datetime of the document."
 msgstr ""
-"عند التحديد، سيستخدم النظام تاريخ ووقت ترحيل المستند لتسمية المستند بدلاً من تاريخ "
+"عند التحديد، سيستخدم النظام تاريخ ووقت ترحيل المستند لتسمية المستند بدلًا من تاريخ "
 "ووقت إنشاء المستند."
 
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:294
@@ -1723,18 +1723,18 @@ msgid ""
 "checkbox 'Set Basic Rate Manually' in the respective finished good row."
 msgstr ""
 "عندما يكون هناك عدة منتجات نهائية ({0}) في قيد مخزون إعادة تعبئة، يجب تعيين المعدل "
-"الأساسي لجميع المنتجات النهائية يدوياً. لتعيين المعدل يدوياً، فعّل مربع الاختيار "
-"'تعيين المعدل الأساسي يدوياً' في صف المنتج النهائي المعني."
+"الأساسي لجميع المنتجات النهائية يدويًا. لتعيين المعدل يدويًا، فعّل مربع الاختيار "
+"'تعيين المعدل الأساسي يدويًا' في صف المنتج النهائي المعني."
 
 #: erpnext/controllers/accounts_controller.py:211
 #, python-brace-format
 msgid "You can use {0} to reconcile against {1} later."
-msgstr "يمكنك استخدام {0} لإجراء التسوية مقابل {1} لاحقاً."
+msgstr "يمكنك استخدام {0} لإجراء التسوية مقابل {1} لاحقًا."
 
 #: erpnext/accounts/doctype/accounts_settings/accounts_settings.py:181
 #, python-brace-format
 msgid "You cannot enable both the settings '{0}' and '{1}'."
-msgstr "لا يمكنك تفعيل كل من الإعدادين '{0}' و '{1}' معاً."
+msgstr "لا يمكنك تفعيل كل من الإعدادين '{0}' و '{1}' معًا."
 
 #: erpnext/stock/doctype/serial_and_batch_bundle/serial_and_batch_bundle.py:156
 #, python-brace-format
@@ -1774,7 +1774,7 @@ msgstr "سيتم تخطي إنشاء {0} للسجلات التالية."
 #: erpnext/setup/doctype/transaction_deletion_record/transaction_deletion_record.py:450
 #, python-brace-format
 msgid "{0} is a child table and will be deleted automatically with its parent"
-msgstr "{0} هو جدول فرعي وسيتم حذفه تلقائياً مع الجدول الأصلي الخاص به"
+msgstr "{0} هو جدول فرعي وسيتم حذفه تلقائيًا مع الجدول الأصلي الخاص به"
 
 #: erpnext/assets/doctype/asset/asset.py:505
 #, python-brace-format
@@ -1793,17 +1793,17 @@ msgstr ""
 #: erpnext/accounts/doctype/financial_report_template/financial_report_engine.py:238
 #, python-brace-format
 msgid "{0} view is currently unsupported in Custom Financial Report."
-msgstr "عرض {0} غير مدعوم حالياً في التقرير المالي المخصص."
+msgstr "عرض {0} غير مدعوم حاليًا في التقرير المالي المخصص."
 
 #: erpnext/public/js/utils/barcode_scanner.js:523
 #, python-brace-format
 msgid "{0} will be set as the {1} in subsequently scanned items"
-msgstr "سيتم تعيين {0} كـ {1} في الأصناف الممسوحة ضوئياً لاحقاً"
+msgstr "سيتم تعيين {0} كـ {1} في الأصناف الممسوحة ضوئيًا لاحقًا"
 
 #: erpnext/setup/doctype/transaction_deletion_record/transaction_deletion_record.py:521
 #, python-brace-format
 msgid "{0}: Child table (auto-deleted with parent)"
-msgstr "{0}: جدول فرعي (يُحذف تلقائياً مع الأصل)"
+msgstr "{0}: جدول فرعي (يُحذف تلقائيًا مع الأصل)"
 
 #: erpnext/setup/doctype/transaction_deletion_record/transaction_deletion_record.py:526
 #, python-brace-format
@@ -1899,7 +1899,7 @@ msgstr "\"الأصناف المقدَّمة من الزبائن\" لا يمكن 
 
 #: erpnext/stock/doctype/item/item.py:351
 msgid "\"Is Fixed Asset\" cannot be unchecked, as Asset record exists against the item"
-msgstr "لا يمكن إلغاء تحديد \"أصل ثابت\"، نظراً لوجود سجل أصل مرتبط بهذا الصنف"
+msgstr "لا يمكن إلغاء تحديد \"أصل ثابت\"، نظرًا لوجود سجل أصل مرتبط بهذا الصنف"
 
 #: erpnext/public/js/utils/serial_no_batch_selector.js:263
 msgid "\"SN-01::10\" for \"SN-01\" to \"SN-10\""
@@ -4515,7 +4515,7 @@ msgstr "إضافة العطلات المحلية"
 #. Label of the add_manually (Check) field in DocType 'Repost Payment Ledger'
 #: erpnext/accounts/doctype/repost_payment_ledger/repost_payment_ledger.json
 msgid "Add Manually"
-msgstr "إضافة يدوياً"
+msgstr "إضافة يدويًا"
 
 #: erpnext/projects/doctype/task/task_tree.js:42
 msgid "Add Multiple"
@@ -4643,8 +4643,8 @@ msgid ""
 "Add the rest of your organization as your users. You can also add invite Customers to"
 " your portal by adding them from Contacts"
 msgstr ""
-"أضف بقية أفراد مؤسستك كمستخدمين. يمكنك أيضًا دعوة الزبائن إلى بوابتك بإضافتهم من جهات "
-"الاتصال"
+"أضف بقية أفراد مؤسستك كمستخدمين. يمكنك أيضًا دعوة الزبائن إلى بوابتك بإضافتهم من جهات"
+" الاتصال"
 
 #. Label of the get_weekly_off_dates (Button) field in DocType 'Holiday List'
 #. Label of the get_local_holidays (Button) field in DocType 'Holiday List'
@@ -5713,7 +5713,7 @@ msgstr "تخصيص"
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.json
 #: erpnext/accounts/doctype/sales_invoice/sales_invoice.json
 msgid "Allocate Advances Automatically (FIFO)"
-msgstr "تخصيص الدفعات المقدمة تلقائيًا (الوارد أولاً يصرف أولاً)"
+msgstr "تخصيص الدفعات المقدمة تلقائيًا (الوارد أولًا يصرف أولًا)"
 
 #: erpnext/accounts/doctype/payment_entry/payment_entry.js:931
 msgid "Allocate Payment Amount"
@@ -6258,7 +6258,7 @@ msgid ""
 "Also you can't switch back to FIFO after setting the valuation method to Moving "
 "Average for this item."
 msgstr ""
-"أيضًا لا يمكنك العودة إلى طريقة الوارد أولاً يصرف أولاً (FIFO) بعد تعيين طريقة "
+"أيضًا لا يمكنك العودة إلى طريقة الوارد أولًا يصرف أولًا (FIFO) بعد تعيين طريقة "
 "التقييم إلى المتوسط المتحرك لهذا الصنف."
 
 #: erpnext/manufacturing/doctype/bom/bom.js:250
@@ -6290,7 +6290,7 @@ msgstr "يجب ألا يكون الصنف البديل هو نفسه رمز ال
 
 #: erpnext/accounts/doctype/chart_of_accounts_importer/chart_of_accounts_importer.py:378
 msgid "Alternatively, you can download the template and fill your data in."
-msgstr "بدلاً من ذلك، يمكنك تنزيل القالب وملء بياناتك."
+msgstr "بدلًا من ذلك، يمكنك تنزيل القالب وملء بياناتك."
 
 #. Option for the 'Action on New Invoice' (Select) field in DocType 'POS
 #. Profile'
@@ -7544,7 +7544,7 @@ msgstr "عامل وردية الأصول"
 #: erpnext/assets/doctype/asset_shift_factor/asset_shift_factor.py:32
 #, python-brace-format
 msgid "Asset Shift Factor {0} is set as default currently. Please change it first."
-msgstr "عامل وردية الأصل {0} معين كافتراضي حاليًا. يرجى تغييره أولاً."
+msgstr "عامل وردية الأصل {0} معين كافتراضي حاليًا. يرجى تغييره أولًا."
 
 #. Label of the asset_status (Select) field in DocType 'Serial No'
 #: erpnext/stock/doctype/serial_no/serial_no.json
@@ -9542,7 +9542,7 @@ msgid ""
 "Batch No {0} is linked with Item {1} which has serial no. Please scan serial no "
 "instead."
 msgstr ""
-"رقم الدفعة {0} مرتبط بالصنف {1} الذي له رقم تسلسلي. يرجى مسح الرقم التسلسلي بدلاً من "
+"رقم الدفعة {0} مرتبط بالصنف {1} الذي له رقم تسلسلي. يرجى مسح الرقم التسلسلي بدلًا من "
 "ذلك."
 
 #: erpnext/stock/doctype/serial_and_batch_bundle/serial_and_batch_bundle.py:436
@@ -11637,8 +11637,8 @@ msgid ""
 "change closing balances."
 msgstr ""
 "سيؤثر تغيير طريقة التقييم إلى المتوسط المتحرك على المعاملات الجديدة. إذا تمت إضافة "
-"قيود بأثر رجعي، فسيتم إعادة ترحيل القيود السابقة القائمة على طريقة الوارد أولاً يصرف "
-"أولاً (FIFO)، مما قد يغير أرصدة الإقفال."
+"قيود بأثر رجعي، فسيتم إعادة ترحيل القيود السابقة القائمة على طريقة الوارد أولًا يصرف "
+"أولًا (FIFO)، مما قد يغير أرصدة الإقفال."
 
 #. Option for the 'Lead Type' (Select) field in DocType 'Lead'
 #: erpnext/crm/doctype/lead/lead.json
@@ -17230,7 +17230,7 @@ msgid ""
 "following Delivery Notes are still in draft state: {0}. Please submit them first."
 msgstr ""
 "يجب ألا تكون إشعارات التسليم في حالة المسودة عند ترحيل رحلة تسليم. إشعارات التسليم "
-"التالية لا تزال في حالة المسودة: {0}. يرجى ترحيلها أولاً."
+"التالية لا تزال في حالة المسودة: {0}. يرجى ترحيلها أولًا."
 
 #: erpnext/stock/doctype/delivery_trip/delivery_trip.py:150
 #, python-brace-format
@@ -19445,8 +19445,8 @@ msgid ""
 "pro-rata based depreciation"
 msgstr ""
 "فعّل هذا الخيار لحساب الإهلاك اليومي من خلال اعتبار العدد الإجمالي للأيام في فترة "
-"الإهلاك بأكملها، (بما في ذلك السنوات الكبيسة) أثناء استخدام الإهلاك القائم على النسبة "
-"اليومية"
+"الإهلاك بأكملها، (بما في ذلك السنوات الكبيسة) أثناء استخدام الإهلاك القائم على النسبة"
+" اليومية"
 
 #: erpnext/support/doctype/service_level_agreement/service_level_agreement.js:34
 #, python-brace-format
@@ -19492,8 +19492,8 @@ msgid ""
 "in an <b>Asset Account</b> instead of the <b> Liability Account</b>"
 msgstr ""
 "سيسمح لك تفعيل هذا الخيار بتسجيل - <br><br> 1. الدفعات المقدمة المستلمة في <b>حساب "
-"التزام</b> بدلاً من <b>حساب الأصول</b><br><br>2. الدفعات المقدمة المدفوعة في <b>حساب "
-"أصول</b> بدلاً من <b>حساب الالتزام</b>"
+"التزام</b> بدلًا من <b>حساب الأصول</b><br><br>2. الدفعات المقدمة المدفوعة في <b>حساب "
+"أصول</b> بدلًا من <b>حساب الالتزام</b>"
 
 #. Description of the 'Allow multi-currency invoices against single party
 #. account ' (Check) field in DocType 'Accounts Settings'
@@ -19690,8 +19690,8 @@ msgid ""
 msgstr ""
 "أدخل العملية، سيقوم الجدول بجلب تفاصيل العملية مثل السعر بالساعة، محطة العمل "
 "تلقائيًا.\n"
-"\n "
-"بعد ذلك، عيّن وقت العملية بالدقائق وسيقوم الجدول بحساب تكاليف العملية بناءً على "
+"\n"
+" بعد ذلك، عيّن وقت العملية بالدقائق وسيقوم الجدول بحساب تكاليف العملية بناءً على "
 "السعر بالساعة ووقت العملية."
 
 #: erpnext/accounts/doctype/bank_guarantee/bank_guarantee.py:53
@@ -19887,8 +19887,8 @@ msgid ""
 "will take priority over the Naming Series Prefix in Stock Settings."
 msgstr ""
 "مثال: ABCD. #####. إذا عُيّنت السلسلة ولم يتم ذكر رقم الدفعة في المعاملات، فسيتم "
-"إنشاء رقم الدفعة تلقائيًا استنادًا إلى هذه السلسلة. إذا كنت تريد دائمًا الإشارة صراحة "
-"إلى Batch No لهذا الصنف، فاترك هذا فارغًا. ملاحظة: سيأخذ هذا الإعداد الأولوية على "
+"إنشاء رقم الدفعة تلقائيًا استنادًا إلى هذه السلسلة. إذا كنت تريد دائمًا الإشارة صراحة"
+" إلى Batch No لهذا الصنف، فاترك هذا فارغًا. ملاحظة: سيأخذ هذا الإعداد الأولوية على "
 "بادئة Naming Series في إعدادات المخزون."
 
 #: erpnext/stock/stock_ledger.py:2277
@@ -20840,8 +20840,8 @@ msgid ""
 "Financial reports will be generated using GL Entry doctypes (should be enabled if "
 "Period Closing Voucher is not posted for all years sequentially or missing) "
 msgstr ""
-"سيتم إنشاء التقارير المالية باستخدام أنواع مستندات قيد دفتر الأستاذ العام (يجب تفعيله "
-"إذا لم يتم ترحيل سند إقفال الفترة لجميع السنوات بالتسلسل أو إذا كانت مفقودة) "
+"سيتم إنشاء التقارير المالية باستخدام أنواع مستندات قيد دفتر الأستاذ العام (يجب تفعيله"
+" إذا لم يتم ترحيل سند إقفال الفترة لجميع السنوات بالتسلسل أو إذا كانت مفقودة) "
 
 #: erpnext/manufacturing/doctype/work_order/work_order.js:850
 #: erpnext/manufacturing/doctype/work_order/work_order.js:865
@@ -21497,7 +21497,7 @@ msgstr ""
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:978
 #, python-brace-format
 msgid "For the item {0}, the consumed quantity should be {1} according to the BOM {2}."
-msgstr "بالنسبة للصنف {0}، يجب أن تكون الكمية المستهلكة {1} وفقاً لقائمة المواد {2}."
+msgstr "بالنسبة للصنف {0}، يجب أن تكون الكمية المستهلكة {1} وفقًا لقائمة المواد {2}."
 
 #: erpnext/public/js/controllers/transaction.js:1299
 #, python-brace-format
@@ -23481,8 +23481,8 @@ msgid ""
 "expense for each month irrespective of the number of days in a month. It will be "
 "prorated if deferred revenue or expense is not booked for an entire month"
 msgstr ""
-"إذا اختير \"الأشهر\"، فسيُسجَّل مبلغ ثابت كإيرادات أو مصروفات مؤجلة لكل شهر بغض النظر "
-"عن عدد أيامه. ويُحسب بالتناسب إذا لم تُسجَّل الإيرادات أو المصروفات المؤجلة لشهر "
+"إذا اختير \"الأشهر\"، فسيُسجَّل مبلغ ثابت كإيرادات أو مصروفات مؤجلة لكل شهر بغض النظر"
+" عن عدد أيامه. ويُحسب بالتناسب إذا لم تُسجَّل الإيرادات أو المصروفات المؤجلة لشهر "
 "كامل"
 
 #. Description of the 'Reconcile on Advance Payment Date' (Check) field in
@@ -23495,7 +23495,7 @@ msgid ""
 " or the <b>Advance Payment posting date</b><br>\n"
 msgstr ""
 "إذا كان <b>مفعّلًا</b> - تحدث التسوية في <b>تاريخ ترحيل الدفعة المقدمة</b><br>\n"
-"إذا كان <b>معطلاً</b> - تحدث التسوية في أقدم تاريخين: <b>تاريخ الفاتورة</b> أو "
+"إذا كان <b>معطلًا</b> - تحدث التسوية في أقدم تاريخين: <b>تاريخ الفاتورة</b> أو "
 "<b>تاريخ ترحيل الدفعة المقدمة</b><br>\n"
 
 #: erpnext/accounts/doctype/loyalty_program/loyalty_program.js:14
@@ -23873,7 +23873,7 @@ msgid ""
 "Creation Without Purchase Order' checkbox in the Supplier master."
 msgstr ""
 "إذا تم تكوين هذا الخيار \"نعم\"، سيمنعك ERPNext من إنشاء فاتورة شراء أو إيصال دون "
-"إنشاء أمر شراء أولاً. يمكن تجاوز هذا التكوين لمورد معين عن طريق تفعيل مربع الاختيار "
+"إنشاء أمر شراء أولًا. يمكن تجاوز هذا التكوين لمورد معين عن طريق تفعيل مربع الاختيار "
 "\"السماح بإنشاء فاتورة الشراء بدون أمر شراء\" في مدير المورد."
 
 #: erpnext/buying/doctype/buying_settings/buying_settings.js:34
@@ -23884,7 +23884,7 @@ msgid ""
 " Without Purchase Receipt' checkbox in the Supplier master."
 msgstr ""
 "إذا تم تكوين هذا الخيار \"نعم\"، سيمنعك ERPNext من إنشاء فاتورة شراء دون إنشاء إشعار "
-"استلام مشتريات أولاً. يمكن تجاوز هذا التكوين لمورد معين عن طريق تفعيل مربع الاختيار "
+"استلام مشتريات أولًا. يمكن تجاوز هذا التكوين لمورد معين عن طريق تفعيل مربع الاختيار "
 "\"السماح بإنشاء فاتورة الشراء بدون إشعار استلام مشتريات\" في مدير المورد."
 
 #: erpnext/manufacturing/doctype/manufacturing_settings/manufacturing_settings.js:10
@@ -23893,7 +23893,7 @@ msgid ""
 "one or more time consuming products are being manufactured."
 msgstr ""
 "إذا تم تحديده، يمكن استخدام مواد متعددة لأمر عمل واحد. يكون هذا مفيدًا إذا تم تصنيع "
-"منتج أو أكثر من المنتجات التي تستغرق وقتًا طويلاً."
+"منتج أو أكثر من المنتجات التي تستغرق وقتًا طويلًا."
 
 #: erpnext/manufacturing/doctype/manufacturing_settings/manufacturing_settings.js:24
 msgid ""
@@ -28222,7 +28222,7 @@ msgstr "كيلو واط-ساعة"
 #: erpnext/manufacturing/doctype/job_card/job_card.py:982
 #, python-brace-format
 msgid "Kindly cancel the Manufacturing Entries first against the work order {0}."
-msgstr "يرجى إلغاء قيود التصنيع أولاً مقابل أمر العمل {0}."
+msgstr "يرجى إلغاء قيود التصنيع أولًا مقابل أمر العمل {0}."
 
 #: erpnext/public/js/utils/party.js:269
 msgid "Kindly select the company first"
@@ -28415,7 +28415,7 @@ msgstr "كانت آخر معاملة مخزون للصنف {0} تحت المست
 
 #: erpnext/setup/doctype/vehicle/vehicle.py:46
 msgid "Last carbon check date cannot be a future date"
-msgstr "لا يمكن أن يكون تاريخ فحص الكربون الأخير تاريخًا مستقبلاً"
+msgstr "لا يمكن أن يكون تاريخ فحص الكربون الأخير تاريخًا مستقبلًا"
 
 #: erpnext/selling/page/point_of_sale/pos_item_cart.js:1025
 msgid "Last transacted"
@@ -31107,8 +31107,8 @@ msgid ""
 "Multiple Price Rules exists with same criteria, please resolve conflict by assigning "
 "priority. Price Rules: {0}"
 msgstr ""
-"توجد عدة قواعد تسعير بالمعايير نفسها، يرجى حل التعارض بتعيين الأولوية. قواعد التسعير: "
-"{0}"
+"توجد عدة قواعد تسعير بالمعايير نفسها، يرجى حل التعارض بتعيين الأولوية. قواعد التسعير:"
+" {0}"
 
 #. Option for the 'Loyalty Program Type' (Select) field in DocType 'Loyalty
 #. Program'
@@ -31419,7 +31419,7 @@ msgstr "مبلغ الشراء الصافي إلزامي"
 
 #: erpnext/assets/doctype/asset/asset.py:560
 msgid "Net Purchase Amount should be <b>equal</b> to purchase amount of one single Asset."
-msgstr "يجب أن يكون صافي مبلغ الشراء <b>مساوياً</b> لمبلغ شراء أصل واحد."
+msgstr "يجب أن يكون صافي مبلغ الشراء <b>مساويًا</b> لمبلغ شراء أصل واحد."
 
 #: erpnext/assets/doctype/asset_depreciation_schedule/deppreciation_schedule_controller.py:387
 #, python-brace-format
@@ -31856,7 +31856,7 @@ msgstr "لم يتم العثور على فواتير مستحقة لهذا ال�
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.py:669
 msgid "No POS Profile found. Please create a New POS Profile first"
-msgstr "لم يتم العثور على ملف تعريف نقطة بيع. يرجى إنشاء ملف تعريف نقطة بيع جديد أولاً"
+msgstr "لم يتم العثور على ملف تعريف نقطة بيع. يرجى إنشاء ملف تعريف نقطة بيع جديد أولًا"
 
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:1564
 #: erpnext/accounts/doctype/journal_entry/journal_entry.py:1624
@@ -32765,8 +32765,8 @@ msgid ""
 "Only CSV and Excel files can be used to for importing data. Please check the file "
 "format you are trying to upload"
 msgstr ""
-"يمكن استخدام ملفات CSV و Excel فقط لاستيراد البيانات. يرجى التحقق من تنسيق الملف الذي "
-"تحاول رفعه"
+"يمكن استخدام ملفات CSV و Excel فقط لاستيراد البيانات. يرجى التحقق من تنسيق الملف الذي"
+" تحاول رفعه"
 
 #. Label of the tax_on_excess_amount (Check) field in DocType 'Tax Withholding
 #. Category'
@@ -35410,7 +35410,7 @@ msgstr "حساب بوابة دفع"
 
 #: erpnext/accounts/utils.py:1438
 msgid "Payment Gateway Account not created, please create one manually."
-msgstr "لم يتم إنشاء حساب بوابة الدفع، يرجى إنشاء واحد يدوياً."
+msgstr "لم يتم إنشاء حساب بوابة الدفع، يرجى إنشاء واحد يدويًا."
 
 #. Label of the section_break_7 (Section Break) field in DocType 'Payment
 #. Request'
@@ -35608,7 +35608,7 @@ msgstr "تم إنشاء طلب الدفع بالفعل"
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.js:454
 msgid "Payment Request took too long to respond. Please try requesting for payment again."
-msgstr "استغرق طلب الدفع وقتًا طويلاً للرد. يرجى محاولة طلب الدفع مرة أخرى."
+msgstr "استغرق طلب الدفع وقتًا طويلًا للرد. يرجى محاولة طلب الدفع مرة أخرى."
 
 #: erpnext/accounts/doctype/payment_request/payment_request.py:546
 #, python-brace-format
@@ -36609,7 +36609,7 @@ msgstr "يرجى إضافة طريقة الدفع وتفاصيل الرصيد ا
 
 #: erpnext/manufacturing/doctype/bom/bom.js:24
 msgid "Please add Operations first."
-msgstr "يرجى إضافة العمليات أولاً."
+msgstr "يرجى إضافة العمليات أولًا."
 
 #: erpnext/buying/doctype/request_for_quotation/request_for_quotation.py:200
 msgid "Please add Request for Quotation to the sidebar in Portal Settings."
@@ -36662,7 +36662,7 @@ msgstr "يرجى إلغاء وتعديل قيد الدفع"
 
 #: erpnext/accounts/utils.py:1139
 msgid "Please cancel payment entry manually first"
-msgstr "يرجى إلغاء قيد الدفع يدويًا أولاً"
+msgstr "يرجى إلغاء قيد الدفع يدويًا أولًا"
 
 #: erpnext/accounts/doctype/gl_entry/gl_entry.py:326
 #: erpnext/stock/doctype/stock_ledger_entry/stock_ledger_entry.py:347
@@ -36882,7 +36882,7 @@ msgstr "يرجى إدخال الصنف أولا"
 
 #: erpnext/maintenance/doctype/maintenance_schedule/maintenance_schedule.py:224
 msgid "Please enter Maintenance Details first"
-msgstr "يرجى إدخال تفاصيل الصيانة أولاً"
+msgstr "يرجى إدخال تفاصيل الصيانة أولًا"
 
 #: erpnext/manufacturing/doctype/production_plan/production_plan.py:194
 #, python-brace-format
@@ -36949,7 +36949,7 @@ msgstr "يرجى إدخال تاريخ تسليم واحد على الأقل و�
 
 #: erpnext/accounts/doctype/cost_center/cost_center.js:114
 msgid "Please enter company name first"
-msgstr "يرجى إدخال اسم الشركة أولاً"
+msgstr "يرجى إدخال اسم الشركة أولًا"
 
 #: erpnext/controllers/accounts_controller.py:2955
 msgid "Please enter default currency in Company Master"
@@ -36961,7 +36961,7 @@ msgstr "يرجى إدخال الرسالة قبل الإرسال"
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.js:431
 msgid "Please enter mobile number first."
-msgstr "يرجى إدخال رقم الجوال أولاً."
+msgstr "يرجى إدخال رقم الجوال أولًا."
 
 #: erpnext/accounts/doctype/cost_center/cost_center.py:45
 msgid "Please enter parent cost center"
@@ -36990,7 +36990,7 @@ msgstr "يرجى إدخال تاريخ التسليم الأول"
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.py:804
 msgid "Please enter the phone number first"
-msgstr "يرجى إدخال رقم الهاتف أولاً"
+msgstr "يرجى إدخال رقم الهاتف أولًا"
 
 #: erpnext/controllers/buying_controller.py:1170
 #, python-brace-format
@@ -37009,7 +37009,7 @@ msgstr "يرجى إدخال {0}"
 #: erpnext/public/js/utils/party.js:322
 #, python-brace-format
 msgid "Please enter {0} first"
-msgstr "يرجى إدخال {0} أولاً"
+msgstr "يرجى إدخال {0} أولًا"
 
 #: erpnext/manufacturing/doctype/production_plan/production_plan.py:450
 msgid "Please fill the Material Requests table"
@@ -37021,7 +37021,7 @@ msgstr "يرجى ملء جدول أوامر البيع"
 
 #: erpnext/stock/doctype/shipment/shipment.js:277
 msgid "Please first set Full Name, Email and Phone for the user"
-msgstr "يرجى أولاً تعيين الاسم الكامل والبريد الإلكتروني والهاتف للمستخدم"
+msgstr "يرجى أولًا تعيين الاسم الكامل والبريد الإلكتروني والهاتف للمستخدم"
 
 #: erpnext/telephony/doctype/incoming_call_settings/incoming_call_settings.js:94
 #, python-brace-format
@@ -37177,7 +37177,7 @@ msgstr "يرجى تحديد صنف منتج نهائي لصنف الخدمة {0}
 
 #: erpnext/assets/doctype/asset/asset.js:744 erpnext/assets/doctype/asset/asset.js:759
 msgid "Please select Item Code first"
-msgstr "يرجى اختيار رمز الصنف أولاً"
+msgstr "يرجى اختيار رمز الصنف أولًا"
 
 #: erpnext/assets/doctype/asset_maintenance_log/asset_maintenance_log.py:55
 msgid "Please select Maintenance Status as Completed or remove Completion Date"
@@ -37232,7 +37232,7 @@ msgstr "يرجى تحديد حساب أصول المخزون"
 #: erpnext/stock/doctype/stock_entry/stock_entry.py:1605
 #, python-brace-format
 msgid "Please select Subcontracting Order instead of Purchase Order {0}"
-msgstr "يرجى تحديد أمر تعاقد من الباطن بدلاً من أمر الشراء {0}"
+msgstr "يرجى تحديد أمر تعاقد من الباطن بدلًا من أمر الشراء {0}"
 
 #: erpnext/controllers/accounts_controller.py:2804
 #, python-brace-format
@@ -37257,7 +37257,7 @@ msgstr "يرجى اختيار الشركة"
 #: erpnext/public/js/controllers/accounts.js:277
 #: erpnext/public/js/controllers/transaction.js:3258
 msgid "Please select a Company first."
-msgstr "يرجى تحديد شركة أولاً."
+msgstr "يرجى تحديد شركة أولًا."
 
 #: erpnext/selling/report/customer_wise_item_price/customer_wise_item_price.py:18
 msgid "Please select a Customer"
@@ -37281,7 +37281,7 @@ msgstr "يرجى تحديد مستودع"
 
 #: erpnext/manufacturing/doctype/job_card/job_card.py:1570
 msgid "Please select a Work Order first."
-msgstr "يرجى تحديد أمر عمل أولاً."
+msgstr "يرجى تحديد أمر عمل أولًا."
 
 #: erpnext/setup/doctype/holiday_list/holiday_list.py:89
 msgid "Please select a country"
@@ -37407,7 +37407,7 @@ msgstr "يرجى اختيار نوع البرنامج متعدد المستوي�
 
 #: erpnext/stock/doctype/item/item.js:323
 msgid "Please select the Warehouse first"
-msgstr "يرجى تحديد المستودع أولاً"
+msgstr "يرجى تحديد المستودع أولًا"
 
 #: erpnext/accounts/doctype/coupon_code/coupon_code.py:48
 msgid "Please select the customer."
@@ -37714,7 +37714,7 @@ msgstr "يرجى تعيين {0}"
 #: erpnext/public/js/queries.js:130
 #, python-brace-format
 msgid "Please set {0} first."
-msgstr "يرجى تعيين {0} أولاً."
+msgstr "يرجى تعيين {0} أولًا."
 
 #: erpnext/stock/doctype/batch/batch.py:214
 #, python-brace-format
@@ -37775,7 +37775,7 @@ msgstr "يرجى تحديد معرّف صف صالح للصف {0} في الجد�
 #: erpnext/public/js/queries.js:144
 #, python-brace-format
 msgid "Please specify a {0} first."
-msgstr "يرجى تحديد {0} أولاً."
+msgstr "يرجى تحديد {0} أولًا."
 
 #: erpnext/controllers/item_variant.py:46
 msgid "Please specify at least one attribute in the Attributes table"
@@ -38231,7 +38231,7 @@ msgstr "الخبرة العملية السابقة"
 
 #: erpnext/accounts/doctype/period_closing_voucher/period_closing_voucher.py:99
 msgid "Previous Year is not closed, please close it first"
-msgstr "السنة السابقة لم يتم إغلاقها، يرجى إغلاقها أولاً"
+msgstr "السنة السابقة لم يتم إغلاقها، يرجى إغلاقها أولًا"
 
 #. Option for the 'Price or Product Discount' (Select) field in DocType
 #. 'Pricing Rule'
@@ -40400,8 +40400,8 @@ msgid ""
 "Qty To Manufacture ({0}) cannot be a fraction for the UOM {2}. To allow this, disable"
 " '{1}' in the UOM {2}."
 msgstr ""
-"لا يمكن أن تكون الكمية المراد تصنيعها ({0}) كسرًا لوحدة القياس {2}. للسماح بذلك، عطّل "
-"'{1}' في وحدة القياس {2}."
+"لا يمكن أن تكون الكمية المراد تصنيعها ({0}) كسرًا لوحدة القياس {2}. للسماح بذلك، عطّل"
+" '{1}' في وحدة القياس {2}."
 
 #. Label of the qty_to_produce (Float) field in DocType 'Batch'
 #: erpnext/stock/doctype/batch/batch.json
@@ -42735,8 +42735,8 @@ msgid ""
 "BOM link, update cost and regenerate \"BOM Explosion Item\" table as per new BOM.\n"
 "It also updates latest price in all the BOMs."
 msgstr ""
-"استبدال قائمة مواد معيّنة في جميع قوائم المواد الأخرى التي تُستخدم فيها. سيستبدل رابط "
-"قائمة المواد القديمة، ويحدّث التكلفة، ويعيد إنشاء جدول «صنف قائمة المواد المفصّلة» "
+"استبدال قائمة مواد معيّنة في جميع قوائم المواد الأخرى التي تُستخدم فيها. سيستبدل رابط"
+" قائمة المواد القديمة، ويحدّث التكلفة، ويعيد إنشاء جدول «صنف قائمة المواد المفصّلة» "
 "وفقًا لقائمة المواد الجديدة.\n"
 "كما يحدّث أحدث سعر في جميع قوائم المواد."
 
@@ -44576,7 +44576,7 @@ msgstr "الصف #{0}: لا يمكن أن يكون تاريخ الإهلاك ا�
 #: erpnext/selling/doctype/sales_order/sales_order.py:668
 #, python-brace-format
 msgid "Row #{0}: Not allowed to change Supplier as Purchase Order already exists"
-msgstr "الصف #{0}: غير مسموح تغيير المورد لأن أمر الشراء موجود مسبقاً"
+msgstr "الصف #{0}: غير مسموح تغيير المورد لأن أمر الشراء موجود مسبقًا"
 
 #: erpnext/stock/doctype/stock_reservation_entry/stock_reservation_entry.py:1711
 #, python-brace-format
@@ -44594,8 +44594,8 @@ msgid ""
 "Row #{0}: Operation {1} is not completed for {2} qty of finished goods in Work Order "
 "{3}. Please update operation status via Job Card {4}."
 msgstr ""
-"الصف #{0}: العملية {1} لم تكتمل لكمية {2} من المنتجات النهائية في أمر العمل {3}. يرجى "
-"تحديث حالة العملية عبر بطاقة العمل {4}."
+"الصف #{0}: العملية {1} لم تكتمل لكمية {2} من المنتجات النهائية في أمر العمل {3}. يرجى"
+" تحديث حالة العملية عبر بطاقة العمل {4}."
 
 #: erpnext/manufacturing/doctype/production_plan/production_plan.py:1052
 #, python-brace-format
@@ -44752,7 +44752,7 @@ msgid ""
 "\t\t\t\t\tthis validation."
 msgstr ""
 "الصف #{0}: سعر البيع للصنف {1} أقل من {2}.\n"
-"\t\t\t\t\tيجب ألا يقل سعر البيع {3} عن {4}.<br><br>بدلاً من ذلك،\n"
+"\t\t\t\t\tيجب ألا يقل سعر البيع {3} عن {4}.<br><br>بدلًا من ذلك،\n"
 "\t\t\t\t\tيمكنك تعطيل '{5}' في {6} لتجاوز\n"
 "\t\t\t\t\tهذا التحقق."
 
@@ -44816,8 +44816,8 @@ msgid ""
 "Row #{0}: Source, Target Warehouse and Inventory Dimensions cannot be the exact same "
 "for Material Transfer"
 msgstr ""
-"الصف #{0}: لا يمكن أن يتطابق المستودع المصدر والمستودع الهدف وأبعاد المخزون تمامًا في "
-"نقل المواد"
+"الصف #{0}: لا يمكن أن يتطابق المستودع المصدر والمستودع الهدف وأبعاد المخزون تمامًا في"
+" نقل المواد"
 
 #: erpnext/manufacturing/doctype/workstation/workstation.py:105
 #, python-brace-format
@@ -45047,8 +45047,8 @@ msgid ""
 "Row #{}: Serial No {} cannot be returned since it was not transacted in original "
 "invoice {}"
 msgstr ""
-"الصف #{}: لا يمكن إرجاع الرقم التسلسلي {} لأنه لم يتم التعامل معه في الفاتورة الأصلية "
-"{}"
+"الصف #{}: لا يمكن إرجاع الرقم التسلسلي {} لأنه لم يتم التعامل معه في الفاتورة الأصلية"
+" {}"
 
 #: erpnext/accounts/doctype/pos_invoice_merge_log/pos_invoice_merge_log.py:103
 #, python-brace-format
@@ -45942,7 +45942,7 @@ msgstr "لم يتم إنشاء فاتورة المبيعات بواسطة الم
 
 #: erpnext/accounts/doctype/pos_invoice/pos_invoice.py:468
 msgid "Sales Invoice mode is activated in POS. Please create Sales Invoice instead."
-msgstr "تم تفعيل وضع فاتورة المبيعات في نقاط البيع. يرجى إنشاء فاتورة مبيعات بدلاً من ذلك."
+msgstr "تم تفعيل وضع فاتورة المبيعات في نقاط البيع. يرجى إنشاء فاتورة مبيعات بدلًا من ذلك."
 
 #: erpnext/stock/doctype/delivery_note/delivery_note.py:630
 #, python-brace-format
@@ -47140,7 +47140,7 @@ msgstr "حدد الشركة التي ينتمي إليها هذا الموظف."
 
 #: erpnext/buying/doctype/supplier/supplier.js:180
 msgid "Select a Customer"
-msgstr "حدد زبوناً"
+msgstr "حدد زبونًا"
 
 #: erpnext/support/doctype/service_level_agreement/service_level_agreement.py:115
 msgid "Select a Default Priority."
@@ -50603,7 +50603,7 @@ msgstr "سبب التوقف"
 
 #: erpnext/manufacturing/doctype/work_order/work_order.py:1074
 msgid "Stopped Work Order cannot be cancelled, Unstop it first to cancel"
-msgstr "لا يمكن إلغاء أمر العمل المتوقف، ألغِ إيقافه أولاً لإلغائه"
+msgstr "لا يمكن إلغاء أمر العمل المتوقف، ألغِ إيقافه أولًا لإلغائه"
 
 #: erpnext/setup/doctype/company/company.py:382
 #: erpnext/setup/setup_wizard/operations/defaults_setup.py:33
@@ -50821,7 +50821,7 @@ msgstr "تسليم التعاقد من الباطن"
 #: erpnext/selling/doctype/sales_order/sales_order_dashboard.py:33
 #: erpnext/selling/doctype/selling_settings/selling_settings.json
 msgid "Subcontracting Inward"
-msgstr "التعاقد من الباطن داخلياً"
+msgstr "التعاقد من الباطن داخليًا"
 
 #. Label of the subcontracting_inward_order (Link) field in DocType 'Work
 #. Order'
@@ -51230,8 +51230,8 @@ msgid ""
 "Successfully updated {0} record out of {1}. Click on Export Errored Rows, fix the "
 "errors and import again."
 msgstr ""
-"تم تحديث {0} سجل من أصل {1} بنجاح. انقر على تصدير الصفوف التي بها أخطاء، أصلح الأخطاء "
-"ثم استورد مرة أخرى."
+"تم تحديث {0} سجل من أصل {1} بنجاح. انقر على تصدير الصفوف التي بها أخطاء، أصلح الأخطاء"
+" ثم استورد مرة أخرى."
 
 #: erpnext/accounts/doctype/bank_statement_import/bank_statement_import.js:162
 #, python-brace-format
@@ -51244,8 +51244,8 @@ msgid ""
 "Successfully updated {0} records out of {1}. Click on Export Errored Rows, fix the "
 "errors and import again."
 msgstr ""
-"تم تحديث {0} سجل من أصل {1} بنجاح. انقر على تصدير الصفوف التي بها أخطاء، أصلح الأخطاء "
-"ثم استورد مرة أخرى."
+"تم تحديث {0} سجل من أصل {1} بنجاح. انقر على تصدير الصفوف التي بها أخطاء، أصلح الأخطاء"
+" ثم استورد مرة أخرى."
 
 #: erpnext/accounts/doctype/bank_statement_import/bank_statement_import.js:161
 #, python-brace-format
@@ -53130,7 +53130,7 @@ msgid ""
 "Transaction' should be 'Outward' instead of 'Inward' in Serial and Batch Bundle {0}"
 msgstr ""
 "حزمة الرقم التسلسلي والدفعة {0} غير صالحة لهذه المعاملة. يجب أن يكون 'نوع المعاملة' "
-"'صادر' بدلاً من 'وارد' في حزمة الرقم التسلسلي والدفعة {0}"
+"'صادر' بدلًا من 'وارد' في حزمة الرقم التسلسلي والدفعة {0}"
 
 #: erpnext/manufacturing/doctype/manufacturing_settings/manufacturing_settings.js:17
 msgid ""
@@ -53144,7 +53144,7 @@ msgstr ""
 "يُعرف قيد المخزون من نوع \"التصنيع\" بالصرف التلقائي. واستهلاك المواد الخام لتصنيع "
 "المنتجات النهائية يُعرف بالصرف التلقائي للمواد.<br><br> عند إنشاء قيد التصنيع، تُصرف "
 "أصناف المواد الخام تلقائيًا استنادًا إلى قائمة مواد صنف الإنتاج. وإذا أردت صرفها "
-"استنادًا إلى قيد نقل المواد المسجل مقابل أمر العمل بدلاً من ذلك، فيمكنك تعيين ذلك في "
+"استنادًا إلى قيد نقل المواد المسجل مقابل أمر العمل بدلًا من ذلك، فيمكنك تعيين ذلك في "
 "هذا الحقل."
 
 #. Description of the 'Closing Account Head' (Link) field in DocType 'Period
@@ -53385,8 +53385,8 @@ msgid ""
 "ordered. For example, if you have ordered 100 units, and your Allowance is 10%, then "
 "you are allowed to receive 110 units."
 msgstr ""
-"النسبة المئوية المسموح لك باستلامها أو تسليمها بما يتجاوز الكمية المطلوبة. مثلًا، إذا "
-"طلبت 100 وحدة وكان هامش السماح 10%، فيُسمح لك باستلام 110 وحدات."
+"النسبة المئوية المسموح لك باستلامها أو تسليمها بما يتجاوز الكمية المطلوبة. مثلًا، إذا"
+" طلبت 100 وحدة وكان هامش السماح 10%، فيُسمح لك باستلام 110 وحدات."
 
 #. Description of the 'Over Transfer Allowance' (Float) field in DocType 'Stock
 #. Settings'
@@ -53396,8 +53396,8 @@ msgid ""
 "example, if you have ordered 100 units, and your Allowance is 10%, then you are "
 "allowed transfer 110 units."
 msgstr ""
-"النسبة المئوية المسموح لك بنقلها بما يتجاوز الكمية المطلوبة. مثلًا، إذا طلبت 100 وحدة "
-"وكان هامش السماح 10%، فيُسمح لك بنقل 110 وحدات."
+"النسبة المئوية المسموح لك بنقلها بما يتجاوز الكمية المطلوبة. مثلًا، إذا طلبت 100 وحدة"
+" وكان هامش السماح 10%، فيُسمح لك بنقل 110 وحدات."
 
 #: erpnext/public/js/utils.js:876
 msgid ""
@@ -53638,10 +53638,10 @@ msgid ""
 "href='https://docs.frappe.io/erpnext/user/manual/en/calculation-of-valuation-rate-in-"
 "fifo-and-moving-average' target='_blank'>Item Valuation, FIFO and Moving Average.</a>"
 msgstr ""
-"يوجد خياران للحفاظ على تقييم المخزون: الوارد أولاً صادر أولاً (FIFO) والمتوسط "
+"يوجد خياران للحفاظ على تقييم المخزون: الوارد أولًا صادر أولًا (FIFO) والمتوسط "
 "المتحرك. لفهم هذا الموضوع بالتفصيل يرجى زيارة <a "
 "href='https://docs.frappe.io/erpnext/user/manual/en/calculation-of-valuation-rate-in-"
-"fifo-and-moving-average' target='_blank'>تقييم الصنف، الوارد أولاً صادر أولاً "
+"fifo-and-moving-average' target='_blank'>تقييم الصنف، الوارد أولًا صادر أولًا "
 "والمتوسط المتحرك.</a>"
 
 #: erpnext/stock/report/item_variant_details/item_variant_details.py:25
@@ -57115,8 +57115,8 @@ msgid ""
 "Valid From must be after {0} as last GL Entry against the cost center {1} posted on "
 "this date"
 msgstr ""
-"يجب أن يكون تاريخ «صالح من» بعد {0} لأن آخر قيد دفتر أستاذ عام مقابل مركز التكلفة {1} "
-"رُحّل في هذا التاريخ"
+"يجب أن يكون تاريخ «صالح من» بعد {0} لأن آخر قيد دفتر أستاذ عام مقابل مركز التكلفة {1}"
+" رُحّل في هذا التاريخ"
 
 #. Label of the valid_till (Date) field in DocType 'Supplier Quotation'
 #. Label of the valid_till (Date) field in DocType 'Quotation'
@@ -58231,7 +58231,7 @@ msgstr "تحذير: كمية المواد المطلوبة أقل من الحد 
 #: erpnext/selling/doctype/sales_order/sales_order.py:345
 #, python-brace-format
 msgid "Warning: Sales Order {0} already exists against Customer's Purchase Order {1}"
-msgstr "تحذير: أمر البيع {0} موجود مسبقاً مقابل أمر شراء الزبون {1}"
+msgstr "تحذير: أمر البيع {0} موجود مسبقًا مقابل أمر شراء الزبون {1}"
 
 #: erpnext/accounts/doctype/financial_report_template/financial_report_validation.py:74
 msgid "Warnings"
@@ -58495,7 +58495,7 @@ msgid ""
 "transaction date rather than inheriting it from Purchase Order. Only applies for "
 "Purchase Invoice."
 msgstr ""
-"أثناء إنشاء فاتورة شراء من أمر شراء، استخدم سعر الصرف في تاريخ معاملة الفاتورة بدلاً "
+"أثناء إنشاء فاتورة شراء من أمر شراء، استخدم سعر الصرف في تاريخ معاملة الفاتورة بدلًا "
 "من وراثته من أمر الشراء. ينطبق فقط على فاتورة الشراء."
 
 #: erpnext/setup/setup_wizard/operations/install_fixtures.py:286
@@ -59130,8 +59130,8 @@ msgid ""
 "existing Serial No to be Manufactured/Received again' in the {3}"
 msgstr ""
 "لا يمكنك معالجة الرقم التسلسلي {0} لأنه تم استخدامه بالفعل في SABB {1}. {2} إذا كنت "
-"ترغب في إدخال نفس الرقم التسلسلي عدة مرات، ففعّل 'السماح بتصنيع/استلام الرقم التسلسلي "
-"الموجود مرة أخرى' في {3}"
+"ترغب في إدخال نفس الرقم التسلسلي عدة مرات، ففعّل 'السماح بتصنيع/استلام الرقم التسلسلي"
+" الموجود مرة أخرى' في {3}"
 
 #: erpnext/accounts/doctype/loyalty_program/loyalty_program.py:192
 msgid "You can't redeem Loyalty Points having more value than the Total Amount."
@@ -59714,7 +59714,7 @@ msgstr "تمت تسوية {0} معاملة (معاملات)"
 #: erpnext/accounts/doctype/payment_ledger_entry/payment_ledger_entry.py:60
 #, python-brace-format
 msgid "{0} account is not of company {1}"
-msgstr "الحساب {0} ليس تابعاً للشركة {1}"
+msgstr "الحساب {0} ليس تابعًا للشركة {1}"
 
 #: erpnext/accounts/doctype/payment_ledger_entry/payment_ledger_entry.py:63
 #, python-brace-format
@@ -60119,8 +60119,8 @@ msgid ""
 "{0} {1} has already been partly paid. Please use the 'Get Outstanding Invoice' or the"
 " 'Get Outstanding Orders' button to get the latest outstanding amounts."
 msgstr ""
-"تم دفع {0} {1} جزئيًا بالفعل. يرجى استخدام زر «جلب الفواتير المستحقة» أو «جلب الطلبات "
-"المستحقة» للحصول على أحدث المبالغ المستحقة."
+"تم دفع {0} {1} جزئيًا بالفعل. يرجى استخدام زر «جلب الفواتير المستحقة» أو «جلب الطلبات"
+" المستحقة» للحصول على أحدث المبالغ المستحقة."
 
 #: erpnext/buying/doctype/purchase_order/purchase_order.py:431
 #: erpnext/selling/doctype/sales_order/sales_order.py:596
@@ -61149,8 +61149,8 @@ msgid ""
 "Cannot change Item {0} from serialized to non-serialized because a Serial and Batch "
 "Bundle exists for it. Please delete or cancel the Serial and Batch Bundle first."
 msgstr ""
-"لا يمكن تغيير الصنف {0} من تسلسلي إلى غير تسلسلي لوجود حزمة رقم تسلسلي ودفعة له. يرجى "
-"حذف حزمة الرقم التسلسلي والدفعة أو إلغاؤها أولًا."
+"لا يمكن تغيير الصنف {0} من تسلسلي إلى غير تسلسلي لوجود حزمة رقم تسلسلي ودفعة له. يرجى"
+" حذف حزمة الرقم التسلسلي والدفعة أو إلغاؤها أولًا."
 
 #, python-brace-format
 msgid ""
@@ -61202,7 +61202,7 @@ msgstr ""
 
 #, python-brace-format
 msgid "Cannot update rate as item {0} is already ordered or purchased against this quotation"
-msgstr "لا يمكن تحديث السعر لأن الصنف {0} تم طلبه أو شراؤه مسبقاً مقابل عرض السعر هذا"
+msgstr "لا يمكن تحديث السعر لأن الصنف {0} تم طلبه أو شراؤه مسبقًا مقابل عرض السعر هذا"
 
 msgid ""
 "Changing the account in any transaction of the DocTypes listed below will trigger a "
@@ -61232,7 +61232,7 @@ msgid ""
 msgstr "تصنيف نوع السوق الذي ينتمي إليه هذا الزبون، ويُستخدم في تحليل المبيعات والاستهداف."
 
 msgid "Clear Last Scanned Warehouse"
-msgstr "مسح آخر مستودع تم مسحه ضوئياً"
+msgstr "مسح آخر مستودع تم مسحه ضوئيًا"
 
 msgid "Clearance date updated"
 msgstr "تم تحديث تاريخ المقاصة"
@@ -61244,7 +61244,7 @@ msgid "Click to pay in full."
 msgstr "اضغط للدفع بالكامل."
 
 msgid "Click to set the closing balance as per statement"
-msgstr "اضغط لتعيين الرصيد الختامي وفقاً لكشف الحساب"
+msgstr "اضغط لتعيين الرصيد الختامي وفقًا لكشف الحساب"
 
 msgid "Click to set this as the header row."
 msgstr "اضغط لتعيين هذا كصف الترويسة."
@@ -61255,13 +61255,13 @@ msgid "Closing Balance as of {}"
 msgstr "الرصيد الختامي كما في {}"
 
 msgid "Closing Balance as per statement"
-msgstr "الرصيد الختامي وفقاً لكشف الحساب"
+msgstr "الرصيد الختامي وفقًا لكشف الحساب"
 
 msgid "Closing Balance as per system"
-msgstr "الرصيد الختامي وفقاً للنظام"
+msgstr "الرصيد الختامي وفقًا للنظام"
 
 msgid "Closing balance as per system"
-msgstr "الرصيد الختامي وفقاً للنظام"
+msgstr "الرصيد الختامي وفقًا للنظام"
 
 msgid "Closing balance deleted."
 msgstr "تم حذف الرصيد الختامي."
@@ -61295,7 +61295,7 @@ msgid "Company is required"
 msgstr "الشركة مطلوبة"
 
 msgid "Company or Personal Email is mandatory when 'Create User Automatically' is enabled"
-msgstr "البريد الإلكتروني للشركة أو الشخصي إلزامي عند تفعيل 'إنشاء المستخدم تلقائياً'"
+msgstr "البريد الإلكتروني للشركة أو الشخصي إلزامي عند تفعيل 'إنشاء المستخدم تلقائيًا'"
 
 #, python-brace-format
 msgid "Company {0} is not in South Africa."
@@ -61349,7 +61349,7 @@ msgstr "يتحكم في كيفية استهلاك المواد الخام أثن
 msgid ""
 "Controls which tax template is auto-applied when this customer is selected on a "
 "transaction."
-msgstr "يحدد قالب الضريبة الذي يُطبَّق تلقائياً عند اختيار هذا الزبون في المعاملة."
+msgstr "يحدد قالب الضريبة الذي يُطبَّق تلقائيًا عند اختيار هذا الزبون في المعاملة."
 
 msgid "Convert Item description to clean HTML in transactions"
 msgstr "تحويل وصف الصنف إلى HTML نظيف في المعاملات"
@@ -61388,7 +61388,7 @@ msgid ""
 "Could not detect any tables in this PDF. It may be a scanned or image-based "
 "statement, which is not supported (no OCR)."
 msgstr ""
-"تعذّر اكتشاف أي جداول في ملف PDF هذا. قد يكون كشف حساب ممسوحاً ضوئياً أو قائماً على "
+"تعذّر اكتشاف أي جداول في ملف PDF هذا. قد يكون كشف حساب ممسوحًا ضوئيًا أو قائمًا على "
 "صورة، وهو غير مدعوم (لا يوجد تعرّف ضوئي على الحروف)."
 
 msgid "Could not re-extract the table."
@@ -61492,7 +61492,7 @@ msgid "Create Transfer Entry"
 msgstr "إنشاء قيد تحويل"
 
 msgid "Create User Automatically"
-msgstr "إنشاء المستخدم تلقائياً"
+msgstr "إنشاء المستخدم تلقائيًا"
 
 msgid "Create Warehouses"
 msgstr "إنشاء مستودعات"
@@ -61507,7 +61507,7 @@ msgid "Create a new entry based on the rule"
 msgstr "إنشاء قيد جديد بناءً على القاعدة"
 
 msgid "Create a new rule to automatically classify transactions."
-msgstr "إنشاء قاعدة جديدة لتصنيف المعاملات تلقائياً."
+msgstr "إنشاء قاعدة جديدة لتصنيف المعاملات تلقائيًا."
 
 msgid "Create delivery note"
 msgstr "إنشاء إشعار تسليم"
@@ -61527,10 +61527,10 @@ msgid ""
 msgstr "ينشئ حساب مستخدم لهذا الموظف باستخدام البريد المفضّل أو بريد الشركة أو البريد الشخصي."
 
 msgid "Creates a single grouped asset instead of individual assets when purchased in bulk."
-msgstr "ينشئ أصلاً مجمّعاً واحداً بدلاً من أصول منفردة عند الشراء بكميات كبيرة."
+msgstr "ينشئ أصلًا مجمّعًا واحدًا بدلًا من أصول منفردة عند الشراء بكميات كبيرة."
 
 msgid "Creates an Item Price automatically when the item is saved"
-msgstr "ينشئ سعر صنف تلقائياً عند حفظ الصنف"
+msgstr "ينشئ سعر صنف تلقائيًا عند حفظ الصنف"
 
 msgid "Creating Return of Components ..."
 msgstr "جارٍ إنشاء إرجاع المكوّنات..."
@@ -61545,7 +61545,7 @@ msgid "Credits"
 msgstr "الأرصدة الدائنة"
 
 msgid "Current tier based on accumulated points. Updated automatically on each invoice."
-msgstr "الفئة الحالية بناءً على النقاط المتراكمة. تُحدَّث تلقائياً عند كل فاتورة."
+msgstr "الفئة الحالية بناءً على النقاط المتراكمة. تُحدَّث تلقائيًا عند كل فاتورة."
 
 msgid "Custom Remark"
 msgstr "ملاحظة مخصصة"
@@ -61577,7 +61577,7 @@ msgid ""
 "Defines when payment is due (e.g. Net 30, 50% advance). Applied automatically on "
 "invoices for this customer."
 msgstr ""
-"يحدد موعد استحقاق الدفع (مثل صافي 30، 50% مقدماً). يُطبَّق تلقائياً على فواتير هذا "
+"يحدد موعد استحقاق الدفع (مثل صافي 30، 50% مقدمًا). يُطبَّق تلقائيًا على فواتير هذا "
 "الزبون."
 
 msgid "Delete Accounting and Stock Ledger entries on deletion of transaction"
@@ -61707,10 +61707,10 @@ msgid ""
 "region automatically."
 msgstr ""
 "اسحب المربع لتحريكه، أو اسحب إحدى الزوايا لتغيير الحجم. تتم إعادة قراءة الجدول من "
-"المنطقة الجديدة تلقائياً."
+"المنطقة الجديدة تلقائيًا."
 
 msgid "Drop a file here, or click to select a file"
-msgstr "أفلت ملفاً هنا، أو اضغط لاختيار ملف"
+msgstr "أفلت ملفًا هنا، أو اضغط لاختيار ملف"
 
 msgid "Drop some files here, or click to select files"
 msgstr "أفلت بعض الملفات هنا، أو اضغط لاختيار ملفات"
@@ -61819,10 +61819,10 @@ msgstr ""
 "باستخدام قائمة المواد الافتراضية."
 
 msgid "Enable if this item is a company asset like machinery or furniture."
-msgstr "فعّله إذا كان هذا الصنف أصلاً من أصول الشركة مثل الآلات أو الأثاث."
+msgstr "فعّله إذا كان هذا الصنف أصلًا من أصول الشركة مثل الآلات أو الأثاث."
 
 msgid "Enable if this item is provided by a customer and received via Stock Entry."
-msgstr "فعّله إذا كان هذا الصنف مقدَّماً من الزبون ومستلماً عبر قيد المخزون."
+msgstr "فعّله إذا كان هذا الصنف مقدَّمًا من الزبون ومستلمًا عبر قيد المخزون."
 
 msgid "Enable party name/description fuzzy matching"
 msgstr "تفعيل المطابقة التقريبية لاسم/وصف الطرف"
@@ -61854,10 +61854,10 @@ msgstr "فعّل هذا الخيار لمنع المعاملات التي يقل
 msgid ""
 "Enable to make this supplier selectable as a transporter on Delivery Notes and Stock "
 "Entries"
-msgstr "فعّله لجعل هذا المورّد قابلاً للاختيار كناقل في إشعارات التسليم وقيود المخزون"
+msgstr "فعّله لجعل هذا المورّد قابلًا للاختيار كناقل في إشعارات التسليم وقيود المخزون"
 
 msgid "Enable to reserve a small sample from each batch for any analysis arising ahead"
-msgstr "فعّله لحجز عينة صغيرة من كل دفعة لأي تحليل قد يلزم لاحقاً"
+msgstr "فعّله لحجز عينة صغيرة من كل دفعة لأي تحليل قد يلزم لاحقًا"
 
 msgid ""
 "Enabling this will do the following:\n"
@@ -61873,7 +61873,7 @@ msgid ""
 msgstr ""
 "سيؤدي تفعيل هذا الخيار إلى ما يلي:\n"
 "<ul style=\"padding-left:16px\">\n"
-"<li>جعل عمود السعر في جميع جداول الأصناف المعبأة/المجمّعة قابلاً للتعديل.</li>\n"
+"<li>جعل عمود السعر في جميع جداول الأصناف المعبأة/المجمّعة قابلًا للتعديل.</li>\n"
 "<li>احتساب أسعار جميع <a href=\"/desk/product-bundle\" rel=\"noopener "
 "noreferrer\">حزم المنتجات</a> في جدول الأصناف، بناءً على أسعار أصنافها الفرعية "
 "المحددة في جدول الأصناف المعبأة/المجمّعة. </li>\n"
@@ -61921,7 +61921,7 @@ msgid ""
 "Expense for this item will be recognized over a period of months. Eg: prepaid "
 "insurance or annual software license"
 msgstr ""
-"سيتم الاعتراف بمصروف هذا الصنف على مدى عدة أشهر. مثال: التأمين المدفوع مقدماً أو "
+"سيتم الاعتراف بمصروف هذا الصنف على مدى عدة أشهر. مثال: التأمين المدفوع مقدمًا أو "
 "ترخيص برمجي سنوي"
 
 msgid "FG Items to Make"
@@ -61968,7 +61968,7 @@ msgid "Fetch valuation rate for internal Transaction"
 msgstr "جلب سعر التقييم للمعاملة الداخلية"
 
 msgid "Fetched automatically on sales orders and invoices for this customer."
-msgstr "يُجلب تلقائياً في أوامر البيع والفواتير الخاصة بهذا الزبون."
+msgstr "يُجلب تلقائيًا في أوامر البيع والفواتير الخاصة بهذا الزبون."
 
 msgid "Fieldname Conflict"
 msgstr "تعارض في اسم الحقل"
@@ -62004,7 +62004,7 @@ msgid ""
 " ads or summaries). Password-protected PDFs are supported - the password is saved on "
 "the bank account and reused."
 msgstr ""
-"بالنسبة لكشوف الحساب بصيغة PDF، نكتشف الجداول تلقائياً في كل صفحة. يمكنك بعد ذلك "
+"بالنسبة لكشوف الحساب بصيغة PDF، نكتشف الجداول تلقائيًا في كل صفحة. يمكنك بعد ذلك "
 "تأكيد كل جدول مكتشف، ومطابقة أعمدته، واستبعاد أي شيء ليس معاملات (مثل الإعلانات أو "
 "الملخصات). ملفات PDF المحمية بكلمة مرور مدعومة - وتُحفظ كلمة المرور على الحساب "
 "المصرفي ويُعاد استخدامها."
@@ -62074,7 +62074,7 @@ msgid ""
 "accounting activity without disabling the supplier."
 msgstr ""
 "المورّدون المجمَّدون تُمنع قيود دفتر الأستاذ الخاصة بهم حتى يُلغى التجميد. استخدم هذا"
-" لتعليق النشاط المحاسبي مؤقتاً دون تعطيل المورّد."
+" لتعليق النشاط المحاسبي مؤقتًا دون تعطيل المورّد."
 
 msgid "GL Account"
 msgstr "حساب دفتر الأستاذ العام"
@@ -62174,14 +62174,14 @@ msgid ""
 "If checked, updates inventory; stock and accounting entries are created together. "
 "Leave unchecked if a Delivery Note is created separately."
 msgstr ""
-"عند التحديد، يُحدَّث المخزون؛ وتُنشأ قيود المخزون والمحاسبة معاً. اتركه غير محدد إذا "
+"عند التحديد، يُحدَّث المخزون؛ وتُنشأ قيود المخزون والمحاسبة معًا. اتركه غير محدد إذا "
 "كان إشعار التسليم يُنشأ بشكل منفصل."
 
 msgid ""
 "If checked, updates inventory; stock and accounting entries are created together. "
 "Leave unchecked if a Purchase Receipt is created separately."
 msgstr ""
-"عند التحديد، يُحدَّث المخزون؛ وتُنشأ قيود المخزون والمحاسبة معاً. اتركه غير محدد إذا "
+"عند التحديد، يُحدَّث المخزون؛ وتُنشأ قيود المخزون والمحاسبة معًا. اتركه غير محدد إذا "
 "كان إشعار استلام المشتريات يُنشأ بشكل منفصل."
 
 msgid ""
@@ -62189,8 +62189,8 @@ msgid ""
 "with incorrect valuation in the current financial year and auto-creates Item & "
 "Warehouse based reposts to fix them."
 msgstr ""
-"عند التفعيل، يفحص مجدول أسبوعي تباين دفتر أستاذ المخزون بحثاً عن الأصناف/المستودعات "
-"ذات التقييم غير الصحيح في السنة المالية الحالية، وينشئ تلقائياً عمليات إعادة ترحيل "
+"عند التفعيل، يفحص مجدول أسبوعي تباين دفتر أستاذ المخزون بحثًا عن الأصناف/المستودعات "
+"ذات التقييم غير الصحيح في السنة المالية الحالية، وينشئ تلقائيًا عمليات إعادة ترحيل "
 "على مستوى الصنف والمستودع لتصحيحها."
 
 msgid "If enabled, rule matching algorithm will run every hour"
@@ -62205,8 +62205,8 @@ msgid ""
 "If enabled, the Secondary Items generated against a Finished Good will also be added "
 "in the Stock Entry when delivering that Finished Good."
 msgstr ""
-"عند التفعيل، ستُضاف الأصناف الثانوية المتولّدة مقابل منتج نهائي إلى قيد المخزون أيضاً "
-"عند تسليم ذلك المنتج النهائي."
+"عند التفعيل، ستُضاف الأصناف الثانوية المتولّدة مقابل منتج نهائي إلى قيد المخزون أيضًا"
+" عند تسليم ذلك المنتج النهائي."
 
 msgid ""
 "If enabled, the item rate won't adjust to the valuation rate during internal "
@@ -62232,7 +62232,7 @@ msgid ""
 "the 'Allow negative stock for Batch' setting in Stock Settings. This may lead to "
 "incorrect valuation rates, so it is recommended to avoid using this option."
 msgstr ""
-"عند التفعيل، سيسمح النظام بقيود مخزون سالبة لهذه الدفعة، متجاوزاً إعداد 'السماح "
+"عند التفعيل، سيسمح النظام بقيود مخزون سالبة لهذه الدفعة، متجاوزًا إعداد 'السماح "
 "بالمخزون السالب للدفعة' في إعدادات المخزون. قد يؤدي ذلك إلى أسعار تقييم غير صحيحة، "
 "لذا يُنصح بتجنب استخدام هذا الخيار."
 
@@ -62240,7 +62240,7 @@ msgid ""
 "If enabled, users must enter Serial No. / Batch data manually instead of using the "
 "selector dialog."
 msgstr ""
-"عند التفعيل، يجب على المستخدمين إدخال بيانات الرقم التسلسلي/الدفعة يدوياً بدلاً من "
+"عند التفعيل، يجب على المستخدمين إدخال بيانات الرقم التسلسلي/الدفعة يدويًا بدلًا من "
 "استخدام نافذة المحدّد."
 
 msgid ""
@@ -62251,10 +62251,10 @@ msgstr ""
 "قائمة الأسعار الافتراضية."
 
 msgid "If party does not exist, create it using the Customer Name field."
-msgstr "إذا لم يكن الطرف موجوداً، فأنشئه باستخدام حقل اسم الزبون."
+msgstr "إذا لم يكن الطرف موجودًا، فأنشئه باستخدام حقل اسم الزبون."
 
 msgid "If party does not exist, create it using the Supplier Name field."
-msgstr "إذا لم يكن الطرف موجوداً، فأنشئه باستخدام حقل اسم المورّد."
+msgstr "إذا لم يكن الطرف موجودًا، فأنشئه باستخدام حقل اسم المورّد."
 
 msgid "If rule matches, then:"
 msgstr "إذا طابقت القاعدة، عندئذٍ:"
@@ -62263,7 +62263,7 @@ msgid ""
 "If set, accounting entries for this customer will post to these accounts instead of "
 "the company default."
 msgstr ""
-"عند التعيين، ستُرحَّل القيود المحاسبية لهذا الزبون إلى هذه الحسابات بدلاً من الحسابات"
+"عند التعيين، ستُرحَّل القيود المحاسبية لهذا الزبون إلى هذه الحسابات بدلًا من الحسابات"
 " الافتراضية للشركة."
 
 #, python-brace-format
@@ -62274,7 +62274,7 @@ msgid ""
 "If your bank statement shows a different closing balance, it is because all "
 "transactions have not reconciled yet."
 msgstr ""
-"إذا كان كشف حسابك المصرفي يُظهر رصيداً ختامياً مختلفاً، فذلك لأن جميع المعاملات لم "
+"إذا كان كشف حسابك المصرفي يُظهر رصيدًا ختاميًا مختلفًا، فذلك لأن جميع المعاملات لم "
 "تُسوَّ بعد."
 
 msgid "Ignore Account closing balance"
@@ -62329,8 +62329,8 @@ msgid ""
 "Income from this item will be recognized over a period of months instead of all at "
 "once. Eg: annual subscription paid upfront."
 msgstr ""
-"سيتم الاعتراف بإيراد هذا الصنف على مدى عدة أشهر بدلاً من مرة واحدة. مثال: اشتراك سنوي"
-" مدفوع مقدماً."
+"سيتم الاعتراف بإيراد هذا الصنف على مدى عدة أشهر بدلًا من مرة واحدة. مثال: اشتراك سنوي"
+" مدفوع مقدمًا."
 
 msgid "Incorrect Account"
 msgstr "حساب غير صحيح"
@@ -62346,7 +62346,7 @@ msgid "Incorrectly Cleared Entries"
 msgstr "قيود تمت مقاصتها بشكل غير صحيح"
 
 msgid "Incorrectly cleared entries as per the report."
-msgstr "القيود التي تمت مقاصتها بشكل غير صحيح وفقاً للتقرير."
+msgstr "القيود التي تمت مقاصتها بشكل غير صحيح وفقًا للتقرير."
 
 msgid "Internal Supplier Details"
 msgstr "تفاصيل المورّد الداخلي"
@@ -62493,7 +62493,7 @@ msgstr ""
 
 #, python-brace-format
 msgid "Item {0} is not a template item."
-msgstr "الصنف {0} ليس صنفاً قالبياً."
+msgstr "الصنف {0} ليس صنفًا قالبيًا."
 
 msgid "Item-wise sales Register"
 msgstr "سجل المبيعات حسب الصنف"
@@ -62526,7 +62526,7 @@ msgid ""
 "Leave blank to use the password already saved for this bank account (if any). It is "
 "stored encrypted and reused for future statements."
 msgstr ""
-"اتركه فارغاً لاستخدام كلمة المرور المحفوظة مسبقاً لهذا الحساب المصرفي (إن وُجدت). "
+"اتركه فارغًا لاستخدام كلمة المرور المحفوظة مسبقًا لهذا الحساب المصرفي (إن وُجدت). "
 "تُخزَّن مشفَّرة ويُعاد استخدامها لكشوف الحساب المستقبلية."
 
 msgid "Ledgers Posted"
@@ -62536,7 +62536,7 @@ msgid ""
 "Loyalty scheme this customer earns points under. Auto-assigned if a matching program "
 "exists."
 msgstr ""
-"برنامج الولاء الذي يكسب هذا الزبون النقاط بموجبه. يُخصَّص تلقائياً إن وُجد برنامج "
+"برنامج الولاء الذي يكسب هذا الزبون النقاط بموجبه. يُخصَّص تلقائيًا إن وُجد برنامج "
 "مطابق."
 
 msgid "Maintain same rate throughout internal Transaction"
@@ -62578,7 +62578,7 @@ msgid "Match or Create"
 msgstr "مطابقة أو إنشاء"
 
 msgid "Match transfers within 'N' days"
-msgstr "مطابقة التحويلات خلال 'N' يوماً"
+msgstr "مطابقة التحويلات خلال 'N' يومًا"
 
 msgid "Matched"
 msgstr "تمت المطابقة"
@@ -62634,7 +62634,7 @@ msgid ""
 "Minimum quantity should be as per Stock UOM\n"
 "\n"
 msgstr ""
-"يجب أن تكون الكمية الدنيا وفقاً لوحدة قياس المخزون\n"
+"يجب أن تكون الكمية الدنيا وفقًا لوحدة قياس المخزون\n"
 "\n"
 
 msgid ""
@@ -62809,7 +62809,7 @@ msgid "Onboarding for Stock!"
 msgstr "تأهيل المخزون!"
 
 msgid "Only if the PDF is password protected"
-msgstr "فقط إذا كان ملف PDF محمياً بكلمة مرور"
+msgstr "فقط إذا كان ملف PDF محميًا بكلمة مرور"
 
 msgid "Only works for Purchase Receipt, Purchase Invoice and Stock Entry"
 msgstr "يعمل فقط مع إشعار استلام المشتريات وفاتورة الشراء وقيد المخزون"
@@ -62839,7 +62839,7 @@ msgid "Opening Stock entry created: {0}"
 msgstr "تم إنشاء قيد مخزون افتتاحي: {0}"
 
 msgid "Optional. Select a specific manufacture entry to reverse."
-msgstr "اختياري. اختر قيد تصنيع محدداً لعكسه."
+msgstr "اختياري. اختر قيد تصنيع محددًا لعكسه."
 
 msgid "Outstanding Checks and Deposits to clear"
 msgstr "الشيكات والإيداعات المستحقة للتسوية"
@@ -62871,7 +62871,7 @@ msgid ""
 "Override the default payable / advance accounts on a per-company basis. Leave blank "
 "to use each company's defaults from Company settings."
 msgstr ""
-"تجاوز الحسابات الافتراضية للدائنين/الدفعات المقدمة على مستوى كل شركة. اتركه فارغاً "
+"تجاوز الحسابات الافتراضية للدائنين/الدفعات المقدمة على مستوى كل شركة. اتركه فارغًا "
 "لاستخدام القيم الافتراضية لكل شركة من إعدادات الشركة."
 
 msgid "PCV Job Timeout (seconds)"
@@ -62911,7 +62911,7 @@ msgid "Partial Match"
 msgstr "مطابقة جزئية"
 
 msgid "Partially Transferred"
-msgstr "تم التحويل جزئياً"
+msgstr "تم التحويل جزئيًا"
 
 msgid "Party Account No."
 msgstr "رقم حساب الطرف"
@@ -62960,7 +62960,7 @@ msgid ""
 "Payment Schedule based Payment Requests cannot be created because a Payment Entry "
 "already exists for this document."
 msgstr ""
-"لا يمكن إنشاء طلبات دفع مبنية على جدول الدفع لأن هناك قيد دفع موجوداً بالفعل لهذا "
+"لا يمكن إنشاء طلبات دفع مبنية على جدول الدفع لأن هناك قيد دفع موجودًا بالفعل لهذا "
 "المستند."
 
 msgid "Payment Schedules"
@@ -63044,7 +63044,7 @@ msgid "Please check your email to confirm the appointment."
 msgstr "يرجى مراجعة بريدك الإلكتروني لتأكيد الموعد."
 
 msgid "Please complete the job first before entering Pending Quantity"
-msgstr "يرجى إكمال العمل أولاً قبل إدخال الكمية المعلّقة"
+msgstr "يرجى إكمال العمل أولًا قبل إدخال الكمية المعلّقة"
 
 msgid "Please configure accounts for the Bank Entry rule."
 msgstr "يرجى تهيئة الحسابات لقاعدة القيد المصرفي."
@@ -63063,7 +63063,7 @@ msgid ""
 "Please make sure you really want to delete all the transactions for {0}. Your master "
 "data will remain as it is. This action cannot be undone."
 msgstr ""
-"يرجى التأكد من رغبتك فعلاً في حذف جميع المعاملات الخاصة بـ {0}. ستبقى بياناتك "
+"يرجى التأكد من رغبتك فعلًا في حذف جميع المعاملات الخاصة بـ {0}. ستبقى بياناتك "
 "الرئيسية كما هي. لا يمكن التراجع عن هذا الإجراء."
 
 msgid "Please review the details below and click the 'Import' button to proceed."
@@ -63106,7 +63106,7 @@ msgid "Please select dates to view the bank reconciliation statement."
 msgstr "يرجى اختيار التواريخ لعرض كشف التسوية المصرفية."
 
 msgid "Please select the document type first."
-msgstr "يرجى اختيار نوع المستند أولاً."
+msgstr "يرجى اختيار نوع المستند أولًا."
 
 msgid "Posted On"
 msgstr "تاريخ الترحيل"
@@ -63124,7 +63124,7 @@ msgid "Posting date matches the selected transaction"
 msgstr "تاريخ الترحيل يطابق المعاملة المحددة"
 
 msgid "Pre-filled on payment entries for this customer. Must be a company account."
-msgstr "يُعبَّأ مسبقاً في قيود الدفع لهذا الزبون. يجب أن يكون حساباً للشركة."
+msgstr "يُعبَّأ مسبقًا في قيود الدفع لهذا الزبون. يجب أن يكون حسابًا للشركة."
 
 msgid "Preferences updated"
 msgstr "تم تحديث التفضيلات"
@@ -63138,7 +63138,7 @@ msgid ""
 "Prevents the system from automatically using the rate from the last purchase "
 "transaction when creating new purchase orders or transactions."
 msgstr ""
-"يمنع النظام من استخدام سعر آخر معاملة شراء تلقائياً عند إنشاء أوامر أو معاملات شراء "
+"يمنع النظام من استخدام سعر آخر معاملة شراء تلقائيًا عند إنشاء أوامر أو معاملات شراء "
 "جديدة."
 
 msgid "Preview Transactions"
@@ -63193,7 +63193,7 @@ msgid ""
 "becomes mandatory. Example: doc.t_warehouse and doc.qty > 0"
 msgstr ""
 "تعبير بايثون يُقيَّم على الخادم. استخدم doc.fieldname للصف و parent.fieldname للمستند"
-" الأصل. وعندما تكون نتيجته صحيحة يصبح البُعد إلزامياً. مثال: doc.t_warehouse and "
+" الأصل. وعندما تكون نتيجته صحيحة يصبح البُعد إلزاميًا. مثال: doc.t_warehouse and "
 "doc.qty > 0"
 
 msgid "Q1"
@@ -63209,7 +63209,7 @@ msgid "Q4"
 msgstr "الربع الرابع"
 
 msgid "Qty (As per BOM)"
-msgstr "الكمية (وفقاً لقائمة المواد)"
+msgstr "الكمية (وفقًا لقائمة المواد)"
 
 msgid "Qty to Disassemble"
 msgstr "الكمية المطلوب تفكيكها"
@@ -63327,7 +63327,7 @@ msgid "Reference matches the selected transaction"
 msgstr "المرجع يطابق المعاملة المحددة"
 
 msgid "Reference matches the selected transaction partially"
-msgstr "المرجع يطابق المعاملة المحددة جزئياً"
+msgstr "المرجع يطابق المعاملة المحددة جزئيًا"
 
 msgid "Regex"
 msgstr "تعبير نمطي"
@@ -63375,7 +63375,7 @@ msgid ""
 "Revenue received in advance (e.g. annual subscription) is held here and recognized "
 "gradually over time"
 msgstr ""
-"الإيرادات المستلمة مقدماً (مثل الاشتراك السنوي) تُحتفظ هنا ويُعترف بها تدريجياً بمرور"
+"الإيرادات المستلمة مقدمًا (مثل الاشتراك السنوي) تُحتفظ هنا ويُعترف بها تدريجيًا بمرور"
 " الوقت"
 
 msgid "Reversal Journal Entries"
@@ -63468,7 +63468,7 @@ msgstr "الصف #{0}: الصنف {1} سعره صفر لكن '{2}' غير مفع
 msgid ""
 "Row #{0}: Item {1} is not part of the source manufacture entry and cannot be added to"
 " this disassembly."
-msgstr "الصف #{0}: الصنف {1} ليس جزءاً من قيد التصنيع المصدر ولا يمكن إضافته إلى هذا التفكيك."
+msgstr "الصف #{0}: الصنف {1} ليس جزءًا من قيد التصنيع المصدر ولا يمكن إضافته إلى هذا التفكيك."
 
 #, python-brace-format
 msgid ""
@@ -63489,7 +63489,7 @@ msgstr "الصف #{0}: لا يمكن تعيين الكمية المرفوضة ل
 
 #, python-brace-format
 msgid "Row #{0}: Secondary Item Qty cannot be zero"
-msgstr "الصف #{0}: لا يمكن أن تكون كمية الصنف الثانوي صفراً"
+msgstr "الصف #{0}: لا يمكن أن تكون كمية الصنف الثانوي صفرًا"
 
 #, python-brace-format
 msgid ""
@@ -63507,7 +63507,7 @@ msgstr "الصف #{0}: {1} إلزامي لبُعد المخزون {2}."
 
 #, python-brace-format
 msgid "Row #{0}:Quantity for Item {1} cannot be zero."
-msgstr "الصف #{0}: لا يمكن أن تكون كمية الصنف {1} صفراً."
+msgstr "الصف #{0}: لا يمكن أن تكون كمية الصنف {1} صفرًا."
 
 #, python-brace-format
 msgid "Row #{}: Either Party ID or Party Name is required"
@@ -63537,7 +63537,7 @@ msgid ""
 " previously selected serial/batch does not belong to this Work Order."
 msgstr ""
 "الصف {0}: تمت إعادة تعيين الرقم التسلسلي/الدفعة إلى القيم المرتبطة بأمر العمل {1} لأن"
-" الرقم التسلسلي/الدفعة المحدد سابقاً لا ينتمي إلى أمر العمل هذا."
+" الرقم التسلسلي/الدفعة المحدد سابقًا لا ينتمي إلى أمر العمل هذا."
 
 #, python-brace-format
 msgid ""
@@ -63598,7 +63598,7 @@ msgid "Run on new transactions"
 msgstr "التشغيل على المعاملات الجديدة"
 
 msgid "Run rules automatically"
-msgstr "تشغيل القواعد تلقائياً"
+msgstr "تشغيل القواعد تلقائيًا"
 
 msgid "Run rules on unreconciled transactions that haven't been evaluated yet"
 msgstr "تشغيل القواعد على المعاملات غير المسوّاة التي لم تُقيَّم بعد"
@@ -63620,16 +63620,16 @@ msgid "Same day"
 msgstr "اليوم نفسه"
 
 msgid "Save the currently opened form"
-msgstr "حفظ النموذج المفتوح حالياً"
+msgstr "حفظ النموذج المفتوح حاليًا"
 
 msgid "Schedule Name"
 msgstr "اسم الجدول"
 
 msgid "Scheduled job disabled. Transactions will not be auto classified."
-msgstr "تم تعطيل المهمة المجدولة. لن تُصنَّف المعاملات تلقائياً."
+msgstr "تم تعطيل المهمة المجدولة. لن تُصنَّف المعاملات تلقائيًا."
 
 msgid "Scheduled job enabled. Transactions will be auto classified."
-msgstr "تم تفعيل المهمة المجدولة. ستُصنَّف المعاملات تلقائياً."
+msgstr "تم تفعيل المهمة المجدولة. ستُصنَّف المعاملات تلقائيًا."
 
 msgid "Scrap"
 msgstr "خردة"
@@ -63656,10 +63656,10 @@ msgid "Secondary Items"
 msgstr "الأصناف الثانوية"
 
 msgid "Secondary Items (as per BOM)"
-msgstr "الأصناف الثانوية (وفقاً لقائمة المواد)"
+msgstr "الأصناف الثانوية (وفقًا لقائمة المواد)"
 
 msgid "Secondary Items (as per Manufacture Entries)"
-msgstr "الأصناف الثانوية (وفقاً لقيود التصنيع)"
+msgstr "الأصناف الثانوية (وفقًا لقيود التصنيع)"
 
 msgid "Secondary Items Cost"
 msgstr "تكلفة الأصناف الثانوية"
@@ -63680,7 +63680,7 @@ msgid "Select Payment Schedule"
 msgstr "اختيار جدول الدفع"
 
 msgid "Select a bank account to reconcile"
-msgstr "اختر حساباً مصرفياً للتسوية"
+msgstr "اختر حسابًا مصرفيًا للتسوية"
 
 msgid "Select a transaction to match and reconcile with vouchers"
 msgstr "اختر معاملة لمطابقتها وتسويتها مع السندات"
@@ -63702,7 +63702,7 @@ msgid "Select row {0}"
 msgstr "اختر الصف {0}"
 
 msgid "Select the group first to filter the applicable withholding categories below."
-msgstr "اختر المجموعة أولاً لتصفية فئات الاستقطاع المطبقة أدناه."
+msgstr "اختر المجموعة أولًا لتصفية فئات الاستقطاع المطبقة أدناه."
 
 msgid "Select the modules that you plan to implement"
 msgstr "اختر الوحدات التي تخطط لتطبيقها"
@@ -63736,7 +63736,7 @@ msgid "Set Operating Cost / Secondary Items From Sub-assemblies"
 msgstr "تعيين تكلفة التشغيل/الأصناف الثانوية من التجميعات الفرعية"
 
 msgid "Set closing balance as per bank statement"
-msgstr "تعيين الرصيد الختامي وفقاً لكشف الحساب المصرفي"
+msgstr "تعيين الرصيد الختامي وفقًا لكشف الحساب المصرفي"
 
 msgid "Set incoming rate as zero for expired Batch"
 msgstr "تعيين سعر الوارد بصفر للدفعة منتهية الصلاحية"
@@ -63750,7 +63750,7 @@ msgstr "عيّن هذه القيمة إلى 0 لتعطيل الخاصية."
 msgid ""
 "Set up rules to automatically classify transactions. Drag and drop rules to reorder "
 "their priority."
-msgstr "أعدّ قواعد لتصنيف المعاملات تلقائياً. اسحب القواعد وأفلتها لإعادة ترتيب أولويتها."
+msgstr "أعدّ قواعد لتصنيف المعاملات تلقائيًا. اسحب القواعد وأفلتها لإعادة ترتيب أولويتها."
 
 msgid "Set valuation rate for rejected Materials"
 msgstr "تعيين سعر التقييم للمواد المرفوضة"
@@ -63783,7 +63783,7 @@ msgid "Show Alternate UOM Balance"
 msgstr "إظهار الرصيد بوحدة القياس البديلة"
 
 msgid "Show Only Exact Amount"
-msgstr "إظهار المبلغ المطابق تماماً فقط"
+msgstr "إظهار المبلغ المطابق تمامًا فقط"
 
 msgid "Show Payment Schedule in print"
 msgstr "إظهار جدول الدفع في الطباعة"
@@ -63844,7 +63844,7 @@ msgstr "المصروف"
 
 #, python-brace-format
 msgid "Split across {} accounts"
-msgstr "مقسّم على {} حساباً"
+msgstr "مقسّم على {} حسابًا"
 
 msgid "Split commission credit across multiple sales persons."
 msgstr "تقسيم رصيد العمولة على عدة مندوبي مبيعات."
@@ -63911,7 +63911,7 @@ msgid ""
 "closing balance will still match, but not for the specific account."
 msgstr ""
 "توجد قيود مخزون بالحساب القديم. قد يؤدي تغيير الحساب إلى عدم تطابق بين الرصيد الختامي"
-" للمستودع والرصيد الختامي للحساب. سيظل الرصيد الختامي الإجمالي متطابقاً، لكن ليس "
+" للمستودع والرصيد الختامي للحساب. سيظل الرصيد الختامي الإجمالي متطابقًا، لكن ليس "
 "للحساب المحدد."
 
 msgid "Stock frozen up to"
@@ -63991,7 +63991,7 @@ msgid "The bank account is disabled. Please enable it"
 msgstr "الحساب المصرفي معطّل. يرجى تفعيله"
 
 msgid "The bank account is not a company account. Please select a company account"
-msgstr "الحساب المصرفي ليس حساباً للشركة. يرجى اختيار حساب للشركة"
+msgstr "الحساب المصرفي ليس حسابًا للشركة. يرجى اختيار حساب للشركة"
 
 #, python-brace-format
 msgid ""
@@ -64043,7 +64043,7 @@ msgid ""
 "The fiscal year has been automatically created in a Disabled state to maintain "
 "consistency with the previous fiscal year's status."
 msgstr ""
-"تم إنشاء السنة المالية تلقائياً بحالة معطَّلة للحفاظ على الاتساق مع حالة السنة "
+"تم إنشاء السنة المالية تلقائيًا بحالة معطَّلة للحفاظ على الاتساق مع حالة السنة "
 "المالية السابقة."
 
 #, python-brace-format
@@ -64058,8 +64058,8 @@ msgid ""
 "The frequency at which project progress and company transaction details will be "
 "updated. Set it to daily or monthly if you post a lot of transactions."
 msgstr ""
-"الوتيرة التي سيتم بها تحديث تقدّم المشروع وتفاصيل معاملات الشركة. عيّنها يومياً أو "
-"شهرياً إن كنت ترحّل عدداً كبيراً من المعاملات."
+"الوتيرة التي سيتم بها تحديث تقدّم المشروع وتفاصيل معاملات الشركة. عيّنها يوميًا أو "
+"شهريًا إن كنت ترحّل عددًا كبيرًا من المعاملات."
 
 #, python-brace-format
 msgid "The invoice is not fully allocated as there is a difference of {0}."
@@ -64086,7 +64086,7 @@ msgid ""
 "The rate at which this item was last purchased via a Purchase Invoice. Auto-updated "
 "by the system."
 msgstr ""
-"السعر الذي اشتُري به هذا الصنف آخر مرة عبر فاتورة شراء. يُحدَّث تلقائياً بواسطة "
+"السعر الذي اشتُري به هذا الصنف آخر مرة عبر فاتورة شراء. يُحدَّث تلقائيًا بواسطة "
 "النظام."
 
 msgid "The reference number of the transaction"
@@ -64101,7 +64101,7 @@ msgstr "عثر النظام على معاملة مطابقة ({0}) في حساب
 msgid ""
 "The system will attempt to automatically match a party to a bank transaction based on"
 " account number or IBAN."
-msgstr "سيحاول النظام مطابقة طرف بمعاملة مصرفية تلقائياً بناءً على رقم الحساب أو الآيبان."
+msgstr "سيحاول النظام مطابقة طرف بمعاملة مصرفية تلقائيًا بناءً على رقم الحساب أو الآيبان."
 
 msgid "The uploaded file could not be parsed as a genericode XML document."
 msgstr "تعذّر تحليل الملف المرفوع كمستند genericode XML."
@@ -64161,7 +64161,7 @@ msgid ""
 "This Payment Entry is reconciled with {0}. Cancelling will automatically unreconcile "
 "it. Do you want to proceed?"
 msgstr ""
-"قيد الدفع هذا مسوّى مع {0}. سيؤدي الإلغاء إلى إلغاء تسويته تلقائياً. هل ترغب في "
+"قيد الدفع هذا مسوّى مع {0}. سيؤدي الإلغاء إلى إلغاء تسويته تلقائيًا. هل ترغب في "
 "المتابعة؟"
 
 msgid ""
@@ -64172,13 +64172,13 @@ msgstr ""
 "في معالجة الأوامر رغم قِدم عروض الأسعار."
 
 msgid "This can be enabled at specific Item level as well"
-msgstr "يمكن تفعيل هذا على مستوى الصنف المحدد أيضاً"
+msgstr "يمكن تفعيل هذا على مستوى الصنف المحدد أيضًا"
 
 msgid ""
 "This can contain \"CR\"/\"DR\" values or positive/negative values. You could also "
 "have a separate column for CR/DR."
 msgstr ""
-"يمكن أن يحتوي هذا على قيم \"CR\"/\"DR\" أو قيم موجبة/سالبة. يمكنك أيضاً استخدام عمود "
+"يمكن أن يحتوي هذا على قيم \"CR\"/\"DR\" أو قيم موجبة/سالبة. يمكنك أيضًا استخدام عمود "
 "منفصل لـ CR/DR."
 
 #, python-brace-format
@@ -64189,7 +64189,7 @@ msgid "This is a formula based value."
 msgstr "هذه قيمة مبنية على صيغة."
 
 msgid "This is auto computed to balance the journal entry."
-msgstr "يُحتسب هذا تلقائياً لموازنة قيد اليومية."
+msgstr "يُحتسب هذا تلقائيًا لموازنة قيد اليومية."
 
 msgid "This is not a valid formula. Check the variable used in the formula."
 msgstr "هذه ليست صيغة صالحة. تحقق من المتغير المستخدم في الصيغة."
@@ -64204,12 +64204,12 @@ msgid "This is the header row. Click to mark the table as having no header."
 msgstr "هذا هو صف الترويسة. اضغط لوضع علامة على الجدول بأنه بلا ترويسة."
 
 msgid "This is the last row. It will be auto populated based on the bank transaction."
-msgstr "هذا هو الصف الأخير. سيُعبَّأ تلقائياً بناءً على المعاملة المصرفية."
+msgstr "هذا هو الصف الأخير. سيُعبَّأ تلقائيًا بناءً على المعاملة المصرفية."
 
 msgid ""
 "This is the row for the bank account. It will be auto populated based on the bank "
 "transaction."
-msgstr "هذا هو صف الحساب المصرفي. سيُعبَّأ تلقائياً بناءً على المعاملة المصرفية."
+msgstr "هذا هو صف الحساب المصرفي. سيُعبَّأ تلقائيًا بناءً على المعاملة المصرفية."
 
 msgid "This is what the system expects the closing balance to be in your bank statement."
 msgstr "هذا ما يتوقع النظام أن يكون عليه الرصيد الختامي في كشف حسابك المصرفي."
@@ -64227,7 +64227,7 @@ msgid ""
 "automatically when stock reached the re-order level defined in the Item form."
 msgstr ""
 "هذا الخيار مفيد إن كنت ترغب في ضمان إمداد مستمر بالمواد الخام/المنتجات وتجنب النقص. "
-"سيُنشأ طلب مواد تلقائياً عند وصول المخزون إلى مستوى إعادة الطلب المحدد في نموذج "
+"سيُنشأ طلب مواد تلقائيًا عند وصول المخزون إلى مستوى إعادة الطلب المحدد في نموذج "
 "الصنف."
 
 msgid ""
@@ -64244,7 +64244,7 @@ msgid "This statement has already been imported."
 msgstr "تم استيراد كشف الحساب هذا بالفعل."
 
 msgid "This supplier will be auto-selected in new purchase transactions"
-msgstr "سيُختار هذا المورّد تلقائياً في معاملات الشراء الجديدة"
+msgstr "سيُختار هذا المورّد تلقائيًا في معاملات الشراء الجديدة"
 
 msgid "This transaction has been reconciled with the following document(s):"
 msgstr "تمت تسوية هذه المعاملة مع المستند/المستندات التالية:"
@@ -64256,17 +64256,17 @@ msgid ""
 "This will automatically run transaction matching rules on unreconciled transactions "
 "every hour."
 msgstr ""
-"سيؤدي هذا إلى تشغيل قواعد مطابقة المعاملات تلقائياً على المعاملات غير المسوّاة كل "
+"سيؤدي هذا إلى تشغيل قواعد مطابقة المعاملات تلقائيًا على المعاملات غير المسوّاة كل "
 "ساعة."
 
 msgid "This will be applied if no naming series is configured in Item master"
 msgstr "سيُطبَّق هذا إن لم يُهيَّأ تسلسل تسمية في بطاقة الصنف"
 
 msgid "This will be auto-populated if not set."
-msgstr "سيُعبَّأ هذا تلقائياً إن لم يُحدَّد."
+msgstr "سيُعبَّأ هذا تلقائيًا إن لم يُحدَّد."
 
 msgid "This will just suggest creating a new entry, and will not automatically create it."
-msgstr "سيقترح هذا إنشاء قيد جديد فقط، ولن يُنشئه تلقائياً."
+msgstr "سيقترح هذا إنشاء قيد جديد فقط، ولن يُنشئه تلقائيًا."
 
 msgid ""
 "Timeout (in seconds) for each background job enqueued by Process Period Closing "
@@ -64358,7 +64358,7 @@ msgid ""
 "customer's overdue amount exceeds the Overdue Limit."
 msgstr ""
 "تُمنع المعاملات عندما يتجاوز الرصيد المستحق حد الائتمان. وعند تفعيل 'تقييد الفوترة "
-"الزائدة للزبون'، تُمنع أيضاً الفواتير الجديدة عندما يتجاوز المبلغ المتأخر على الزبون "
+"الزائدة للزبون'، تُمنع أيضًا الفواتير الجديدة عندما يتجاوز المبلغ المتأخر على الزبون "
 "حد التأخر في السداد."
 
 msgid "Transactions to be imported into the system"
@@ -64515,7 +64515,7 @@ msgid "Validate Material Transfer warehouses"
 msgstr "التحقق من مستودعات نقل المواد"
 
 msgid "Validate consumed quantity (as per BOM)"
-msgstr "التحقق من الكمية المستهلكة (وفقاً لقائمة المواد)"
+msgstr "التحقق من الكمية المستهلكة (وفقًا لقائمة المواد)"
 
 msgid "Validate selling price for Item against purchase or valuation rate"
 msgstr "التحقق من سعر بيع الصنف مقابل سعر الشراء أو التقييم"
@@ -64525,7 +64525,7 @@ msgstr "متغير"
 
 #, python-brace-format
 msgid "Variant {0} and its template {1} cannot both be added to the same Pricing Rule"
-msgstr "لا يمكن إضافة المتغير {0} وقالبه {1} معاً في قاعدة التسعير نفسها"
+msgstr "لا يمكن إضافة المتغير {0} وقالبه {1} معًا في قاعدة التسعير نفسها"
 
 msgid "Verification Link Expiry Duration"
 msgstr "مدة صلاحية رابط التحقق"
@@ -64621,7 +64621,7 @@ msgstr ""
 "الصحيحة."
 
 msgid "We've auto-detected the details of the statement file."
-msgstr "اكتشفنا تلقائياً تفاصيل ملف كشف الحساب."
+msgstr "اكتشفنا تلقائيًا تفاصيل ملف كشف الحساب."
 
 msgid ""
 "We've found 1 existing transaction in the system that conflicts with the transactions"
@@ -64670,14 +64670,14 @@ msgid ""
 "When you pay for something upfront (like annual insurance), the cost is held here and"
 " recognized gradually over time"
 msgstr ""
-"عندما تدفع مقابل شيء مقدماً (مثل التأمين السنوي)، تُحتفظ التكلفة هنا ويُعترف بها "
-"تدريجياً بمرور الوقت"
+"عندما تدفع مقابل شيء مقدمًا (مثل التأمين السنوي)، تُحتفظ التكلفة هنا ويُعترف بها "
+"تدريجيًا بمرور الوقت"
 
 msgid "Who are you setting this up for?"
 msgstr "لمن تقوم بهذا الإعداد؟"
 
 msgid "Will be auto-populated"
-msgstr "سيُعبَّأ تلقائياً"
+msgstr "سيُعبَّأ تلقائيًا"
 
 msgid "Within 1 day"
 msgstr "خلال يوم واحد"
@@ -64711,7 +64711,7 @@ msgid ""
 "You can also add credit or debit values to pre-fill - these support both static "
 "values (like 200) or formulas (like transaction_amount * 0.25)."
 msgstr ""
-"يمكنك أيضاً إضافة قيم دائنة أو مدينة للتعبئة المسبقة - وهي تدعم القيم الثابتة (مثل "
+"يمكنك أيضًا إضافة قيم دائنة أو مدينة للتعبئة المسبقة - وهي تدعم القيم الثابتة (مثل "
 "200) أو الصيغ (مثل transaction_amount * 0.25)."
 
 msgid "You can reset the clearing dates of these entries here."
@@ -64827,11 +64827,11 @@ msgstr "{0} ليس ملف CSV."
 
 #, python-brace-format
 msgid "{0} is not a valid Accounting Dimension."
-msgstr "{0} ليس بُعداً محاسبياً صالحاً."
+msgstr "{0} ليس بُعدًا محاسبيًا صالحًا."
 
 #, python-brace-format
 msgid "{0} is not a valid {1} fieldname."
-msgstr "{0} ليس اسم حقل {1} صالحاً."
+msgstr "{0} ليس اسم حقل {1} صالحًا."
 
 #, python-brace-format
 msgid "{0} is not an Income Account. Please select a valid Income Account."
@@ -64839,15 +64839,15 @@ msgstr "{0} ليس حساب إيرادات. يرجى اختيار حساب إي�
 
 #, python-brace-format
 msgid "{0} items disassembled"
-msgstr "تم تفكيك {0} صنفاً"
+msgstr "تم تفكيك {0} صنفًا"
 
 #, python-brace-format
 msgid "{0} items returned"
-msgstr "تم إرجاع {0} صنفاً"
+msgstr "تم إرجاع {0} صنفًا"
 
 #, python-brace-format
 msgid "{0} items to return"
-msgstr "{0} صنفاً للإرجاع"
+msgstr "{0} صنفًا للإرجاع"
 
 #, python-brace-format
 msgid "{0} languages are marked as default languages. Please select only one of them."
@@ -65322,7 +65322,7 @@ msgid "Operator '{0}' requires a list value"
 msgstr "المعامل '{0}' يتطلب قيمة من نوع قائمة"
 
 msgid "Please select a warehouse first."
-msgstr "يرجى تحديد مستودع أولاً."
+msgstr "يرجى تحديد مستودع أولًا."
 
 #, python-brace-format
 msgid "Please set a primary email ID for the Contact {0}"
@@ -65384,7 +65384,7 @@ msgstr "الصف #{0}: '{1}' لا يطابق {2}."
 
 #, python-brace-format
 msgid "Row #{0}: '{1}' is not a valid field of {2}."
-msgstr "الصف #{0}: '{1}' ليس حقلاً صالحًا في {2}."
+msgstr "الصف #{0}: '{1}' ليس حقلًا صالحًا في {2}."
 
 #, python-brace-format
 msgid ""
@@ -65450,7 +65450,7 @@ msgstr "قيد إقفال المخزون مطلوب"
 msgid ""
 "Stock Closing Entry {0} belongs to a closed accounting period. Cancel the Period "
 "Closing Voucher {1} first."
-msgstr "قيد إقفال المخزون {0} يخص فترة محاسبية مقفلة. ألغِ سند إقفال الفترة {1} أولاً."
+msgstr "قيد إقفال المخزون {0} يخص فترة محاسبية مقفلة. ألغِ سند إقفال الفترة {1} أولًا."
 
 msgid "Stock Frozen"
 msgstr "المخزون مجمّد"
@@ -65465,7 +65465,7 @@ msgid ""
 "Closing Voucher first."
 msgstr ""
 "الحركات المخزنية بتاريخ {0} أو قبله مجمّدة لأن الفترة مقفلة وتم إنشاء قيد إقفال "
-"المخزون {1}. لإجراء تغييرات، ألغِ سند إقفال الفترة أولاً."
+"المخزون {1}. لإجراء تغييرات، ألغِ سند إقفال الفترة أولًا."
 
 #, python-brace-format
 msgid ""
@@ -65491,7 +65491,7 @@ msgstr ""
 "سيستخدم النظام آخر سعر صرف عملة محفوظ في تاريخ المعاملة أو قبله، مهما كان قديمًا. "
 "<br>\n"
 "ألغِ التحديد لتجاهل الأسعار الأقدم من أيام التقادم وجلب سعر جديد من مزود أسعار الصرف "
-"بدلاً من ذلك."
+"بدلًا من ذلك."
 
 #, python-brace-format
 msgid ""
@@ -65499,7 +65499,7 @@ msgid ""
 " goods and {4} process loss). Cancel or update its other manufacture entries first."
 msgstr ""
 "بطاقة العمل {0} لم يتبقَ لها سوى {1} للإنتاج، لكن هذا القيد يسجل {2} ({3} منتجات "
-"نهائية و{4} فاقد). ألغِ أو حدّث قيود التصنيع الأخرى الخاصة بها أولاً."
+"نهائية و{4} فاقد). ألغِ أو حدّث قيود التصنيع الأخرى الخاصة بها أولًا."
 
 #, python-brace-format
 msgid ""
@@ -65524,7 +65524,7 @@ msgid ""
 " for the operation {3} first."
 msgstr ""
 "الكمية المنجزة {0} للعملية {1} لا يمكن أن تكون أكبر من الكمية المصنّعة {2} لعملية "
-"سابقة {3}. رحّل قيد التصنيع للعملية {3} أولاً."
+"سابقة {3}. رحّل قيد التصنيع للعملية {3} أولًا."
 
 #, python-brace-format
 msgid "The cost of the secondary items cannot exceed the raw material cost of {0}."
@@ -65532,7 +65532,7 @@ msgstr "لا يمكن أن تتجاوز تكلفة الأصناف الثانوي
 
 #, python-brace-format
 msgid "The following rows are not valid fields of {0} and have to be removed: {1}"
-msgstr "الصفوف التالية ليست حقولاً صالحة في {0} ويجب إزالتها: {1}"
+msgstr "الصفوف التالية ليست حقولًا صالحة في {0} ويجب إزالتها: {1}"
 
 #, python-brace-format
 msgid ""
@@ -65579,11 +65579,11 @@ msgstr "[{0}] {1}"
 
 #, python-brace-format
 msgid "{0} cannot be used as an accounting dimension as it is not a standalone document type."
-msgstr "{0} لا يمكن استخدامه كبُعد محاسبي لأنه ليس نوع مستند مستقلاً."
+msgstr "{0} لا يمكن استخدامه كبُعد محاسبي لأنه ليس نوع مستند مستقلًا."
 
 #, python-brace-format
 msgid "{0} is already a Reverse Journal Entry of {1}. Cancel it instead of reversing it."
-msgstr "{0} هو بالفعل قيد يومية عكسي لـ {1}. ألغِه بدلاً من عكسه."
+msgstr "{0} هو بالفعل قيد يومية عكسي لـ {1}. ألغِه بدلًا من عكسه."
 
 #, python-brace-format
 msgid "{0} is required to apply taxes. Set {0}, then select {1} again."
@@ -65595,7 +65595,7 @@ msgstr "{0} مطلوب عندما يكون {1} هو {2}"
 
 #, python-brace-format
 msgid "{0} is the site's Demo Company and cannot be deleted directly. Use {1} instead."
-msgstr "{0} هي الشركة التجريبية للموقع ولا يمكن حذفها مباشرة. استخدم {1} بدلاً من ذلك."
+msgstr "{0} هي الشركة التجريبية للموقع ولا يمكن حذفها مباشرة. استخدم {1} بدلًا من ذلك."
 
 #, python-brace-format
 msgid "{0} should be in format: app.module.method"
@@ -66334,8 +66334,8 @@ msgid ""
 "Cannot find a default warehouse for item {0}. Please select one in the Update Items "
 "dialog, or set a default in the Item Master or in the Company."
 msgstr ""
-"تعذّر العثور على مستودع افتراضي للصنف {0}. يرجى اختيار مستودع في نافذة تحديث الأصناف، "
-"أو تعيين مستودع افتراضي في بيانات الصنف أو في الشركة."
+"تعذّر العثور على مستودع افتراضي للصنف {0}. يرجى اختيار مستودع في نافذة تحديث الأصناف،"
+" أو تعيين مستودع افتراضي في بيانات الصنف أو في الشركة."
 
 #, python-brace-format
 msgid "Cannot plan {0} {1} of Item {2} against Sales Order {3}. Only {4} {1} is left to plan."
@@ -67194,8 +67194,8 @@ msgid ""
 "On submit of a Manufacture / Repack entry, map the raw material serial / batch nos "
 "that were not mapped in draft to the finished goods, in order"
 msgstr ""
-"عند ترحيل قيد تصنيع / إعادة تعبئة، اربط الأرقام التسلسلية / الدفعات للمواد الخام التي "
-"لم تُربط في المسودة بالمنتجات النهائية، بالترتيب"
+"عند ترحيل قيد تصنيع / إعادة تعبئة، اربط الأرقام التسلسلية / الدفعات للمواد الخام التي"
+" لم تُربط في المسودة بالمنتجات النهائية، بالترتيب"
 
 msgid ""
 "Once the customer agrees, turn it into a sales order or an invoice from the quotation"
@@ -67674,8 +67674,8 @@ msgid ""
 "Row #{0}: % of Component Cost needs a BOM secondary item. Choose Valuation Rate or "
 "Manual for {1}."
 msgstr ""
-"الصف #{0}: تتطلب «% من تكلفة المكوّن» صنفًا ثانويًا في قائمة المواد. اختر سعر التقييم "
-"أو يدوي لـ {1}."
+"الصف #{0}: تتطلب «% من تكلفة المكوّن» صنفًا ثانويًا في قائمة المواد. اختر سعر التقييم"
+" أو يدوي لـ {1}."
 
 #, python-brace-format
 msgid "Row #{0}: Cannot return {1} of Batch {2}, only {3} was delivered and not returned yet."
@@ -67717,8 +67717,8 @@ msgid ""
 "Row #{0}: Stock cannot be reserved for the Item {1} as its delivery is ensured based "
 "on the produced Serial Nos. The Work Order will reserve them on manufacture."
 msgstr ""
-"الصف #{0}: لا يمكن حجز المخزون للصنف {1} لأن تسليمه مضمون بناءً على الأرقام التسلسلية "
-"المنتجة. سيحجزها أمر العمل عند التصنيع."
+"الصف #{0}: لا يمكن حجز المخزون للصنف {1} لأن تسليمه مضمون بناءً على الأرقام التسلسلية"
+" المنتجة. سيحجزها أمر العمل عند التصنيع."
 
 #, python-brace-format
 msgid ""
@@ -68652,8 +68652,8 @@ msgid ""
 "Cannot create recurring document: no exchange rate found for {0} to {1} on {2}. "
 "Please create a Currency Exchange record."
 msgstr ""
-"لا يمكن إنشاء المستند المتكرر: لم يُعثر على سعر صرف من {0} إلى {1} في {2}. يرجى إنشاء "
-"سجل سعر صرف عملة."
+"لا يمكن إنشاء المستند المتكرر: لم يُعثر على سعر صرف من {0} إلى {1} في {2}. يرجى إنشاء"
+" سجل سعر صرف عملة."
 
 #, python-brace-format
 msgid "Cannot log time against cancelled Tasks: {0}"
@@ -68664,8 +68664,8 @@ msgid ""
 "Cannot regenerate Stock Closing Entry {0} because the later Stock Closing Entry {1} "
 "is built on it. Cancel {1} first."
 msgstr ""
-"لا يمكن إعادة إنشاء قيد إقفال المخزون {0} لأن قيد إقفال المخزون اللاحق {1} مبني عليه. "
-"ألغِ {1} أولًا."
+"لا يمكن إعادة إنشاء قيد إقفال المخزون {0} لأن قيد إقفال المخزون اللاحق {1} مبني عليه."
+" ألغِ {1} أولًا."
 
 msgid "Cannot set Project to Completed"
 msgstr "لا يمكن تعيين المشروع إلى مكتمل"
@@ -68815,8 +68815,8 @@ msgid ""
 "Row #{0}: Cannot change the UOM or conversion factor of Item {1} after part of it was"
 " received or delivered."
 msgstr ""
-"الصف #{0}: لا يمكن تغيير وحدة القياس أو معامل التحويل للصنف {1} بعد استلام جزء منه أو "
-"تسليمه."
+"الصف #{0}: لا يمكن تغيير وحدة القياس أو معامل التحويل للصنف {1} بعد استلام جزء منه أو"
+" تسليمه."
 
 #, python-brace-format
 msgid "Row #{0}: Item {1} does not match the item of its schedule row"
@@ -74666,8 +74666,8 @@ msgid ""
 "Row #{0}: The Finished Good row of Secondary Item {1} is not on this receipt. Remove "
 "the Secondary Item row."
 msgstr ""
-"الصف #{0}: صف المنتج النهائي للصنف الثانوي {1} غير موجود في هذا الإشعار. أزل صف الصنف "
-"الثانوي."
+"الصف #{0}: صف المنتج النهائي للصنف الثانوي {1} غير موجود في هذا الإشعار. أزل صف الصنف"
+" الثانوي."
 
 #, python-brace-format
 msgid ""
