@@ -1,0 +1,4412 @@
+# Arabic translations for Frappe Wiki.
+# Copyright (C) 2026 Arabic Translations contributors
+# This file is distributed under the same license as the Frappe Wiki project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Frappe Wiki VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2025-05-04 09:34+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: ar\n"
+"Language-Team: ar <LL@li.org>\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=0 && n%100<=2 ? 4 : 5);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "&lt;head&gt; HTML"
+msgstr "HTML في &lt;head&gt;"
+
+#: frontend/src/pages/Contributions.vue
+msgid "1 change request"
+msgstr "طلب تغيير واحد"
+
+#: frontend/src/components/ChangeRequestsPanel.vue
+#: frontend/src/components/HistoryPanel.vue
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+#: frontend/src/pages/ContributionReview.vue
+msgid "1 page"
+msgstr "صفحة واحدة"
+
+#: frontend/src/components/PageDiff.vue
+msgid "1 unchanged block"
+msgstr "كتلة واحدة دون تغيير"
+
+#: frontend/src/components/PageMetaLine.vue
+msgid "1 view in last 30 days"
+msgstr "مشاهدة واحدة في آخر 30 يومًا"
+
+#: frontend/src/pages/Overview.vue
+msgid "30 days"
+msgstr "30 يومًا"
+
+#: frontend/src/pages/Overview.vue
+msgid "7 days"
+msgstr "7 أيام"
+
+#: frontend/src/pages/Overview.vue
+msgid "90 days"
+msgstr "90 يومًا"
+
+#: frontend/src/components/WikiSettings/CodePanel.vue
+msgid "<head> HTML"
+msgstr "شيفرة HTML في <head>"
+
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "<p class=\"text-muted\">Configure a <a href=\"https://docs.github.com/en/apps/creating-github-apps\" target=\"_blank\">GitHub App</a> to let Wiki Spaces sync from GitHub repositories (including private ones). Installation access tokens are minted on demand from the App private key &mdash; no per-space secrets are stored.</p>"
+msgstr "<p class=\"text-muted\">اضبط <a href=\"https://docs.github.com/en/apps/creating-github-apps\" target=\"_blank\">تطبيق GitHub</a> لتتمكن مساحات المعرفة من المزامنة مع مستودعات GitHub (بما فيها الخاصة). تُنشأ رموز الوصول عند الطلب من المفتاح الخاص للتطبيق &mdash; ولا تُخزَّن أي أسرار لكل مساحة.</p>"
+
+#: wiki/wiki/workspace/wiki/wiki.json
+msgid "<span class=\"h4\"><b>Reports</b></span>"
+msgstr "<span class=\"h4\"><b>التقارير</b></span>"
+
+#: wiki/wiki/workspace/wiki/wiki.json
+msgid "<span class=\"h4\">Wiki</span>"
+msgstr "<span class=\"h4\">قاعدة المعرفة</span>"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "A lucide class name from the curated picker list, e.g. lucide-book-open-text."
+msgstr "اسم صنف lucide من قائمة الأيقونات المختارة، مثل lucide-book-open-text."
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "A page cannot be moved under itself or one of its children."
+msgstr "لا يمكن نقل صفحة تحت نفسها أو تحت إحدى صفحاتها الفرعية."
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "A parent is required. Use root_group from get_cr_tree for a top-level page."
+msgstr "الأصل مطلوب. استخدم root_group من get_cr_tree لصفحة في المستوى الأعلى."
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "A short summary shown in search results and link previews"
+msgstr "ملخص قصير يظهر في نتائج البحث ومعاينات الروابط"
+
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue
+msgid "A space is connected to GitHub when it is created. A connected space is read-only in the editor — its pages come from the repository."
+msgstr "تُربط المساحة بـ GitHub عند إنشائها. المساحة المربوطة للقراءة فقط في المحرر — صفحاتها تأتي من المستودع."
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "A tab must stay at the top level. Remove the tab flag first to move it."
+msgstr "يجب أن يبقى التبويب في المستوى الأعلى. أزل علامة التبويب أولًا لنقله."
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Accept Contributions"
+msgstr "قبول المساهمات"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue
+msgid "Access"
+msgstr "الوصول"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Access Control"
+msgstr "التحكم في الوصول"
+
+#: frontend/src/layouts/MainLayout.vue
+msgid "Access Denied"
+msgstr "تم رفض الوصول"
+
+#: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json
+msgid "Access Token"
+msgstr "رمز وصول"
+
+#: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json
+msgid "Access Token Expires At"
+msgstr "تنتهي صلاحية رمز الوصول في"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+msgid "Access control updated"
+msgstr "تم تحديث صلاحيات الوصول"
+
+#: frontend/src/components/CommandPalette.vue
+#: wiki/templates/wiki/includes/search_modal.html
+msgid "Actions"
+msgstr "الإجراءات"
+
+#: frontend/src/components/NewSpaceDialog.vue
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+msgid "Add"
+msgstr "إضافة"
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "Add External Link"
+msgstr "إضافة رابط خارجي"
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "Add a group or link"
+msgstr "إضافة مجموعة أو رابط"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Added to the browser title of pages that have no meta title. \"ERPNext Documentation\" turns \"Workflow\" into \"Workflow | ERPNext Documentation\". Leave empty to use the space name."
+msgstr "يُضاف إلى عنوان المتصفح للصفحات التي ليس لها عنوان تعريفي. «توثيق ERPNext» يحوّل «Workflow» إلى «Workflow | توثيق ERPNext». اتركه فارغًا لاستخدام اسم المساحة."
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Added to the browser title of pages with no meta title, e.g. Workflow | ERPNext Documentation. Defaults to the space name."
+msgstr "يُضاف إلى عنوان المتصفح للصفحات التي ليس لها عنوان تعريفي، مثل Workflow | توثيق ERPNext. القيمة الافتراضية اسم المساحة."
+
+#: frontend/src/components/PageDiff.vue
+msgid "After"
+msgstr "بعد"
+
+#: frontend/src/components/ChangeRequestsPanel.vue
+#: frontend/src/pages/AllSpaces.vue
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+msgid "All"
+msgstr "الكل"
+
+#: frontend/src/components/CommandPalette.vue
+#: frontend/src/components/LibrarySidebar.vue frontend/src/pages/AllSpaces.vue
+msgid "All Spaces"
+msgstr "كل المساحات"
+
+#: frontend/src/pages/Contributions.vue
+msgid "All in review"
+msgstr "كل ما قيد المراجعة"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "All its pages"
+msgstr "كل صفحاتها"
+
+#: frontend/src/components/HistoryPanel.vue
+msgid "All pages"
+msgstr "كل الصفحات"
+
+#: frontend/src/pages/Overview.vue
+msgid "All spaces"
+msgstr "كل المساحات"
+
+#: wiki/wiki/doctype/wiki_page/wiki_page.json
+msgid "Allow Guest"
+msgstr "السماح للزوار"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+msgid "Allow PDF Download"
+msgstr "السماح بتنزيل PDF"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Allow PDF Download?"
+msgstr "السماح بتنزيل PDF؟"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Allow readers to propose edits via Change Requests. Users with write/merge access can always edit, even when this is off."
+msgstr "السماح للقرّاء باقتراح تعديلات عبر طلبات التغيير. من لديهم صلاحية الكتابة أو الدمج يستطيعون التعديل دائمًا، حتى عند إيقاف هذا الخيار."
+
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+msgid "Amended From"
+msgstr "معدَّل من"
+
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue
+msgid "Analytics"
+msgstr "التحليلات"
+
+#: wiki/api/wiki_space.py
+msgid "Another change was just published to this space. Please try again."
+msgstr "نُشر للتو تغيير آخر في هذه المساحة. يرجى المحاولة مرة أخرى."
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.py
+#, python-brace-format
+msgid "Another page with the route '{0}' already exists: {1}"
+msgstr "توجد صفحة أخرى بالمسار '{0}': {1}"
+
+#: wiki/templates/wiki/includes/feedback_widget.html
+msgid "Anything you'd like to add?"
+msgstr "هل تريد إضافة شيء؟"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+msgid "App ID"
+msgstr "معرف التطبيق"
+
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json
+msgid "App Name"
+msgstr "اسم التطبيق"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "App Public Link"
+msgstr "الرابط العام للتطبيق"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "App Switcher Logo"
+msgstr "شعار مبدّل التطبيقات"
+
+#: wiki/wiki/doctype/wiki_app_switcher_list_table/wiki_app_switcher_list_table.json
+msgid "App Title"
+msgstr "عنوان التطبيق"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+msgid "Applied Operation IDs"
+msgstr "معرّفات العمليات المطبّقة"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Approve"
+msgstr "موافقة"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Approve & Merge"
+msgstr "الموافقة والدمج"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Approve & merge"
+msgstr "الموافقة والدمج"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Approve and merge in one step"
+msgstr "الموافقة والدمج في خطوة واحدة"
+
+#: frontend/src/components/SpaceModeStrip.vue
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+msgid "Approved"
+msgstr "موافق عليه"
+
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+msgid "Approved By"
+msgstr "وافق عليه"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "Approved this change request."
+msgstr "وافق على طلب التغيير هذا."
+
+#: frontend/src/composables/useApps.js
+msgid "Apps"
+msgstr "التطبيقات"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+msgid "Archived"
+msgstr "مؤرشف"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+msgid "Archived At"
+msgstr "أُرشف في"
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "Are you sure you want to delete this"
+msgstr "هل أنت متأكد أنك تريد حذف هذا"
+
+#: wiki/templates/wiki/document.html
+msgid "Ask ChatGPT about this page"
+msgstr "اسأل ChatGPT عن هذه الصفحة"
+
+#: wiki/templates/wiki/document.html
+msgid "Ask Claude about this page"
+msgstr "اسأل Claude عن هذه الصفحة"
+
+#: frontend/src/components/Analytics/TrackingNotice.vue
+msgid "Ask a Wiki Manager to turn on page view tracking."
+msgstr "اطلب من مدير قاعدة المعرفة تشغيل تتبّع مشاهدات الصفحات."
+
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Ask for contact details"
+msgstr "طلب بيانات التواصل"
+
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json
+msgid "Assets Directory"
+msgstr "مجلد الملفات"
+
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json
+msgid "Assets Prepend"
+msgstr "بادئة الملفات"
+
+#: frontend/src/components/AssignDialog.vue
+#: frontend/src/components/ContributionsPanel.vue
+msgid "Assign"
+msgstr "إسناد"
+
+#: frontend/src/components/AssignDialog.vue
+msgid "Assign Reviewer"
+msgstr "إسناد إلى مراجع"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Assign reviewer"
+msgstr "إسناد إلى مراجع"
+
+#: frontend/src/components/AssignDialog.vue
+msgid "Assign this change request to a reviewer. They will be notified and it will appear in their \"Assigned to me\" list."
+msgstr "أسند طلب التغيير هذا إلى مراجع. سيصله إشعار، ويظهر الطلب في قائمته «المُسندة إليّ»."
+
+#: frontend/src/components/ContributionsPanel.vue
+msgid "Assigned to"
+msgstr "مُسند إلى"
+
+#: frontend/src/pages/Contributions.vue
+msgid "Assigned to me"
+msgstr "المُسندة إليّ"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Author"
+msgstr "مؤلف"
+
+#: frontend/src/components/WikiSettings/GeneralPanel.vue
+msgid "Auto Convert Image to WebP"
+msgstr "تحويل الصور تلقائيًا إلى WebP"
+
+#: frontend/src/components/WikiSettings/GeneralPanel.vue
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Auto Generate Meta Images"
+msgstr "إنشاء صور المشاركة تلقائيًا"
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "Auto-generated from the page metadata. Upload an image to override it."
+msgstr "تُنشأ تلقائيًا من بيانات الصفحة. ارفع صورة لاستبدالها."
+
+#: frontend/src/components/WikiSettings/GeneralPanel.vue
+msgid "Automatically convert uploaded PNG/JPEG images to WebP to reduce page size"
+msgstr "تحويل صور PNG/JPEG المرفوعة تلقائيًا إلى WebP لتقليل حجم الصفحة"
+
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Automatically convert uploaded PNG/JPEG images to WebP to reduce page size."
+msgstr "تحويل صور PNG/JPEG المرفوعة تلقائيًا إلى WebP لتقليل حجم الصفحة."
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Avatar"
+msgstr "الصورة الرمزية"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Avatar Seed"
+msgstr "بذرة الصورة الرمزية"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Avatar Style"
+msgstr "نمط الصورة الرمزية"
+
+#: frontend/src/components/SpaceSidebar.vue
+#: frontend/src/components/SpaceTreePanel.vue
+msgid "Back to All Spaces"
+msgstr "العودة إلى كل المساحات"
+
+#: frontend/src/components/VersionDiff.vue
+msgid "Back to current version"
+msgstr "العودة إلى النسخة الحالية"
+
+#: wiki/templates/wiki/includes/feedback_widget.html
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json
+msgid "Bad"
+msgstr "سيئ"
+
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
+msgid "Base Payload"
+msgstr "البيانات الأساسية"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+msgid "Base Revision"
+msgstr "النسخة الأساسية"
+
+#: frontend/src/components/PageDiff.vue
+msgid "Before"
+msgstr "قبل"
+
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue
+msgid "Beta"
+msgstr "بيتا"
+
+#: frontend/src/components/NewSpaceDialog.vue
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Branch"
+msgstr "فرع"
+
+#: wiki/wiki/report/wiki_broken_links/wiki_broken_links.py
+msgid "Broken Link"
+msgstr "رابط معطّل"
+
+#: wiki/wiki/workspace/wiki/wiki.json
+msgid "Broken Links Report"
+msgstr "تقرير الروابط المعطّلة"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.js
+msgid "Bulk Update Routes"
+msgstr "تحديث المسارات دفعة واحدة"
+
+#: frontend/src/components/AssignDialog.vue
+#: frontend/src/components/DraftContributionPanel.vue
+#: frontend/src/components/SpaceModeStrip.vue
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+#: frontend/src/components/SubmitForReviewButton.vue
+#: frontend/src/components/WikiDocumentList.vue
+#: frontend/src/pages/ContributionReview.vue
+msgid "Cancel"
+msgstr "إلغاء"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "Cannot resolve conflicts for a finalized Change Request."
+msgstr "لا يمكن حل التعارضات في طلب تغيير منتهٍ."
+
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
+msgid "Change Request"
+msgstr "طلب تغيير"
+
+#: frontend/src/components/CommandPalette.vue
+#: frontend/src/components/LibrarySidebar.vue
+#: frontend/src/layouts/MainLayout.vue frontend/src/pages/Contributions.vue
+msgid "Change Requests"
+msgstr "طلبات التغيير"
+
+#: frontend/src/components/WikiDocumentList.vue
+#: frontend/src/components/WikiTree.vue
+msgid "Change Title"
+msgstr "تغيير العنوان"
+
+#: frontend/src/components/SpaceModeStrip.vue
+msgid "Change request"
+msgstr "طلب تغيير"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Change request approved"
+msgstr "تمت الموافقة على طلب التغيير"
+
+#: frontend/src/composables/useChangeRequestActions.js
+msgid "Change request archived"
+msgstr "تمت أرشفة طلب التغيير"
+
+#: frontend/src/composables/useChangeRequestActions.js
+#: frontend/src/pages/ContributionReview.vue
+msgid "Change request merged"
+msgstr "تم دمج طلب التغيير"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Change request rejected"
+msgstr "تم رفض طلب التغيير"
+
+#: frontend/src/composables/useChangeRequestActions.js
+msgid "Change request submitted for review"
+msgstr "أُرسل طلب التغيير للمراجعة"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Change request withdrawn"
+msgstr "تم سحب طلب التغيير"
+
+#: frontend/src/components/ChangeRequestsPanel.vue
+#: frontend/src/pages/ContributionReview.vue
+msgid "Change requests"
+msgstr "طلبات التغيير"
+
+#: frontend/src/pages/Contributions.vue
+msgid "Change requests assigned to you for review will appear here."
+msgstr "ستظهر هنا طلبات التغيير المُسندة إليك للمراجعة."
+
+#: frontend/src/components/DraftContributionPanel.vue
+msgid "Change route"
+msgstr "تغيير المسار"
+
+#: frontend/src/components/SpaceIdentityPicker.vue
+msgid "Change space logo"
+msgstr "تغيير شعار المساحة"
+
+#: frontend/src/composables/useSyncState.js
+msgid "Changed elsewhere"
+msgstr "تغيّر في مكان آخر"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Changes"
+msgstr "التغييرات"
+
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+msgid "Changes Applied"
+msgstr "التغييرات المطبّقة"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+msgid "Changes Requested"
+msgstr "مطلوب تعديلات"
+
+#: frontend/src/components/SpaceModeStrip.vue
+#: frontend/src/pages/ContributionReview.vue
+msgid "Changes requested"
+msgstr "مطلوب تعديلات"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+#, python-brace-format
+msgid "Changes were requested on your change request “{0}”."
+msgstr "طُلبت تعديلات على طلب التغيير «{0}»."
+
+#: frontend/src/components/tiptap-extensions/upload-error.js
+msgid "Check your connection and try again."
+msgstr "تحقق من اتصالك وحاول مرة أخرى."
+
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
+msgid "Checkpoint Revision"
+msgstr "نسخة نقطة الحفظ"
+
+#: frontend/src/components/SpaceWelcome.vue
+msgid "Choose a page from the tree on the left."
+msgstr "اختر صفحة من الشجرة على اليسار."
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "Clear search"
+msgstr "مسح البحث"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue
+msgid "Click a month to see its days"
+msgstr "اضغط شهرًا لترى أيامه"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue
+msgid "Click a week to see its days"
+msgstr "اضغط أسبوعًا لترى أيامه"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Click to copy"
+msgstr "اضغط للنسخ"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Client ID"
+msgstr "معرّف العميل"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Client Secret"
+msgstr "سر العميل"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Clone"
+msgstr "استنساخ"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Clone Space"
+msgstr "استنساخ المساحة"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+#: wiki/wiki/doctype/wiki_space/wiki_space.js
+msgid "Clone Wiki Space"
+msgstr "استنساخ مساحة المعرفة"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Cloning started in background"
+msgstr "بدأ الاستنساخ في الخلفية"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.js
+msgid "Cloning started in background."
+msgstr "بدأ الاستنساخ في الخلفية."
+
+#: frontend/src/components/ChangeRequestsPanel.vue
+msgid "Close change requests"
+msgstr "إغلاق طلبات التغيير"
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "Close page settings"
+msgstr "إغلاق إعدادات الصفحة"
+
+#: wiki/templates/wiki/includes/mobile_header.html
+msgid "Close sidebar"
+msgstr "إغلاق الشريط الجانبي"
+
+#: frontend/src/components/HistoryPanel.vue
+msgid "Close version history"
+msgstr "إغلاق سجل النسخ"
+
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json
+msgid "Closed"
+msgstr "مغلق"
+
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+msgid "Code"
+msgstr "رمز"
+
+#: frontend/src/components/WikiTree.vue
+msgid "Collapse"
+msgstr "طي"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+msgid "Collect Feedback"
+msgstr "جمع الملاحظات"
+
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+msgid "Commit SHA"
+msgstr "معرّف الإيداع (SHA)"
+
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+msgid "Compare"
+msgstr "مقارنة"
+
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+msgid "Compare Changes"
+msgstr "مقارنة التغييرات"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+msgid "Configuration saved"
+msgstr "تم حفظ الإعدادات"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+msgid "Configure a GitHub App so Wiki Spaces can sync from GitHub repositories, including private ones. Access tokens are minted on demand from the App private key — no per-space secrets are stored."
+msgstr "اضبط تطبيق GitHub لتتمكن مساحات المعرفة من المزامنة مع مستودعات GitHub، بما فيها الخاصة. تُنشأ رموز الوصول عند الطلب من المفتاح الخاص للتطبيق — ولا تُخزَّن أي أسرار لكل مساحة."
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+msgid "Configured"
+msgstr "مضبوط"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+msgid "Configured — paste a new key to replace"
+msgstr "مضبوط — الصق مفتاحًا جديدًا لاستبداله"
+
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
+msgid "Conflict Type"
+msgstr "نوع التعارض"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "Conflict is already resolved."
+msgstr "التعارض محلول مسبقًا."
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Conflicts"
+msgstr "التعارضات"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Conflicts resolved and change request merged"
+msgstr "حُلّت التعارضات ودُمج طلب التغيير"
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "Connect GitHub"
+msgstr "ربط GitHub"
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "Connect your GitHub account to pick a repository (private repos supported)."
+msgstr "اربط حسابك على GitHub لاختيار مستودع (المستودعات الخاصة مدعومة)."
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "Connecting to GitHub…"
+msgstr "جارٍ الاتصال بـ GitHub…"
+
+#: wiki/frappe_wiki/doctype/wiki_content_blob/wiki_content_blob.json
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+#: wiki/wiki/doctype/wiki_page/wiki_page.json
+#: wiki/wiki/doctype/wiki_page_revision/wiki_page_revision.json
+msgid "Content"
+msgstr "محتوى"
+
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json
+msgid "Content Blob"
+msgstr "كتلة المحتوى"
+
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
+msgid "Content Hash"
+msgstr "تجزئة المحتوى"
+
+#: wiki/frappe_wiki/doctype/wiki_content_blob/wiki_content_blob.json
+msgid "Content Type"
+msgstr "نوع المحتوى"
+
+#: frontend/src/composables/useChangeTypeDisplay.js
+msgid "Content or metadata updated"
+msgstr "تم تحديث المحتوى أو البيانات الوصفية"
+
+#: wiki/wiki/print_format/standard_wiki_space/standard_wiki_space.html
+msgid "Contents"
+msgstr "المحتويات"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Contributions"
+msgstr "المساهمات"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+msgid "Contributions disabled"
+msgstr "المساهمات متوقفة"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+msgid "Contributions enabled"
+msgstr "المساهمات مفعّلة"
+
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Convert Uploaded Images to WebP"
+msgstr "تحويل الصور المرفوعة إلى WebP"
+
+#: wiki/templates/wiki/document.html
+msgid "Copied!"
+msgstr "تم النسخ!"
+
+#: wiki/templates/wiki/document.html
+msgid "Copy"
+msgstr "نسخ"
+
+#: frontend/src/components/LibrarySidebar.vue
+msgid "Copy link"
+msgstr "نسخ الرابط"
+
+#: wiki/templates/wiki/document.html
+msgid "Copy page as Markdown"
+msgstr "نسخ الصفحة بصيغة ماركداون"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+msgid "Copy webhook URL"
+msgstr "نسخ رابط Webhook"
+
+#: wiki/api/space_pdf.py
+msgid "Could not build the PDF for this space. Try again later."
+msgstr "تعذّر إنشاء ملف PDF لهذه المساحة. حاول لاحقًا."
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+msgid "Could not copy URL"
+msgstr "تعذّر نسخ الرابط"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Could not copy the space name"
+msgstr "تعذّر نسخ اسم المساحة"
+
+#: frontend/src/components/SpaceIdentityPicker.vue
+msgid "Could not generate a logo"
+msgstr "تعذّر إنشاء شعار"
+
+#: frontend/src/components/SpaceModeStrip.vue
+msgid "Could not reload from server"
+msgstr "تعذّرت إعادة التحميل من الخادم"
+
+#: frontend/src/composables/useStartEditing.js
+msgid "Could not start editing"
+msgstr "تعذّر بدء التعديل"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+#: frontend/src/stores/space.js
+msgid "Could not start sync"
+msgstr "تعذّر بدء المزامنة"
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "Could not verify the branch on GitHub."
+msgstr "تعذّر التحقق من الفرع على GitHub."
+
+#: frontend/src/components/WikiSettings/ViewTrackingToggle.vue
+msgid "Count visits to published pages, which is what the Overview reports"
+msgstr "احتساب زيارات الصفحات المنشورة، وهي ما تعرضه النظرة العامة"
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "Create"
+msgstr "إنشاء"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.js
+msgid "Create GitHub App"
+msgstr "إنشاء تطبيق GitHub"
+
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json
+msgid "Create New Assets "
+msgstr "إنشاء ملفات جديدة "
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "Create New Group"
+msgstr "إنشاء مجموعة جديدة"
+
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json
+msgid "Create New Images if they exist on Disk"
+msgstr "إنشاء صور جديدة إن وُجدت على القرص"
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "Create New Page"
+msgstr "إنشاء صفحة جديدة"
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "Create Wiki Space"
+msgstr "إنشاء مساحة معرفة"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Create a new space with the same structure"
+msgstr "إنشاء مساحة جديدة بالهيكل نفسه"
+
+#: frontend/src/components/SpaceWelcome.vue
+msgid "Create your first page"
+msgstr "أنشئ صفحتك الأولى"
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "Create your first page to get started"
+msgstr "أنشئ صفحتك الأولى لتبدأ"
+
+#: frontend/src/pages/AllSpaces.vue
+msgid "Create your first wiki space from the sidebar to get started"
+msgstr "أنشئ أول مساحة معرفة من الشريط الجانبي لتبدأ"
+
+#: frontend/src/pages/AllSpaces.vue
+msgid "Create your first wiki space to get started"
+msgstr "أنشئ أول مساحة معرفة لتبدأ"
+
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+msgid "Created"
+msgstr "أُنشئ"
+
+#: wiki/frappe_wiki/doctype/wiki_content_blob/wiki_content_blob.json
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
+msgid "Created At"
+msgstr "أنشئ في"
+
+#: wiki/frappe_wiki/doctype/wiki_content_blob/wiki_content_blob.json
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
+msgid "Created By"
+msgstr "أنشأه"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+#: wiki/wiki/doctype/wiki_space/wiki_space.js
+msgid "Current Base Route"
+msgstr "المسار الأساسي الحالي"
+
+#: frontend/src/components/HistoryPanel.vue
+msgid "Current version"
+msgstr "الإصدار الحالي"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue
+msgid "Custom range"
+msgstr "فترة مخصصة"
+
+#: frontend/src/components/WikiTree.vue
+msgid "Danger"
+msgstr "خطر"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Dark Mode Logo"
+msgstr "شعار الوضع الداكن"
+
+#: wiki/api/analytics.py
+#, python-brace-format
+msgid "Date range cannot be longer than {0} days"
+msgstr "لا يمكن أن تزيد الفترة على {0} يومًا"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Decline this review"
+msgstr "رفض هذه المراجعة"
+
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Default Wiki Space"
+msgstr "مساحة المعرفة الافتراضية"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+#: frontend/src/components/WikiDocumentList.vue
+#: frontend/src/components/WikiTree.vue
+msgid "Delete"
+msgstr "حذف"
+
+#: frontend/src/components/DraftContributionPanel.vue
+msgid "Delete Draft"
+msgstr "حذف المسودة"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Delete Space"
+msgstr "حذف المساحة"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+#, python-brace-format
+msgid "Delete Space {0}"
+msgstr "حذف المساحة {0}"
+
+#: frontend/src/components/WikiTree.vue
+#: frontend/src/composables/useChangeTypeDisplay.js
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+msgid "Deleted"
+msgstr "محذوف"
+
+#: frontend/src/components/WikiTree.vue
+msgid "Deleted in this draft. Merge to remove it for everyone."
+msgstr "محذوفة في هذه المسودة. ادمج لحذفها عند الجميع."
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Deprecated: tabs were removed. Kept for backwards compatibility."
+msgstr "متوقف: أُزيلت التبويبات. أُبقي عليه للتوافق مع الإصدارات السابقة."
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+msgid "Deprecated: tabs were removed. Kept so old revisions and change requests still apply."
+msgstr "متوقف: أُزيلت التبويبات. أُبقي عليه لتبقى النسخ وطلبات التغيير القديمة قابلة للتطبيق."
+
+#: frontend/src/components/SpaceModeStrip.vue
+#: frontend/src/components/SubmitForReviewButton.vue
+msgid "Describe the change"
+msgstr "صف التغيير"
+
+#: frontend/src/components/SpaceModeStrip.vue
+#: frontend/src/components/SubmitForReviewButton.vue
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+#: wiki/wiki/doctype/wiki_page/wiki_page.json
+msgid "Description"
+msgstr "وصف"
+
+#: frontend/src/composables/useApps.js
+msgid "Desk"
+msgstr "المكتب"
+
+#: frontend/src/components/PageSettingsPanel.vue
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+msgid "Details"
+msgstr "تفاصيل"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue
+#: frontend/src/pages/Overview.vue
+msgid "Direct"
+msgstr "مباشر"
+
+#: frontend/src/lib/versionHistory.js
+msgid "Direct edit"
+msgstr "تعديل مباشر"
+
+#: frontend/src/components/PageSettingsPanel.vue
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+msgid "Disable Indexing"
+msgstr "تعطيل الفهرسة"
+
+#: frontend/src/components/SpaceModeStrip.vue
+msgid "Discard"
+msgstr "تجاهل"
+
+#: frontend/src/components/SpaceModeStrip.vue
+msgid "Discard Changes"
+msgstr "تجاهل التغييرات"
+
+#: frontend/src/components/SpaceModeStrip.vue
+msgid "Discard local failed changes and adopt server state"
+msgstr "تجاهل التغييرات المحلية الفاشلة واعتماد حالة الخادم"
+
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
+msgid "Doc Count"
+msgstr "عدد المستندات"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json
+msgid "Doc Key"
+msgstr "مفتاح المستند"
+
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json
+msgid "Docs Base Utl"
+msgstr "الرابط الأساسي للتوثيق"
+
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json
+msgid "Docs Directory"
+msgstr "مجلد التوثيق"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+msgid "Docs Folder"
+msgstr "مجلد التوثيق"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Docs Subdirectory"
+msgstr "المجلد الفرعي للتوثيق"
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "Docs folder"
+msgstr "مجلد التوثيق"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "Document not found in change request"
+msgstr "المستند غير موجود في طلب التغيير"
+
+#: wiki/templates/wiki/document.html
+msgid "Download"
+msgstr "تنزيل"
+
+#: wiki/templates/wiki/document.html
+msgid "Download every page as one PDF"
+msgstr "تنزيل كل الصفحات في ملف PDF واحد"
+
+#: wiki/templates/wiki/macros/buttons.html
+msgid "Download failed. Try again."
+msgstr "فشل التنزيل. حاول مرة أخرى."
+
+#: wiki/templates/wiki/document.html
+msgid "Download space"
+msgstr "تنزيل المساحة"
+
+#: wiki/templates/wiki/document.html
+msgid "Download this page as a PDF"
+msgstr "تنزيل هذه الصفحة بصيغة PDF"
+
+#: frontend/src/components/DraftContributionPanel.vue
+#: frontend/src/components/SpaceModeStrip.vue
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+msgid "Draft"
+msgstr "مسودة"
+
+#: frontend/src/components/DraftContributionPanel.vue
+msgid "Draft not found"
+msgstr "المسودة غير موجودة"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "Each operation must be an object"
+msgstr "يجب أن تكون كل عملية كائنًا"
+
+#: frontend/src/components/HistoryPanel.vue
+msgid "Earlier"
+msgstr "سابقًا"
+
+#: frontend/src/components/WikiDocumentPanel.vue
+#: frontend/src/pages/ContributionReview.vue
+msgid "Edit"
+msgstr "تعديل"
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "Edit External Link"
+msgstr "تعديل الرابط الخارجي"
+
+#: frontend/src/components/DraftContributionPanel.vue
+msgid "Edit Route"
+msgstr "تعديل المسار"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Edit a page and it shows up here."
+msgstr "عدّل صفحة وستظهر هنا."
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Edit change request"
+msgstr "تعديل طلب التغيير"
+
+#: frontend/src/components/WikiDocumentPanel.vue
+msgid "Edit on GitHub"
+msgstr "التعديل على GitHub"
+
+#: wiki/templates/wiki/document.html
+msgid "Edit page"
+msgstr "تعديل الصفحة"
+
+#: frontend/src/components/SpaceModeStrip.vue
+msgid "Edit title and description"
+msgstr "تعديل العنوان والوصف"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "Edited after approval. Back in review."
+msgstr "عُدّل بعد الموافقة. عاد إلى المراجعة."
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "Edited by"
+msgstr "عدّله"
+
+#: frontend/src/components/PageMetaLine.vue
+#, python-brace-format
+msgid "Edited {0}"
+msgstr "عُدّل {0}"
+
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json
+msgid "Email Id"
+msgstr "البريد الإلكتروني"
+
+#: frontend/src/components/WikiSettings/FeedbackPanel.vue
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Enable Feedback"
+msgstr "تفعيل الملاحظات"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Enable Feedback Collection?"
+msgstr "تفعيل جمع الملاحظات؟"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Enable Tabbed Navigation"
+msgstr "تفعيل التنقل بالتبويبات"
+
+#: frontend/src/components/WikiSettings/GeneralPanel.vue
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Enable Table of Contents"
+msgstr "تفعيل جدول المحتويات"
+
+#: frontend/src/components/WikiSettings/ViewTrackingToggle.vue
+msgid "Enable View Tracking"
+msgstr "تفعيل تتبّع المشاهدات"
+
+#: frontend/src/components/tiptap-extensions/LinkPopup.vue
+msgid "Enter a valid web address, email, or phone number with a + prefix."
+msgstr "أدخل عنوان ويب صحيحًا، أو بريدًا إلكترونيًا، أو رقم هاتف يبدأ بـ +."
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+msgid "Enter client secret"
+msgstr "أدخل سر العميل"
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "Enter group name"
+msgstr "أدخل اسم المجموعة"
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "Enter link title"
+msgstr "أدخل عنوان الرابط"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Enter new route (without leading slash)"
+msgstr "أدخل المسار الجديد (دون شرطة مائلة في البداية)"
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "Enter page title"
+msgstr "أدخل عنوان الصفحة"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.js
+msgid "Enter the new base route (without leading slash)"
+msgstr "أدخل المسار الأساسي الجديد (دون شرطة مائلة في البداية)"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Enter the reason for rejection..."
+msgstr "اكتب سبب الرفض..."
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+msgid "Enter webhook secret"
+msgstr "أدخل سر Webhook"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Enter your feedback..."
+msgstr "اكتب ملاحظاتك..."
+
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Error"
+msgstr "خطأ"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Error approving change request"
+msgstr "خطأ في الموافقة على طلب التغيير"
+
+#: frontend/src/composables/useChangeRequestActions.js
+msgid "Error archiving change request"
+msgstr "خطأ في أرشفة طلب التغيير"
+
+#: frontend/src/components/AssignDialog.vue
+msgid "Error assigning reviewer"
+msgstr "خطأ في إسناد المراجع"
+
+#: frontend/src/composables/useTreeDialogs.js
+msgid "Error creating draft"
+msgstr "خطأ في إنشاء المسودة"
+
+#: frontend/src/components/DraftContributionPanel.vue
+msgid "Error deleting draft"
+msgstr "خطأ في حذف المسودة"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Error loading conflicts"
+msgstr "خطأ في تحميل التعارضات"
+
+#: frontend/src/composables/useChangeRequestActions.js
+#: frontend/src/pages/ContributionReview.vue
+msgid "Error merging change request"
+msgstr "خطأ في دمج طلب التغيير"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Error rejecting change request"
+msgstr "خطأ في رفض طلب التغيير"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Error requesting changes"
+msgstr "خطأ في طلب التعديلات"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Error resolving conflicts"
+msgstr "خطأ في حل التعارضات"
+
+#: frontend/src/components/WikiTree.vue
+msgid "Error restoring page"
+msgstr "خطأ في استعادة الصفحة"
+
+#: frontend/src/components/DraftContributionPanel.vue
+#: frontend/src/components/WikiDocumentPanel.vue
+#: frontend/src/composables/useChangeRequestActions.js
+msgid "Error saving draft"
+msgstr "خطأ في حفظ المسودة"
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "Error saving page settings"
+msgstr "خطأ في حفظ إعدادات الصفحة"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Error starting clone"
+msgstr "خطأ في بدء الاستنساخ"
+
+#: frontend/src/composables/useChangeRequestActions.js
+msgid "Error submitting for review"
+msgstr "خطأ في الإرسال للمراجعة"
+
+#: frontend/src/components/SpaceModeStrip.vue
+msgid "Error updating change request"
+msgstr "خطأ في تحديث طلب التغيير"
+
+#: frontend/src/composables/useTreeDialogs.js
+msgid "Error updating external link"
+msgstr "خطأ في تحديث الرابط الخارجي"
+
+#: frontend/src/components/WikiTree.vue
+msgid "Error updating publish status"
+msgstr "خطأ في تحديث حالة النشر"
+
+#: frontend/src/components/DraftContributionPanel.vue
+msgid "Error updating route"
+msgstr "خطأ في تحديث المسار"
+
+#: frontend/src/components/DraftContributionPanel.vue
+#: frontend/src/components/SubmitForReviewButton.vue
+#: frontend/src/components/WikiDocumentPanel.vue
+#: frontend/src/composables/useTreeDialogs.js
+msgid "Error updating title"
+msgstr "خطأ في تحديث العنوان"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Error withdrawing change request"
+msgstr "خطأ في سحب طلب التغيير"
+
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json
+msgid "Event"
+msgstr "حدث"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Every change request"
+msgstr "كل طلبات التغيير"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Every conflict has a choice. Resolve & Merge applies them."
+msgstr "لكل تعارض اختيار. «حل ودمج» يطبّقها."
+
+#: frontend/src/components/WikiTree.vue
+msgid "Expand"
+msgstr "توسيع"
+
+#: wiki/wiki/print_format/standard_wiki_space/standard_wiki_space.html
+msgid "Exported On"
+msgstr "صُدّر في"
+
+#: frontend/src/components/WikiDocumentList.vue
+#: frontend/src/components/WikiTree.vue
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json
+msgid "External Link"
+msgstr "رابط خارجي"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json
+msgid "External URL"
+msgstr "الرابط الخارجي"
+
+#: frontend/src/composables/useTreeDialogs.js
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.py
+msgid "External links must start with http://, https:// or mailto:"
+msgstr "يجب أن تبدأ الروابط الخارجية بـ http:// أو https:// أو mailto:"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Failed to delete the space"
+msgstr "فشل حذف المساحة"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Failed to rename the space"
+msgstr "فشلت إعادة تسمية المساحة"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+msgid "Failed to save configuration"
+msgstr "فشل حفظ الإعدادات"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+msgid "Failed to save secrets"
+msgstr "فشل حفظ الأسرار"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Failed to save the title suffix"
+msgstr "فشل حفظ لاحقة العنوان"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+msgid "Failed to update access control"
+msgstr "فشل تحديث صلاحيات الوصول"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+msgid "Failed to update contributions setting"
+msgstr "فشل تحديث إعداد المساهمات"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+msgid "Failed to update the PDF download setting"
+msgstr "فشل تحديث إعداد تنزيل PDF"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+msgid "Failed to update the feedback setting"
+msgstr "فشل تحديث إعداد الملاحظات"
+
+#: frontend/src/components/SpaceSettings/NavigationPanel.vue
+msgid "Failed to update the order"
+msgstr "فشل تحديث الترتيب"
+
+#: frontend/src/composables/useSpaceIdentitySaver.js
+msgid "Failed to update the space logo"
+msgstr "فشل تحديث شعار المساحة"
+
+#: frontend/src/components/SpaceSettings/NavigationPanel.vue
+msgid "Failed to update the switcher"
+msgstr "فشل تحديث المبدّل"
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "Failed to upload image"
+msgstr "فشل رفع الصورة"
+
+#: frontend/src/components/SpaceIdentityPicker.vue
+msgid "Failed to upload logo"
+msgstr "فشل رفع الشعار"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Favicon"
+msgstr "أيقونة الموقع"
+
+#: frontend/src/components/WikiSettings/WikiSettings.vue
+#: frontend/src/pages/ContributionReview.vue
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Feedback"
+msgstr "ملاحظات"
+
+#: frontend/src/components/WikiSettings/FeedbackPanel.vue
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Feedback Submission Limit"
+msgstr "حد إرسال الملاحظات"
+
+#: wiki/templates/wiki/includes/feedback_widget.html
+msgid "Feedback rating"
+msgstr "تقييم الملاحظات"
+
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.py
+#, python-brace-format
+msgid "File {0} does not exist"
+msgstr "الملف {0} غير موجود"
+
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+msgid "Finished At"
+msgstr "انتهى في"
+
+#: frontend/src/lib/versionHistory.js
+msgid "First version"
+msgstr "النسخة الأولى"
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "Folder in the repo to sync. Supports nested paths like docs/guide."
+msgstr "المجلد في المستودع الذي تتم مزامنته. يدعم المسارات المتداخلة مثل docs/guide."
+
+#: wiki/wiki/git_sync.py
+#, python-brace-format
+msgid "Found {0}. Keep only one sidebar config file."
+msgstr "وُجد {0}. أبقِ ملف إعداد شريط جانبي واحدًا فقط."
+
+#: frontend/src/components/LibrarySidebar.vue wiki/templates/wiki/layout.html
+msgid "Frappe Wiki"
+msgstr "قاعدة المعرفة"
+
+#: wiki/api/analytics.py
+msgid "From Date must be on or before To Date"
+msgstr "يجب أن يكون تاريخ البداية في تاريخ النهاية أو قبله"
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "From the repo"
+msgstr "من المستودع"
+
+#: frontend/src/components/PageSettingsPanel.vue
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue
+#: frontend/src/components/WikiSettings/WikiSettings.vue
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "General"
+msgstr "عام"
+
+#: frontend/src/components/SpaceIdentityPicker.vue
+msgid "Generate"
+msgstr "إنشاء"
+
+#: frontend/src/components/WikiSettings/GeneralPanel.vue
+msgid "Generate a branded social preview image for pages that have no Meta Image uploaded"
+msgstr "إنشاء صورة معاينة للمشاركة بهوية الموقع للصفحات التي ليس لها صورة تعريفية مرفوعة"
+
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Generate a branded social preview image for pages that have no Meta Image uploaded."
+msgstr "إنشاء صورة معاينة للمشاركة بهوية الموقع للصفحات التي ليس لها صورة تعريفية مرفوعة."
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Generated mark as an SVG data URI. Hidden because it is a wall of text in a form."
+msgstr "شعار مُنشأ بصيغة SVG data URI. مخفي لأنه نص طويل جدًا في النموذج."
+
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json
+msgid "Git Reference Type"
+msgstr "نوع مرجع Git"
+
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Git Sync"
+msgstr "مزامنة Git"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.py
+msgid "Git Sync cannot be toggled after a space is created."
+msgstr "لا يمكن تشغيل مزامنة Git أو إيقافها بعد إنشاء المساحة."
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Git Synced?"
+msgstr "مزامنة مع Git؟"
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "GitHub Account or Organization"
+msgstr "حساب أو مؤسسة على GitHub"
+
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "GitHub App"
+msgstr "تطبيق GitHub"
+
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "GitHub App ID"
+msgstr "معرّف تطبيق GitHub"
+
+#: wiki/www/github/manifest_redirect.py
+#, python-brace-format
+msgid "GitHub App creation failed: {0}"
+msgstr "فشل إنشاء تطبيق GitHub: {0}"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "GitHub App installation that grants access to the repo. Set via the connect-and-pick flow; lets the engine mint a token for private repos."
+msgstr "تثبيت تطبيق GitHub الذي يمنح الوصول إلى المستودع. يُضبط من خطوة الربط والاختيار؛ ويسمح بإنشاء رمز وصول للمستودعات الخاصة."
+
+#: wiki/api/github.py
+msgid "GitHub App is not configured in Wiki Settings."
+msgstr "تطبيق GitHub غير مضبوط في إعدادات قاعدة المعرفة."
+
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "GitHub Installation ID"
+msgstr "معرّف تثبيت GitHub"
+
+#: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json
+msgid "GitHub Login"
+msgstr "اسم الدخول على GitHub"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+#: frontend/src/components/WikiSettings/WikiSettings.vue
+msgid "GitHub Sync"
+msgstr "مزامنة GitHub"
+
+#: wiki/api/github.py
+msgid "GitHub account is not connected."
+msgstr "حساب GitHub غير مربوط."
+
+#: wiki/www/github/redirect.py
+#, python-brace-format
+msgid "GitHub authorization failed: {0}"
+msgstr "فشل التفويض من GitHub: {0}"
+
+#: wiki/api/github.py
+#, python-brace-format
+msgid "GitHub did not return an access token: {0}"
+msgstr "لم يُرجع GitHub رمز وصول: {0}"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "GitHub repository, e.g. frappe/wiki"
+msgstr "مستودع GitHub، مثل frappe/wiki"
+
+#: wiki/templates/wiki/includes/feedback_widget.html
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json
+msgid "Good"
+msgstr "جيد"
+
+#: frontend/src/components/DraftContributionPanel.vue
+msgid "Group"
+msgstr "مجموعة"
+
+#: frontend/src/components/DraftContributionPanel.vue
+msgid "Group name"
+msgstr "اسم المجموعة"
+
+#: frontend/src/components/DraftContributionPanel.vue
+msgid "Groups organize pages but have no content."
+msgstr "المجموعات تنظّم الصفحات ولا تحتوي على محتوى."
+
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+msgid "Guest"
+msgstr "زائر"
+
+#: wiki/frappe_wiki/doctype/wiki_content_blob/wiki_content_blob.json
+msgid "Hash"
+msgstr "البصمة"
+
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
+msgid "Hashes Stale"
+msgstr "البصمات قديمة"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+msgid "Head Revision"
+msgstr "النسخة الأحدث"
+
+#: frontend/src/components/WikiSettings/WikiSettings.vue
+msgid "Header & Robots"
+msgstr "الترويسة والروبوتات"
+
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Header / Robots"
+msgstr "الترويسة / الروبوتات"
+
+#: wiki/wiki/doctype/wiki_group_item/wiki_group_item.json
+msgid "Hide on sidebar"
+msgstr "إخفاء في الشريط الجانبي"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Home Tab Icon"
+msgstr "أيقونة تبويب الرئيسية"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Home Tab Title"
+msgstr "عنوان تبويب الرئيسية"
+
+#: frontend/src/components/WikiSettings/FeedbackPanel.vue
+msgid "Hourly rate limit on feedback submissions"
+msgstr "الحد الأقصى لإرسال الملاحظات في الساعة"
+
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Hourly rate limit on submitting feedbacks"
+msgstr "الحد الأقصى لإرسال الملاحظات في الساعة"
+
+#: frontend/src/components/SpaceIdentityPicker.vue
+msgid "Icon"
+msgstr "أيقونة"
+
+#: frontend/src/components/SpaceIdentityPicker.vue
+msgid "Icons"
+msgstr "الأيقونات"
+
+#: wiki/wiki/doctype/wiki_page/wiki_page.json
+msgid "Ideally should be 1200 x 630 pixels."
+msgstr "يُفضّل أن تكون 1200 × 630 بكسل."
+
+#: wiki/wiki/doctype/wiki_page/wiki_page.json
+msgid "Image"
+msgstr "صورة"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+msgid "In Review"
+msgstr "قيد المراجعة"
+
+#: frontend/src/components/SpaceModeStrip.vue
+msgid "In review"
+msgstr "قيد المراجعة"
+
+#: wiki/wiki/report/wiki_broken_links/wiki_broken_links.js
+msgid "Include images?"
+msgstr "تضمين الصور؟"
+
+#: wiki/wiki/report/wiki_broken_links/wiki_broken_links.js
+msgid "Include internal links?"
+msgstr "تضمين الروابط الداخلية؟"
+
+#: frontend/src/components/WikiSettings/CodePanel.vue
+msgid "Injected into the <head> of all public wiki pages"
+msgstr "تُضاف إلى <head> في كل صفحات قاعدة المعرفة العامة"
+
+#: frontend/src/composables/useDiffView.js
+msgid "Inline"
+msgstr "مضمّن"
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "Install GitHub App"
+msgstr "تثبيت تطبيق GitHub"
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "Install the GitHub App on another account or organization"
+msgstr "تثبيت تطبيق GitHub على حساب أو مؤسسة أخرى"
+
+#: wiki/api/analytics.py
+#, python-brace-format
+msgid "Interval must be one of {0}"
+msgstr "يجب أن تكون الفترة إحدى القيم {0}"
+
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.py
+msgid "Invalid feedback submission parameters"
+msgstr "قيم إرسال الملاحظات غير صحيحة"
+
+#: wiki/www/github/manifest_redirect.py
+msgid "Invalid or expired GitHub App creation. Please try again."
+msgstr "إنشاء تطبيق GitHub غير صالح أو منتهي الصلاحية. يرجى المحاولة مرة أخرى."
+
+#: wiki/www/github/redirect.py
+msgid "Invalid or expired GitHub authorization. Please try connecting again."
+msgstr "تفويض GitHub غير صالح أو منتهي الصلاحية. يرجى محاولة الربط مرة أخرى."
+
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.py
+msgid "Invalid webhook signature."
+msgstr "توقيع Webhook غير صالح."
+
+#: wiki/wiki/git_sync.py
+#, python-brace-format
+msgid "Invalid {0}: {1}"
+msgstr "{0} غير صالح: {1}"
+
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json
+msgid "Is Deleted"
+msgstr "محذوف"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json
+msgid "Is Group"
+msgstr "مجموعة"
+
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
+msgid "Is Merge"
+msgstr "دمج"
+
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
+msgid "Is Overlay"
+msgstr "طبقة"
+
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json
+msgid "Is Published"
+msgstr "منشور"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Is Published?"
+msgstr "منشور؟"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json
+msgid "Is Tab"
+msgstr "تبويب"
+
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
+msgid "Is Working"
+msgstr "نسخة العمل"
+
+#: wiki/wiki/doctype/wiki_page/wiki_page.json
+msgid "It is recommended that you start your first heading with h2, as the title will be the h1."
+msgstr "يُنصح بأن يكون أول عنوان من المستوى h2، لأن عنوان الصفحة هو h1."
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "It stays in your draft, marked as deleted, until the change request is merged."
+msgstr "تبقى في مسودتك، مع علامة الحذف، حتى يُدمج طلب التغيير."
+
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "It will show a feedback widget on every Wiki Page when enabled. It will collect the rating, email and related info about the Wiki Page."
+msgstr "عند التفعيل تظهر أداة ملاحظات في كل صفحة من قاعدة المعرفة. تجمع التقييم والبريد الإلكتروني ومعلومات عن الصفحة."
+
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Javascript"
+msgstr "جافا سكريبت"
+
+#: frontend/src/components/CommandPalette.vue
+msgid "Jump to"
+msgstr "انتقال إلى"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Keep main"
+msgstr "الإبقاء على الأصل"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Keep this change request"
+msgstr "الإبقاء على طلب التغيير هذا"
+
+#: wiki/wiki/doctype/wiki_page/wiki_page.json
+msgid "Keywords"
+msgstr "الكلمات المفتاحية"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue
+msgid "Last 12 months"
+msgstr "آخر 12 شهرًا"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue
+msgid "Last 180 days"
+msgstr "آخر 180 يومًا"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue
+#: frontend/src/pages/Overview.vue
+msgid "Last 30 days"
+msgstr "آخر 30 يومًا"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue
+#: frontend/src/pages/Overview.vue
+msgid "Last 7 days"
+msgstr "آخر 7 أيام"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue
+#: frontend/src/pages/Overview.vue
+msgid "Last 90 days"
+msgstr "آخر 90 يومًا"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Last Edited"
+msgstr "آخر تعديل"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Last Sync Error"
+msgstr "خطأ آخر مزامنة"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Last Sync Status"
+msgstr "حالة آخر مزامنة"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Last Sync Time"
+msgstr "وقت آخر مزامنة"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+msgid "Last Synced"
+msgstr "آخر مزامنة"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Last Synced Commit"
+msgstr "آخر إيداع تمت مزامنته"
+
+#: frontend/src/pages/AllSpaces.vue wiki/templates/wiki/print/macros.html
+msgid "Last Updated"
+msgstr "آخر تحديث"
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "Last edited"
+msgstr "آخر تعديل"
+
+#: frontend/src/components/SpaceModeStrip.vue
+#, python-brace-format
+msgid "Last synced {0}"
+msgstr "آخر مزامنة {0}"
+
+#: wiki/templates/wiki/document.html wiki/templates/wiki/includes/sidebar.html
+#, python-brace-format
+msgid "Last updated {0}"
+msgstr "آخر تحديث {0}"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Leave empty for open access to all logged-in users. Add the <b>Guest</b> role for public/anonymous access."
+msgstr "اتركه فارغًا ليكون مفتوحًا لكل المستخدمين المسجّلين. أضف دور <b>Guest</b> ليكون عامًا للجميع دون تسجيل دخول."
+
+#: frontend/src/components/PageSettingsPanel.vue
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+msgid "Leave empty to use the page title"
+msgstr "اتركه فارغًا لاستخدام عنوان الصفحة"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+msgid "Left"
+msgstr "يسار"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+msgid "Let readers download wiki pages as PDF"
+msgstr "السماح للقرّاء بتنزيل صفحات قاعدة المعرفة بصيغة PDF"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+msgid "Let readers propose edits via change requests. Users with write access can always edit."
+msgstr "السماح للقرّاء باقتراح تعديلات عبر طلبات التغيير. من لديهم صلاحية الكتابة يستطيعون التعديل دائمًا."
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Light Mode Logo"
+msgstr "شعار الوضع الفاتح"
+
+#: frontend/src/components/LibrarySidebar.vue
+msgid "Link copied"
+msgstr "تم نسخ الرابط"
+
+#: wiki/wiki/doctype/wiki_page/wiki_page.json
+msgid "Linked Documents"
+msgstr "المستندات المرتبطة"
+
+#: frontend/src/components/SpaceSettings/NavigationPanel.vue
+msgid "List this space in the switcher and on the overview page"
+msgstr "إظهار هذه المساحة في المبدّل وفي صفحة النظرة العامة"
+
+#: frontend/src/components/HistoryPanel.vue
+msgid "Live now"
+msgstr "منشور الآن"
+
+#: frontend/src/components/ContributionsPanel.vue
+#: frontend/src/pages/AllSpaces.vue
+msgid "Load more"
+msgstr "تحميل المزيد"
+
+#: frontend/src/components/Autocomplete.vue
+msgid "Load more…"
+msgstr "تحميل المزيد…"
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "Loading repositories…"
+msgstr "جارٍ تحميل المستودعات…"
+
+#: frontend/src/components/Autocomplete.vue
+msgid "Loading…"
+msgstr "جارٍ التحميل…"
+
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+msgid "Local"
+msgstr "محلي"
+
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+msgid "Log"
+msgstr "سجل"
+
+#: frontend/src/components/CommandPalette.vue
+#: frontend/src/components/LibrarySidebar.vue
+#: frontend/src/components/MobileAppMenu.vue
+msgid "Log out"
+msgstr "تسجيل الخروج"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Logo"
+msgstr "شعار"
+
+#: frontend/src/components/SpaceSettings/NavigationPanel.vue
+msgid "Lower numbers come first; spaces that tie are ordered by name"
+msgstr "الأرقام الأصغر أولًا؛ المساحات المتساوية تُرتّب بالاسم"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Main"
+msgstr "رئيسي"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Main Revision"
+msgstr "النسخة الأصلية"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Make the requested changes, then submit for review again."
+msgstr "أجرِ التعديلات المطلوبة، ثم أرسل للمراجعة مرة أخرى."
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Make this wiki space publicly accessible"
+msgstr "جعل مساحة المعرفة هذه متاحة للعموم"
+
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+msgid "Manual"
+msgstr "يدوي"
+
+#: frontend/src/composables/useDiffView.js
+msgid "Markdown"
+msgstr "ماركداون"
+
+#: frontend/src/components/MobileAppMenu.vue
+#: wiki/templates/wiki/includes/mobile_header.html
+msgid "Menu"
+msgstr "القائمة"
+
+#: frontend/src/components/MergeChangeRequestButton.vue
+#: frontend/src/pages/ContributionReview.vue
+msgid "Merge"
+msgstr "دمج"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Merge Conflicts"
+msgstr "تعارضات الدمج"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+msgid "Merge Revision"
+msgstr "نسخة الدمج"
+
+#: frontend/src/composables/useChangeRequestActions.js
+msgid "Merge conflict — resolve it to continue"
+msgstr "تعارض في الدمج — حلّه للمتابعة"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "Merge conflicts detected"
+msgstr "اكتُشفت تعارضات في الدمج"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+msgid "Merged"
+msgstr "مدمج"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+msgid "Merged At"
+msgstr "دُمج في"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+msgid "Merged By"
+msgstr "دمجه"
+
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+#: wiki/wiki/doctype/wiki_page_revision/wiki_page_revision.json
+msgid "Message"
+msgstr "رسالة"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+msgid "Meta Description"
+msgstr "الوصف التعريفي (Meta)"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+msgid "Meta Image"
+msgstr "الصورة التعريفية (Meta)"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+#: wiki/wiki/doctype/wiki_page/wiki_page.json
+msgid "Meta Tags"
+msgstr "الوسوم التعريفية (Meta)"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+msgid "Meta Title"
+msgstr "العنوان التعريفي (Meta)"
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "Meta description"
+msgstr "الوصف التعريفي (Meta)"
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "Meta image"
+msgstr "الصورة التعريفية (Meta)"
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "Meta title"
+msgstr "العنوان التعريفي (Meta)"
+
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
+msgid "Metadata"
+msgstr "البيانات الوصفية"
+
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json
+msgid "Migrate To Wiki"
+msgstr "الترحيل إلى قاعدة المعرفة"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.js
+msgid "Migrate to Version 3"
+msgstr "الترحيل إلى الإصدار 3"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.js
+msgid "Migration completed successfully."
+msgstr "اكتمل الترحيل بنجاح."
+
+#: frontend/src/components/ContributionsPanel.vue
+#: frontend/src/composables/useChangeTypeDisplay.js
+msgid "Modified"
+msgstr "التعديل"
+
+#: frontend/src/components/SpaceModeStrip.vue
+#: frontend/src/pages/ContributionReview.vue
+msgid "More actions"
+msgstr "إجراءات أخرى"
+
+#: wiki/templates/wiki/macros/buttons.html
+msgid "More page actions"
+msgstr "إجراءات أخرى للصفحة"
+
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+msgid "Moved"
+msgstr "نُقلت"
+
+#: frontend/src/pages/Contributions.vue
+msgid "My Change Requests"
+msgstr "طلبات التغيير الخاصة بي"
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "My Wiki Space"
+msgstr "مساحة المعرفة الخاصة بي"
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "Name"
+msgstr "الاسم"
+
+#: frontend/src/composables/useTreeDialogs.js
+msgid "Name is required"
+msgstr "الاسم مطلوب"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Navbar"
+msgstr "شريط التنقل"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Navbar Items"
+msgstr "عناصر شريط التنقل"
+
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue
+msgid "Navigation"
+msgstr "التنقل"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+msgid "Never"
+msgstr "أبدًا"
+
+#: frontend/src/components/SpaceModeStrip.vue
+msgid "Never synced"
+msgstr "لم تتم المزامنة قط"
+
+#: frontend/src/composables/useChangeTypeDisplay.js
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+msgid "New"
+msgstr "جديد"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+#: wiki/wiki/doctype/wiki_space/wiki_space.js
+msgid "New Base Route"
+msgstr "المسار الأساسي الجديد"
+
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json
+msgid "New Documentation Route"
+msgstr "مسار التوثيق الجديد"
+
+#: frontend/src/components/WikiDocumentList.vue
+#: frontend/src/components/WikiTree.vue
+msgid "New Group"
+msgstr "مجموعة جديدة"
+
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+msgid "New HTML"
+msgstr "HTML الجديد"
+
+#: frontend/src/components/WikiTree.vue
+msgid "New Page"
+msgstr "صفحة جديدة"
+
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+msgid "New Sidebar Group"
+msgstr "مجموعة جديدة في الشريط الجانبي"
+
+#: frontend/src/components/LibrarySidebar.vue frontend/src/pages/AllSpaces.vue
+msgid "New Space"
+msgstr "مساحة جديدة"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+#: wiki/wiki/doctype/wiki_space/wiki_space.js
+msgid "New Space Route"
+msgstr "مسار المساحة الجديدة"
+
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+msgid "New Title"
+msgstr "العنوان الجديد"
+
+#: frontend/src/composables/useChangeTypeDisplay.js
+msgid "New external link added"
+msgstr "أُضيف رابط خارجي جديد"
+
+#: frontend/src/components/WikiDocumentList.vue
+#, python-brace-format
+msgid "New group in {0}"
+msgstr "مجموعة جديدة في {0}"
+
+#: frontend/src/composables/useChangeTypeDisplay.js
+msgid "New group to be created"
+msgstr "مجموعة جديدة ستُنشأ"
+
+#: frontend/src/components/WikiDocumentList.vue
+#, python-brace-format
+msgid "New link in {0}"
+msgstr "رابط جديد في {0}"
+
+#: frontend/src/components/CommandPalette.vue
+#: frontend/src/components/SpaceWelcome.vue
+#: frontend/src/components/WikiDocumentList.vue
+msgid "New page"
+msgstr "صفحة جديدة"
+
+#: frontend/src/components/WikiDocumentList.vue
+#, python-brace-format
+msgid "New page in {0}"
+msgstr "صفحة جديدة في {0}"
+
+#: frontend/src/composables/useChangeTypeDisplay.js
+msgid "New page to be created"
+msgstr "صفحة جديدة ستُنشأ"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.py
+msgid "New route is the same as current route"
+msgstr "المسار الجديد مطابق للمسار الحالي"
+
+#: frontend/src/components/CommandPalette.vue
+msgid "New space"
+msgstr "مساحة جديدة"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue
+#: frontend/src/pages/Overview.vue
+msgid "New visitors"
+msgstr "زوار جدد"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Newest save or merge of a page in this space. The sidebar orders spaces by it."
+msgstr "أحدث حفظ أو دمج لصفحة في هذه المساحة. يرتّب الشريط الجانبي المساحات بحسبه."
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+msgid "No .wiki.yml or .wiki.json in the docs folder — the page tree is inferred from the docs folder."
+msgstr "لا يوجد ‎.wiki.yml أو ‎.wiki.json في مجلد التوثيق — شجرة الصفحات مأخوذة من بنية المجلد."
+
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+msgid "No Change"
+msgstr "لا تغيير"
+
+#: frontend/src/pages/Contributions.vue
+msgid "No Change Requests"
+msgstr "لا توجد طلبات تغيير"
+
+#: frontend/src/components/ContributionsPanel.vue
+msgid "No Space"
+msgstr "لا توجد مساحة"
+
+#: frontend/src/components/LibrarySidebar.vue frontend/src/pages/AllSpaces.vue
+msgid "No Wiki Spaces"
+msgstr "لا توجد مساحات معرفة"
+
+#: frontend/src/components/PageSettingsPanel.vue
+#: frontend/src/components/WikiDocumentPanel.vue
+msgid "No active change request"
+msgstr "لا يوجد طلب تغيير نشط"
+
+#: frontend/src/pages/Overview.vue
+msgid "No change"
+msgstr "لا تغيير"
+
+#: frontend/src/pages/Contributions.vue
+msgid "No change requests in review"
+msgstr "لا توجد طلبات تغيير قيد المراجعة"
+
+#: frontend/src/components/ChangeRequestsPanel.vue
+msgid "No change requests with this status"
+msgstr "لا توجد طلبات تغيير بهذه الحالة"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+msgid "No changes"
+msgstr "لا توجد تغييرات"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "No changes went live"
+msgstr "لم يُنشر أي تغيير"
+
+#: frontend/src/components/SpaceModeStrip.vue
+#: frontend/src/pages/ContributionReview.vue
+msgid "No changes yet"
+msgstr "لا توجد تغييرات بعد"
+
+#: frontend/src/components/PageDiff.vue
+msgid "No content changes"
+msgstr "لا تغييرات في المحتوى"
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "No description set"
+msgstr "لا يوجد وصف"
+
+#: frontend/src/components/HistoryPanel.vue
+msgid "No history yet"
+msgstr "لا يوجد سجل بعد"
+
+#: frontend/src/components/Autocomplete.vue
+msgid "No matches"
+msgstr "لا توجد مطابقات"
+
+#: frontend/src/components/ChangeRequestsPanel.vue
+msgid "No open change requests"
+msgstr "لا توجد طلبات تغيير مفتوحة"
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "No pages are published yet"
+msgstr "لم تُنشر أي صفحة بعد"
+
+#: frontend/src/components/SpaceWelcome.vue
+msgid "No pages have come across from the repository."
+msgstr "لم تصل أي صفحة من المستودع."
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "No pages have synced from the repository yet"
+msgstr "لم تتم مزامنة أي صفحة من المستودع بعد"
+
+#: frontend/src/components/WikiDocumentList.vue
+#, python-brace-format
+msgid "No pages match \"{0}\""
+msgstr "لا توجد صفحات تطابق \"{0}\""
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "No pages yet"
+msgstr "لا توجد صفحات بعد"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+msgid "No repository configured"
+msgstr "لم يُضبط أي مستودع"
+
+#: frontend/src/components/CommandPalette.vue
+msgid "No results"
+msgstr "لا توجد نتائج"
+
+#: wiki/templates/wiki/includes/mobile_header.html
+#: wiki/templates/wiki/includes/search_modal.html
+msgid "No results for"
+msgstr "لا توجد نتائج لـ"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+msgid "No roles configured (open to all logged-in users)."
+msgstr "لا توجد أدوار (مفتوحة لكل المستخدمين المسجّلين)."
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+msgid "No roles found"
+msgstr "لم يُعثر على أدوار"
+
+#: frontend/src/pages/AllSpaces.vue
+msgid "No spaces found"
+msgstr "لم يُعثر على مساحات"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+msgid "No sync runs yet"
+msgstr "لم تُشغّل أي مزامنة بعد"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue
+#: frontend/src/pages/Overview.vue
+msgid "No views in this range"
+msgstr "لا توجد مشاهدات في هذه الفترة"
+
+#: frontend/src/pages/AllSpaces.vue
+msgid "No wiki spaces available"
+msgstr "لا توجد مساحات معرفة متاحة"
+
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue
+msgid "Not connected to a repository"
+msgstr "غير مربوطة بمستودع"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "Not permitted"
+msgstr "غير مسموح به"
+
+#: wiki/api/analytics.py
+msgid "Not permitted to change page view tracking"
+msgstr "غير مسموح بتغيير تتبّع مشاهدات الصفحات"
+
+#: wiki/api/github.py
+msgid "Not permitted to configure the GitHub App."
+msgstr "غير مسموح بضبط تطبيق GitHub."
+
+#: wiki/api/github.py
+msgid "Not permitted to read Wiki Settings."
+msgstr "غير مسموح بقراءة إعدادات قاعدة المعرفة."
+
+#: wiki/api/analytics.py
+msgid "Not permitted to read the page view tracking setting"
+msgstr "غير مسموح بقراءة إعداد تتبّع مشاهدات الصفحات"
+
+#: wiki/api/analytics.py
+msgid "Not permitted to view analytics for this space"
+msgstr "غير مسموح بعرض إحصاءات هذه المساحة"
+
+#: wiki/api/analytics.py
+msgid "Not permitted to view wiki analytics"
+msgstr "غير مسموح بعرض إحصاءات قاعدة المعرفة"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+msgid "Not set"
+msgstr "غير معيّن"
+
+#: frontend/src/pages/Contributions.vue
+msgid "Nothing assigned to you"
+msgstr "لا شيء مُسند إليك"
+
+#: frontend/src/components/SpaceWelcome.vue
+msgid "Nothing synced yet"
+msgstr "لم تتم مزامنة شيء بعد"
+
+#: wiki/templates/wiki/includes/feedback_widget.html
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json
+msgid "Ok"
+msgstr "موافق"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+msgid "Old Parent"
+msgstr "الأصل السابق"
+
+#: frontend/src/components/EditorTableOfContents.vue
+#: wiki/templates/wiki/includes/mobile_header.html
+#: wiki/templates/wiki/includes/sidebar.html
+#: wiki/templates/wiki/includes/toc.html
+msgid "On this page"
+msgstr "في هذه الصفحة"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "Only a group can be marked as a tab."
+msgstr "المجموعة فقط يمكن تحديدها كتبويب."
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "Only a top-level group can be marked as a tab. Nested tabs are not supported."
+msgstr "المجموعة في المستوى الأعلى فقط يمكن تحديدها كتبويب. التبويبات المتداخلة غير مدعومة."
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+msgid "Only space admins can change access control."
+msgstr "مسؤولو المساحة فقط يستطيعون تغيير صلاحيات الوصول."
+
+#: wiki/permissions.py
+msgid "Only space editors can create or change tabs."
+msgstr "محرّرو المساحة فقط يستطيعون إنشاء التبويبات أو تغييرها."
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "Only the author can withdraw this change request."
+msgstr "صاحب طلب التغيير فقط يستطيع سحبه."
+
+#: frontend/src/pages/Overview.vue
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json
+msgid "Open"
+msgstr "فتح"
+
+#: frontend/src/components/VersionDiff.vue
+msgid "Open change request"
+msgstr "فتح طلب التغيير"
+
+#: frontend/src/pages/Overview.vue
+msgid "Open change requests"
+msgstr "طلبات التغيير المفتوحة"
+
+#: frontend/src/pages/Overview.vue
+msgid "Open change requests by space"
+msgstr "طلبات التغيير المفتوحة حسب المساحة"
+
+#: wiki/templates/wiki/document.html
+msgid "Open in ChatGPT"
+msgstr "فتح في ChatGPT"
+
+#: wiki/templates/wiki/document.html
+msgid "Open in Claude"
+msgstr "فتح في Claude"
+
+#: frontend/src/components/WikiDocumentPanel.vue
+msgid "Open live page"
+msgstr "فتح الصفحة المنشورة"
+
+#: wiki/templates/wiki/includes/mobile_header.html
+msgid "Open navigation menu"
+msgstr "فتح قائمة التنقل"
+
+#: frontend/src/components/PageMetaLine.vue
+msgid "Open page analytics"
+msgstr "فتح إحصاءات الصفحة"
+
+#: wiki/templates/wiki/includes/header.html
+msgid "Open search"
+msgstr "فتح البحث"
+
+#: frontend/src/components/PageMetaLine.vue
+msgid "Open version history"
+msgstr "فتح سجل النسخ"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+msgid "Operation Version"
+msgstr "نسخة العملية"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "Operation is missing 'type'"
+msgstr "العملية تفتقد 'type'"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Optional sub-folder in the repo to sync (e.g. docs). Leave empty to sync from the repo root."
+msgstr "مجلد فرعي اختياري في المستودع للمزامنة (مثل docs). اتركه فارغًا للمزامنة من جذر المستودع."
+
+#: frontend/src/components/SpaceSettings/NavigationPanel.vue
+msgid "Order"
+msgstr "طلب"
+
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json
+msgid "Order Index"
+msgstr "رقم الترتيب"
+
+#: frontend/src/composables/useChangeTypeDisplay.js
+msgid "Order updated"
+msgstr "تم تحديث الترتيب"
+
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+msgid "Original HTML"
+msgstr "HTML الأصلي"
+
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
+msgid "Ours Payload"
+msgstr "بيانات هذا الطرف"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+msgid "Outdated"
+msgstr "قديم"
+
+#: frontend/src/components/LibrarySidebar.vue
+#: frontend/src/layouts/MainLayout.vue frontend/src/pages/Overview.vue
+msgid "Overview"
+msgstr "نظرة عامة"
+
+#: wiki/api/space_pdf.py
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.py
+msgid "PDF download is turned off for this space"
+msgstr "تنزيل PDF متوقف في هذه المساحة"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+msgid "PEM-encoded private key generated for the GitHub App"
+msgstr "المفتاح الخاص المُنشأ لتطبيق GitHub بصيغة PEM"
+
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "PEM-encoded private key generated for the GitHub App."
+msgstr "المفتاح الخاص المُنشأ لتطبيق GitHub بصيغة PEM."
+
+#: frontend/src/components/SpaceIdentityPicker.vue
+msgid "PNG or SVG, shown at a small size."
+msgstr "PNG أو SVG، يُعرض بحجم صغير."
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue
+msgid "Page"
+msgstr "صفحة"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Page Title Suffix"
+msgstr "لاحقة عنوان الصفحة"
+
+#: frontend/src/components/DraftContributionPanel.vue
+msgid "Page actions"
+msgstr "إجراءات الصفحة"
+
+#: wiki/api/og_image.py wiki/frappe_wiki/doctype/wiki_document/wiki_document.py
+msgid "Page not found"
+msgstr "لم يتم العثور على الصفحة"
+
+#: frontend/src/components/PageSettingsPanel.vue
+#: frontend/src/components/WikiDocumentPanel.vue
+msgid "Page settings"
+msgstr "إعدادات الصفحة"
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "Page settings saved"
+msgstr "تم حفظ إعدادات الصفحة"
+
+#: frontend/src/components/DraftContributionPanel.vue
+#: frontend/src/components/WikiDocumentPanel.vue
+msgid "Page title"
+msgstr "عنوان الصفحة"
+
+#: frontend/src/pages/Overview.vue
+msgid "Page views"
+msgstr "مشاهدات الصفحات"
+
+#: frontend/src/components/Analytics/TrackingNotice.vue
+msgid "Page views are not being recorded"
+msgstr "مشاهدات الصفحات لا تُسجَّل"
+
+#: wiki/templates/wiki/print/macros.html
+#, python-brace-format
+msgid "Page {0} of {1}"
+msgstr "الصفحة {0} من {1}"
+
+#: frontend/src/components/CommandPalette.vue
+#: frontend/src/pages/SpaceDetails.vue
+msgid "Pages"
+msgstr "صفحات"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+msgid "Pages are read from the repository root"
+msgstr "تُقرأ الصفحات من جذر المستودع"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+msgid "Pages are read from this folder in the repository"
+msgstr "تُقرأ الصفحات من هذا المجلد في المستودع"
+
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json
+msgid "Parent Key"
+msgstr "مفتاح الأصل"
+
+#: wiki/wiki/doctype/wiki_group_item/wiki_group_item.json
+#: wiki/wiki/doctype/wiki_sidebar/wiki_sidebar.json
+msgid "Parent Label"
+msgstr "التسمية الأصل"
+
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
+msgid "Parent Revision"
+msgstr "النسخة الأصل"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+msgid "Parent Wiki Document"
+msgstr "مستند المعرفة الأصل"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+#, python-brace-format
+msgid "Parent {0} does not exist in this change request."
+msgstr "الأصل {0} غير موجود في طلب التغيير هذا."
+
+#: wiki/api/analytics.py
+msgid "Pass either a space or a document, not both"
+msgstr "مرّر مساحة أو مستندًا، لا الاثنين معًا"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+msgid "Paste PEM private key"
+msgstr "الصق المفتاح الخاص بصيغة PEM"
+
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json
+msgid "Payload"
+msgstr "البيانات"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Pending"
+msgstr "معلق"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Permanently delete this space and all its pages"
+msgstr "حذف هذه المساحة وكل صفحاتها نهائيًا"
+
+#: wiki/wiki/doctype/wiki_space_role/wiki_space_role.json
+msgid "Permission Level"
+msgstr "مستوى الإذن"
+
+#: frontend/src/components/SpaceWelcome.vue
+msgid "Pick a page to edit"
+msgstr "اختر صفحة لتعديلها"
+
+#: frontend/src/components/LibrarySidebar.vue
+msgid "Pin to top"
+msgstr "تثبيت في الأعلى"
+
+#: frontend/src/components/LibrarySidebar.vue frontend/src/pages/AllSpaces.vue
+msgid "Pinned to top"
+msgstr "مثبّتة في الأعلى"
+
+#: frontend/src/layouts/MainLayout.vue
+msgid "Please contact your administrator to request access."
+msgstr "يرجى التواصل مع مسؤول النظام لطلب الوصول."
+
+#: wiki/www/github/authorize.py wiki/www/github/redirect.py
+msgid "Please log in to connect your GitHub account."
+msgstr "يرجى تسجيل الدخول لربط حسابك على GitHub."
+
+#: wiki/www/github/manifest_redirect.py wiki/www/github/new_app.py
+msgid "Please log in to create a GitHub App."
+msgstr "يرجى تسجيل الدخول لإنشاء تطبيق GitHub."
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "Please pick a GitHub repository"
+msgstr "يرجى اختيار مستودع على GitHub"
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "Please pick or enter a branch"
+msgstr "يرجى اختيار فرع أو كتابته"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Please provide a reason"
+msgstr "يرجى ذكر السبب"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "Please provide a reason for rejecting this change request."
+msgstr "يرجى ذكر سبب رفض طلب التغيير هذا."
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Please provide feedback"
+msgstr "يرجى كتابة ملاحظاتك"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "Please provide feedback explaining what needs to change."
+msgstr "يرجى كتابة ملاحظات توضّح ما يجب تغييره."
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Please provide feedback explaining what needs to change. This is sent back to the author."
+msgstr "يرجى كتابة ملاحظات توضّح ما يجب تغييره. تُرسل إلى صاحب الطلب."
+
+#: frontend/src/components/MergeChangeRequestButton.vue
+#: frontend/src/composables/useChangeRequestActions.js
+msgid "Please wait for reordering to finish before merging"
+msgstr "يرجى الانتظار حتى تنتهي إعادة الترتيب قبل الدمج"
+
+#: frontend/src/components/PageDiff.vue
+msgid "Position"
+msgstr "موضع"
+
+#: wiki/templates/wiki/document.html wiki/templates/wiki/macros/buttons.html
+msgid "Preparing…"
+msgstr "جارٍ التحضير…"
+
+#: frontend/src/components/PageSettingsPanel.vue
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+msgid "Prevent search engines from indexing this page"
+msgstr "منع محركات البحث من فهرسة هذه الصفحة"
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "Preview"
+msgstr "معاينة"
+
+#: wiki/wiki/git_sync.py
+msgid "Previewing local docs needs developer mode."
+msgstr "معاينة التوثيق المحلي تحتاج وضع المطوّر."
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Private Key"
+msgstr "المفتاح الخاص"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Public installation link, e.g. https://github.com/apps/your-app/installations/new"
+msgstr "رابط التثبيت العام، مثل https://github.com/apps/your-app/installations/new"
+
+#: frontend/src/components/WikiTree.vue
+msgid "Publish"
+msgstr "نشر"
+
+#: frontend/src/components/PageSettingsPanel.vue
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+#: frontend/src/pages/AllSpaces.vue wiki/wiki/doctype/wiki_page/wiki_page.json
+msgid "Published"
+msgstr "منشور"
+
+#: wiki/wiki/report/wiki_broken_links/wiki_broken_links.js
+msgid "Published pages only?"
+msgstr "الصفحات المنشورة فقط؟"
+
+#: frontend/src/components/SpaceWelcome.vue
+msgid "Pulling the latest pages from GitHub. This will only take a moment."
+msgstr "جارٍ جلب أحدث الصفحات من GitHub. لن يستغرق ذلك إلا لحظة."
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+msgid "Pushes to the repository sync automatically via this webhook URL:"
+msgstr "تتم مزامنة ما يُدفع إلى المستودع تلقائيًا عبر رابط Webhook هذا:"
+
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+#: wiki/wiki/doctype/wiki_page_revision/wiki_page_revision.json
+msgid "Raised By"
+msgstr "مقدَّم من"
+
+#: wiki/wiki/doctype/wiki_page_revision/wiki_page_revision.json
+msgid "Raised By Username"
+msgstr "اسم مستخدم مقدّم الطلب"
+
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json
+msgid "Rating"
+msgstr "التقدير"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Re-rolled by Shuffle. Stored so the same mark can be rebuilt from the style."
+msgstr "أُعيد توليده بالخلط. يُخزَّن ليُعاد بناء الشعار نفسه من النمط."
+
+#: wiki/wiki/doctype/wiki_space_role/wiki_space_role.json
+msgid "Read"
+msgstr "قراءة"
+
+#: frontend/src/components/WikiDocumentPanel.vue
+msgid "Read-only"
+msgstr "للقراءة فقط"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+msgid "Readable by all logged-in users if no roles are set. Add the Guest role for public/anonymous access."
+msgstr "يقرؤها كل المستخدمين المسجّلين إذا لم تُحدَّد أدوار. أضف دور Guest ليكون الوصول عامًا دون تسجيل دخول."
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "Reading time"
+msgstr "وقت القراءة"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Ready to merge"
+msgstr "جاهز للدمج"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+msgid "Real-time Sync"
+msgstr "مزامنة فورية"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Reason"
+msgstr "السبب"
+
+#: frontend/src/components/CommandPalette.vue
+msgid "Recent"
+msgstr "الأخيرة"
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "Recommended 1200×630"
+msgstr "يُفضّل 1200×630"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+msgid "Recommended size: 1200x630px"
+msgstr "الحجم المفضّل: 1200×630 بكسل"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+msgid "Recommended: 150-160 characters"
+msgstr "يُفضّل: 150-160 حرفًا"
+
+#: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json
+msgid "Refresh Token"
+msgstr "رمز التحديث"
+
+#: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json
+msgid "Refresh Token Expires At"
+msgstr "تنتهي صلاحية رمز التحديث في"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Reject"
+msgstr "رفض"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Reject Change Request"
+msgstr "رفض طلب التغيير"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Reject review"
+msgstr "رفض المراجعة"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+msgid "Rejected"
+msgstr "مرفوض"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+msgid "Rejected At"
+msgstr "رُفض في"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+#, python-brace-format
+msgid "Rejected this change request: {0}"
+msgstr "رفض طلب التغيير هذا: {0}"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Rejecting is final — this change request cannot be merged. Please explain why it is being rejected."
+msgstr "الرفض نهائي — لا يمكن دمج طلب التغيير بعده. يرجى توضيح سبب الرفض."
+
+#: frontend/src/components/SpaceModeStrip.vue
+msgid "Reload latest"
+msgstr "إعادة تحميل الأحدث"
+
+#: frontend/src/components/MergeChangeRequestButton.vue
+msgid "Reload latest before merging"
+msgstr "أعد تحميل الأحدث قبل الدمج"
+
+#: frontend/src/components/SubmitForReviewButton.vue
+msgid "Reload latest before submitting"
+msgstr "أعد تحميل الأحدث قبل الإرسال"
+
+#: frontend/src/composables/useChangeRequestActions.js
+#, python-brace-format
+msgid "Reload latest before {0}"
+msgstr "أعد تحميل الأحدث قبل {0}"
+
+#: frontend/src/components/PageSettingsPanel.vue
+#: frontend/src/components/SpaceIdentityPicker.vue
+msgid "Remove"
+msgstr "إزالة"
+
+#: frontend/src/components/MergeChangeRequestButton.vue
+msgid "Remove failed uploads before merging"
+msgstr "أزل الملفات التي فشل رفعها قبل الدمج"
+
+#: frontend/src/components/SubmitForReviewButton.vue
+msgid "Remove failed uploads before submitting"
+msgstr "أزل الملفات التي فشل رفعها قبل الإرسال"
+
+#: frontend/src/composables/useChangeRequestActions.js
+#, python-brace-format
+msgid "Remove failed uploads before {0}"
+msgstr "أزل الملفات التي فشل رفعها قبل {0}"
+
+#: frontend/src/components/WikiTree.vue
+msgid "Rename"
+msgstr "إعادة تسمية"
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "Rename Group"
+msgstr "إعادة تسمية المجموعة"
+
+#: frontend/src/components/WikiTree.vue
+#, python-brace-format
+msgid "Reorder pages in {0}"
+msgstr "إعادة ترتيب الصفحات في {0}"
+
+#: frontend/src/composables/useChangeTypeDisplay.js
+msgid "Reordered"
+msgstr "أُعيد ترتيبها"
+
+#: frontend/src/components/PageSettingsPanel.vue
+#: frontend/src/components/SpaceIdentityPicker.vue
+msgid "Replace"
+msgstr "استبدال"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+msgid "Repo-relative path of the source file when this page is git-synced. Identity for cross-sync matching is (wiki_space, source_path)."
+msgstr "مسار الملف المصدر في المستودع عندما تكون الصفحة متزامنة مع Git. هوية المطابقة بين المزامنات هي (wiki_space, source_path)."
+
+#: frontend/src/components/NewSpaceDialog.vue
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Repository"
+msgstr "المستودع"
+
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json
+msgid "Repository Owner"
+msgstr "مالك المستودع"
+
+#: wiki/wiki/git_sync.py
+msgid "Repository and branch are required for git sync."
+msgstr "المستودع والفرع مطلوبان لمزامنة Git."
+
+#: frontend/src/lib/versionHistory.js
+msgid "Repository sync"
+msgstr "مزامنة المستودع"
+
+#: wiki/wiki/git_sync.py
+#, python-brace-format
+msgid "Repository tree for {0} is too large (>100,000 entries) and was truncated by GitHub. Narrow the sync to a sub-directory via the 'Docs Subdirectory' field."
+msgstr "شجرة المستودع {0} كبيرة جدًا (أكثر من 100,000 عنصر) واقتطعها GitHub. ضيّق المزامنة إلى مجلد فرعي من حقل «المجلد الفرعي للتوثيق»."
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Request Changes"
+msgstr "طلب تعديلات"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Request changes"
+msgstr "طلب تعديلات"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Requested changes"
+msgstr "التعديلات المطلوبة"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+#, python-brace-format
+msgid "Requested changes: {0}"
+msgstr "التعديلات المطلوبة: {0}"
+
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
+msgid "Resolution"
+msgstr "الحل"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "Resolution must be 'ours' or 'theirs'."
+msgstr "يجب أن يكون الحل 'ours' أو 'theirs'."
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Resolve & Merge"
+msgstr "حل ودمج"
+
+#: frontend/src/components/MergeChangeRequestButton.vue
+msgid "Resolve failed changes before merging"
+msgstr "حلّ التغييرات الفاشلة قبل الدمج"
+
+#: frontend/src/components/SubmitForReviewButton.vue
+msgid "Resolve failed changes before submitting"
+msgstr "حلّ التغييرات الفاشلة قبل الإرسال"
+
+#: frontend/src/composables/useChangeRequestActions.js
+#, python-brace-format
+msgid "Resolve failed changes before {0}"
+msgstr "حلّ التغييرات الفاشلة قبل {0}"
+
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
+msgid "Resolved"
+msgstr "تم الحل"
+
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
+msgid "Resolved At"
+msgstr "حُلّ في"
+
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
+msgid "Resolved By"
+msgstr "تم الحل بواسطة"
+
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
+msgid "Resolved Payload"
+msgstr "البيانات بعد الحل"
+
+#: frontend/src/components/WikiTree.vue
+msgid "Restore"
+msgstr "استعادة"
+
+#: frontend/src/components/LibrarySidebar.vue frontend/src/pages/AllSpaces.vue
+msgid "Restricted access"
+msgstr "وصول مقيّد"
+
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json
+msgid "Result"
+msgstr "النتيجة"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+msgid "Review"
+msgstr "مراجعة"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+msgid "Review Comment"
+msgstr "تعليق المراجعة"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Review decision"
+msgstr "قرار المراجعة"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+msgid "Reviewed At"
+msgstr "رُوجع في"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+msgid "Reviewed By"
+msgstr "راجعه"
+
+#: frontend/src/components/AssignDialog.vue
+msgid "Reviewer assigned"
+msgstr "تم إسناد المراجع"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Reviewers"
+msgstr "المراجعون"
+
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json
+msgid "Revision"
+msgstr "مراجعة"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+msgid "Revisions"
+msgstr "المراجعات"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+msgid "Right"
+msgstr "يمين"
+
+#: frontend/src/pages/Overview.vue
+msgid "Right now"
+msgstr "الآن"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+#: wiki/wiki/doctype/wiki_space_role/wiki_space_role.json
+msgid "Role"
+msgstr "دور"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Roles"
+msgstr "الأدوار"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Root Group"
+msgstr "المجموعة الجذر"
+
+#: frontend/src/components/DraftContributionPanel.vue
+#: frontend/src/components/NewSpaceDialog.vue
+#: frontend/src/components/PageSettingsPanel.vue
+#: frontend/src/components/WikiDocumentList.vue
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json
+#: wiki/wiki/doctype/wiki_page/wiki_page.json
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Route"
+msgstr "مسار"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.py
+#, python-brace-format
+msgid "Route '{0}' is already used by another Wiki Space"
+msgstr "المسار '{0}' مستخدم في مساحة معرفة أخرى"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Route Prefix"
+msgstr "بادئة المسار"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.py
+msgid "Route cannot be empty"
+msgstr "لا يمكن أن يكون المسار فارغًا"
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "Route is required."
+msgstr "المسار مطلوب."
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.js
+msgid "Routes Updated"
+msgstr "تم تحديث المسارات"
+
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Running"
+msgstr "قيد التشغيل"
+
+#: frontend/src/components/FinishEditingButton.vue
+#: frontend/src/components/PageSettingsPanel.vue
+#: frontend/src/components/SpaceModeStrip.vue
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+#: frontend/src/components/WikiDocumentList.vue
+#: frontend/src/components/WikiSettings/CodePanel.vue
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+msgid "Save"
+msgstr "حفظ"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+msgid "Save Secrets"
+msgstr "حفظ الأسرار"
+
+#: frontend/src/composables/useChangeRequestActions.js
+#, python-brace-format
+msgid "Save your changes before {0}"
+msgstr "احفظ تغييراتك قبل {0}"
+
+#: frontend/src/components/SubmitForReviewButton.vue
+msgid "Saving your changes..."
+msgstr "جارٍ حفظ تغييراتك..."
+
+#: frontend/src/composables/useSyncState.js
+msgid "Saving…"
+msgstr "جارٍ الحفظ…"
+
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+msgid "Scheduled"
+msgstr "مجدول"
+
+#: frontend/src/components/CommandPalette.vue
+#: frontend/src/components/LibrarySidebar.vue
+#: wiki/templates/wiki/includes/mobile_header.html
+msgid "Search"
+msgstr "البحث"
+
+#: wiki/templates/wiki/includes/header.html
+#: wiki/templates/wiki/includes/search_modal.html
+msgid "Search documentation"
+msgstr "البحث في التوثيق"
+
+#: wiki/templates/wiki/includes/mobile_header.html
+msgid "Search navigation"
+msgstr "البحث في التنقل"
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "Search pages..."
+msgstr "البحث في الصفحات..."
+
+#: frontend/src/components/AssignDialog.vue
+msgid "Search people..."
+msgstr "البحث عن أشخاص..."
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "Search repositories…"
+msgstr "البحث في المستودعات…"
+
+#: frontend/src/components/CommandPalette.vue
+msgid "Search results"
+msgstr "نتائج البحث"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+msgid "Search role to add"
+msgstr "ابحث عن دور لإضافته"
+
+#: frontend/src/pages/AllSpaces.vue
+msgid "Search spaces..."
+msgstr "البحث في المساحات..."
+
+#: frontend/src/components/CommandPalette.vue
+msgid "Searching…"
+msgstr "جارٍ البحث…"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Secrets"
+msgstr "الأسرار"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+msgid "Secrets updated"
+msgstr "تم تحديث الأسرار"
+
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.js
+#: wiki/wiki/doctype/wiki_space/wiki_space.js
+msgid "See on website"
+msgstr "عرض في الموقع"
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "Select an account or organization"
+msgstr "اختر حسابًا أو مؤسسة"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Send feedback to the author"
+msgstr "إرسال ملاحظات إلى صاحب الطلب"
+
+#: frontend/src/components/CommandPalette.vue
+#: frontend/src/components/LibrarySidebar.vue
+#: frontend/src/components/MobileAppMenu.vue
+msgid "Settings"
+msgstr "إعدادات"
+
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Shared secret used to verify incoming webhook deliveries (TB6)."
+msgstr "السر المشترك المستخدم للتحقق من رسائل Webhook الواردة (TB6)."
+
+#: wiki/wiki/doctype/wiki_page/wiki_page.json
+msgid "Should be a comma separated list"
+msgstr "يجب أن تكون قائمة مفصولة بفواصل"
+
+#: frontend/src/components/WikiSettings/FeedbackPanel.vue
+msgid "Show a feedback widget on every wiki page to collect ratings and comments"
+msgstr "إظهار أداة ملاحظات في كل صفحة من قاعدة المعرفة لجمع التقييمات والتعليقات"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+msgid "Show a feedback widget on wiki pages to collect user reactions"
+msgstr "إظهار أداة ملاحظات في صفحات قاعدة المعرفة لجمع تفاعل المستخدمين"
+
+#: frontend/src/components/WikiSettings/GeneralPanel.vue
+msgid "Show an auto-generated table of contents on wiki pages"
+msgstr "إظهار جدول محتويات يُنشأ تلقائيًا في صفحات قاعدة المعرفة"
+
+#: frontend/src/components/VersionDiff.vue
+#: frontend/src/pages/ContributionReview.vue
+msgid "Show changes only"
+msgstr "إظهار التغييرات فقط"
+
+#: frontend/src/components/SpaceSettings/NavigationPanel.vue
+msgid "Show in Space Switcher"
+msgstr "الإظهار في مبدّل المساحات"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Show in switcher?"
+msgstr "الإظهار في المبدّل؟"
+
+#: frontend/src/components/HistoryPanel.vue
+msgid "Show more"
+msgstr "عرض المزيد"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Show the Download action that saves a page as PDF"
+msgstr "إظهار إجراء التنزيل الذي يحفظ الصفحة بصيغة PDF"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue
+msgid "Show the whole space"
+msgstr "إظهار المساحة كاملة"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Shown in the reader header and on generated social preview images"
+msgstr "يظهر في ترويسة القارئ وفي صور معاينة المشاركة المُنشأة"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Shown in the sidebar, the switcher and the reader header"
+msgstr "يظهر في الشريط الجانبي والمبدّل وترويسة القارئ"
+
+#: frontend/src/composables/useDiffView.js
+msgid "Side by side"
+msgstr "جنبًا إلى جنب"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+msgid "Sidebar configuration"
+msgstr "إعداد الشريط الجانبي"
+
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json
+msgid "Signature"
+msgstr "توقيع"
+
+#: wiki/frappe_wiki/doctype/wiki_content_blob/wiki_content_blob.json
+msgid "Size"
+msgstr "حجم"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json
+msgid "Slug"
+msgstr "المعرف اللطيف"
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "Social preview"
+msgstr "معاينة المشاركة"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+msgid "Sort Order"
+msgstr "ترتيب الفرز"
+
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json
+msgid "Source"
+msgstr "المصدر"
+
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
+msgid "Source Commit"
+msgstr "الإيداع المصدر"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+msgid "Source Path"
+msgstr "مسار المصدر"
+
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue
+#: frontend/src/pages/AllSpaces.vue
+msgid "Space"
+msgstr "المساحة"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Space Color"
+msgstr "لون المساحة"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Space Icon"
+msgstr "أيقونة المساحة"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Space Logo"
+msgstr "شعار المساحة"
+
+#: frontend/src/components/NewSpaceDialog.vue
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Space Name"
+msgstr "اسم المساحة"
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "Space Name is required."
+msgstr "اسم المساحة مطلوب."
+
+#: frontend/src/components/SpaceSidebar.vue
+msgid "Space actions"
+msgstr "إجراءات المساحة"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Space name"
+msgstr "اسم المساحة"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Space name copied"
+msgstr "تم نسخ اسم المساحة"
+
+#: wiki/api/space_pdf.py
+msgid "Space not found"
+msgstr "المساحة غير موجودة"
+
+#: frontend/src/components/CommandPalette.vue
+#: frontend/src/components/LibrarySidebar.vue
+#: frontend/src/components/SpaceSidebar.vue
+#: frontend/src/components/SpaceTreePanel.vue
+msgid "Space settings"
+msgstr "إعدادات المساحة"
+
+#: frontend/src/components/CommandPalette.vue
+#: frontend/src/components/LibrarySidebar.vue
+#: frontend/src/layouts/MainLayout.vue
+msgid "Spaces"
+msgstr "المساحات"
+
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json
+msgid "Spaces a push enqueued a sync for (empty for ignored or non-matching deliveries)."
+msgstr "المساحات التي أضاف دفعٌ مزامنةً لها إلى قائمة الانتظار (فارغة للرسائل المتجاهلة أو غير المطابقة)."
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+#: wiki/wiki/doctype/wiki_space/wiki_space.js
+msgid "Start Cloning"
+msgstr "بدء الاستنساخ"
+
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+msgid "Started At"
+msgstr "بدأ في"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.js
+msgid "Starting clone..."
+msgstr "جارٍ بدء الاستنساخ..."
+
+#: frontend/src/components/ContributionsPanel.vue
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+msgid "Status"
+msgstr "الحالة"
+
+#: frontend/src/components/ChangeRequestsPanel.vue
+#, python-brace-format
+msgid "Status: {0}"
+msgstr "الحالة: {0}"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+msgid "Stored secrets are never shown. Leave a field blank to keep its current value."
+msgstr "لا تُعرض الأسرار المخزّنة أبدًا. اترك الحقل فارغًا للإبقاء على قيمته الحالية."
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+msgid "Structure Version"
+msgstr "نسخة البنية"
+
+#: frontend/src/components/ContributionsPanel.vue
+msgid "Subject"
+msgstr "الموضوع"
+
+#: frontend/src/components/SubmitForReviewButton.vue
+#: wiki/templates/wiki/includes/feedback_widget.html
+msgid "Submit"
+msgstr "ترحيل"
+
+#: frontend/src/components/SubmitForReviewButton.vue
+msgid "Submit for review"
+msgstr "إرسال للمراجعة"
+
+#: frontend/src/components/ChangeRequestsPanel.vue
+msgid "Submitted change requests in this space show up here."
+msgstr "تظهر هنا طلبات التغيير المرسلة في هذه المساحة."
+
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Success"
+msgstr "نجاح"
+
+#: wiki/templates/wiki/includes/header.html
+#: wiki/templates/wiki/includes/mobile_header.html
+msgid "Switch wiki space"
+msgstr "تبديل مساحة المعرفة"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Switcher Order"
+msgstr "ترتيب المبدّل"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+msgid "Sync History"
+msgstr "سجل المزامنة"
+
+#: frontend/src/composables/useSyncState.js
+msgid "Sync failed"
+msgstr "فشلت المزامنة"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+#: frontend/src/components/SpaceWelcome.vue frontend/src/stores/space.js
+msgid "Sync in progress"
+msgstr "المزامنة جارية"
+
+#: frontend/src/components/SpaceModeStrip.vue
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+#: frontend/src/components/SpaceSidebar.vue
+msgid "Sync now"
+msgstr "مزامنة الآن"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+#: frontend/src/stores/space.js
+msgid "Sync started — pulling the latest from GitHub"
+msgstr "بدأت المزامنة — جارٍ جلب الأحدث من GitHub"
+
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json
+msgid "Synced Spaces"
+msgstr "المساحات المتزامنة"
+
+#: frontend/src/components/LibrarySidebar.vue
+#: frontend/src/components/SpaceModeStrip.vue frontend/src/pages/AllSpaces.vue
+msgid "Synced from GitHub"
+msgstr "متزامنة مع GitHub"
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "Synced from GitHub?"
+msgstr "متزامنة مع GitHub؟"
+
+#: frontend/src/components/SpaceSettings/AccessPanel.vue
+msgid "Synced spaces are read-only, so contributions are always off."
+msgstr "المساحات المتزامنة للقراءة فقط، لذلك المساهمات متوقفة دائمًا."
+
+#: frontend/src/components/WikiTree.vue
+msgid "Syncing…"
+msgstr "جارٍ المزامنة…"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+#: wiki/frappe_wiki/doctype/wiki_content_blob/wiki_content_blob.json
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+#: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json
+#: wiki/wiki/doctype/wiki_page/wiki_page.json
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+#: wiki/wiki/doctype/wiki_page_revision/wiki_page_revision.json
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "System Manager"
+msgstr "مدير النظام"
+
+#: frontend/src/components/IconPicker.vue
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json
+msgid "Tab Icon"
+msgstr "أيقونة التبويب"
+
+#: frontend/src/components/IconGrid.vue
+msgid "Tab icons"
+msgstr "أيقونات التبويبات"
+
+#: wiki/templates/wiki/includes/feedback_widget.html
+msgid "Thanks!"
+msgstr "شكرًا!"
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "The GitHub App is not installed on any account yet. Install it on the account and repositories you want to sync."
+msgstr "تطبيق GitHub غير مثبّت على أي حساب بعد. ثبّته على الحساب والمستودعات التي تريد مزامنتها."
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "The URL path for this wiki space (e.g., /my-wiki-space)"
+msgstr "مسار الرابط لمساحة المعرفة هذه (مثل ‎/my-wiki-space)"
+
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
+msgid "The commit a git sync applied"
+msgstr "الإيداع الذي طبّقته مزامنة Git"
+
+#: frontend/src/components/tiptap-extensions/upload-error.js
+msgid "The file could not be saved. Try again."
+msgstr "تعذّر حفظ الملف. حاول مرة أخرى."
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "The following documents have conflicting changes. Choose which version to keep for each conflict."
+msgstr "المستندات التالية فيها تغييرات متعارضة. اختر النسخة التي تريد الإبقاء عليها لكل تعارض."
+
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
+msgid "The full revision an overlay's chain starts from"
+msgstr "النسخة الكاملة التي تبدأ منها سلسلة الطبقة"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "The most recently loaded sidebar config (.wiki.yml, .wiki.yaml or .wiki.json) from the repo, shown as JSON. Empty when the structure is inferred."
+msgstr "آخر ملف إعداد للشريط الجانبي حُمّل من المستودع (‎.wiki.yml أو ‎.wiki.yaml أو ‎.wiki.json)، معروضًا بصيغة JSON. فارغ عندما تُستنتج البنية."
+
+#: wiki/wiki/git_sync.py
+#, python-brace-format
+msgid "The space at /{0} is not git-synced, so a preview cannot replace its pages."
+msgstr "المساحة في ‎/{0} غير متزامنة مع Git، لذلك لا يمكن للمعاينة أن تستبدل صفحاتها."
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Their revision history"
+msgstr "سجل نسخها"
+
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
+msgid "Theirs Payload"
+msgstr "بيانات الطرف الآخر"
+
+#: frontend/src/components/CommandPalette.vue
+#: wiki/templates/wiki/includes/search_modal.html
+msgid "Theme: Dark"
+msgstr "المظهر: داكن"
+
+#: frontend/src/components/CommandPalette.vue
+#: wiki/templates/wiki/includes/search_modal.html
+msgid "Theme: Light"
+msgstr "المظهر: فاتح"
+
+#: frontend/src/pages/Contributions.vue
+msgid "There are no change requests waiting for review."
+msgstr "لا توجد طلبات تغيير بانتظار المراجعة."
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "There are no changes to submit for review."
+msgstr "لا توجد تغييرات لإرسالها للمراجعة."
+
+#: wiki/api/__init__.py
+msgid "This PDF could not be read. The file may be damaged."
+msgstr "تعذّرت قراءة ملف PDF هذا. قد يكون الملف تالفًا."
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.py
+msgid "This Wiki Space has no root group. Migrate to Version 3 first."
+msgstr "مساحة المعرفة هذه ليس لها مجموعة جذر. رحّلها إلى الإصدار 3 أولًا."
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.py
+msgid "This Wiki Space is not git-synced."
+msgstr "مساحة المعرفة هذه غير متزامنة مع Git."
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "This cannot be undone. Deleting the space also removes:"
+msgstr "لا يمكن التراجع عن هذا. حذف المساحة يحذف أيضًا:"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "This change request"
+msgstr "طلب التغيير هذا"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+#, python-brace-format
+msgid "This change request is {0} and cannot be changed."
+msgstr "طلب التغيير هذا {0} ولا يمكن تغييره."
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+#, python-brace-format
+msgid "This change request is {0} and is locked for editing."
+msgstr "طلب التغيير هذا {0} ومقفل أمام التعديل."
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "This doc_key is already in use"
+msgstr "مفتاح المستند هذا مستخدم مسبقًا"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "This draft has changed elsewhere. Reload latest."
+msgstr "تغيّرت هذه المسودة في مكان آخر. أعد تحميل الأحدث."
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "This draft just changed. Please try again."
+msgstr "تغيّرت هذه المسودة للتو. يرجى المحاولة مرة أخرى."
+
+#: frontend/src/composables/useSyncState.js
+msgid "This draft was edited in another tab or window. Reload the latest version to get those edits. Any unsaved edits to the same pages here will be replaced."
+msgstr "عُدّلت هذه المسودة في تبويب أو نافذة أخرى. أعد تحميل أحدث نسخة لتحصل على تلك التعديلات. أي تعديلات غير محفوظة على الصفحات نفسها هنا سيتم استبدالها."
+
+#: frontend/src/components/tiptap-extensions/upload-error.js
+msgid "This file is too large to upload."
+msgstr "هذا الملف أكبر من أن يُرفع."
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "This group contains"
+msgstr "تحتوي هذه المجموعة على"
+
+#: frontend/src/components/DraftContributionPanel.vue
+msgid "This is a draft group."
+msgstr "هذه مجموعة في المسودة."
+
+#: wiki/www/wiki_app.py
+msgid "This method is only meant for developer mode"
+msgstr "هذه الطريقة مخصصة لوضع المطوّر فقط"
+
+#: frontend/src/components/HistoryPanel.vue
+msgid "This page"
+msgstr "هذه الصفحة"
+
+#: frontend/src/components/PageDiff.vue
+msgid "This page is empty"
+msgstr "هذه الصفحة فارغة"
+
+#: frontend/src/components/PageDiff.vue
+msgid "This page was empty"
+msgstr "كانت هذه الصفحة فارغة"
+
+#: frontend/src/composables/useTreeDialogs.js
+msgid "This route is already in use"
+msgstr "هذا المسار مستخدم مسبقًا"
+
+#: frontend/src/components/SpaceWelcome.vue
+msgid "This space doesn't have any pages yet."
+msgstr "لا توجد صفحات في هذه المساحة بعد."
+
+#: frontend/src/components/VersionDiff.vue
+msgid "This version changed nothing on this page."
+msgstr "لم تغيّر هذه النسخة شيئًا في هذه الصفحة."
+
+#: frontend/src/components/HistoryPanel.vue
+msgid "This week"
+msgstr "هذا الأسبوع"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "This wiki space is not accepting contributions."
+msgstr "مساحة المعرفة هذه لا تقبل المساهمات."
+
+#: wiki/permissions.py
+msgid "This wiki space is synced from GitHub and is read-only."
+msgstr "مساحة المعرفة هذه متزامنة مع GitHub وللقراءة فقط."
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "This will approve the change request and immediately merge it into the live wiki. This cannot be undone. Are you sure?"
+msgstr "سيوافق هذا على طلب التغيير ويدمجه فورًا في قاعدة المعرفة المنشورة. لا يمكن التراجع عن ذلك. هل أنت متأكد؟"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.js
+msgid "This will sync the sidebar into tree-based Wiki Documents. Continue?"
+msgstr "سيحوّل هذا الشريط الجانبي إلى مستندات معرفة على شكل شجرة. هل تريد المتابعة؟"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Tint behind the space icon: one of gray, blue, green, amber, red, violet."
+msgstr "اللون خلف أيقونة المساحة: واحد من gray أو blue أو green أو amber أو red أو violet."
+
+#: frontend/src/components/PageSettingsPanel.vue
+#: frontend/src/components/SpaceModeStrip.vue
+#: frontend/src/components/SubmitForReviewButton.vue
+#: frontend/src/components/WikiDocumentList.vue
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json
+#: wiki/wiki/doctype/wiki_page/wiki_page.json
+msgid "Title"
+msgstr "العنوان"
+
+#: wiki/wiki/doctype/wiki_page/wiki_page.json
+msgid "Title & Content"
+msgstr "العنوان والمحتوى"
+
+#: frontend/src/composables/useTreeDialogs.js
+msgid "Title is required"
+msgstr "العنوان مطلوب"
+
+#: frontend/src/components/HistoryPanel.vue
+msgid "Today"
+msgstr "اليوم"
+
+#: frontend/src/components/LibrarySidebar.vue
+#: frontend/src/components/MobileAppMenu.vue
+msgid "Toggle Theme"
+msgstr "تبديل السمة"
+
+#: frontend/src/components/CommandPalette.vue
+#: wiki/templates/wiki/includes/header.html
+msgid "Toggle theme"
+msgstr "تبديل المظهر"
+
+#: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json
+msgid "Tokens"
+msgstr "الرموز"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue
+#: frontend/src/pages/Overview.vue
+msgid "Top pages"
+msgstr "الصفحات الأكثر زيارة"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue
+#: frontend/src/pages/Overview.vue
+msgid "Top referrers"
+msgstr "أبرز مصادر الزيارات"
+
+#: frontend/src/components/Analytics/TrackingNotice.vue
+msgid "Tracking counts visits to published pages and stores a device fingerprint for each visitor. It applies to the whole site."
+msgstr "يحتسب التتبّع زيارات الصفحات المنشورة ويخزّن بصمة جهاز لكل زائر. ينطبق على الموقع كله."
+
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
+msgid "Tree Hash"
+msgstr "بصمة الشجرة"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+msgid "Tree Related Fields"
+msgstr "حقول الشجرة"
+
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+msgid "Trigger"
+msgstr "المشغّل"
+
+#: frontend/src/components/Analytics/TrackingNotice.vue
+msgid "Turn on tracking"
+msgstr "تشغيل التتبّع"
+
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json
+msgid "Type"
+msgstr "النوع"
+
+#: wiki/templates/wiki/includes/search_modal.html
+msgid "Type to search documentation"
+msgstr "اكتب للبحث في التوثيق"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+#, python-brace-format
+msgid "Type {0} to confirm"
+msgstr "اكتب {0} للتأكيد"
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "URL"
+msgstr "رابط الإنترنت"
+
+#: frontend/src/composables/useTreeDialogs.js
+msgid "URL is required"
+msgstr "الرابط مطلوب"
+
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+msgid "Under Review"
+msgstr "قيد المراجعة"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+#, python-brace-format
+msgid "Unknown operation type: {0}"
+msgstr "نوع عملية غير معروف: {0}"
+
+#: frontend/src/components/LibrarySidebar.vue
+msgid "Unpin from top"
+msgstr "إلغاء التثبيت في الأعلى"
+
+#: frontend/src/components/WikiTree.vue
+msgid "Unpublish"
+msgstr "إلغاء النشر"
+
+#: frontend/src/components/CommandPalette.vue
+#: frontend/src/components/LibrarySidebar.vue
+#: frontend/src/components/WikiTree.vue frontend/src/pages/AllSpaces.vue
+msgid "Unpublished"
+msgstr "غير منشور"
+
+#: frontend/src/components/DraftContributionPanel.vue
+#: frontend/src/components/SpaceSettings/SpaceSettings.vue
+#: frontend/src/components/WikiDocumentPanel.vue
+#: frontend/src/components/WikiSettings/CodePanel.vue
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+#: frontend/src/composables/useSyncState.js
+msgid "Unsaved changes"
+msgstr "تغييرات غير محفوظة"
+
+#: frontend/src/components/DraftContributionPanel.vue
+#: frontend/src/components/PageDiff.vue
+#: frontend/src/components/PageSettingsPanel.vue
+#: frontend/src/components/WikiDocumentPanel.vue
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "Untitled"
+msgstr "بلا عنوان"
+
+#: frontend/src/components/SpaceModeStrip.vue
+msgid "Untitled change request"
+msgstr "طلب تغيير بلا عنوان"
+
+#: frontend/src/components/DraftContributionPanel.vue
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+msgid "Update"
+msgstr "تحديث"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+#: wiki/wiki/doctype/wiki_space/wiki_space.js
+msgid "Update Routes"
+msgstr "تحديث المسارات"
+
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+#: wiki/wiki/doctype/wiki_space/wiki_space.js
+msgid "Update Wiki Space Routes"
+msgstr "تحديث مسارات مساحة المعرفة"
+
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+msgid "Updated"
+msgstr "محدّث"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.js
+msgid "Updating routes..."
+msgstr "جارٍ تحديث المسارات..."
+
+#: frontend/src/components/SpaceIdentityPicker.vue
+msgid "Upload"
+msgstr "رفع"
+
+#: frontend/src/components/tiptap-extensions/upload-error.js
+#, python-brace-format
+msgid "Upload failed: {0}"
+msgstr "فشل الرفع: {0}"
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "Upload image"
+msgstr "رفع صورة"
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "Uploading..."
+msgstr "جارٍ الرفع..."
+
+#: frontend/src/components/SpaceIdentityPicker.vue
+msgid "Use this image"
+msgstr "استخدام هذه الصورة"
+
+#: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json
+msgid "User"
+msgstr "مستخدم"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Version 3"
+msgstr "الإصدار 3"
+
+#: frontend/src/components/HistoryPanel.vue
+#: frontend/src/components/WikiDocumentPanel.vue
+msgid "Version history"
+msgstr "سجل الإصدارات"
+
+#: wiki/api/history.py
+#, python-brace-format
+msgid "Version {0} not found"
+msgstr "النسخة {0} غير موجودة"
+
+#: frontend/src/components/HistoryPanel.vue
+msgid "Versions appear here once a change request is merged."
+msgstr "تظهر النسخ هنا بعد دمج طلب تغيير."
+
+#: frontend/src/components/SpaceModeStrip.vue
+#, python-brace-format
+msgid "View changes ({0})"
+msgstr "عرض التغييرات ({0})"
+
+#: frontend/src/components/VersionDiff.vue
+msgid "View commit"
+msgstr "عرض الإيداع"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+msgid "View commit on GitHub"
+msgstr "عرض الإيداع على GitHub"
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "View in Desk"
+msgstr "عرض في سطح المكتب"
+
+#: frontend/src/components/SpaceSidebar.vue
+msgid "View live site"
+msgstr "عرض الموقع المنشور"
+
+#: frontend/src/components/SpaceTreePanel.vue
+msgid "View space"
+msgstr "عرض المساحة"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue
+#: frontend/src/pages/Overview.vue
+msgid "Views"
+msgstr "عروض"
+
+#: frontend/src/pages/Overview.vue
+msgid "Views by space"
+msgstr "المشاهدات حسب المساحة"
+
+#: frontend/src/components/Analytics/AnalyticsDashboard.vue
+msgid "Views over time"
+msgstr "المشاهدات عبر الزمن"
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "Visible on the public site"
+msgstr "ظاهر في الموقع العام"
+
+#: frontend/src/components/MergeChangeRequestButton.vue
+msgid "Wait for pending changes to sync before merging"
+msgstr "انتظر حتى تتم مزامنة التغييرات المعلّقة قبل الدمج"
+
+#: frontend/src/components/SubmitForReviewButton.vue
+msgid "Wait for pending changes to sync before submitting"
+msgstr "انتظر حتى تتم مزامنة التغييرات المعلّقة قبل الإرسال"
+
+#: frontend/src/composables/useChangeRequestActions.js
+#, python-brace-format
+msgid "Wait for pending changes to sync before {0}"
+msgstr "انتظر حتى تتم مزامنة التغييرات المعلّقة قبل {0}"
+
+#: frontend/src/components/MergeChangeRequestButton.vue
+msgid "Wait for uploads to finish before merging"
+msgstr "انتظر حتى ينتهي الرفع قبل الدمج"
+
+#: frontend/src/components/SubmitForReviewButton.vue
+msgid "Wait for uploads to finish before submitting"
+msgstr "انتظر حتى ينتهي الرفع قبل الإرسال"
+
+#: frontend/src/composables/useChangeRequestActions.js
+#, python-brace-format
+msgid "Wait for uploads to finish before {0}"
+msgstr "انتظر حتى ينتهي الرفع قبل {0}"
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "Warning"
+msgstr "تحذير"
+
+#: wiki/templates/wiki/includes/feedback_widget.html
+msgid "Was this helpful?"
+msgstr "هل كانت هذه الصفحة مفيدة؟"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+msgid "Webhook"
+msgstr "خطاف ويب (Webhook)"
+
+#: frontend/src/components/WikiSettings/GitHubAppPanel.vue
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Webhook Secret"
+msgstr "سر خطاف الويب"
+
+#: frontend/src/components/SpaceSettings/GitSyncPanel.vue
+msgid "Webhook URL copied"
+msgstr "تم نسخ رابط Webhook"
+
+#: frontend/src/components/SubmitForReviewButton.vue
+msgid "What did you change?"
+msgstr "ماذا غيّرت؟"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "When enabled, this space is synced one-way from a GitHub repository and is read-only in the wiki. Immutable after creation."
+msgstr "عند التفعيل تتزامن هذه المساحة باتجاه واحد من مستودع على GitHub، وتكون للقراءة فقط في قاعدة المعرفة. لا يمكن تغيير ذلك بعد الإنشاء."
+
+#: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json
+msgid "When the access token expires (blank = non-expiring)."
+msgstr "متى تنتهي صلاحية رمز الوصول (فارغ = لا تنتهي)."
+
+#: wiki/config/desktop.py wiki/desktop_icon/wiki.json
+#: wiki/templates/wiki/includes/header.html
+#: wiki/templates/wiki/includes/mobile_header.html
+#: wiki/wiki/workspace/wiki/wiki.json
+msgid "Wiki"
+msgstr "قاعدة المعرفة"
+
+#: wiki/wiki/doctype/wiki_app_switcher_list_table/wiki_app_switcher_list_table.json
+msgid "Wiki App Switcher List Table"
+msgstr "جدول قائمة مبدّل التطبيقات في قاعدة المعرفة"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json
+#: wiki/wiki/doctype/wiki_page/wiki_page.json
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+#: wiki/wiki/doctype/wiki_page_revision/wiki_page_revision.json
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Wiki Approver"
+msgstr "المخول بالموافقة في قاعدة المعرفة"
+
+#: wiki/wiki/report/wiki_broken_links/wiki_broken_links.json
+msgid "Wiki Broken Links"
+msgstr "روابط قاعدة المعرفة المعطّلة"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+msgid "Wiki Change Request"
+msgstr "طلب تغيير في قاعدة المعرفة"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Wiki Config"
+msgstr "إعداد قاعدة المعرفة"
+
+#: wiki/frappe_wiki/doctype/wiki_content_blob/wiki_content_blob.json
+msgid "Wiki Content Blob"
+msgstr "كتلة محتوى قاعدة المعرفة"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json
+#: wiki/wiki/report/wiki_broken_links/wiki_broken_links.py
+msgid "Wiki Document"
+msgstr "مستند معرفة"
+
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json
+#: wiki/wiki/workspace/wiki/wiki.json
+msgid "Wiki Feedback"
+msgstr "ملاحظات قاعدة المعرفة"
+
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+msgid "Wiki Git Sync Log"
+msgstr "سجل مزامنة Git لقاعدة المعرفة"
+
+#: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json
+msgid "Wiki GitHub Connection"
+msgstr "ربط قاعدة المعرفة بـ GitHub"
+
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json
+msgid "Wiki GitHub Webhook Log"
+msgstr "سجل Webhook من GitHub لقاعدة المعرفة"
+
+#: wiki/wiki/doctype/wiki_group_item/wiki_group_item.json
+msgid "Wiki Group Item"
+msgstr "عنصر مجموعة في قاعدة المعرفة"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+#: wiki/frappe_wiki/doctype/wiki_content_blob/wiki_content_blob.json
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Wiki Manager"
+msgstr "مدير قاعدة المعرفة"
+
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
+msgid "Wiki Merge Conflict"
+msgstr "تعارض دمج في قاعدة المعرفة"
+
+#: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json
+#: wiki/wiki/doctype/wiki_group_item/wiki_group_item.json
+#: wiki/wiki/doctype/wiki_page/wiki_page.json
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+#: wiki/wiki/doctype/wiki_page_revision_item/wiki_page_revision_item.json
+#: wiki/wiki/doctype/wiki_sidebar/wiki_sidebar.json
+msgid "Wiki Page"
+msgstr "صفحة معرفة"
+
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Wiki Page Configurations"
+msgstr "إعدادات صفحة المعرفة"
+
+#: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
+msgid "Wiki Page Patch"
+msgstr "تعديل صفحة معرفة"
+
+#: wiki/wiki/workspace/wiki/wiki.json
+msgid "Wiki Page Patches"
+msgstr "تعديلات صفحات المعرفة"
+
+#: wiki/wiki/doctype/wiki_page_revision/wiki_page_revision.json
+msgid "Wiki Page Revision"
+msgstr "نسخة صفحة معرفة"
+
+#: wiki/wiki/doctype/wiki_page_revision_item/wiki_page_revision_item.json
+msgid "Wiki Page Revision Item"
+msgstr "عنصر نسخة صفحة معرفة"
+
+#: wiki/wiki/workspace/wiki/wiki.json
+msgid "Wiki Page Revisions"
+msgstr "نسخ صفحات المعرفة"
+
+#: wiki/wiki/doctype/wiki_page/wiki_page.py
+msgid "Wiki Page doctype is deprecated and will be deleted in a future release. Please migrate to Wiki Document (Version 3 structure)."
+msgstr "نوع المستند «صفحة معرفة» (Wiki Page) متوقف وسيُحذف في إصدار قادم. يرجى الترحيل إلى «مستند معرفة» (Wiki Document) ببنية الإصدار 3."
+
+#: wiki/wiki/doctype/wiki_page_revision/wiki_page_revision.json
+#: wiki/wiki/workspace/wiki/wiki.json
+msgid "Wiki Pages"
+msgstr "صفحات المعرفة"
+
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
+msgid "Wiki Revision"
+msgstr "نسخة قاعدة المعرفة"
+
+#: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json
+msgid "Wiki Revision Item"
+msgstr "عنصر نسخة قاعدة المعرفة"
+
+#: frontend/src/components/WikiSettings/WikiSettings.vue
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+#: wiki/wiki/workspace/wiki/wiki.json
+msgid "Wiki Settings"
+msgstr "إعدادات قاعدة المعرفة"
+
+#: wiki/wiki/doctype/wiki_sidebar/wiki_sidebar.json
+msgid "Wiki Sidebar"
+msgstr "الشريط الجانبي لقاعدة المعرفة"
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Wiki Sidebars"
+msgstr "الأشرطة الجانبية لقاعدة المعرفة"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+#: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
+#: wiki/wiki/doctype/wiki_app_switcher_list_table/wiki_app_switcher_list_table.json
+#: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+#: wiki/wiki/report/wiki_broken_links/wiki_broken_links.js
+#: wiki/wiki/workspace/wiki/wiki.json
+msgid "Wiki Space"
+msgstr "مساحة معرفة"
+
+#: frontend/src/components/NewSpaceDialog.vue
+#, python-brace-format
+msgid "Wiki Space \"{0}\" created successfully."
+msgstr "تم إنشاء مساحة المعرفة \"{0}\" بنجاح."
+
+#: wiki/wiki/doctype/wiki_space_role/wiki_space_role.json
+msgid "Wiki Space Role"
+msgstr "دور مساحة المعرفة"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
+#: wiki/wiki/doctype/wiki_space/wiki_space.json
+msgid "Wiki User"
+msgstr "مستخدم قاعدة المعرفة"
+
+#: frontend/src/composables/useChangeTypeDisplay.js
+msgid "Will be deleted"
+msgstr "سيُحذف"
+
+#: wiki/wiki/doctype/wiki_settings/wiki_settings.json
+msgid "Will be included in all public Wiki pages"
+msgstr "سيُضاف إلى كل صفحات قاعدة المعرفة العامة"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "Withdraw"
+msgstr "سحب"
+
+#: frontend/src/components/PageSettingsPanel.vue
+msgid "Words"
+msgstr "الكلمات"
+
+#: wiki/wiki/doctype/wiki_space_role/wiki_space_role.json
+msgid "Write"
+msgstr "كتابة"
+
+#: frontend/src/components/HistoryPanel.vue
+msgid "Yesterday"
+msgstr "أمس"
+
+#: wiki/www/github/manifest_redirect.py wiki/www/github/new_app.py
+msgid "You are not permitted to configure the GitHub App."
+msgstr "غير مسموح لك بضبط تطبيق GitHub."
+
+#: wiki/api/history.py
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "You do not have access to this wiki space."
+msgstr "ليس لديك وصول إلى مساحة المعرفة هذه."
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "You do not have permission to merge change requests in this space."
+msgstr "ليست لديك صلاحية دمج طلبات التغيير في هذه المساحة."
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "You do not have permission to merge in this space."
+msgstr "ليست لديك صلاحية الدمج في هذه المساحة."
+
+#: wiki/api/wiki_space.py
+msgid "You do not have permission to reorder this document"
+msgstr "ليست لديك صلاحية إعادة ترتيب هذا المستند"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "You do not have permission to resolve conflicts in this space."
+msgstr "ليست لديك صلاحية حل التعارضات في هذه المساحة."
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "You do not have permission to review change requests in this space."
+msgstr "ليست لديك صلاحية مراجعة طلبات التغيير في هذه المساحة."
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "You do not have permission to view merge conflicts in this space."
+msgstr "ليست لديك صلاحية عرض تعارضات الدمج في هذه المساحة."
+
+#: frontend/src/layouts/MainLayout.vue
+msgid "You don't have permission to access the Wiki."
+msgstr "ليست لديك صلاحية الوصول إلى قاعدة المعرفة."
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.py
+#, python-brace-format
+msgid "You don't have permission to delete child document: {0}"
+msgstr "ليست لديك صلاحية حذف المستند الفرعي: {0}"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.py
+msgid "You don't have permission to delete this document"
+msgstr "ليست لديك صلاحية حذف هذا المستند"
+
+#: wiki/frappe_wiki/doctype/wiki_document/wiki_document.py
+msgid "You don't have permission to edit this page"
+msgstr "ليست لديك صلاحية تعديل هذه الصفحة"
+
+#: frontend/src/pages/Contributions.vue
+msgid "You have not created any change requests yet. Edit a wiki page to get started."
+msgstr "لم تنشئ أي طلب تغيير بعد. عدّل صفحة في قاعدة المعرفة لتبدأ."
+
+#: frontend/src/components/NewSpaceDialog.vue
+msgid "Your browser blocked the GitHub window. Allow pop-ups for this site and try again."
+msgstr "منع متصفحك نافذة GitHub. اسمح بالنوافذ المنبثقة لهذا الموقع وحاول مرة أخرى."
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+#, python-brace-format
+msgid "Your change request “{0}” was approved."
+msgstr "تمت الموافقة على طلب التغيير «{0}»."
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+#, python-brace-format
+msgid "Your change request “{0}” was merged."
+msgstr "تم دمج طلب التغيير «{0}»."
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+#, python-brace-format
+msgid "Your change request “{0}” was rejected."
+msgstr "تم رفض طلب التغيير «{0}»."
+
+#: frontend/src/components/HistoryPanel.vue
+msgid "added"
+msgstr "أُضيف"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "base_version must be an integer"
+msgstr "يجب أن يكون base_version عددًا صحيحًا"
+
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json
+msgid "branch"
+msgstr "فرع"
+
+#: frontend/src/components/SubmitForReviewButton.vue
+msgid "change"
+msgstr "تغيير"
+
+#: frontend/src/components/SubmitForReviewButton.vue
+msgid "changes"
+msgstr "تغييرات"
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "child document"
+msgstr "مستند فرعي"
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "child documents"
+msgstr "مستندات فرعية"
+
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
+msgid "content"
+msgstr "المحتوى"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "create_node operation requires doc_key or temp_key"
+msgstr "العملية create_node تحتاج doc_key أو temp_key"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "create_node operation requires title"
+msgstr "العملية create_node تحتاج title"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "delete_node operation requires doc_key"
+msgstr "العملية delete_node تحتاج doc_key"
+
+#: frontend/src/components/HistoryPanel.vue
+msgid "deleted"
+msgstr "حُذف"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "doc_key must be 12 to 32 letters and digits"
+msgstr "يجب أن يتكون doc_key من 12 إلى 32 حرفًا ورقمًا"
+
+#: frontend/src/components/HistoryPanel.vue
+msgid "edited"
+msgstr "عُدّل"
+
+#: frontend/src/lib/versionHistory.js
+msgid "edited in Desk"
+msgstr "عُدّل في سطح المكتب"
+
+#: frontend/src/composables/useChangeRequestActions.js
+msgid "finishing"
+msgstr "جارٍ الإنهاء"
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "group"
+msgstr "مجموعة"
+
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
+msgid "manual"
+msgstr "يدوي"
+
+#: frontend/src/lib/versionHistory.js
+msgid "merged"
+msgstr "دُمج"
+
+#: frontend/src/composables/useChangeRequestActions.js
+msgid "merging"
+msgstr "جارٍ الدمج"
+
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
+msgid "meta"
+msgstr "البيانات الوصفية"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "move_node operation requires doc_key"
+msgstr "العملية move_node تحتاج doc_key"
+
+#: frontend/src/components/HistoryPanel.vue
+msgid "moved"
+msgstr "نُقل"
+
+#: wiki/templates/wiki/includes/search_modal.html
+msgid "new tab"
+msgstr "تبويب جديد"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+#, python-brace-format
+msgid "op_id must be a string of at most {0} characters"
+msgstr "يجب أن يكون op_id نصًا من {0} حرفًا على الأكثر"
+
+#: frontend/src/pages/ContributionReview.vue
+#, python-brace-format
+msgid "opened {0}"
+msgstr "فُتح {0}"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "operations must be a non-empty list"
+msgstr "يجب أن تكون operations قائمة غير فارغة"
+
+#: frontend/src/components/WikiDocumentList.vue
+#: frontend/src/pages/AllSpaces.vue
+msgid "page"
+msgstr "صفحة"
+
+#: frontend/src/components/SpaceModeStrip.vue frontend/src/pages/AllSpaces.vue
+msgid "pages"
+msgstr "صفحات"
+
+#: frontend/src/components/HistoryPanel.vue
+msgid "published"
+msgstr "منشور"
+
+#: frontend/src/components/HistoryPanel.vue
+#, python-brace-format
+msgid "renamed from {0}"
+msgstr "أُعيدت تسميته من {0}"
+
+#: frontend/src/pages/ContributionReview.vue
+msgid "resolved"
+msgstr "حُلّ"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "restore_node operation requires doc_key"
+msgstr "العملية restore_node تحتاج doc_key"
+
+#: frontend/src/lib/versionHistory.js
+msgid "saved the first version"
+msgstr "حفظ النسخة الأولى"
+
+#: frontend/src/composables/useChangeRequestActions.js
+msgid "submitting"
+msgstr "جارٍ الإرسال"
+
+#: frontend/src/lib/versionHistory.js
+msgid "synced from Git"
+msgstr "تمت مزامنته من Git"
+
+#: frontend/src/lib/versionHistory.js
+#, python-brace-format
+msgid "synced from {0}"
+msgstr "تمت مزامنته من {0}"
+
+#: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json
+msgid "tag"
+msgstr "وسم"
+
+#: frontend/src/components/WikiDocumentList.vue
+msgid "that will also be deleted."
+msgstr "سيتم حذفها أيضًا."
+
+#: frontend/src/components/CommandPalette.vue
+#: wiki/templates/wiki/includes/search_modal.html
+msgid "to close"
+msgstr "للإغلاق"
+
+#: frontend/src/components/CommandPalette.vue
+#: wiki/templates/wiki/includes/search_modal.html
+msgid "to navigate"
+msgstr "للتنقل"
+
+#: frontend/src/components/CommandPalette.vue
+#: wiki/templates/wiki/includes/search_modal.html
+msgid "to open"
+msgstr "للفتح"
+
+#: frontend/src/components/CommandPalette.vue
+#: wiki/templates/wiki/includes/search_modal.html
+msgid "to select"
+msgstr "للاختيار"
+
+#: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
+msgid "tree"
+msgstr "شجرة"
+
+#: frontend/src/components/HistoryPanel.vue
+msgid "unpublished"
+msgstr "غير منشور"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "update_content operation requires content"
+msgstr "العملية update_content تحتاج content"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "update_content operation requires doc_key"
+msgstr "العملية update_content تحتاج doc_key"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+msgid "update_node operation requires doc_key"
+msgstr "العملية update_node تحتاج doc_key"
+
+#: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json
+msgid "with docs base url"
+msgstr "مع الرابط الأساسي للتوثيق"
+
+#: frontend/src/components/PageDiff.vue
+#, python-brace-format
+msgid "{0} added"
+msgstr "أُضيف {0}"
+
+#: frontend/src/pages/Contributions.vue
+#, python-brace-format
+msgid "{0} change requests"
+msgstr "{0} طلبات تغيير"
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+#, python-brace-format
+msgid "{0} conflict(s) still unresolved."
+msgstr "{0} تعارض لم يُحلّ بعد."
+
+#: wiki/wiki/doctype/wiki_space/wiki_space.js
+#, python-brace-format
+msgid "{0} documents updated successfully"
+msgstr "تم تحديث {0} مستند بنجاح"
+
+#: frontend/src/components/PageDiff.vue
+#, python-brace-format
+msgid "{0} edited"
+msgstr "{0} عدّل"
+
+#: wiki/wiki/git_sync.py
+#, python-brace-format
+msgid "{0} is not a folder."
+msgstr "{0} ليس مجلدًا."
+
+#: frontend/src/components/PageSettingsPanel.vue
+#, python-brace-format
+msgid "{0} min"
+msgstr "{0} دقيقة"
+
+#: frontend/src/components/PageMetaLine.vue
+#, python-brace-format
+msgid "{0} min read"
+msgstr "{0} دقيقة قراءة"
+
+#: wiki/wiki/git_sync.py
+#, python-brace-format
+msgid "{0} must contain a mapping with a sidebar key."
+msgstr "يجب أن يحتوي {0} على خريطة فيها المفتاح sidebar."
+
+#: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
+#, python-brace-format
+msgid "{0} new conflict(s) detected during merge retry."
+msgstr "اكتُشف {0} تعارض جديد أثناء إعادة محاولة الدمج."
+
+#: frontend/src/components/ChangeRequestsPanel.vue
+#: frontend/src/components/HistoryPanel.vue
+#: frontend/src/components/SpaceSettings/GeneralPanel.vue
+#: frontend/src/pages/ContributionReview.vue
+#, python-brace-format
+msgid "{0} pages"
+msgstr "{0} صفحات"
+
+#: frontend/src/components/LibrarySidebar.vue
+#, python-brace-format
+msgid "{0} pinned"
+msgstr "{0} مثبّتة"
+
+#: frontend/src/components/PageDiff.vue
+#, python-brace-format
+msgid "{0} removed"
+msgstr "{0} أُزيلت"
+
+#: frontend/src/pages/ContributionReview.vue
+#, python-brace-format
+msgid "{0} requested changes"
+msgstr "{0} طلب تعديلات"
+
+#: frontend/src/components/PageDiff.vue
+#, python-brace-format
+msgid "{0} unchanged blocks"
+msgstr "{0} كتل دون تغيير"
+
+#: frontend/src/components/LibrarySidebar.vue
+#, python-brace-format
+msgid "{0} unpinned"
+msgstr "{0} أُلغي تثبيتها"
+
+#: frontend/src/components/PageMetaLine.vue
+#, python-brace-format
+msgid "{0} views in last 30 days"
+msgstr "{0} مشاهدة في آخر 30 يومًا"
+
+#: frontend/src/components/SpaceModeStrip.vue
+#, python-brace-format
+msgid "{0} {1} changed"
+msgstr "{0} {1} تغيّر"
+
+#: wiki/wiki/workspace/wiki/wiki.json
+#, python-brace-format
+msgid "{} Published"
+msgstr "{} نشرت"
+
+#: wiki/wiki/workspace/wiki/wiki.json
+#, python-brace-format
+msgid "{} Under Review"
+msgstr "{} قيد المراجعة"
+

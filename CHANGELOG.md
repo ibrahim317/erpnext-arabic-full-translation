@@ -2,6 +2,24 @@
 
 ## Unreleased
 
+- **Frappe Wiki (v3.x) in Arabic.** A new source catalog,
+  `locale/source/wiki/ar.po`, with 1,009 of the 1,019 strings of frappe/wiki
+  v3.7.0 (its app, editor, reader, change requests, settings and messages);
+  203 of them are strings the core apps already have. Overlay mode only, merged
+  first so it only fills gaps: Frappe, ERPNext and HRMS keep their wording of
+  any shared string, on every site, with or without Wiki.
+  Wiki reads قاعدة المعرفة (knowledge base), clearer than ويكي for people
+  who are not technical: the desk app tile, the app header, Wiki Settings =
+  إعدادات قاعدة المعرفة, Wiki Space = مساحة معرفة, Wiki Page = صفحة معرفة.
+  Terms: Space = مساحة, Change Request = طلب تغيير, Merge = دمج,
+  Sync = مزامنة, Revision = نسخة, Approve = موافقة (اعتماد stays Submit),
+  assigning a reviewer = إسناد. Meta image / Meta title read
+  الصورة / العنوان التعريفي (Meta) in Frappe too, like Meta Image and Meta Title.
+  Markdown is ماركداون everywhere (it was Latin in 9 strings and Arabic in
+  2), and Allow Guest is السماح للزوار, matching Guest = زائر.
+- **Tanween on the letter before the alef**: يومًا, أولًا, تلقائيًا, not
+  يوماً (354 strings across Frappe, ERPNext, HRMS and Wiki).
+  `check_catalogs.py` now fails on the old form.
 - **Review fixes.** An outside review of the strings starting with A found
   broken HTML, machine-translation errors and split terminology. All of it
   is fixed, and each error pattern was swept across the whole catalog:

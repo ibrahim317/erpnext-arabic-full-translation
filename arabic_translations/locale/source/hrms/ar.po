@@ -3092,7 +3092,7 @@ msgstr "العملة "
 #: hrms/payroll/doctype/salary_structure_assignment/salary_structure_assignment.py:92
 #, python-brace-format
 msgid "Currency of selected Income Tax Slab should be {0} instead of {1}"
-msgstr "يجب أن تكون عملة شريحة ضريبة الدخل المحددة {0} بدلاً من {1}"
+msgstr "يجب أن تكون عملة شريحة ضريبة الدخل المحددة {0} بدلًا من {1}"
 
 #. Label of the current (Data) field in DocType 'Employee Property History'
 #: hrms/hr/doctype/employee_property_history/employee_property_history.json
@@ -5041,7 +5041,7 @@ msgstr "الموظفون العاملون في عطلة"
 #: hrms/hr/doctype/employee_performance_feedback/employee_performance_feedback.py:32
 #, python-brace-format
 msgid "Employees cannot give feedback to themselves. Use {0} instead: {1}"
-msgstr "لا يمكن للموظفين تقديم ملاحظات لأنفسهم. استخدم {0} بدلاً من ذلك: {1}"
+msgstr "لا يمكن للموظفين تقديم ملاحظات لأنفسهم. استخدم {0} بدلًا من ذلك: {1}"
 
 #: hrms/hr/doctype/hr_settings/hr_settings.py:79
 #, python-brace-format
@@ -6784,7 +6784,7 @@ msgstr "مزود التأمين الصحي"
 
 #: hrms/hr/notification/training_feedback/training_feedback.html:1
 msgid "Hello"
-msgstr "مرحباً"
+msgstr "مرحبًا"
 
 #. Label of the help (HTML) field in DocType 'Salary Component'
 #: hrms/payroll/doctype/salary_component/salary_component.json
@@ -6794,12 +6794,12 @@ msgstr "مساعدة"
 #: hrms/controllers/employee_reminders.py:72
 #, python-brace-format
 msgid "Hey {}! This email is to remind you about the upcoming holidays."
-msgstr "مرحباً {}! هذا البريد الإلكتروني لتذكيرك بالعطلات القادمة."
+msgstr "مرحبًا {}! هذا البريد الإلكتروني لتذكيرك بالعطلات القادمة."
 
 #: frontend/src/components/CheckInPanel.vue:4
 #, python-brace-format
 msgid "Hey, {0} 👋"
-msgstr "مرحباً، {0} 👋"
+msgstr "مرحبًا، {0} 👋"
 
 #: hrms/hr/dashboard_chart_source/hiring_vs_attrition_count/hiring_vs_attrition_count.py:44
 msgid "Hiring Count"
@@ -7635,7 +7635,7 @@ msgstr "مدفوع"
 #. Label of the is_ppl (Check) field in DocType 'Leave Type'
 #: hrms/hr/doctype/leave_type/leave_type.json
 msgid "Is Partially Paid Leave"
-msgstr "إجازة مدفوعة جزئياً"
+msgstr "إجازة مدفوعة جزئيًا"
 
 #. Label of the is_recurring (Check) field in DocType 'Additional Salary'
 #: hrms/payroll/doctype/additional_salary/additional_salary.json
@@ -8160,8 +8160,8 @@ msgid ""
 "Leave Ledger Entry's To date needs to be after From date. Currently, From Date is {0}"
 " and To Date is {1}"
 msgstr ""
-"يجب أن يكون تاريخ «إلى» في قيد دفتر أستاذ الإجازات بعد تاريخ «من». حاليًا، تاريخ «من» "
-"هو {0} وتاريخ «إلى» هو {1}"
+"يجب أن يكون تاريخ «إلى» في قيد دفتر أستاذ الإجازات بعد تاريخ «من». حاليًا، تاريخ «من»"
+" هو {0} وتاريخ «إلى» هو {1}"
 
 #. Label of the leave_period (Link) field in DocType 'Leave Allocation'
 #. Option for the 'Dates Based On' (Select) field in DocType 'Leave Control
@@ -8347,8 +8347,8 @@ msgid ""
 "Leave cannot be applied/cancelled before {0}, as leave balance has already been "
 "carry-forwarded in the future leave allocation record {1}"
 msgstr ""
-"لا يمكن طلب الإجازة أو إلغاؤها قبل {0}، لأن رصيد الإجازات رُحِّل بالفعل إلى سجل تخصيص "
-"الإجازات المستقبلي {1}"
+"لا يمكن طلب الإجازة أو إلغاؤها قبل {0}، لأن رصيد الإجازات رُحِّل بالفعل إلى سجل تخصيص"
+" الإجازات المستقبلي {1}"
 
 #: hrms/hr/doctype/leave_application/leave_application.py:504
 #, python-brace-format
@@ -10308,11 +10308,11 @@ msgstr "العدد المخطط للوظائف"
 
 #: hrms/hr/doctype/shift_type/shift_type.js:16
 msgid "Please Enable Auto Attendance and complete the setup first."
-msgstr "يرجى تفعيل الحضور التلقائي وإكمال الإعداد أولاً."
+msgstr "يرجى تفعيل الحضور التلقائي وإكمال الإعداد أولًا."
 
 #: hrms/payroll/doctype/retention_bonus/retention_bonus.js:8
 msgid "Please Select Company First"
-msgstr "يرجى تحديد الشركة أولاً"
+msgstr "يرجى تحديد الشركة أولًا"
 
 #: hrms/payroll/doctype/employee_benefit_application/employee_benefit_application.py:95
 #, python-brace-format
@@ -10327,7 +10327,7 @@ msgstr "يرجى إضافة المزايا المتبقية {0} إلى الطل�
 #: hrms/payroll/doctype/salary_slip/salary_slip.py:773
 #, python-brace-format
 msgid "Please assign a Salary Structure for Employee {0} applicable from or before {1} first"
-msgstr "يرجى تعيين هيكل رواتب للموظف {0} ساري المفعول من أو قبل {1} أولاً"
+msgstr "يرجى تعيين هيكل رواتب للموظف {0} ساري المفعول من أو قبل {1} أولًا"
 
 #: hrms/hr/doctype/attendance_request/attendance_request.py:40
 msgid ""
@@ -10342,7 +10342,7 @@ msgstr "يرجى التأكيد بعد إكمال تدريبك"
 #: hrms/hr/doctype/compensatory_leave_request/compensatory_leave_request.py:102
 #, python-brace-format
 msgid "Please create a new {0} for the date {1} first."
-msgstr "يرجى إنشاء {0} جديد للتاريخ {1} أولاً."
+msgstr "يرجى إنشاء {0} جديد للتاريخ {1} أولًا."
 
 #: hrms/hr/doctype/employee_transfer/employee_transfer.py:55
 #, python-brace-format
@@ -10377,11 +10377,11 @@ msgstr "يرجى تحديد موظف"
 #: hrms/hr/doctype/department_approver/department_approver.py:19
 #: hrms/hr/employee_property_update.js:45
 msgid "Please select Employee first."
-msgstr "يرجى تحديد الموظف أولاً."
+msgstr "يرجى تحديد الموظف أولًا."
 
 #: hrms/payroll/doctype/salary_withholding/salary_withholding.js:25
 msgid "Please select From Date and Payroll Frequency first"
-msgstr "يرجى تحديد تاريخ البدء وتكرار الرواتب أولاً"
+msgstr "يرجى تحديد تاريخ البدء وتكرار الرواتب أولًا"
 
 #: hrms/payroll/doctype/bulk_salary_structure_assignment/bulk_salary_structure_assignment.js:113
 msgid "Please select From Date."
@@ -10401,12 +10401,12 @@ msgstr "يرجى اختيار الشركة"
 
 #: hrms/public/js/hierarchy_chart/hierarchy_chart_mobile.js:233
 msgid "Please select a company first"
-msgstr "يرجى تحديد شركة أولاً"
+msgstr "يرجى تحديد شركة أولًا"
 
 #: hrms/public/js/hierarchy_chart/hierarchy_chart_desktop.js:103
 #: hrms/public/js/hierarchy_chart/hierarchy_chart_desktop.js:299
 msgid "Please select a company first."
-msgstr "يرجى تحديد شركة أولاً."
+msgstr "يرجى تحديد شركة أولًا."
 
 #: hrms/hr/doctype/upload_attendance/upload_attendance.py:172
 msgid "Please select a csv file"
@@ -10439,7 +10439,7 @@ msgstr "يرجى تحديد الشركة."
 #: hrms/hr/doctype/employee_advance/employee_advance.js:16
 #: hrms/hr/doctype/leave_encashment/leave_encashment.js:30
 msgid "Please select employee first"
-msgstr "يرجى تحديد الموظف أولاً"
+msgstr "يرجى تحديد الموظف أولًا"
 
 #: hrms/hr/doctype/appraisal_cycle/appraisal_cycle.py:111
 msgid "Please select employees to create appraisals for"
@@ -10451,7 +10451,7 @@ msgstr "يرجى تحديد الشهر والسنة."
 
 #: hrms/hr/doctype/goal/goal.js:103
 msgid "Please select the Appraisal Cycle first."
-msgstr "يرجى تحديد دورة التقييم أولاً."
+msgstr "يرجى تحديد دورة التقييم أولًا."
 
 #: hrms/hr/doctype/employee_attendance_tool/employee_attendance_tool.js:195
 msgid "Please select the attendance status."
@@ -10724,7 +10724,7 @@ msgstr "معالجة طلبات الورديات"
 #. Encashment'
 #: hrms/hr/doctype/leave_encashment/leave_encashment.json
 msgid "Process leave encashment via a separate Payment Entry instead of Salary Slip"
-msgstr "معالجة تسييل الإجازات عبر قيد دفع منفصل بدلاً من قسيمة الراتب"
+msgstr "معالجة تسييل الإجازات عبر قيد دفع منفصل بدلًا من قسيمة الراتب"
 
 #: hrms/hr/doctype/shift_assignment_tool/shift_assignment_tool.js:289
 #, python-brace-format
@@ -12080,11 +12080,11 @@ msgstr "حدد الموظفين"
 
 #: hrms/hr/doctype/interview/interview.js:209
 msgid "Select Interview Round First"
-msgstr "حدد جولة المقابلة أولاً"
+msgstr "حدد جولة المقابلة أولًا"
 
 #: hrms/hr/doctype/interview_feedback/interview_feedback.js:49
 msgid "Select Interview first"
-msgstr "حدد المقابلة أولاً"
+msgstr "حدد المقابلة أولًا"
 
 #. Description of the 'Payment Account' (Link) field in DocType 'Payroll
 #. Entry'
@@ -15063,7 +15063,7 @@ msgstr "يجب أن تكون على بعد {0} متر من موقع ورديتك
 msgid ""
 "You were only present for Half Day on {}. Cannot apply for a full day compensatory "
 "leave"
-msgstr "لقد كنت حاضراً فقط لنصف يوم في {}. لا يمكن تقديم طلب إجازة تعويضية ليوم كامل"
+msgstr "لقد كنت حاضرًا فقط لنصف يوم في {}. لا يمكن تقديم طلب إجازة تعويضية ليوم كامل"
 
 #: hrms/hr/doctype/interview/interview.py:104
 #, python-brace-format

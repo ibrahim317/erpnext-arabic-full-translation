@@ -13,7 +13,9 @@ from babel.messages.catalog import Catalog
 from babel.messages.pofile import read_po, write_po
 
 # Later apps win on conflict; ERPNext/HRMS wording is more domain-correct.
-ORDER = ("frappe", "erpnext", "hrms")
+# Optional apps that ship no Arabic of their own (Wiki) go first: they only fill gaps, so the core
+# apps' wording of a shared msgid always wins, whether or not the optional app is installed.
+ORDER = ("wiki", "frappe", "erpnext", "hrms")
 
 
 def main():
