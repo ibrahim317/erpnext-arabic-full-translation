@@ -19269,12 +19269,12 @@ msgstr "الوصف التعريفي (Meta)"
 #. Label of the meta_image (Attach Image) field in DocType 'Web Form'
 #: frappe/website/doctype/web_form/web_form.json
 msgid "Meta image"
-msgstr "صورة البيانات الوصفية (Meta)"
+msgstr "الصورة التعريفية (Meta)"
 
 #. Label of the meta_title (Data) field in DocType 'Web Form'
 #: frappe/website/doctype/web_form/web_form.json
 msgid "Meta title"
-msgstr "عنوان البيانات الوصفية (Meta)"
+msgstr "العنوان التعريفي (Meta)"
 
 #: frappe/website/doctype/web_page/web_page.js:110
 msgid "Meta title for SEO"
