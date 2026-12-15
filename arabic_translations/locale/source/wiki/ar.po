@@ -40,11 +40,11 @@ msgstr "كتلة واحدة دون تغيير"
 
 #: frontend/src/components/PageMetaLine.vue
 msgid "1 view in last 30 days"
-msgstr "مشاهدة واحدة في آخر 30 يوماً"
+msgstr "مشاهدة واحدة في آخر 30 يومًا"
 
 #: frontend/src/pages/Overview.vue
 msgid "30 days"
-msgstr "30 يوماً"
+msgstr "30 يومًا"
 
 #: frontend/src/pages/Overview.vue
 msgid "7 days"
@@ -52,7 +52,7 @@ msgstr "7 أيام"
 
 #: frontend/src/pages/Overview.vue
 msgid "90 days"
-msgstr "90 يوماً"
+msgstr "90 يومًا"
 
 #: frontend/src/components/WikiSettings/CodePanel.vue
 msgid "<head> HTML"
@@ -92,7 +92,7 @@ msgstr "تُربط المساحة بـ GitHub عند إنشائها. المسا�
 
 #: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
 msgid "A tab must stay at the top level. Remove the tab flag first to move it."
-msgstr "يجب أن يبقى التبويب في المستوى الأعلى. أزل علامة التبويب أولاً لنقله."
+msgstr "يجب أن يبقى التبويب في المستوى الأعلى. أزل علامة التبويب أولًا لنقله."
 
 #: frontend/src/components/SpaceSettings/AccessPanel.vue
 #: wiki/wiki/doctype/wiki_space/wiki_space.json
@@ -144,7 +144,7 @@ msgstr "إضافة مجموعة أو رابط"
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.json
 msgid "Added to the browser title of pages that have no meta title. \"ERPNext Documentation\" turns \"Workflow\" into \"Workflow | ERPNext Documentation\". Leave empty to use the space name."
-msgstr "يُضاف إلى عنوان المتصفح للصفحات التي ليس لها عنوان تعريفي. «توثيق ERPNext» يحوّل «Workflow» إلى «Workflow | توثيق ERPNext». اتركه فارغاً لاستخدام اسم المساحة."
+msgstr "يُضاف إلى عنوان المتصفح للصفحات التي ليس لها عنوان تعريفي. «توثيق ERPNext» يحوّل «Workflow» إلى «Workflow | توثيق ERPNext». اتركه فارغًا لاستخدام اسم المساحة."
 
 #: frontend/src/components/SpaceSettings/GeneralPanel.vue
 msgid "Added to the browser title of pages with no meta title, e.g. Workflow | ERPNext Documentation. Defaults to the space name."
@@ -196,7 +196,7 @@ msgstr "السماح بتنزيل PDF؟"
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.json
 msgid "Allow readers to propose edits via Change Requests. Users with write/merge access can always edit, even when this is off."
-msgstr "السماح للقرّاء باقتراح تعديلات عبر طلبات التغيير. من لديهم صلاحية الكتابة أو الدمج يستطيعون التعديل دائماً، حتى عند إيقاف هذا الخيار."
+msgstr "السماح للقرّاء باقتراح تعديلات عبر طلبات التغيير. من لديهم صلاحية الكتابة أو الدمج يستطيعون التعديل دائمًا، حتى عند إيقاف هذا الخيار."
 
 #: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
 msgid "Amended From"
@@ -345,24 +345,24 @@ msgstr "مؤلف"
 
 #: frontend/src/components/WikiSettings/GeneralPanel.vue
 msgid "Auto Convert Image to WebP"
-msgstr "تحويل الصور تلقائياً إلى WebP"
+msgstr "تحويل الصور تلقائيًا إلى WebP"
 
 #: frontend/src/components/WikiSettings/GeneralPanel.vue
 #: wiki/wiki/doctype/wiki_settings/wiki_settings.json
 msgid "Auto Generate Meta Images"
-msgstr "إنشاء صور المشاركة تلقائياً"
+msgstr "إنشاء صور المشاركة تلقائيًا"
 
 #: frontend/src/components/PageSettingsPanel.vue
 msgid "Auto-generated from the page metadata. Upload an image to override it."
-msgstr "تُنشأ تلقائياً من بيانات الصفحة. ارفع صورة لاستبدالها."
+msgstr "تُنشأ تلقائيًا من بيانات الصفحة. ارفع صورة لاستبدالها."
 
 #: frontend/src/components/WikiSettings/GeneralPanel.vue
 msgid "Automatically convert uploaded PNG/JPEG images to WebP to reduce page size"
-msgstr "تحويل صور PNG/JPEG المرفوعة تلقائياً إلى WebP لتقليل حجم الصفحة"
+msgstr "تحويل صور PNG/JPEG المرفوعة تلقائيًا إلى WebP لتقليل حجم الصفحة"
 
 #: wiki/wiki/doctype/wiki_settings/wiki_settings.json
 msgid "Automatically convert uploaded PNG/JPEG images to WebP to reduce page size."
-msgstr "تحويل صور PNG/JPEG المرفوعة تلقائياً إلى WebP لتقليل حجم الصفحة."
+msgstr "تحويل صور PNG/JPEG المرفوعة تلقائيًا إلى WebP لتقليل حجم الصفحة."
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.json
 msgid "Avatar"
@@ -545,11 +545,11 @@ msgstr "مسح البحث"
 
 #: frontend/src/components/Analytics/AnalyticsDashboard.vue
 msgid "Click a month to see its days"
-msgstr "اضغط شهراً لترى أيامه"
+msgstr "اضغط شهرًا لترى أيامه"
 
 #: frontend/src/components/Analytics/AnalyticsDashboard.vue
 msgid "Click a week to see its days"
-msgstr "اضغط أسبوعاً لترى أيامه"
+msgstr "اضغط أسبوعًا لترى أيامه"
 
 #: frontend/src/components/SpaceSettings/GeneralPanel.vue
 msgid "Click to copy"
@@ -644,7 +644,7 @@ msgstr "مضبوط"
 
 #: frontend/src/components/WikiSettings/GitHubAppPanel.vue
 msgid "Configured — paste a new key to replace"
-msgstr "مضبوط — الصق مفتاحاً جديداً لاستبداله"
+msgstr "مضبوط — الصق مفتاحًا جديدًا لاستبداله"
 
 #: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
 msgid "Conflict Type"
@@ -652,7 +652,7 @@ msgstr "نوع التعارض"
 
 #: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
 msgid "Conflict is already resolved."
-msgstr "التعارض محلول مسبقاً."
+msgstr "التعارض محلول مسبقًا."
 
 #: frontend/src/pages/ContributionReview.vue
 msgid "Conflicts"
@@ -739,7 +739,7 @@ msgstr "نسخ رابط Webhook"
 
 #: wiki/api/space_pdf.py
 msgid "Could not build the PDF for this space. Try again later."
-msgstr "تعذّر إنشاء ملف PDF لهذه المساحة. حاول لاحقاً."
+msgstr "تعذّر إنشاء ملف PDF لهذه المساحة. حاول لاحقًا."
 
 #: frontend/src/components/SpaceSettings/GitSyncPanel.vue
 msgid "Could not copy URL"
@@ -861,7 +861,7 @@ msgstr "شعار الوضع الداكن"
 #: wiki/api/analytics.py
 #, python-brace-format
 msgid "Date range cannot be longer than {0} days"
-msgstr "لا يمكن أن تزيد الفترة على {0} يوماً"
+msgstr "لا يمكن أن تزيد الفترة على {0} يومًا"
 
 #: frontend/src/pages/ContributionReview.vue
 msgid "Decline this review"
@@ -1022,11 +1022,11 @@ msgstr "المسودة غير موجودة"
 
 #: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
 msgid "Each operation must be an object"
-msgstr "يجب أن تكون كل عملية كائناً"
+msgstr "يجب أن تكون كل عملية كائنًا"
 
 #: frontend/src/components/HistoryPanel.vue
 msgid "Earlier"
-msgstr "سابقاً"
+msgstr "سابقًا"
 
 #: frontend/src/components/WikiDocumentPanel.vue
 #: frontend/src/pages/ContributionReview.vue
@@ -1102,7 +1102,7 @@ msgstr "تفعيل تتبّع المشاهدات"
 
 #: frontend/src/components/tiptap-extensions/LinkPopup.vue
 msgid "Enter a valid web address, email, or phone number with a + prefix."
-msgstr "أدخل عنوان ويب صحيحاً، أو بريداً إلكترونياً، أو رقم هاتف يبدأ بـ +."
+msgstr "أدخل عنوان ويب صحيحًا، أو بريدًا إلكترونيًا، أو رقم هاتف يبدأ بـ +."
 
 #: frontend/src/components/WikiSettings/GitHubAppPanel.vue
 msgid "Enter client secret"
@@ -1368,7 +1368,7 @@ msgstr "المجلد في المستودع الذي تتم مزامنته. يد�
 #: wiki/wiki/git_sync.py
 #, python-brace-format
 msgid "Found {0}. Keep only one sidebar config file."
-msgstr "وُجد {0}. أبقِ ملف إعداد شريط جانبي واحداً فقط."
+msgstr "وُجد {0}. أبقِ ملف إعداد شريط جانبي واحدًا فقط."
 
 #: frontend/src/components/LibrarySidebar.vue wiki/templates/wiki/layout.html
 msgid "Frappe Wiki"
@@ -1404,7 +1404,7 @@ msgstr "إنشاء صورة معاينة للمشاركة بهوية الموق�
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.json
 msgid "Generated mark as an SVG data URI. Hidden because it is a wall of text in a form."
-msgstr "شعار مُنشأ بصيغة SVG data URI. مخفي لأنه نص طويل جداً في النموذج."
+msgstr "شعار مُنشأ بصيغة SVG data URI. مخفي لأنه نص طويل جدًا في النموذج."
 
 #: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json
 msgid "Git Reference Type"
@@ -1685,16 +1685,16 @@ msgstr "الكلمات المفتاحية"
 
 #: frontend/src/components/Analytics/AnalyticsDashboard.vue
 msgid "Last 12 months"
-msgstr "آخر 12 شهراً"
+msgstr "آخر 12 شهرًا"
 
 #: frontend/src/components/Analytics/AnalyticsDashboard.vue
 msgid "Last 180 days"
-msgstr "آخر 180 يوماً"
+msgstr "آخر 180 يومًا"
 
 #: frontend/src/components/Analytics/AnalyticsDashboard.vue
 #: frontend/src/pages/Overview.vue
 msgid "Last 30 days"
-msgstr "آخر 30 يوماً"
+msgstr "آخر 30 يومًا"
 
 #: frontend/src/components/Analytics/AnalyticsDashboard.vue
 #: frontend/src/pages/Overview.vue
@@ -1704,7 +1704,7 @@ msgstr "آخر 7 أيام"
 #: frontend/src/components/Analytics/AnalyticsDashboard.vue
 #: frontend/src/pages/Overview.vue
 msgid "Last 90 days"
-msgstr "آخر 90 يوماً"
+msgstr "آخر 90 يومًا"
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.json
 msgid "Last Edited"
@@ -1750,12 +1750,12 @@ msgstr "آخر تحديث {0}"
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.json
 msgid "Leave empty for open access to all logged-in users. Add the <b>Guest</b> role for public/anonymous access."
-msgstr "اتركه فارغاً ليكون مفتوحاً لكل المستخدمين المسجّلين. أضف دور <b>Guest</b> ليكون عاماً للجميع دون تسجيل دخول."
+msgstr "اتركه فارغًا ليكون مفتوحًا لكل المستخدمين المسجّلين. أضف دور <b>Guest</b> ليكون عامًا للجميع دون تسجيل دخول."
 
 #: frontend/src/components/PageSettingsPanel.vue
 #: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
 msgid "Leave empty to use the page title"
-msgstr "اتركه فارغاً لاستخدام عنوان الصفحة"
+msgstr "اتركه فارغًا لاستخدام عنوان الصفحة"
 
 #: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
 msgid "Left"
@@ -1767,7 +1767,7 @@ msgstr "السماح للقرّاء بتنزيل صفحات الويكي بصي�
 
 #: frontend/src/components/SpaceSettings/AccessPanel.vue
 msgid "Let readers propose edits via change requests. Users with write access can always edit."
-msgstr "السماح للقرّاء باقتراح تعديلات عبر طلبات التغيير. من لديهم صلاحية الكتابة يستطيعون التعديل دائماً."
+msgstr "السماح للقرّاء باقتراح تعديلات عبر طلبات التغيير. من لديهم صلاحية الكتابة يستطيعون التعديل دائمًا."
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.json
 msgid "Light Mode Logo"
@@ -1826,7 +1826,7 @@ msgstr "شعار"
 
 #: frontend/src/components/SpaceSettings/NavigationPanel.vue
 msgid "Lower numbers come first; spaces that tie are ordered by name"
-msgstr "الأرقام الأصغر أولاً؛ المساحات المتساوية تُرتّب بالاسم"
+msgstr "الأرقام الأصغر أولًا؛ المساحات المتساوية تُرتّب بالاسم"
 
 #: frontend/src/pages/ContributionReview.vue
 msgid "Main"
@@ -1989,7 +1989,7 @@ msgstr "التنقل"
 
 #: frontend/src/components/SpaceSettings/GitSyncPanel.vue
 msgid "Never"
-msgstr "أبداً"
+msgstr "أبدًا"
 
 #: frontend/src/components/SpaceModeStrip.vue
 msgid "Never synced"
@@ -2354,7 +2354,7 @@ msgstr "العملية تفتقد 'type'"
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.json
 msgid "Optional sub-folder in the repo to sync (e.g. docs). Leave empty to sync from the repo root."
-msgstr "مجلد فرعي اختياري في المستودع للمزامنة (مثل docs). اتركه فارغاً للمزامنة من جذر المستودع."
+msgstr "مجلد فرعي اختياري في المستودع للمزامنة (مثل docs). اتركه فارغًا للمزامنة من جذر المستودع."
 
 #: frontend/src/components/SpaceSettings/NavigationPanel.vue
 msgid "Order"
@@ -2483,7 +2483,7 @@ msgstr "الأصل {0} غير موجود في طلب التغيير هذا."
 
 #: wiki/api/analytics.py
 msgid "Pass either a space or a document, not both"
-msgstr "مرّر مساحة أو مستنداً، لا الاثنين معاً"
+msgstr "مرّر مساحة أو مستندًا، لا الاثنين معًا"
 
 #: frontend/src/components/WikiSettings/GitHubAppPanel.vue
 msgid "Paste PEM private key"
@@ -2500,7 +2500,7 @@ msgstr "معلق"
 
 #: frontend/src/components/SpaceSettings/GeneralPanel.vue
 msgid "Permanently delete this space and all its pages"
-msgstr "حذف هذه المساحة وكل صفحاتها نهائياً"
+msgstr "حذف هذه المساحة وكل صفحاتها نهائيًا"
 
 #: wiki/wiki/doctype/wiki_space_role/wiki_space_role.json
 msgid "Permission Level"
@@ -2614,7 +2614,7 @@ msgstr "جارٍ جلب أحدث الصفحات من GitHub. لن يستغرق �
 
 #: frontend/src/components/SpaceSettings/GitSyncPanel.vue
 msgid "Pushes to the repository sync automatically via this webhook URL:"
-msgstr "تتم مزامنة ما يُدفع إلى المستودع تلقائياً عبر رابط Webhook هذا:"
+msgstr "تتم مزامنة ما يُدفع إلى المستودع تلقائيًا عبر رابط Webhook هذا:"
 
 #: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
 #: wiki/wiki/doctype/wiki_page_revision/wiki_page_revision.json
@@ -2643,7 +2643,7 @@ msgstr "للقراءة فقط"
 
 #: frontend/src/components/SpaceSettings/AccessPanel.vue
 msgid "Readable by all logged-in users if no roles are set. Add the Guest role for public/anonymous access."
-msgstr "يقرؤها كل المستخدمين المسجّلين إذا لم تُحدَّد أدوار. أضف دور Guest ليكون الوصول عاماً دون تسجيل دخول."
+msgstr "يقرؤها كل المستخدمين المسجّلين إذا لم تُحدَّد أدوار. أضف دور Guest ليكون الوصول عامًا دون تسجيل دخول."
 
 #: frontend/src/components/PageSettingsPanel.vue
 msgid "Reading time"
@@ -2675,7 +2675,7 @@ msgstr "الحجم المفضّل: 1200×630 بكسل"
 
 #: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
 msgid "Recommended: 150-160 characters"
-msgstr "يُفضّل: 150-160 حرفاً"
+msgstr "يُفضّل: 150-160 حرفًا"
 
 #: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json
 msgid "Refresh Token"
@@ -2798,7 +2798,7 @@ msgstr "مزامنة المستودع"
 #: wiki/wiki/git_sync.py
 #, python-brace-format
 msgid "Repository tree for {0} is too large (>100,000 entries) and was truncated by GitHub. Narrow the sync to a sub-directory via the 'Docs Subdirectory' field."
-msgstr "شجرة المستودع {0} كبيرة جداً (أكثر من 100,000 عنصر) واقتطعها GitHub. ضيّق المزامنة إلى مجلد فرعي من حقل «المجلد الفرعي للتوثيق»."
+msgstr "شجرة المستودع {0} كبيرة جدًا (أكثر من 100,000 عنصر) واقتطعها GitHub. ضيّق المزامنة إلى مجلد فرعي من حقل «المجلد الفرعي للتوثيق»."
 
 #: frontend/src/pages/ContributionReview.vue
 msgid "Request Changes"
@@ -2949,7 +2949,7 @@ msgstr "بادئة المسار"
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.py
 msgid "Route cannot be empty"
-msgstr "لا يمكن أن يكون المسار فارغاً"
+msgstr "لا يمكن أن يكون المسار فارغًا"
 
 #: frontend/src/components/NewSpaceDialog.vue
 msgid "Route is required."
@@ -3054,7 +3054,7 @@ msgstr "عرض في الموقع"
 
 #: frontend/src/components/NewSpaceDialog.vue
 msgid "Select an account or organization"
-msgstr "اختر حساباً أو مؤسسة"
+msgstr "اختر حسابًا أو مؤسسة"
 
 #: frontend/src/pages/ContributionReview.vue
 msgid "Send feedback to the author"
@@ -3084,7 +3084,7 @@ msgstr "إظهار أداة ملاحظات في صفحات الويكي لجمع
 
 #: frontend/src/components/WikiSettings/GeneralPanel.vue
 msgid "Show an auto-generated table of contents on wiki pages"
-msgstr "إظهار جدول محتويات يُنشأ تلقائياً في صفحات الويكي"
+msgstr "إظهار جدول محتويات يُنشأ تلقائيًا في صفحات الويكي"
 
 #: frontend/src/components/VersionDiff.vue
 #: frontend/src/pages/ContributionReview.vue
@@ -3121,7 +3121,7 @@ msgstr "يظهر في الشريط الجانبي والمبدّل وترويس�
 
 #: frontend/src/composables/useDiffView.js
 msgid "Side by side"
-msgstr "جنباً إلى جنب"
+msgstr "جنبًا إلى جنب"
 
 #: frontend/src/components/SpaceSettings/GitSyncPanel.vue
 msgid "Sidebar configuration"
@@ -3249,7 +3249,7 @@ msgstr "الحالة: {0}"
 
 #: frontend/src/components/WikiSettings/GitHubAppPanel.vue
 msgid "Stored secrets are never shown. Leave a field blank to keep its current value."
-msgstr "لا تُعرض الأسرار المخزّنة أبداً. اترك الحقل فارغاً للإبقاء على قيمته الحالية."
+msgstr "لا تُعرض الأسرار المخزّنة أبدًا. اترك الحقل فارغًا للإبقاء على قيمته الحالية."
 
 #: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
 msgid "Structure Version"
@@ -3325,7 +3325,7 @@ msgstr "متزامنة مع GitHub؟"
 
 #: frontend/src/components/SpaceSettings/AccessPanel.vue
 msgid "Synced spaces are read-only, so contributions are always off."
-msgstr "المساحات المتزامنة للقراءة فقط، لذلك المساهمات متوقفة دائماً."
+msgstr "المساحات المتزامنة للقراءة فقط، لذلك المساهمات متوقفة دائمًا."
 
 #: frontend/src/components/WikiTree.vue
 msgid "Syncing…"
@@ -3362,7 +3362,7 @@ msgstr "أيقونات التبويبات"
 
 #: wiki/templates/wiki/includes/feedback_widget.html
 msgid "Thanks!"
-msgstr "شكراً!"
+msgstr "شكرًا!"
 
 #: frontend/src/components/NewSpaceDialog.vue
 msgid "The GitHub App is not installed on any account yet. Install it on the account and repositories you want to sync."
@@ -3390,7 +3390,7 @@ msgstr "النسخة الكاملة التي تبدأ منها سلسلة الط
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.json
 msgid "The most recently loaded sidebar config (.wiki.yml, .wiki.yaml or .wiki.json) from the repo, shown as JSON. Empty when the structure is inferred."
-msgstr "آخر ملف إعداد للشريط الجانبي حُمّل من المستودع (‎.wiki.yml أو ‎.wiki.yaml أو ‎.wiki.json)، معروضاً بصيغة JSON. فارغ عندما تُستنتج البنية."
+msgstr "آخر ملف إعداد للشريط الجانبي حُمّل من المستودع (‎.wiki.yml أو ‎.wiki.yaml أو ‎.wiki.json)، معروضًا بصيغة JSON. فارغ عندما تُستنتج البنية."
 
 #: wiki/wiki/git_sync.py
 #, python-brace-format
@@ -3425,11 +3425,11 @@ msgstr "لا توجد تغييرات لإرسالها للمراجعة."
 
 #: wiki/api/__init__.py
 msgid "This PDF could not be read. The file may be damaged."
-msgstr "تعذّرت قراءة ملف PDF هذا. قد يكون الملف تالفاً."
+msgstr "تعذّرت قراءة ملف PDF هذا. قد يكون الملف تالفًا."
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.py
 msgid "This Wiki Space has no root group. Migrate to Version 3 first."
-msgstr "مساحة الويكي هذه ليس لها مجموعة جذر. رحّلها إلى الإصدار 3 أولاً."
+msgstr "مساحة الويكي هذه ليس لها مجموعة جذر. رحّلها إلى الإصدار 3 أولًا."
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.py
 msgid "This Wiki Space is not git-synced."
@@ -3437,7 +3437,7 @@ msgstr "مساحة الويكي هذه غير متزامنة مع Git."
 
 #: frontend/src/components/SpaceSettings/GeneralPanel.vue
 msgid "This cannot be undone. Deleting the space also removes:"
-msgstr "لا يمكن التراجع عن هذا. حذف المساحة يحذف أيضاً:"
+msgstr "لا يمكن التراجع عن هذا. حذف المساحة يحذف أيضًا:"
 
 #: frontend/src/pages/ContributionReview.vue
 msgid "This change request"
@@ -3455,7 +3455,7 @@ msgstr "طلب التغيير هذا {0} ومقفل أمام التعديل."
 
 #: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
 msgid "This doc_key is already in use"
-msgstr "مفتاح المستند هذا مستخدم مسبقاً"
+msgstr "مفتاح المستند هذا مستخدم مسبقًا"
 
 #: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
 msgid "This draft has changed elsewhere. Reload latest."
@@ -3499,7 +3499,7 @@ msgstr "كانت هذه الصفحة فارغة"
 
 #: frontend/src/composables/useTreeDialogs.js
 msgid "This route is already in use"
-msgstr "هذا المسار مستخدم مسبقاً"
+msgstr "هذا المسار مستخدم مسبقًا"
 
 #: frontend/src/components/SpaceWelcome.vue
 msgid "This space doesn't have any pages yet."
@@ -3507,7 +3507,7 @@ msgstr "لا توجد صفحات في هذه المساحة بعد."
 
 #: frontend/src/components/VersionDiff.vue
 msgid "This version changed nothing on this page."
-msgstr "لم تغيّر هذه النسخة شيئاً في هذه الصفحة."
+msgstr "لم تغيّر هذه النسخة شيئًا في هذه الصفحة."
 
 #: frontend/src/components/HistoryPanel.vue
 msgid "This week"
@@ -4108,7 +4108,7 @@ msgstr "أُضيف"
 
 #: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
 msgid "base_version must be an integer"
-msgstr "يجب أن يكون base_version عدداً صحيحاً"
+msgstr "يجب أن يكون base_version عددًا صحيحًا"
 
 #: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json
 msgid "branch"
@@ -4152,7 +4152,7 @@ msgstr "حُذف"
 
 #: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
 msgid "doc_key must be 12 to 32 letters and digits"
-msgstr "يجب أن يتكون doc_key من 12 إلى 32 حرفاً ورقماً"
+msgstr "يجب أن يتكون doc_key من 12 إلى 32 حرفًا ورقمًا"
 
 #: frontend/src/components/HistoryPanel.vue
 msgid "edited"
@@ -4201,7 +4201,7 @@ msgstr "تبويب جديد"
 #: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
 #, python-brace-format
 msgid "op_id must be a string of at most {0} characters"
-msgstr "يجب أن يكون op_id نصاً من {0} حرفاً على الأكثر"
+msgstr "يجب أن يكون op_id نصًا من {0} حرفًا على الأكثر"
 
 #: frontend/src/pages/ContributionReview.vue
 #, python-brace-format
@@ -4261,7 +4261,7 @@ msgstr "وسم"
 
 #: frontend/src/components/WikiDocumentList.vue
 msgid "that will also be deleted."
-msgstr "سيتم حذفها أيضاً."
+msgstr "سيتم حذفها أيضًا."
 
 #: frontend/src/components/CommandPalette.vue
 #: wiki/templates/wiki/includes/search_modal.html
@@ -4335,7 +4335,7 @@ msgstr "{0} عدّل"
 #: wiki/wiki/git_sync.py
 #, python-brace-format
 msgid "{0} is not a folder."
-msgstr "{0} ليس مجلداً."
+msgstr "{0} ليس مجلدًا."
 
 #: frontend/src/components/PageSettingsPanel.vue
 #, python-brace-format
@@ -4393,7 +4393,7 @@ msgstr "{0} أُلغي تثبيتها"
 #: frontend/src/components/PageMetaLine.vue
 #, python-brace-format
 msgid "{0} views in last 30 days"
-msgstr "{0} مشاهدة في آخر 30 يوماً"
+msgstr "{0} مشاهدة في آخر 30 يومًا"
 
 #: frontend/src/components/SpaceModeStrip.vue
 #, python-brace-format

@@ -9,7 +9,12 @@
   first so it only fills gaps: Frappe, ERPNext and HRMS keep their wording of
   any shared string, on every site, with or without Wiki.
   Terms: Space = مساحة, Change Request = طلب تغيير, Merge = دمج,
-  Sync = مزامنة, Revision = نسخة.
+  Sync = مزامنة, Revision = نسخة, Approve = موافقة (اعتماد stays Submit),
+  assigning a reviewer = إسناد. Meta image / Meta title read
+  الصورة / العنوان التعريفي (Meta) in Frappe too, like Meta Image and Meta Title.
+- **Tanween on the letter before the alef**: يومًا, أولًا, تلقائيًا, not
+  يوماً (354 strings across Frappe, ERPNext, HRMS and Wiki).
+  `check_catalogs.py` now fails on the old form.
 - **Review fixes.** An outside review of the strings starting with A found
   broken HTML, machine-translation errors and split terminology. All of it
   is fixed, and each error pattern was swept across the whole catalog:

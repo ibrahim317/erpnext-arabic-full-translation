@@ -171,7 +171,7 @@ msgstr "لا يمكن أن يكون \"من تاريخ\" أكبر من أو يس�
 
 #. source: erpnext
 msgid "\"Is Fixed Asset\" cannot be unchecked, as Asset record exists against the item"
-msgstr "لا يمكن إلغاء تحديد \"أصل ثابت\"، نظراً لوجود سجل أصل مرتبط بهذا الصنف"
+msgstr "لا يمكن إلغاء تحديد \"أصل ثابت\"، نظرًا لوجود سجل أصل مرتبط بهذا الصنف"
 
 #. source: frappe
 msgid "\"Parent\" signifies the parent table in which this row must be added"
@@ -1735,7 +1735,7 @@ msgid ""
 "<br>\n"
 "4 - very unguessable: strong protection from offline slow-hash scenario."
 msgstr ""
-"0 - سهل التخمين جداً: كلمة مرور خطرة.\n"
+"0 - سهل التخمين جدًا: كلمة مرور خطرة.\n"
 "<br>\n"
 "1 - سهل التخمين: حماية من الهجمات الإلكترونية المقيدة.\n"
 "<br>\n"
@@ -1744,7 +1744,7 @@ msgstr ""
 "3 - صعب التخمين بشكل آمن: حماية متوسطة من سيناريوهات التجزئة البطيئة في وضع عدم "
 "الاتصال.\n"
 "<br>\n"
-"4 - صعب التخمين جداً: حماية قوية من سيناريوهات التجزئة البطيئة في وضع عدم الاتصال."
+"4 - صعب التخمين جدًا: حماية قوية من سيناريوهات التجزئة البطيئة في وضع عدم الاتصال."
 
 #. source: frappe
 msgid "0 is highest"
@@ -2126,7 +2126,7 @@ msgstr "متغيّر واحد"
 
 #. source: wiki
 msgid "1 view in last 30 days"
-msgstr "مشاهدة واحدة في آخر 30 يوماً"
+msgstr "مشاهدة واحدة في آخر 30 يومًا"
 
 #. source: frappe
 msgid "1 warning found."
@@ -2272,7 +2272,7 @@ msgstr "30 - 60 يومًا"
 
 #. source: wiki
 msgid "30 days"
-msgstr "30 يوماً"
+msgstr "30 يومًا"
 
 #. source: erpnext
 msgid "30 mins"
@@ -2372,7 +2372,7 @@ msgstr "أكثر من 90"
 
 #. source: wiki
 msgid "90 days"
-msgstr "90 يوماً"
+msgstr "90 يومًا"
 
 #. source: erpnext
 msgid "90+ days"
@@ -4116,7 +4116,7 @@ msgid ""
 "future update. Modify it using {0} instead."
 msgstr ""
 "<strong>تحذير:</strong> هذا الحقل تم إنشاؤه بواسطة النظام وقد يتم الكتابة فوقه في "
-"تحديث مستقبلي. عدّله باستخدام {0} بدلاً من ذلك."
+"تحديث مستقبلي. عدّله باستخدام {0} بدلًا من ذلك."
 
 #. source: erpnext
 msgid ""
@@ -5377,7 +5377,7 @@ msgstr "رمز هذه العملة، مثل $"
 
 #. source: wiki
 msgid "A tab must stay at the top level. Remove the tab flag first to move it."
-msgstr "يجب أن يبقى التبويب في المستوى الأعلى. أزل علامة التبويب أولاً لنقله."
+msgstr "يجب أن يبقى التبويب في المستوى الأعلى. أزل علامة التبويب أولًا لنقله."
 
 #. source: frappe
 msgid "A table with no child table selected was left out."
@@ -7500,7 +7500,7 @@ msgstr "إضافة العطلات المحلية"
 
 #. source: erpnext
 msgid "Add Manually"
-msgstr "إضافة يدوياً"
+msgstr "إضافة يدويًا"
 
 #. source: erpnext
 msgid "Add Material"
@@ -8356,7 +8356,7 @@ msgid ""
 "empty to use the space name."
 msgstr ""
 "يُضاف إلى عنوان المتصفح للصفحات التي ليس لها عنوان تعريفي. «توثيق ERPNext» يحوّل "
-"«Workflow» إلى «Workflow | توثيق ERPNext». اتركه فارغاً لاستخدام اسم المساحة."
+"«Workflow» إلى «Workflow | توثيق ERPNext». اتركه فارغًا لاستخدام اسم المساحة."
 
 #. source: wiki
 msgid ""
@@ -8691,7 +8691,7 @@ msgstr "يضيف برنامج نصي مخصص من جانب العميل إلى 
 
 #. source: frappe
 msgid "Adds a custom field to a DocType"
-msgstr "يضيف حقلاً مخصصًا إلى نوع مستند"
+msgstr "يضيف حقلًا مخصصًا إلى نوع مستند"
 
 #. source: erpnext
 msgid "Adds freight, duty and other charges to the cost of received items."
@@ -9352,7 +9352,7 @@ msgstr "اسم مستعار"
 
 #. source: frappe
 msgid "Alias must be a string"
-msgstr "يجب أن يكون الاسم المستعار (Alias) نصاً"
+msgstr "يجب أن يكون الاسم المستعار (Alias) نصًا"
 
 #. source: frappe
 msgid "Align"
@@ -9778,7 +9778,7 @@ msgstr "تخصيص"
 
 #. source: erpnext
 msgid "Allocate Advances Automatically (FIFO)"
-msgstr "تخصيص الدفعات المقدمة تلقائيًا (الوارد أولاً يصرف أولاً)"
+msgstr "تخصيص الدفعات المقدمة تلقائيًا (الوارد أولًا يصرف أولًا)"
 
 #. source: hrms
 msgid "Allocate Based On Leave Policy"
@@ -10068,7 +10068,7 @@ msgstr "السماح للزوار برفع الملفات"
 
 #. source: erpnext
 msgid "Allow Implicit Pegged Currency Conversion"
-msgstr "السماح بتحويل العملات المربوطة ضمنياً"
+msgstr "السماح بتحويل العملات المربوطة ضمنيًا"
 
 #. source: frappe
 msgid "Allow Import (via Data Import Tool)"
@@ -10516,7 +10516,7 @@ msgid ""
 " always edit, even when this is off."
 msgstr ""
 "السماح للقرّاء باقتراح تعديلات عبر طلبات التغيير. من لديهم صلاحية الكتابة أو الدمج "
-"يستطيعون التعديل دائماً، حتى عند إيقاف هذا الخيار."
+"يستطيعون التعديل دائمًا، حتى عند إيقاف هذا الخيار."
 
 #. source: frappe
 msgid "Allow recording my first session to improve user experience"
@@ -10761,7 +10761,7 @@ msgid ""
 "creates a <b>OAuth Client</b> entry. Reference: <a "
 "href=\"https://datatracker.ietf.org/doc/html/rfc7591\">RFC7591</a>"
 msgstr ""
-"يسمح للعملاء بتسجيل أنفسهم دون تدخل يدوي. ينشئ التسجيل إدخالاً في <b>عميل OAuth</b>. "
+"يسمح للعملاء بتسجيل أنفسهم دون تدخل يدوي. ينشئ التسجيل إدخالًا في <b>عميل OAuth</b>. "
 "المرجع: <a href=\"https://datatracker.ietf.org/doc/html/rfc7591\">RFC7591</a>"
 
 #. source: frappe
@@ -10988,7 +10988,7 @@ msgid ""
 "Also you can't switch back to FIFO after setting the valuation method to Moving "
 "Average for this item."
 msgstr ""
-"أيضًا لا يمكنك العودة إلى طريقة الوارد أولاً يصرف أولاً (FIFO) بعد تعيين طريقة "
+"أيضًا لا يمكنك العودة إلى طريقة الوارد أولًا يصرف أولًا (FIFO) بعد تعيين طريقة "
 "التقييم إلى المتوسط المتحرك لهذا الصنف."
 
 #. source: erpnext
@@ -11029,11 +11029,11 @@ msgstr "يجب ألا يكون الصنف البديل هو نفسه رمز ال
 
 #. source: erpnext
 msgid "Alternatively, you can download the template and fill your data in."
-msgstr "بدلاً من ذلك، يمكنك تنزيل القالب وملء بياناتك."
+msgstr "بدلًا من ذلك، يمكنك تنزيل القالب وملء بياناتك."
 
 #. source: frappe
 msgid "Always"
-msgstr "دائماً"
+msgstr "دائمًا"
 
 #. source: erpnext
 msgid "Always Ask"
@@ -13162,7 +13162,7 @@ msgid ""
 "As a best practice, do not assign the same set of permission rule to different Roles."
 " Instead, set multiple Roles to the same User."
 msgstr ""
-"كأفضل ممارسة، لا تقم بتعيين نفس مجموعة قواعد الأذونات لأدوار مختلفة. بدلاً من ذلك، "
+"كأفضل ممارسة، لا تقم بتعيين نفس مجموعة قواعد الأذونات لأدوار مختلفة. بدلًا من ذلك، "
 "عيّن أدوار متعددة لنفس المستخدم."
 
 #. source: frappe
@@ -13617,7 +13617,7 @@ msgstr "عامل وردية الأصول"
 #. source: erpnext
 #, python-brace-format
 msgid "Asset Shift Factor {0} is set as default currently. Please change it first."
-msgstr "عامل وردية الأصل {0} معين كافتراضي حاليًا. يرجى تغييره أولاً."
+msgstr "عامل وردية الأصل {0} معين كافتراضي حاليًا. يرجى تغييره أولًا."
 
 #. source: erpnext
 msgid "Asset Split"
@@ -15021,7 +15021,7 @@ msgstr "إعدادات الحضور التلقائي"
 
 #. source: wiki
 msgid "Auto Convert Image to WebP"
-msgstr "تحويل الصور تلقائياً إلى WebP"
+msgstr "تحويل الصور تلقائيًا إلى WebP"
 
 #. source: erpnext
 msgid "Auto Create Assets on Purchase"
@@ -15081,7 +15081,7 @@ msgstr "جلب الأرقام التسلسلية تلقائيًا"
 
 #. source: wiki
 msgid "Auto Generate Meta Images"
-msgstr "إنشاء صور المشاركة تلقائياً"
+msgstr "إنشاء صور المشاركة تلقائيًا"
 
 #. source: erpnext
 msgid "Auto Insert Item Price If Missing"
@@ -15339,7 +15339,7 @@ msgstr "عُطِّل تلقائيًا بعد {0} إخفاقات متتالية"
 
 #. source: wiki
 msgid "Auto-generated from the page metadata. Upload an image to override it."
-msgstr "تُنشأ تلقائياً من بيانات الصفحة. ارفع صورة لاستبدالها."
+msgstr "تُنشأ تلقائيًا من بيانات الصفحة. ارفع صورة لاستبدالها."
 
 #. source: frappe
 msgid ""
@@ -15392,7 +15392,7 @@ msgstr "لا يمكن تفعيل الربط التلقائي إلا إذا كا�
 
 #. source: frappe
 msgid "Automatic sending of emails is disabled via site config."
-msgstr "إرسال رسائل البريد الإلكتروني تلقائياً معطل عبر إعدادات الموقع."
+msgstr "إرسال رسائل البريد الإلكتروني تلقائيًا معطل عبر إعدادات الموقع."
 
 #. source: erpnext
 msgid "Automatically Add Filtered Item To Cart"
@@ -15444,11 +15444,11 @@ msgstr ""
 
 #. source: wiki
 msgid "Automatically convert uploaded PNG/JPEG images to WebP to reduce page size"
-msgstr "تحويل صور PNG/JPEG المرفوعة تلقائياً إلى WebP لتقليل حجم الصفحة"
+msgstr "تحويل صور PNG/JPEG المرفوعة تلقائيًا إلى WebP لتقليل حجم الصفحة"
 
 #. source: wiki
 msgid "Automatically convert uploaded PNG/JPEG images to WebP to reduce page size."
-msgstr "تحويل صور PNG/JPEG المرفوعة تلقائياً إلى WebP لتقليل حجم الصفحة."
+msgstr "تحويل صور PNG/JPEG المرفوعة تلقائيًا إلى WebP لتقليل حجم الصفحة."
 
 #. source: frappe
 msgid "Automatically delete account within (hours)"
@@ -17343,7 +17343,7 @@ msgid ""
 "Batch No {0} is linked with Item {1} which has serial no. Please scan serial no "
 "instead."
 msgstr ""
-"رقم الدفعة {0} مرتبط بالصنف {1} الذي له رقم تسلسلي. يرجى مسح الرقم التسلسلي بدلاً من "
+"رقم الدفعة {0} مرتبط بالصنف {1} الذي له رقم تسلسلي. يرجى مسح الرقم التسلسلي بدلًا من "
 "ذلك."
 
 #. source: erpnext
@@ -20236,7 +20236,7 @@ msgid ""
 "Cannot add child table {0} to deletion list. Child tables are automatically deleted "
 "with their parent DocTypes."
 msgstr ""
-"لا يمكن إضافة الجدول الفرعي {0} إلى قائمة الحذف. يتم حذف الجداول الفرعية تلقائياً مع "
+"لا يمكن إضافة الجدول الفرعي {0} إلى قائمة الحذف. يتم حذف الجداول الفرعية تلقائيًا مع "
 "أنواع المستندات الأصلية."
 
 #. source: hrms
@@ -20359,7 +20359,7 @@ msgid ""
 "Please cancel the work order first or unreserved the stock"
 msgstr ""
 "لا يمكن إلغاء قيد حجز المخزون {0} لأنه مستخدم في أمر العمل {1}. يرجى إلغاء أمر العمل "
-"أولاً أو إلغاء حجز المخزون"
+"أولًا أو إلغاء حجز المخزون"
 
 #. source: erpnext
 msgid "Cannot cancel as processing of cancelled documents is pending."
@@ -20878,7 +20878,7 @@ msgstr "لا يمكن حذف حالة المستند القياسية."
 #. source: frappe
 #, python-brace-format
 msgid "Cannot delete standard field <strong>{0}</strong>. You can hide it instead."
-msgstr "لا يمكن حذف الحقل القياسي <strong>{0}</strong>. يمكنك إخفاؤه بدلاً من ذلك."
+msgstr "لا يمكن حذف الحقل القياسي <strong>{0}</strong>. يمكنك إخفاؤه بدلًا من ذلك."
 
 #. source: frappe
 msgid "Cannot delete standard field. You can hide it if you want"
@@ -20891,7 +20891,7 @@ msgstr "لا يمكن حذف الرابط القياسي. يمكنك إخفاؤ�
 #. source: frappe
 #, python-brace-format
 msgid "Cannot delete system generated field <strong>{0}</strong>. You can hide it instead."
-msgstr "لا يمكن حذف الحقل الذي أنشأه النظام <strong>{0}</strong>. يمكنك إخفاؤه بدلاً من ذلك."
+msgstr "لا يمكن حذف الحقل الذي أنشأه النظام <strong>{0}</strong>. يمكنك إخفاؤه بدلًا من ذلك."
 
 #. source: frappe
 #, python-brace-format
@@ -20951,7 +20951,7 @@ msgid ""
 "the company {0}. Please cancel the stock transactions first and try again."
 msgstr ""
 "لا يمكن تعطيل المخزون المستمر، لوجود قيود دفتر أستاذ المخزون للشركة {0}. يرجى إلغاء "
-"معاملات المخزون أولاً ثم المحاولة مرة أخرى."
+"معاملات المخزون أولًا ثم المحاولة مرة أخرى."
 
 #. source: erpnext
 #, python-brace-format
@@ -21045,7 +21045,7 @@ msgid ""
 "transactions first and try again."
 msgstr ""
 "لا يمكن تفعيل حساب المخزون حسب الصنف، لوجود قيود دفتر أستاذ المخزون للشركة {0} بحساب "
-"المخزون حسب المستودع. يرجى إلغاء معاملات المخزون أولاً ثم المحاولة مرة أخرى."
+"المخزون حسب المستودع. يرجى إلغاء معاملات المخزون أولًا ثم المحاولة مرة أخرى."
 
 #. source: erpnext
 msgid ""
@@ -21245,7 +21245,7 @@ msgid ""
 "Cannot merge {0} '{1}' into '{2}' as both have existing accounting entries in "
 "different currencies for company '{3}'."
 msgstr ""
-"لا يمكن دمج {0} '{1}' في '{2}' لأن لكليهما قيوداً محاسبية قائمة بعملات مختلفة للشركة "
+"لا يمكن دمج {0} '{1}' في '{2}' لأن لكليهما قيودًا محاسبية قائمة بعملات مختلفة للشركة "
 "'{3}'."
 
 #. source: frappe
@@ -21579,7 +21579,7 @@ msgstr "لا يمكن تحديث مساحة العمل الخاصة بمستخد
 #. source: erpnext
 #, python-brace-format
 msgid "Cannot update rate as item {0} is already ordered or purchased against this quotation"
-msgstr "لا يمكن تحديث السعر لأن الصنف {0} تم طلبه أو شراؤه مسبقاً مقابل عرض السعر هذا"
+msgstr "لا يمكن تحديث السعر لأن الصنف {0} تم طلبه أو شراؤه مسبقًا مقابل عرض السعر هذا"
 
 #. source: hrms
 msgid "Cannot update status of Goal groups"
@@ -21833,7 +21833,7 @@ msgstr "مدفوعات إقفال الصندوق"
 
 #. source: erpnext
 msgid "Cashier is currently assigned to another POS."
-msgstr "أمين الصندوق معين حالياً لنقطة بيع أخرى."
+msgstr "أمين الصندوق معين حاليًا لنقطة بيع أخرى."
 
 #. source: hrms
 msgid "Casual Leave"
@@ -22339,8 +22339,8 @@ msgid ""
 "change closing balances."
 msgstr ""
 "سيؤثر تغيير طريقة التقييم إلى المتوسط المتحرك على المعاملات الجديدة. إذا تمت إضافة "
-"قيود بأثر رجعي، فسيتم إعادة ترحيل القيود السابقة القائمة على طريقة الوارد أولاً يصرف "
-"أولاً (FIFO)، مما قد يغير أرصدة الإقفال."
+"قيود بأثر رجعي، فسيتم إعادة ترحيل القيود السابقة القائمة على طريقة الوارد أولًا يصرف "
+"أولًا (FIFO)، مما قد يغير أرصدة الإقفال."
 
 #. source: frappe
 msgid "Changing this step type will delete all steps in both branches."
@@ -22666,7 +22666,7 @@ msgstr "حدد هذا لمنع الكسور (للوحدات العددية Nos)"
 
 #. source: frappe
 msgid "Check to display the full numeric value (e.g., 1,234,567 instead of 1.2M)."
-msgstr "حدد لعرض القيمة الرقمية الكاملة (على سبيل المثال، 1,234,567 بدلاً من 1.2M)."
+msgstr "حدد لعرض القيمة الرقمية الكاملة (على سبيل المثال، 1,234,567 بدلًا من 1.2M)."
 
 #. source: erpnext
 msgid "Check what you owe"
@@ -22909,7 +22909,7 @@ msgstr "جدول فرعي {0} للحقل {1}"
 #. source: frappe
 #, python-brace-format
 msgid "Child Table {0} for field {1} must be virtual"
-msgstr "يجب أن يكون الجدول الفرعي {0} للحقل {1} افتراضياً"
+msgstr "يجب أن يكون الجدول الفرعي {0} للحقل {1} افتراضيًا"
 
 #. source: frappe
 msgid "Child Tables are shown as a Grid in other DocTypes"
@@ -22953,7 +22953,7 @@ msgstr "صفوف جدول فرعي مرتّبة بقالبك الخاص"
 
 #. source: erpnext
 msgid "Child tables that will also be deleted"
-msgstr "الجداول الفرعية التي سيتم حذفها أيضاً"
+msgstr "الجداول الفرعية التي سيتم حذفها أيضًا"
 
 #. source: erpnext
 msgid "Child warehouse exists for this warehouse. You can not delete this warehouse."
@@ -22982,7 +22982,7 @@ msgstr "اختر كتلة أو استمر في الكتابة"
 
 #. source: frappe
 msgid "Choose a color"
-msgstr "اختر لوناً"
+msgstr "اختر لونًا"
 
 #. source: erpnext
 msgid "Choose a company in this chart's filters to see its bank balance."
@@ -23378,7 +23378,7 @@ msgstr "مسح التجميع"
 
 #. source: erpnext
 msgid "Clear Last Scanned Warehouse"
-msgstr "مسح آخر مستودع تم مسحه ضوئياً"
+msgstr "مسح آخر مستودع تم مسحه ضوئيًا"
 
 #. source: frappe
 msgid "Clear Link"
@@ -23516,11 +23516,11 @@ msgstr "انقر على حقل لتعديل تجاوزات تخطيطه"
 
 #. source: wiki
 msgid "Click a month to see its days"
-msgstr "اضغط شهراً لترى أيامه"
+msgstr "اضغط شهرًا لترى أيامه"
 
 #. source: wiki
 msgid "Click a week to see its days"
-msgstr "اضغط أسبوعاً لترى أيامه"
+msgstr "اضغط أسبوعًا لترى أيامه"
 
 #. source: frappe
 msgid "Click below to accept your invitation and get started."
@@ -23659,7 +23659,7 @@ msgid ""
 " The system will fetch the available serials or batches automatically."
 msgstr ""
 "انقر فوق هذا الزر إذا واجهت خطأ في المخزون السالب لصنف تسلسلي أو دفعة. سيقوم النظام "
-"بجلب الأرقام التسلسلية أو الدفعات المتاحة تلقائياً."
+"بجلب الأرقام التسلسلية أو الدفعات المتاحة تلقائيًا."
 
 #. source: frappe
 msgid "Click to Set Dynamic Filters"
@@ -23699,7 +23699,7 @@ msgstr "اضغط للدفع بالكامل."
 
 #. source: erpnext
 msgid "Click to set the closing balance as per statement"
-msgstr "اضغط لتعيين الرصيد الختامي وفقاً لكشف الحساب"
+msgstr "اضغط لتعيين الرصيد الختامي وفقًا لكشف الحساب"
 
 #. source: erpnext
 msgid "Click to set this as the header row."
@@ -24070,11 +24070,11 @@ msgstr "رصيد الإقفال حسب النظام"
 
 #. source: erpnext
 msgid "Closing Balance as per statement"
-msgstr "الرصيد الختامي وفقاً لكشف الحساب"
+msgstr "الرصيد الختامي وفقًا لكشف الحساب"
 
 #. source: erpnext
 msgid "Closing Balance as per system"
-msgstr "الرصيد الختامي وفقاً للنظام"
+msgstr "الرصيد الختامي وفقًا للنظام"
 
 #. source: erpnext
 msgid "Closing Date"
@@ -24102,7 +24102,7 @@ msgstr "إقفال [افتتاح + إجمالي] "
 
 #. source: erpnext
 msgid "Closing balance as per system"
-msgstr "الرصيد الختامي وفقاً للنظام"
+msgstr "الرصيد الختامي وفقًا للنظام"
 
 #. source: erpnext
 msgid "Closing balance deleted."
@@ -24351,7 +24351,7 @@ msgstr "لا يمكن حفظ عرض العمود لأن تعطيل التمري�
 
 #. source: frappe
 msgid "Column width cannot be zero."
-msgstr "عرض العمود لا يمكن أن يكون صفراً."
+msgstr "عرض العمود لا يمكن أن يكون صفرًا."
 
 #. source: frappe
 #, python-brace-format
@@ -24836,7 +24836,7 @@ msgstr "الشركة مطلوبة لتحميل العنوان والضرائب �
 msgid ""
 "Company link field name used for filtering (optional - leave empty to delete all "
 "records)"
-msgstr "اسم حقل ربط الشركة المستخدم للتصفية (اختياري - اتركه فارغاً لحذف كافة السجلات)"
+msgstr "اسم حقل ربط الشركة المستخدم للتصفية (اختياري - اتركه فارغًا لحذف كافة السجلات)"
 
 #. source: erpnext
 msgid "Company must be text"
@@ -24862,7 +24862,7 @@ msgstr "شركة الأصل {0} ومستند الشراء {1} غير متطاب�
 
 #. source: erpnext
 msgid "Company or Personal Email is mandatory when 'Create User Automatically' is enabled"
-msgstr "البريد الإلكتروني للشركة أو الشخصي إلزامي عند تفعيل 'إنشاء المستخدم تلقائياً'"
+msgstr "البريد الإلكتروني للشركة أو الشخصي إلزامي عند تفعيل 'إنشاء المستخدم تلقائيًا'"
 
 #. source: erpnext
 msgid "Company registration numbers for your reference. Tax numbers etc."
@@ -25662,7 +25662,7 @@ msgstr "مضبوط"
 
 #. source: wiki
 msgid "Configured — paste a new key to replace"
-msgstr "مضبوط — الصق مفتاحاً جديداً لاستبداله"
+msgstr "مضبوط — الصق مفتاحًا جديدًا لاستبداله"
 
 #. source: frappe
 msgid "Confirm"
@@ -25754,7 +25754,7 @@ msgstr "نوع التعارض"
 
 #. source: wiki
 msgid "Conflict is already resolved."
-msgstr "التعارض محلول مسبقاً."
+msgstr "التعارض محلول مسبقًا."
 
 #. source: frappe
 msgid "Conflicting Page Titles"
@@ -26511,7 +26511,7 @@ msgstr ""
 msgid ""
 "Controls which tax template is auto-applied when this customer is selected on a "
 "transaction."
-msgstr "يحدد قالب الضريبة الذي يُطبَّق تلقائياً عند اختيار هذا الزبون في المعاملة."
+msgstr "يحدد قالب الضريبة الذي يُطبَّق تلقائيًا عند اختيار هذا الزبون في المعاملة."
 
 #. source: frappe
 msgid "Conversation this run belongs to."
@@ -27152,7 +27152,7 @@ msgstr "تعذّر الإنشاء من:"
 
 #. source: wiki
 msgid "Could not build the PDF for this space. Try again later."
-msgstr "تعذّر إنشاء ملف PDF لهذه المساحة. حاول لاحقاً."
+msgstr "تعذّر إنشاء ملف PDF لهذه المساحة. حاول لاحقًا."
 
 #. source: frappe
 #, python-brace-format
@@ -27191,7 +27191,7 @@ msgid ""
 "Could not detect any tables in this PDF. It may be a scanned or image-based "
 "statement, which is not supported (no OCR)."
 msgstr ""
-"تعذّر اكتشاف أي جداول في ملف PDF هذا. قد يكون كشف حساب ممسوحاً ضوئياً أو قائماً على "
+"تعذّر اكتشاف أي جداول في ملف PDF هذا. قد يكون كشف حساب ممسوحًا ضوئيًا أو قائمًا على "
 "صورة، وهو غير مدعوم (لا يوجد تعرّف ضوئي على الحروف)."
 
 #. source: erpnext
@@ -28477,7 +28477,7 @@ msgstr "إنشاء مستخدم"
 
 #. source: erpnext
 msgid "Create User Automatically"
-msgstr "إنشاء المستخدم تلقائياً"
+msgstr "إنشاء المستخدم تلقائيًا"
 
 #. source: frappe
 msgid "Create User Email"
@@ -28639,7 +28639,7 @@ msgstr "إنشاء سجل جديد"
 
 #. source: erpnext
 msgid "Create a new rule to automatically classify transactions."
-msgstr "إنشاء قاعدة جديدة لتصنيف المعاملات تلقائياً."
+msgstr "إنشاء قاعدة جديدة لتصنيف المعاملات تلقائيًا."
 
 #. source: wiki
 msgid "Create a new space with the same structure"
@@ -28964,11 +28964,11 @@ msgstr "ينشئ حساب مستخدم لهذا الموظف باستخدام ا
 
 #. source: erpnext
 msgid "Creates a single grouped asset instead of individual assets when purchased in bulk."
-msgstr "ينشئ أصلاً مجمّعاً واحداً بدلاً من أصول منفردة عند الشراء بكميات كبيرة."
+msgstr "ينشئ أصلًا مجمّعًا واحدًا بدلًا من أصول منفردة عند الشراء بكميات كبيرة."
 
 #. source: erpnext
 msgid "Creates an Item Price automatically when the item is saved"
-msgstr "ينشئ سعر صنف تلقائياً عند حفظ الصنف"
+msgstr "ينشئ سعر صنف تلقائيًا عند حفظ الصنف"
 
 #. source: hrms
 msgid ""
@@ -29509,7 +29509,7 @@ msgstr "عوامل تصفية العملة غير مدعومة حاليًا في
 
 #. source: erpnext
 msgid "Currency filters are currently unsupported in Custom Financial Report."
-msgstr "عوامل تصفية العملة غير مدعومة حالياً في التقارير المالية المخصصة."
+msgstr "عوامل تصفية العملة غير مدعومة حاليًا في التقارير المالية المخصصة."
 
 #. source: erpnext
 #, python-brace-format
@@ -29537,7 +29537,7 @@ msgstr ""
 #. source: hrms
 #, python-brace-format
 msgid "Currency of selected Income Tax Slab should be {0} instead of {1}"
-msgstr "يجب أن تكون عملة شريحة ضريبة الدخل المحددة {0} بدلاً من {1}"
+msgstr "يجب أن تكون عملة شريحة ضريبة الدخل المحددة {0} بدلًا من {1}"
 
 #. source: erpnext
 #, python-brace-format
@@ -29757,7 +29757,7 @@ msgstr "الحالة الحالية"
 
 #. source: erpnext
 msgid "Current tier based on accumulated points. Updated automatically on each invoice."
-msgstr "الفئة الحالية بناءً على النقاط المتراكمة. تُحدَّث تلقائياً عند كل فاتورة."
+msgstr "الفئة الحالية بناءً على النقاط المتراكمة. تُحدَّث تلقائيًا عند كل فاتورة."
 
 #. source: frappe
 msgid "Current value"
@@ -30951,7 +30951,7 @@ msgstr "تاريخ الميلاد"
 #. source: wiki
 #, python-brace-format
 msgid "Date range cannot be longer than {0} days"
-msgstr "لا يمكن أن تزيد الفترة على {0} يوماً"
+msgstr "لا يمكن أن تزيد الفترة على {0} يومًا"
 
 #. source: hrms
 #, python-brace-format
@@ -32171,7 +32171,7 @@ msgid ""
 "will be automatically deleted."
 msgstr ""
 "يحدد مدة الاحتفاظ بالتقارير المصدرة المرسلة عبر البريد الإلكتروني في النظام. سيتم حذف"
-" الملفات القديمة تلقائياً."
+" الملفات القديمة تلقائيًا."
 
 #. source: erpnext
 msgid ""
@@ -32184,7 +32184,7 @@ msgid ""
 "Defines when payment is due (e.g. Net 30, 50% advance). Applied automatically on "
 "invoices for this customer."
 msgstr ""
-"يحدد موعد استحقاق الدفع (مثل صافي 30، 50% مقدماً). يُطبَّق تلقائياً على فواتير هذا "
+"يحدد موعد استحقاق الدفع (مثل صافي 30، 50% مقدمًا). يُطبَّق تلقائيًا على فواتير هذا "
 "الزبون."
 
 #. source: frappe
@@ -32896,7 +32896,7 @@ msgid ""
 "following Delivery Notes are still in draft state: {0}. Please submit them first."
 msgstr ""
 "يجب ألا تكون إشعارات التسليم في حالة المسودة عند ترحيل رحلة تسليم. إشعارات التسليم "
-"التالية لا تزال في حالة المسودة: {0}. يرجى ترحيلها أولاً."
+"التالية لا تزال في حالة المسودة: {0}. يرجى ترحيلها أولًا."
 
 #. source: erpnext
 #, python-brace-format
@@ -34811,7 +34811,7 @@ msgstr "نوع المستند هو جدول / نموذج في التطبيق."
 
 #. source: frappe
 msgid "DocType must be Submittable for the selected Doc Event"
-msgstr "يجب أن يكون نوع المستند قابلاً للترحيل لحدث المستند المحدد"
+msgstr "يجب أن يكون نوع المستند قابلًا للترحيل لحدث المستند المحدد"
 
 #. source: frappe
 msgid "DocType must be a string"
@@ -34895,7 +34895,7 @@ msgstr "لا يمكن تعديل أنواع المستندات، استخدم {0
 #. source: frappe
 #, python-brace-format
 msgid "DocTypes cannot be modified, please use {0} instead"
-msgstr "لا يمكن تعديل أنواع المستندات، يرجى استخدام {0} بدلاً من ذلك"
+msgstr "لا يمكن تعديل أنواع المستندات، يرجى استخدام {0} بدلًا من ذلك"
 
 #. source: erpnext
 msgid "DocTypes that will NOT be deleted."
@@ -35048,7 +35048,7 @@ msgstr "يجب أن يكون اسم المستند نصًا"
 
 #. source: frappe
 msgid "Document Name must not be empty"
-msgstr "يجب ألا يكون اسم المستند فارغاً"
+msgstr "يجب ألا يكون اسم المستند فارغًا"
 
 #. source: frappe
 msgid "Document Naming"
@@ -35410,7 +35410,7 @@ msgid ""
 "they could be intentionally used in this field"
 msgstr ""
 "لا تشفر علامات HTML مثل &lt;script&gt; أو مجرد أحرف مثل &lt; أو &gt;، حيث يمكن "
-"استخدامها عمداً في هذا الحقل"
+"استخدامها عمدًا في هذا الحقل"
 
 #. source: frappe
 msgid "Don't have an account?"
@@ -35688,7 +35688,7 @@ msgid ""
 "region automatically."
 msgstr ""
 "اسحب المربع لتحريكه، أو اسحب إحدى الزوايا لتغيير الحجم. تتم إعادة قراءة الجدول من "
-"المنطقة الجديدة تلقائياً."
+"المنطقة الجديدة تلقائيًا."
 
 #. source: frappe
 msgid "Drag and drop files here or upload from"
@@ -35822,7 +35822,7 @@ msgstr "شحن مباشر"
 
 #. source: erpnext
 msgid "Drop a file here, or click to select a file"
-msgstr "أفلت ملفاً هنا، أو اضغط لاختيار ملف"
+msgstr "أفلت ملفًا هنا، أو اضغط لاختيار ملف"
 
 #. source: frappe
 msgid "Drop fields here"
@@ -36479,7 +36479,7 @@ msgstr "كل عملية تُنتج صنفًا يمكن لعملية لاحقة �
 
 #. source: wiki
 msgid "Each operation must be an object"
-msgstr "يجب أن تكون كل عملية كائناً"
+msgstr "يجب أن تكون كل عملية كائنًا"
 
 #. source: erpnext
 msgid ""
@@ -36509,7 +36509,7 @@ msgstr "يحتفظ كل رقم تسلسلي بالقيمة التي دخل به�
 
 #. source: wiki
 msgid "Earlier"
-msgstr "سابقاً"
+msgstr "سابقًا"
 
 #. source: frappe
 msgid "Earlier Requests"
@@ -38302,7 +38302,7 @@ msgstr "الموظفون حسب الفرع أو القسم أو المسمى ا�
 #. source: hrms
 #, python-brace-format
 msgid "Employees cannot give feedback to themselves. Use {0} instead: {1}"
-msgstr "لا يمكن للموظفين تقديم ملاحظات لأنفسهم. استخدم {0} بدلاً من ذلك: {1}"
+msgstr "لا يمكن للموظفين تقديم ملاحظات لأنفسهم. استخدم {0} بدلًا من ذلك: {1}"
 
 #. source: hrms
 msgid "Employees on Half Day HTML"
@@ -38916,11 +38916,11 @@ msgstr ""
 
 #. source: erpnext
 msgid "Enable if this item is a company asset like machinery or furniture."
-msgstr "فعّله إذا كان هذا الصنف أصلاً من أصول الشركة مثل الآلات أو الأثاث."
+msgstr "فعّله إذا كان هذا الصنف أصلًا من أصول الشركة مثل الآلات أو الأثاث."
 
 #. source: erpnext
 msgid "Enable if this item is provided by a customer and received via Stock Entry."
-msgstr "فعّله إذا كان هذا الصنف مقدَّماً من الزبون ومستلماً عبر قيد المخزون."
+msgstr "فعّله إذا كان هذا الصنف مقدَّمًا من الزبون ومستلمًا عبر قيد المخزون."
 
 #. source: frappe
 msgid "Enable in-app website tracking"
@@ -39009,11 +39009,11 @@ msgstr "فعّل تطبيق اتفاقية مستوى الخدمة على كل {
 msgid ""
 "Enable to make this supplier selectable as a transporter on Delivery Notes and Stock "
 "Entries"
-msgstr "فعّله لجعل هذا المورّد قابلاً للاختيار كناقل في إشعارات التسليم وقيود المخزون"
+msgstr "فعّله لجعل هذا المورّد قابلًا للاختيار كناقل في إشعارات التسليم وقيود المخزون"
 
 #. source: erpnext
 msgid "Enable to reserve a small sample from each batch for any analysis arising ahead"
-msgstr "فعّله لحجز عينة صغيرة من كل دفعة لأي تحليل قد يلزم لاحقاً"
+msgstr "فعّله لحجز عينة صغيرة من كل دفعة لأي تحليل قد يلزم لاحقًا"
 
 #. source: erpnext
 msgid "Enable tracking sales commissions"
@@ -39104,8 +39104,8 @@ msgid ""
 "in an <b>Asset Account</b> instead of the <b> Liability Account</b>"
 msgstr ""
 "سيسمح لك تفعيل هذا الخيار بتسجيل - <br><br> 1. الدفعات المقدمة المستلمة في <b>حساب "
-"التزام</b> بدلاً من <b>حساب الأصول</b><br><br>2. الدفعات المقدمة المدفوعة في <b>حساب "
-"أصول</b> بدلاً من <b>حساب الالتزام</b>"
+"التزام</b> بدلًا من <b>حساب الأصول</b><br><br>2. الدفعات المقدمة المدفوعة في <b>حساب "
+"أصول</b> بدلًا من <b>حساب الالتزام</b>"
 
 #. source: erpnext
 msgid ""
@@ -39132,7 +39132,7 @@ msgid ""
 msgstr ""
 "سيؤدي تفعيل هذا الخيار إلى ما يلي:\n"
 "<ul style=\"padding-left:16px\">\n"
-"<li>جعل عمود السعر في جميع جداول الأصناف المعبأة/المجمّعة قابلاً للتعديل.</li>\n"
+"<li>جعل عمود السعر في جميع جداول الأصناف المعبأة/المجمّعة قابلًا للتعديل.</li>\n"
 "<li>احتساب أسعار جميع <a href=\"/desk/product-bundle\" rel=\"noopener "
 "noreferrer\">حزم المنتجات</a> في جدول الأصناف، بناءً على أسعار أصنافها الفرعية "
 "المحددة في جدول الأصناف المعبأة/المجمّعة. </li>\n"
@@ -39495,7 +39495,7 @@ msgstr "أدخل رابط http أو https صالحًا"
 
 #. source: wiki
 msgid "Enter a valid web address, email, or phone number with a + prefix."
-msgstr "أدخل عنوان ويب صحيحاً، أو بريداً إلكترونياً، أو رقم هاتف يبدأ بـ +."
+msgstr "أدخل عنوان ويب صحيحًا، أو بريدًا إلكترونيًا، أو رقم هاتف يبدأ بـ +."
 
 #. source: frappe
 msgid "Enter a value."
@@ -41381,7 +41381,7 @@ msgid ""
 "Expense for this item will be recognized over a period of months. Eg: prepaid "
 "insurance or annual software license"
 msgstr ""
-"سيتم الاعتراف بمصروف هذا الصنف على مدى عدة أشهر. مثال: التأمين المدفوع مقدماً أو "
+"سيتم الاعتراف بمصروف هذا الصنف على مدى عدة أشهر. مثال: التأمين المدفوع مقدمًا أو "
 "ترخيص برمجي سنوي"
 
 #. source: erpnext
@@ -42633,7 +42633,7 @@ msgstr "جلب قائمة المواد المفصّلة (بما في ذلك ال
 
 #. source: frappe
 msgid "Fetch on Save if Empty"
-msgstr "جلب عند الحفظ إذا كان فارغاً"
+msgstr "جلب عند الحفظ إذا كان فارغًا"
 
 #. source: erpnext
 msgid "Fetch valuation rate for internal Transaction"
@@ -42641,7 +42641,7 @@ msgstr "جلب سعر التقييم للمعاملة الداخلية"
 
 #. source: erpnext
 msgid "Fetched automatically on sales orders and invoices for this customer."
-msgstr "يُجلب تلقائياً في أوامر البيع والفواتير الخاصة بهذا الزبون."
+msgstr "يُجلب تلقائيًا في أوامر البيع والفواتير الخاصة بهذا الزبون."
 
 #. source: erpnext
 #, python-brace-format
@@ -42874,7 +42874,7 @@ msgstr "الحقل {0} يشير إلى نوع مستند غير موجود {1}."
 #. source: frappe
 #, python-brace-format
 msgid "Field {0} must be a virtual field to support virtual doctype."
-msgstr "يجب أن يكون الحقل {0} حقلاً افتراضياً لدعم نوع المستند الافتراضي."
+msgstr "يجب أن يكون الحقل {0} حقلًا افتراضيًا لدعم نوع المستند الافتراضي."
 
 #. source: frappe
 #, python-brace-format
@@ -42984,7 +42984,7 @@ msgstr "يجب أن تكون الحقول قائمة أو صفًا عند تفع
 
 #. source: frappe
 msgid "Fields must be a string, list, tuple, pypika Field, or pypika Function"
-msgstr "يجب أن تكون الحقول نصاً أو قائمة أو tuple أو pypika Field أو pypika Function"
+msgstr "يجب أن تكون الحقول نصًا أو قائمة أو tuple أو pypika Field أو pypika Function"
 
 #. source: frappe
 msgid ""
@@ -44837,7 +44837,7 @@ msgid ""
 " ads or summaries). Password-protected PDFs are supported - the password is saved on "
 "the bank account and reused."
 msgstr ""
-"بالنسبة لكشوف الحساب بصيغة PDF، نكتشف الجداول تلقائياً في كل صفحة. يمكنك بعد ذلك "
+"بالنسبة لكشوف الحساب بصيغة PDF، نكتشف الجداول تلقائيًا في كل صفحة. يمكنك بعد ذلك "
 "تأكيد كل جدول مكتشف، ومطابقة أعمدته، واستبعاد أي شيء ليس معاملات (مثل الإعلانات أو "
 "الملخصات). ملفات PDF المحمية بكلمة مرور مدعومة - وتُحفظ كلمة المرور على الحساب "
 "المصرفي ويُعاد استخدامها."
@@ -45262,7 +45262,7 @@ msgstr ""
 #. source: erpnext
 #, python-brace-format
 msgid "For the item {0}, the consumed quantity should be {1} according to the BOM {2}."
-msgstr "بالنسبة للصنف {0}، يجب أن تكون الكمية المستهلكة {1} وفقاً لقائمة المواد {2}."
+msgstr "بالنسبة للصنف {0}، يجب أن تكون الكمية المستهلكة {1} وفقًا لقائمة المواد {2}."
 
 #. source: erpnext
 #, python-brace-format
@@ -45588,7 +45588,7 @@ msgstr "أنواع المستندات التي عُثر عليها"
 #. source: wiki
 #, python-brace-format
 msgid "Found {0}. Keep only one sidebar config file."
-msgstr "وُجد {0}. أبقِ ملف إعداد شريط جانبي واحداً فقط."
+msgstr "وُجد {0}. أبقِ ملف إعداد شريط جانبي واحدًا فقط."
 
 #. source: frappe
 msgid "Fraction"
@@ -46212,7 +46212,7 @@ msgid ""
 "accounting activity without disabling the supplier."
 msgstr ""
 "المورّدون المجمَّدون تُمنع قيود دفتر الأستاذ الخاصة بهم حتى يُلغى التجميد. استخدم هذا"
-" لتعليق النشاط المحاسبي مؤقتاً دون تعطيل المورّد."
+" لتعليق النشاط المحاسبي مؤقتًا دون تعطيل المورّد."
 
 #. source: erpnext
 msgid ""
@@ -46782,7 +46782,7 @@ msgstr "إنشاء قائمة المحذوفات"
 
 #. source: erpnext
 msgid "Generate To Delete list first"
-msgstr "أنشئ قائمة الحذف أولاً"
+msgstr "أنشئ قائمة الحذف أولًا"
 
 #. source: frappe
 msgid "Generate Tracking URL"
@@ -46808,7 +46808,7 @@ msgstr "مُنشأ"
 
 #. source: wiki
 msgid "Generated mark as an SVG data URI. Hidden because it is a wall of text in a form."
-msgstr "شعار مُنشأ بصيغة SVG data URI. مخفي لأنه نص طويل جداً في النموذج."
+msgstr "شعار مُنشأ بصيغة SVG data URI. مخفي لأنه نص طويل جدًا في النموذج."
 
 #. source: erpnext
 msgid "Generating Master Production Schedule..."
@@ -48107,7 +48107,7 @@ msgstr "حقل تجميع حسب مطلوب لإنشاء مخطط لوحة ال�
 
 #. source: frappe
 msgid "Group By must be a string"
-msgstr "يجب أن يكون 'تجميع حسب' (Group By) نصاً"
+msgstr "يجب أن يكون 'تجميع حسب' (Group By) نصًا"
 
 #. source: erpnext
 msgid "Group Name"
@@ -48808,11 +48808,11 @@ msgstr "محجوز بواسطة قوائم الانتقاء"
 
 #. source: frappe
 msgid "Hello"
-msgstr "مرحباً"
+msgstr "مرحبًا"
 
 #. source: frappe
 msgid "Hello,"
-msgstr "مرحباً،"
+msgstr "مرحبًا،"
 
 #. source: frappe
 #, python-brace-format
@@ -48961,12 +48961,12 @@ msgstr "هرتز"
 #. source: hrms
 #, python-brace-format
 msgid "Hey {}! This email is to remind you about the upcoming holidays."
-msgstr "مرحباً {}! هذا البريد الإلكتروني لتذكيرك بالعطلات القادمة."
+msgstr "مرحبًا {}! هذا البريد الإلكتروني لتذكيرك بالعطلات القادمة."
 
 #. source: hrms
 #, python-brace-format
 msgid "Hey, {0} 👋"
-msgstr "مرحباً، {0} 👋"
+msgstr "مرحبًا، {0} 👋"
 
 #. source: frappe
 #, python-brace-format
@@ -50121,7 +50121,7 @@ msgid ""
 " or the <b>Advance Payment posting date</b><br>\n"
 msgstr ""
 "إذا كان <b>مفعّلًا</b> - تحدث التسوية في <b>تاريخ ترحيل الدفعة المقدمة</b><br>\n"
-"إذا كان <b>معطلاً</b> - تحدث التسوية في أقدم تاريخين: <b>تاريخ الفاتورة</b> أو "
+"إذا كان <b>معطلًا</b> - تحدث التسوية في أقدم تاريخين: <b>تاريخ الفاتورة</b> أو "
 "<b>تاريخ ترحيل الدفعة المقدمة</b><br>\n"
 
 #. source: frappe
@@ -50293,7 +50293,7 @@ msgid ""
 "If checked, updates inventory; stock and accounting entries are created together. "
 "Leave unchecked if a Delivery Note is created separately."
 msgstr ""
-"عند التحديد، يُحدَّث المخزون؛ وتُنشأ قيود المخزون والمحاسبة معاً. اتركه غير محدد إذا "
+"عند التحديد، يُحدَّث المخزون؛ وتُنشأ قيود المخزون والمحاسبة معًا. اتركه غير محدد إذا "
 "كان إشعار التسليم يُنشأ بشكل منفصل."
 
 #. source: erpnext
@@ -50301,7 +50301,7 @@ msgid ""
 "If checked, updates inventory; stock and accounting entries are created together. "
 "Leave unchecked if a Purchase Receipt is created separately."
 msgstr ""
-"عند التحديد، يُحدَّث المخزون؛ وتُنشأ قيود المخزون والمحاسبة معاً. اتركه غير محدد إذا "
+"عند التحديد، يُحدَّث المخزون؛ وتُنشأ قيود المخزون والمحاسبة معًا. اتركه غير محدد إذا "
 "كان إشعار استلام المشتريات يُنشأ بشكل منفصل."
 
 #. source: frappe
@@ -50383,8 +50383,8 @@ msgid ""
 "with incorrect valuation in the current financial year and auto-creates Item & "
 "Warehouse based reposts to fix them."
 msgstr ""
-"عند التفعيل، يفحص مجدول أسبوعي تباين دفتر أستاذ المخزون بحثاً عن الأصناف/المستودعات "
-"ذات التقييم غير الصحيح في السنة المالية الحالية، وينشئ تلقائياً عمليات إعادة ترحيل "
+"عند التفعيل، يفحص مجدول أسبوعي تباين دفتر أستاذ المخزون بحثًا عن الأصناف/المستودعات "
+"ذات التقييم غير الصحيح في السنة المالية الحالية، وينشئ تلقائيًا عمليات إعادة ترحيل "
 "على مستوى الصنف والمستودع لتصحيحها."
 
 #. source: erpnext
@@ -50515,7 +50515,7 @@ msgid ""
 "If enabled, the Scrap Item generated against a Finished Good will also be added in "
 "the Stock Entry when delivering that Finished Good."
 msgstr ""
-"في حالة التفعيل، سيتم أيضاً إضافة صنف الخردة الناتج مقابل منتج نهائي في قيد المخزون "
+"في حالة التفعيل، سيتم أيضًا إضافة صنف الخردة الناتج مقابل منتج نهائي في قيد المخزون "
 "عند تسليم ذلك المنتج النهائي."
 
 #. source: erpnext
@@ -50523,7 +50523,7 @@ msgid ""
 "If enabled, the Secondary Items generated against a Finished Good will also be added "
 "in the Stock Entry when delivering that Finished Good."
 msgstr ""
-"عند التفعيل، ستُضاف الأصناف الثانوية المتولّدة مقابل منتج نهائي إلى قيد المخزون أيضاً"
+"عند التفعيل، ستُضاف الأصناف الثانوية المتولّدة مقابل منتج نهائي إلى قيد المخزون أيضًا"
 " عند تسليم ذلك المنتج النهائي."
 
 #. source: hrms
@@ -50638,7 +50638,7 @@ msgid ""
 "the 'Allow negative stock for Batch' setting in Stock Settings. This may lead to "
 "incorrect valuation rates, so it is recommended to avoid using this option."
 msgstr ""
-"عند التفعيل، سيسمح النظام بقيود مخزون سالبة لهذه الدفعة، متجاوزاً إعداد 'السماح "
+"عند التفعيل، سيسمح النظام بقيود مخزون سالبة لهذه الدفعة، متجاوزًا إعداد 'السماح "
 "بالمخزون السالب للدفعة' في إعدادات المخزون. قد يؤدي ذلك إلى أسعار تقييم غير صحيحة، "
 "لذا يُنصح بتجنب استخدام هذا الخيار."
 
@@ -50775,7 +50775,7 @@ msgid ""
 "If enabled, users must enter Serial No. / Batch data manually instead of using the "
 "selector dialog."
 msgstr ""
-"عند التفعيل، يجب على المستخدمين إدخال بيانات الرقم التسلسلي/الدفعة يدوياً بدلاً من "
+"عند التفعيل، يجب على المستخدمين إدخال بيانات الرقم التسلسلي/الدفعة يدويًا بدلًا من "
 "استخدام نافذة المحدّد."
 
 #. source: frappe
@@ -50840,7 +50840,7 @@ msgid ""
 "If multiple Pricing Rules continue to prevail, users are asked to set Priority "
 "manually to resolve conflict."
 msgstr ""
-"إذا استمر وجود عدة قواعد تسعير منطبقة، سيُطلب من المستخدمين تحديد الأولوية يدوياً لحل"
+"إذا استمر وجود عدة قواعد تسعير منطبقة، سيُطلب من المستخدمين تحديد الأولوية يدويًا لحل"
 " التعارض."
 
 #. source: erpnext
@@ -50860,7 +50860,7 @@ msgid ""
 "If no taxes are set, and Taxes and Charges Template is selected, the system will "
 "automatically apply the taxes from the chosen template."
 msgstr ""
-"إذا لم يتم تحديد ضرائب وتم اختيار قالب الضرائب والرسوم، سيقوم النظام تلقائياً بتطبيق "
+"إذا لم يتم تحديد ضرائب وتم اختيار قالب الضرائب والرسوم، سيقوم النظام تلقائيًا بتطبيق "
 "الضرائب من القالب المختار."
 
 #. source: frappe
@@ -50893,11 +50893,11 @@ msgstr "إن لم يكن كذلك، يمكنك إلغاء هذا القيد أو
 
 #. source: erpnext
 msgid "If party does not exist, create it using the Customer Name field."
-msgstr "إذا لم يكن الطرف موجوداً، فأنشئه باستخدام حقل اسم الزبون."
+msgstr "إذا لم يكن الطرف موجودًا، فأنشئه باستخدام حقل اسم الزبون."
 
 #. source: erpnext
 msgid "If party does not exist, create it using the Supplier Name field."
-msgstr "إذا لم يكن الطرف موجوداً، فأنشئه باستخدام حقل اسم المورّد."
+msgstr "إذا لم يكن الطرف موجودًا، فأنشئه باستخدام حقل اسم المورّد."
 
 #. source: erpnext
 msgid "If rate is zero then item will be treated as \"Free Item\""
@@ -50916,7 +50916,7 @@ msgid ""
 msgstr ""
 "إذا تم تحديد قاعدة التسعير لـ 'السعر'، فستتجاوز قائمة الأسعار. سعر قاعدة التسعير هو "
 "السعر النهائي، لذا لا ينبغي تطبيق أي خصم إضافي. وبالتالي في معاملات مثل أمر البيع "
-"وأمر الشراء وغيرها، سيتم جلبها في حقل 'السعر' بدلاً من حقل 'سعر قائمة الأسعار'."
+"وأمر الشراء وغيرها، سيتم جلبها في حقل 'السعر' بدلًا من حقل 'سعر قائمة الأسعار'."
 
 #. source: hrms
 msgid ""
@@ -50932,7 +50932,7 @@ msgid ""
 "If set, accounting entries for this customer will post to these accounts instead of "
 "the company default."
 msgstr ""
-"عند التعيين، ستُرحَّل القيود المحاسبية لهذا الزبون إلى هذه الحسابات بدلاً من الحسابات"
+"عند التعيين، ستُرحَّل القيود المحاسبية لهذا الزبون إلى هذه الحسابات بدلًا من الحسابات"
 " الافتراضية للشركة."
 
 #. source: frappe
@@ -51006,7 +51006,7 @@ msgid ""
 "displayed in a masked format (e.g., 811XXXXXXX)."
 msgstr ""
 "إذا قام المستخدم بتفعيل خاصية القناع لحقل رقم الهاتف، فسيتم عرض القيمة بتنسيق مقنع "
-"(مثلاً: 811XXXXXXX)."
+"(مثلًا: 811XXXXXXX)."
 
 #. source: frappe
 msgid ""
@@ -51104,7 +51104,7 @@ msgid ""
 "Creation Without Purchase Order' checkbox in the Supplier master."
 msgstr ""
 "إذا تم تكوين هذا الخيار \"نعم\"، سيمنعك ERPNext من إنشاء فاتورة شراء أو إيصال دون "
-"إنشاء أمر شراء أولاً. يمكن تجاوز هذا التكوين لمورد معين عن طريق تفعيل مربع الاختيار "
+"إنشاء أمر شراء أولًا. يمكن تجاوز هذا التكوين لمورد معين عن طريق تفعيل مربع الاختيار "
 "\"السماح بإنشاء فاتورة الشراء بدون أمر شراء\" في مدير المورد."
 
 #. source: erpnext
@@ -51115,7 +51115,7 @@ msgid ""
 " Without Purchase Receipt' checkbox in the Supplier master."
 msgstr ""
 "إذا تم تكوين هذا الخيار \"نعم\"، سيمنعك ERPNext من إنشاء فاتورة شراء دون إنشاء إشعار "
-"استلام مشتريات أولاً. يمكن تجاوز هذا التكوين لمورد معين عن طريق تفعيل مربع الاختيار "
+"استلام مشتريات أولًا. يمكن تجاوز هذا التكوين لمورد معين عن طريق تفعيل مربع الاختيار "
 "\"السماح بإنشاء فاتورة الشراء بدون إشعار استلام مشتريات\" في مدير المورد."
 
 #. source: frappe
@@ -51136,7 +51136,7 @@ msgid ""
 "one or more time consuming products are being manufactured."
 msgstr ""
 "إذا تم تحديده، يمكن استخدام مواد متعددة لأمر عمل واحد. يكون هذا مفيدًا إذا تم تصنيع "
-"منتج أو أكثر من المنتجات التي تستغرق وقتًا طويلاً."
+"منتج أو أكثر من المنتجات التي تستغرق وقتًا طويلًا."
 
 #. source: erpnext
 msgid ""
@@ -51363,7 +51363,7 @@ msgid ""
 "If your bank statement shows a different closing balance, it is because all "
 "transactions have not reconciled yet."
 msgstr ""
-"إذا كان كشف حسابك المصرفي يُظهر رصيداً ختامياً مختلفاً، فذلك لأن جميع المعاملات لم "
+"إذا كان كشف حسابك المصرفي يُظهر رصيدًا ختاميًا مختلفًا، فذلك لأن جميع المعاملات لم "
 "تُسوَّ بعد."
 
 #. source: frappe
@@ -52596,8 +52596,8 @@ msgid ""
 "Income from this item will be recognized over a period of months instead of all at "
 "once. Eg: annual subscription paid upfront."
 msgstr ""
-"سيتم الاعتراف بإيراد هذا الصنف على مدى عدة أشهر بدلاً من مرة واحدة. مثال: اشتراك سنوي"
-" مدفوع مقدماً."
+"سيتم الاعتراف بإيراد هذا الصنف على مدى عدة أشهر بدلًا من مرة واحدة. مثال: اشتراك سنوي"
+" مدفوع مقدمًا."
 
 #. source: frappe
 msgid "Incoming"
@@ -52820,7 +52820,7 @@ msgstr "قيود مسوّاة بشكل غير صحيح"
 
 #. source: erpnext
 msgid "Incorrectly cleared entries as per the report."
-msgstr "القيود المسوّاة بشكل غير صحيح وفقاً للتقرير."
+msgstr "القيود المسوّاة بشكل غير صحيح وفقًا للتقرير."
 
 #. source: erpnext
 msgid "Incoterm"
@@ -54755,7 +54755,7 @@ msgstr "دالة تجميع غير صالحة {0}"
 #. source: frappe
 #, python-brace-format
 msgid "Invalid alias format: {0}. Alias must be a simple identifier."
-msgstr "تنسيق اسم مستعار غير صالح: {0}. يجب أن يكون الاسم المستعار معرفاً بسيطاً."
+msgstr "تنسيق اسم مستعار غير صالح: {0}. يجب أن يكون الاسم المستعار معرفًا بسيطًا."
 
 #. source: erpnext
 #, python-brace-format
@@ -55140,7 +55140,7 @@ msgstr ""
 
 #. source: frappe
 msgid "Invalid nested expression: dictionary must represent a function or operator"
-msgstr "تعبير متداخل غير صالح: يجب أن يمثل القاموس وظيفة أو عاملاً"
+msgstr "تعبير متداخل غير صالح: يجب أن يمثل القاموس وظيفة أو عاملًا"
 
 #. source: erpnext
 #, python-brace-format
@@ -56064,7 +56064,7 @@ msgstr "مدفوع"
 
 #. source: hrms
 msgid "Is Partially Paid Leave"
-msgstr "إجازة مدفوعة جزئياً"
+msgstr "إجازة مدفوعة جزئيًا"
 
 #. source: erpnext
 msgid "Is Paused"
@@ -57342,7 +57342,7 @@ msgstr "الصنف {0} ليس صنفًا متعاقدًا عليه من البا
 #. source: erpnext
 #, python-brace-format
 msgid "Item {0} is not a template item."
-msgstr "الصنف {0} ليس صنفاً قالبياً."
+msgstr "الصنف {0} ليس صنفًا قالبيًا."
 
 #. source: erpnext
 #, python-brace-format
@@ -58423,7 +58423,7 @@ msgstr "إبقاء"
 
 #. source: frappe
 msgid "Keep Closed"
-msgstr "البقاء مغلقاً"
+msgstr "البقاء مغلقًا"
 
 #. source: hrms
 msgid "Keep Current Roles"
@@ -58661,7 +58661,7 @@ msgstr "النوع"
 #. source: erpnext
 #, python-brace-format
 msgid "Kindly cancel the Manufacturing Entries first against the work order {0}."
-msgstr "يرجى إلغاء قيود التصنيع أولاً مقابل أمر العمل {0}."
+msgstr "يرجى إلغاء قيود التصنيع أولًا مقابل أمر العمل {0}."
 
 #. source: erpnext
 msgid "Kindly select the company first"
@@ -59018,7 +59018,7 @@ msgstr "آخر 12 شهرًا"
 
 #. source: wiki
 msgid "Last 12 months"
-msgstr "آخر 12 شهراً"
+msgstr "آخر 12 شهرًا"
 
 #. source: frappe
 msgid "Last 14 Days"
@@ -59026,7 +59026,7 @@ msgstr "آخر 14 يومًا"
 
 #. source: wiki
 msgid "Last 180 days"
-msgstr "آخر 180 يوماً"
+msgstr "آخر 180 يومًا"
 
 #. source: frappe
 msgid "Last 30 Days"
@@ -59034,7 +59034,7 @@ msgstr "آخر 30 يومًا"
 
 #. source: wiki
 msgid "Last 30 days"
-msgstr "آخر 30 يوماً"
+msgstr "آخر 30 يومًا"
 
 #. source: frappe
 msgid "Last 6 Months"
@@ -59054,7 +59054,7 @@ msgstr "آخر 90 يومًا"
 
 #. source: wiki
 msgid "Last 90 days"
-msgstr "آخر 90 يوماً"
+msgstr "آخر 90 يومًا"
 
 #. source: frappe
 msgid "Last Active"
@@ -59328,7 +59328,7 @@ msgstr "آخر تحديث من YouTube"
 
 #. source: erpnext
 msgid "Last carbon check date cannot be a future date"
-msgstr "لا يمكن أن يكون تاريخ فحص الكربون الأخير تاريخًا مستقبلاً"
+msgstr "لا يمكن أن يكون تاريخ فحص الكربون الأخير تاريخًا مستقبلًا"
 
 #. source: wiki
 msgid "Last edited"
@@ -60057,7 +60057,7 @@ msgid ""
 "Leave blank to use the password already saved for this bank account (if any). It is "
 "stored encrypted and reused for future statements."
 msgstr ""
-"اتركه فارغاً لاستخدام كلمة المرور المحفوظة مسبقاً لهذا الحساب المصرفي (إن وُجدت). "
+"اتركه فارغًا لاستخدام كلمة المرور المحفوظة مسبقًا لهذا الحساب المصرفي (إن وُجدت). "
 "تُخزَّن مشفَّرة ويُعاد استخدامها لكشوف الحساب المستقبلية."
 
 #. source: erpnext
@@ -60095,7 +60095,7 @@ msgid ""
 "Leave empty for open access to all logged-in users. Add the <b>Guest</b> role for "
 "public/anonymous access."
 msgstr ""
-"اتركه فارغاً ليكون مفتوحاً لكل المستخدمين المسجّلين. أضف دور <b>Guest</b> ليكون عاماً"
+"اتركه فارغًا ليكون مفتوحًا لكل المستخدمين المسجّلين. أضف دور <b>Guest</b> ليكون عامًا"
 " للجميع دون تسجيل دخول."
 
 #. source: frappe
@@ -60122,7 +60122,7 @@ msgstr "اتركه فارغًا لاستخدام القيمة الافتراضي
 
 #. source: wiki
 msgid "Leave empty to use the page title"
-msgstr "اتركه فارغاً لاستخدام عنوان الصفحة"
+msgstr "اتركه فارغًا لاستخدام عنوان الصفحة"
 
 #. source: frappe
 msgid "Leave empty unless the daemon requires one"
@@ -60434,7 +60434,7 @@ msgid ""
 "edit."
 msgstr ""
 "السماح للقرّاء باقتراح تعديلات عبر طلبات التغيير. من لديهم صلاحية الكتابة يستطيعون "
-"التعديل دائماً."
+"التعديل دائمًا."
 
 #. source: frappe
 msgid "Let the provider decide"
@@ -60834,7 +60834,7 @@ msgstr "الحد من عدد النسخ الاحتياطية DB"
 
 #. source: frappe
 msgid "Limit must be a non-negative integer"
-msgstr "يجب أن يكون الحد عدداً صحيحاً غير سالب"
+msgstr "يجب أن يكون الحد عددًا صحيحًا غير سالب"
 
 #. source: erpnext
 msgid "Limit timeslot for Stock Reposting"
@@ -61941,7 +61941,7 @@ msgstr "النطاق الأدنى"
 
 #. source: wiki
 msgid "Lower numbers come first; spaces that tie are ordered by name"
-msgstr "الأرقام الأصغر أولاً؛ المساحات المتساوية تُرتّب بالاسم"
+msgstr "الأرقام الأصغر أولًا؛ المساحات المتساوية تُرتّب بالاسم"
 
 #. source: frappe
 msgid "Lowercase letters, digits, and single hyphens."
@@ -62022,7 +62022,7 @@ msgid ""
 "Loyalty scheme this customer earns points under. Auto-assigned if a matching program "
 "exists."
 msgstr ""
-"برنامج الولاء الذي يكسب هذا الزبون النقاط بموجبه. يُخصَّص تلقائياً إن وُجد برنامج "
+"برنامج الولاء الذي يكسب هذا الزبون النقاط بموجبه. يُخصَّص تلقائيًا إن وُجد برنامج "
 "مطابق."
 
 #. source: frappe
@@ -63203,7 +63203,7 @@ msgstr "مطابقة أو إنشاء"
 
 #. source: erpnext
 msgid "Match transfers within 'N' days"
-msgstr "مطابقة التحويلات خلال 'N' يوماً"
+msgstr "مطابقة التحويلات خلال 'N' يومًا"
 
 #. source: erpnext
 msgid "Match your bank statement"
@@ -64648,7 +64648,7 @@ msgid ""
 "Minimum quantity should be as per Stock UOM\n"
 "\n"
 msgstr ""
-"يجب أن تكون الكمية الدنيا وفقاً لوحدة قياس المخزون\n"
+"يجب أن تكون الكمية الدنيا وفقًا لوحدة قياس المخزون\n"
 "\n"
 
 #. source: erpnext
@@ -66326,7 +66326,7 @@ msgstr "مبلغ الشراء الصافي إلزامي"
 
 #. source: erpnext
 msgid "Net Purchase Amount should be <b>equal</b> to purchase amount of one single Asset."
-msgstr "يجب أن يكون صافي مبلغ الشراء <b>مساوياً</b> لمبلغ شراء أصل واحد."
+msgstr "يجب أن يكون صافي مبلغ الشراء <b>مساويًا</b> لمبلغ شراء أصل واحد."
 
 #. source: erpnext
 #, python-brace-format
@@ -66391,7 +66391,7 @@ msgstr "إعدادات طابعة الشبكة"
 
 #. source: wiki
 msgid "Never"
-msgstr "أبداً"
+msgstr "أبدًا"
 
 #. source: erpnext
 msgid "Never behind plan"
@@ -66949,7 +66949,7 @@ msgid ""
 "<br>\n"
 "Public clients are restricted by default."
 msgstr ""
-"قائمة مفصولة بأسطر جديدة لروابط URL المسموح بها للعملاء العموميين (مثلاً "
+"قائمة مفصولة بأسطر جديدة لروابط URL المسموح بها للعملاء العموميين (مثلًا "
 "<code>https://frappe.io</code>)، أو <code>*</code> لقبول الجميع.\n"
 "<br>\n"
 "يتم تقييد العملاء العموميين بشكل افتراضي."
@@ -67609,7 +67609,7 @@ msgstr "لم يتم العثور على فواتير مستحقة لهذا ال�
 
 #. source: erpnext
 msgid "No POS Profile found. Please create a New POS Profile first"
-msgstr "لم يتم العثور على ملف تعريف نقطة بيع. يرجى إنشاء ملف تعريف نقطة بيع جديد أولاً"
+msgstr "لم يتم العثور على ملف تعريف نقطة بيع. يرجى إنشاء ملف تعريف نقطة بيع جديد أولًا"
 
 #. source: erpnext
 #, python-brace-format
@@ -71374,7 +71374,7 @@ msgstr "إزاحة Y"
 
 #. source: frappe
 msgid "Offset must be a non-negative integer"
-msgstr "يجب أن تكون الإزاحة (Offset) عدداً صحيحاً غير سالب"
+msgstr "يجب أن تكون الإزاحة (Offset) عددًا صحيحًا غير سالب"
 
 #. source: erpnext
 msgid "Offsetting Account"
@@ -72072,7 +72072,7 @@ msgstr "لا يمكن اعتماد طلب الوردية إلا إذا كانت 
 
 #. source: frappe
 msgid "Only System Managers can make this file public."
-msgstr "مديرو النظام فقط يمكنهم جعل هذا الملف عاماً."
+msgstr "مديرو النظام فقط يمكنهم جعل هذا الملف عامًا."
 
 #. source: hrms
 msgid "Only Tax Impact (Cannot Claim But Part of Taxable Income)"
@@ -72267,7 +72267,7 @@ msgstr "فقط إذا كان المنشئ"
 
 #. source: erpnext
 msgid "Only if the PDF is password protected"
-msgstr "فقط إذا كان ملف PDF محمياً بكلمة مرور"
+msgstr "فقط إذا كان ملف PDF محميًا بكلمة مرور"
 
 #. source: hrms
 msgid "Only interviewers can submit feedback"
@@ -74125,7 +74125,7 @@ msgid ""
 "Optional sub-folder in the repo to sync (e.g. docs). Leave empty to sync from the "
 "repo root."
 msgstr ""
-"مجلد فرعي اختياري في المستودع للمزامنة (مثل docs). اتركه فارغاً للمزامنة من جذر "
+"مجلد فرعي اختياري في المستودع للمزامنة (مثل docs). اتركه فارغًا للمزامنة من جذر "
 "المستودع."
 
 #. source: frappe
@@ -74157,7 +74157,7 @@ msgstr "اختياري. تجاوز نقطة النهاية الافتراضية 
 
 #. source: erpnext
 msgid "Optional. Select a specific manufacture entry to reverse."
-msgstr "اختياري. اختر قيد تصنيع محدداً لعكسه."
+msgstr "اختياري. اختر قيد تصنيع محددًا لعكسه."
 
 #. source: erpnext
 msgid "Optional. Sets company's default currency, if not specified."
@@ -74274,7 +74274,7 @@ msgstr "ترتيب حسب"
 
 #. source: frappe
 msgid "Order By must be a string"
-msgstr "يجب أن يكون Order By نصاً"
+msgstr "يجب أن يكون Order By نصًا"
 
 #. source: erpnext
 msgid "Order Confirmation Date"
@@ -74998,7 +74998,7 @@ msgid ""
 "Override the default payable / advance accounts on a per-company basis. Leave blank "
 "to use each company's defaults from Company settings."
 msgstr ""
-"تجاوز الحسابات الافتراضية للدائنين/الدفعات المقدمة على مستوى كل شركة. اتركه فارغاً "
+"تجاوز الحسابات الافتراضية للدائنين/الدفعات المقدمة على مستوى كل شركة. اتركه فارغًا "
 "لاستخدام القيم الافتراضية لكل شركة من إعدادات الشركة."
 
 #. source: frappe
@@ -75530,7 +75530,7 @@ msgid ""
 "POS Profile - {0} is currently open. Please close the POS or cancel the existing POS "
 "Opening Entry before cancelling this POS Closing Entry."
 msgstr ""
-"ملف تعريف نقطة البيع - {0} مفتوح حالياً. يرجى إغلاق نقطة البيع أو إلغاء قيد الافتتاح "
+"ملف تعريف نقطة البيع - {0} مفتوح حاليًا. يرجى إغلاق نقطة البيع أو إلغاء قيد الافتتاح "
 "الحالي قبل إلغاء قيد الإغلاق هذا."
 
 #. source: erpnext
@@ -76492,7 +76492,7 @@ msgstr "برعاية جزئية، يتطلب التمويل الجزئي"
 
 #. source: erpnext
 msgid "Partially Transferred"
-msgstr "تم التحويل جزئياً"
+msgstr "تم التحويل جزئيًا"
 
 #. source: erpnext
 msgid "Partially Used"
@@ -76757,7 +76757,7 @@ msgstr "مرّر مسار واجهة API مسموح بها من find_apis."
 
 #. source: wiki
 msgid "Pass either a space or a document, not both"
-msgstr "مرّر مساحة أو مستنداً، لا الاثنين معاً"
+msgstr "مرّر مساحة أو مستندًا، لا الاثنين معًا"
 
 #. source: frappe
 #, python-brace-format
@@ -77272,7 +77272,7 @@ msgstr "حساب بوابة دفع"
 
 #. source: erpnext
 msgid "Payment Gateway Account not created, please create one manually."
-msgstr "لم يتم إنشاء حساب بوابة الدفع، يرجى إنشاء واحد يدوياً."
+msgstr "لم يتم إنشاء حساب بوابة الدفع، يرجى إنشاء واحد يدويًا."
 
 #. source: erpnext
 msgid ""
@@ -77429,7 +77429,7 @@ msgstr "تم إنشاء طلب الدفع بالفعل"
 
 #. source: erpnext
 msgid "Payment Request took too long to respond. Please try requesting for payment again."
-msgstr "استغرق طلب الدفع وقتًا طويلاً للرد. يرجى محاولة طلب الدفع مرة أخرى."
+msgstr "استغرق طلب الدفع وقتًا طويلًا للرد. يرجى محاولة طلب الدفع مرة أخرى."
 
 #. source: erpnext
 #, python-brace-format
@@ -77449,7 +77449,7 @@ msgid ""
 "Payment Schedule based Payment Requests cannot be created because a Payment Entry "
 "already exists for this document."
 msgstr ""
-"لا يمكن إنشاء طلبات دفع مبنية على جدول الدفع لأن هناك قيد دفع موجوداً بالفعل لهذا "
+"لا يمكن إنشاء طلبات دفع مبنية على جدول الدفع لأن هناك قيد دفع موجودًا بالفعل لهذا "
 "المستند."
 
 #. source: erpnext
@@ -77933,7 +77933,7 @@ msgid ""
 "Per Day\n"
 "Shift Time (In Hours) * No of Workstations * No of Shift"
 msgstr ""
-"يومياً\n"
+"يوميًا\n"
 "وقت الوردية (بالساعات) * عدد محطات العمل * عدد الورديات"
 
 #. source: erpnext
@@ -78552,7 +78552,7 @@ msgstr "إلغاء {0} بشكل دائم"
 
 #. source: wiki
 msgid "Permanently delete this space and all its pages"
-msgstr "حذف هذه المساحة وكل صفحاتها نهائياً"
+msgstr "حذف هذه المساحة وكل صفحاتها نهائيًا"
 
 #. source: frappe
 #, python-brace-format
@@ -79448,7 +79448,7 @@ msgstr "يرجى إنشاء نسخة من سمة الموقع هذه لتخصي�
 
 #. source: hrms
 msgid "Please Enable Auto Attendance and complete the setup first."
-msgstr "يرجى تفعيل الحضور التلقائي وإكمال الإعداد أولاً."
+msgstr "يرجى تفعيل الحضور التلقائي وإكمال الإعداد أولًا."
 
 #. source: frappe
 msgid "Please Install the ldap3 library via pip to use ldap functionality."
@@ -79462,7 +79462,7 @@ msgstr "يرجى إعادة تخزين الأصناف وتحديث قائمة ا
 
 #. source: hrms
 msgid "Please Select Company First"
-msgstr "يرجى تحديد الشركة أولاً"
+msgstr "يرجى تحديد الشركة أولًا"
 
 #. source: erpnext
 msgid "Please Select a Company"
@@ -79511,7 +79511,7 @@ msgstr "يرجى إضافة طريقة الدفع وتفاصيل الرصيد ا
 
 #. source: erpnext
 msgid "Please add Operations first."
-msgstr "يرجى إضافة العمليات أولاً."
+msgstr "يرجى إضافة العمليات أولًا."
 
 #. source: erpnext
 msgid "Please add Request for Quotation to the sidebar in Portal Settings."
@@ -79636,7 +79636,7 @@ msgstr "يرجى أن تطلب من المسؤول التأكد من تسجيل�
 #. source: hrms
 #, python-brace-format
 msgid "Please assign a Salary Structure for Employee {0} applicable from or before {1} first"
-msgstr "يرجى تعيين هيكل رواتب للموظف {0} ساري المفعول من أو قبل {1} أولاً"
+msgstr "يرجى تعيين هيكل رواتب للموظف {0} ساري المفعول من أو قبل {1} أولًا"
 
 #. source: erpnext
 msgid "Please attach CSV file"
@@ -79672,7 +79672,7 @@ msgstr "يرجى إلغاء وتعديل قيد الدفع"
 
 #. source: erpnext
 msgid "Please cancel payment entry manually first"
-msgstr "يرجى إلغاء قيد الدفع يدويًا أولاً"
+msgstr "يرجى إلغاء قيد الدفع يدويًا أولًا"
 
 #. source: erpnext
 msgid "Please cancel related transaction."
@@ -79806,7 +79806,7 @@ msgstr "يرجى إكمال جميع الفحوصات قبل ترحيل الفح
 
 #. source: erpnext
 msgid "Please complete the job first before entering Pending Quantity"
-msgstr "يرجى إكمال العمل أولاً قبل إدخال الكمية المعلّقة"
+msgstr "يرجى إكمال العمل أولًا قبل إدخال الكمية المعلّقة"
 
 #. source: erpnext
 msgid "Please configure accounts for the Bank Entry rule."
@@ -79863,7 +79863,7 @@ msgstr "يرجى تصحيح {0} في قسم {1} من علامة التبويب {
 
 #. source: frappe
 msgid "Please create Card first"
-msgstr "يرجى إنشاء البطاقة أولاً"
+msgstr "يرجى إنشاء البطاقة أولًا"
 
 #. source: erpnext
 #, python-brace-format
@@ -79886,7 +79886,7 @@ msgstr "يرجى إنشاء بُعد محاسبي جديد إذا لزم الأ�
 #. source: hrms
 #, python-brace-format
 msgid "Please create a new {0} for the date {1} first."
-msgstr "يرجى إنشاء {0} جديد للتاريخ {1} أولاً."
+msgstr "يرجى إنشاء {0} جديد للتاريخ {1} أولًا."
 
 #. source: frappe
 msgid "Please create chart first"
@@ -80117,7 +80117,7 @@ msgstr "يرجى إدخال تفاصيل الصيانة أولًا"
 
 #. source: erpnext
 msgid "Please enter Maintenance Details first"
-msgstr "يرجى إدخال تفاصيل الصيانة أولاً"
+msgstr "يرجى إدخال تفاصيل الصيانة أولًا"
 
 #. source: frappe
 msgid "Please enter OpenID Configuration URL"
@@ -80239,7 +80239,7 @@ msgstr "يرجى إدخال كل من بريدك الإلكتروني ورسال
 
 #. source: erpnext
 msgid "Please enter company name first"
-msgstr "يرجى إدخال اسم الشركة أولاً"
+msgstr "يرجى إدخال اسم الشركة أولًا"
 
 #. source: erpnext
 msgid "Please enter default currency in Company Master"
@@ -80251,7 +80251,7 @@ msgstr "يرجى إدخال الرسالة قبل الإرسال"
 
 #. source: erpnext
 msgid "Please enter mobile number first."
-msgstr "يرجى إدخال رقم الجوال أولاً."
+msgstr "يرجى إدخال رقم الجوال أولًا."
 
 #. source: erpnext
 msgid "Please enter parent cost center"
@@ -80294,7 +80294,7 @@ msgstr "يرجى إدخال كلمة المرور لـ: <b>{0}</b>"
 
 #. source: erpnext
 msgid "Please enter the phone number first"
-msgstr "يرجى إدخال رقم الهاتف أولاً"
+msgstr "يرجى إدخال رقم الهاتف أولًا"
 
 #. source: erpnext
 #, python-brace-format
@@ -80345,7 +80345,7 @@ msgstr "يرجى إدخال {0}"
 #. source: erpnext
 #, python-brace-format
 msgid "Please enter {0} first"
-msgstr "يرجى إدخال {0} أولاً"
+msgstr "يرجى إدخال {0} أولًا"
 
 #. source: hrms
 msgid "Please fill all fields"
@@ -80395,7 +80395,7 @@ msgstr "يرجى الاطلاع على المرفق {0}: {1}"
 
 #. source: erpnext
 msgid "Please first set Full Name, Email and Phone for the user"
-msgstr "يرجى أولاً تعيين الاسم الكامل والبريد الإلكتروني والهاتف للمستخدم"
+msgstr "يرجى أولًا تعيين الاسم الكامل والبريد الإلكتروني والهاتف للمستخدم"
 
 #. source: erpnext
 #, python-brace-format
@@ -80479,7 +80479,7 @@ msgid ""
 "Please make sure you really want to delete all the transactions for {0}. Your master "
 "data will remain as it is. This action cannot be undone."
 msgstr ""
-"يرجى التأكد من رغبتك فعلاً في حذف جميع المعاملات الخاصة بـ {0}. ستبقى بياناتك "
+"يرجى التأكد من رغبتك فعلًا في حذف جميع المعاملات الخاصة بـ {0}. ستبقى بياناتك "
 "الرئيسية كما هي. لا يمكن التراجع عن هذا الإجراء."
 
 #. source: erpnext
@@ -80708,7 +80708,7 @@ msgstr "يرجى تحديد موظف"
 
 #. source: hrms
 msgid "Please select Employee first."
-msgstr "يرجى تحديد الموظف أولاً."
+msgstr "يرجى تحديد الموظف أولًا."
 
 #. source: frappe
 msgid "Please select Entity Type first"
@@ -80729,7 +80729,7 @@ msgstr "يرجى تحديد صنف منتج نهائي لصنف الخدمة {0}
 
 #. source: hrms
 msgid "Please select From Date and Payroll Frequency first"
-msgstr "يرجى تحديد تاريخ البدء وتكرار الرواتب أولاً"
+msgstr "يرجى تحديد تاريخ البدء وتكرار الرواتب أولًا"
 
 #. source: hrms
 msgid "Please select From Date."
@@ -80737,7 +80737,7 @@ msgstr "يرجى تحديد تاريخ البدء."
 
 #. source: erpnext
 msgid "Please select Item Code first"
-msgstr "يرجى اختيار رمز الصنف أولاً"
+msgstr "يرجى اختيار رمز الصنف أولًا"
 
 #. source: erpnext
 msgid "Please select Items from the Table"
@@ -80812,7 +80812,7 @@ msgstr "يرجى اختيار حساب المخزون المُسلَّم غير 
 #. source: erpnext
 #, python-brace-format
 msgid "Please select Subcontracting Order instead of Purchase Order {0}"
-msgstr "يرجى تحديد أمر تعاقد من الباطن بدلاً من أمر الشراء {0}"
+msgstr "يرجى تحديد أمر تعاقد من الباطن بدلًا من أمر الشراء {0}"
 
 #. source: erpnext
 #, python-brace-format
@@ -80842,7 +80842,7 @@ msgstr "يرجى اختيار الشركة"
 
 #. source: erpnext
 msgid "Please select a Company first."
-msgstr "يرجى تحديد شركة أولاً."
+msgstr "يرجى تحديد شركة أولًا."
 
 #. source: erpnext
 msgid "Please select a Customer"
@@ -80886,7 +80886,7 @@ msgstr "يرجى تحديد مستودع"
 
 #. source: erpnext
 msgid "Please select a Work Order first."
-msgstr "يرجى تحديد أمر عمل أولاً."
+msgstr "يرجى تحديد أمر عمل أولًا."
 
 #. source: erpnext
 msgid "Please select a bank account to view the bank clearance summary."
@@ -80902,11 +80902,11 @@ msgstr "يرجى اختيار مصرف وتحديد النطاق الزمني"
 
 #. source: hrms
 msgid "Please select a company first"
-msgstr "يرجى تحديد شركة أولاً"
+msgstr "يرجى تحديد شركة أولًا"
 
 #. source: hrms
 msgid "Please select a company first."
-msgstr "يرجى تحديد شركة أولاً."
+msgstr "يرجى تحديد شركة أولًا."
 
 #. source: erpnext
 msgid "Please select a company."
@@ -80951,7 +80951,7 @@ msgstr "يرجى تحديد حقل لتعديله من المفكرة"
 
 #. source: frappe
 msgid "Please select a file first."
-msgstr "يرجى تحديد ملف أولاً."
+msgstr "يرجى تحديد ملف أولًا."
 
 #. source: frappe
 msgid "Please select a file or url"
@@ -81013,7 +81013,7 @@ msgstr "يرجى اختيار قيمة لـ {0} في quotation_to {1}"
 
 #. source: erpnext
 msgid "Please select a warehouse first."
-msgstr "يرجى تحديد مستودع أولاً."
+msgstr "يرجى تحديد مستودع أولًا."
 
 #. source: hrms
 msgid "Please select an Applicant"
@@ -81120,7 +81120,7 @@ msgstr "يرجى تحديد عامل تصفية الصنف أو المستودع
 
 #. source: hrms
 msgid "Please select employee first"
-msgstr "يرجى تحديد الموظف أولاً"
+msgstr "يرجى تحديد الموظف أولًا"
 
 #. source: hrms
 msgid "Please select employees to create appraisals for"
@@ -81169,7 +81169,7 @@ msgstr "يرجى اختيار صفوف لإنشاء {0}"
 
 #. source: hrms
 msgid "Please select the Appraisal Cycle first."
-msgstr "يرجى تحديد دورة التقييم أولاً."
+msgstr "يرجى تحديد دورة التقييم أولًا."
 
 #. source: erpnext
 msgid "Please select the Company"
@@ -81193,7 +81193,7 @@ msgstr "يرجى اختيار نوع البرنامج متعدد المستوي�
 
 #. source: erpnext
 msgid "Please select the Warehouse first"
-msgstr "يرجى تحديد المستودع أولاً"
+msgstr "يرجى تحديد المستودع أولًا"
 
 #. source: hrms
 msgid "Please select the attendance status."
@@ -81209,7 +81209,7 @@ msgstr "يرجى تحديد نوع المستند أولًا"
 
 #. source: erpnext
 msgid "Please select the document type first."
-msgstr "يرجى اختيار نوع المستند أولاً."
+msgstr "يرجى اختيار نوع المستند أولًا."
 
 #. source: hrms
 msgid "Please select the employees you want to mark attendance for."
@@ -81308,7 +81308,7 @@ msgstr "يرجى تعيين الشركة"
 
 #. source: erpnext
 msgid "Please set Customer Address to determine if the transaction is an export."
-msgstr "يرجى تحديد عنوان الزبون لتحديد ما إذا كانت المعاملة تصديراً."
+msgstr "يرجى تحديد عنوان الزبون لتحديد ما إذا كانت المعاملة تصديرًا."
 
 #. source: erpnext
 #, python-brace-format
@@ -81802,7 +81802,7 @@ msgstr "يرجى تعيين {0} و {1} في {2}."
 #. source: erpnext
 #, python-brace-format
 msgid "Please set {0} first."
-msgstr "يرجى تعيين {0} أولاً."
+msgstr "يرجى تعيين {0} أولًا."
 
 #. source: erpnext
 #, python-brace-format
@@ -81874,7 +81874,7 @@ msgstr "يرجى إعداد الرسائل القصيرة من إعدادات ا
 
 #. source: frappe
 msgid "Please setup a message first"
-msgstr "يرجى إعداد رسالة أولاً"
+msgstr "يرجى إعداد رسالة أولًا"
 
 #. source: erpnext
 #, python-brace-format
@@ -81940,7 +81940,7 @@ msgstr "يرجى تحديد نوع مستند أصل صالح لـ {0}"
 #. source: erpnext
 #, python-brace-format
 msgid "Please specify a {0} first."
-msgstr "يرجى تحديد {0} أولاً."
+msgstr "يرجى تحديد {0} أولًا."
 
 #. source: frappe
 msgid "Please specify at least 10 minutes due to the trigger cadence of the scheduler"
@@ -82452,7 +82452,7 @@ msgstr "تحذير قبل الترحيل: الكمية المعبأة"
 
 #. source: erpnext
 msgid "Pre-filled on payment entries for this customer. Must be a company account."
-msgstr "يُعبَّأ مسبقاً في قيود الدفع لهذا الزبون. يجب أن يكون حساباً للشركة."
+msgstr "يُعبَّأ مسبقًا في قيود الدفع لهذا الزبون. يجب أن يكون حسابًا للشركة."
 
 #. source: frappe
 msgid "Pre-filled with all document fields. Customize from there."
@@ -82680,7 +82680,7 @@ msgid ""
 "Prevents the system from automatically using the rate from the last purchase "
 "transaction when creating new purchase orders or transactions."
 msgstr ""
-"يمنع النظام من استخدام سعر آخر معاملة شراء تلقائياً عند إنشاء أوامر أو معاملات شراء "
+"يمنع النظام من استخدام سعر آخر معاملة شراء تلقائيًا عند إنشاء أوامر أو معاملات شراء "
 "جديدة."
 
 #. source: wiki
@@ -82808,7 +82808,7 @@ msgstr "الخبرة العملية السابقة"
 
 #. source: erpnext
 msgid "Previous Year is not closed, please close it first"
-msgstr "السنة السابقة لم يتم إغلاقها، يرجى إغلاقها أولاً"
+msgstr "السنة السابقة لم يتم إغلاقها، يرجى إغلاقها أولًا"
 
 #. source: frappe
 msgid "Previous page"
@@ -83007,7 +83007,7 @@ msgid ""
 "Pricing Rule is first selected based on 'Apply On' field, which can be Item, Item "
 "Group or Brand."
 msgstr ""
-"يتم اختيار قاعدة التسعير أولاً بناءً على حقل 'تطبيق على'، والذي يمكن أن يكون صنفاً أو"
+"يتم اختيار قاعدة التسعير أولًا بناءً على حقل 'تطبيق على'، والذي يمكن أن يكون صنفًا أو"
 " مجموعة أصناف أو علامة تجارية."
 
 #. source: erpnext
@@ -83186,7 +83186,7 @@ msgstr "يجب أن يكون نوع تنسيق الطباعة Jinja."
 
 #. source: erpnext
 msgid "Print Format must be an enabled Report Print Format matching the selected Report."
-msgstr "يجب أن يكون تنسيق الطباعة تنسيق تقرير مفعلاً يطابق التقرير المحدد."
+msgstr "يجب أن يكون تنسيق الطباعة تنسيق تقرير مفعلًا يطابق التقرير المحدد."
 
 #. source: frappe
 msgid "Print Format not found"
@@ -83634,7 +83634,7 @@ msgstr "المعالجة في معاملة واحدة"
 
 #. source: hrms
 msgid "Process leave encashment via a separate Payment Entry instead of Salary Slip"
-msgstr "معالجة تسييل الإجازات عبر قيد دفع منفصل بدلاً من قسيمة الراتب"
+msgstr "معالجة تسييل الإجازات عبر قيد دفع منفصل بدلًا من قسيمة الراتب"
 
 #. source: erpnext
 msgid "Process loss booked against the operations of this work order."
@@ -85138,7 +85138,7 @@ msgstr "دفع إلى جهات اتصال Google"
 
 #. source: wiki
 msgid "Pushes to the repository sync automatically via this webhook URL:"
-msgstr "تتم مزامنة ما يُدفع إلى المستودع تلقائياً عبر رابط Webhook هذا:"
+msgstr "تتم مزامنة ما يُدفع إلى المستودع تلقائيًا عبر رابط Webhook هذا:"
 
 #. source: frappe
 #, python-brace-format
@@ -85207,7 +85207,7 @@ msgid ""
 "becomes mandatory. Example: doc.t_warehouse and doc.qty > 0"
 msgstr ""
 "تعبير بايثون يُقيَّم على الخادم. استخدم doc.fieldname للصف و parent.fieldname للمستند"
-" الأصل. وعندما تكون نتيجته صحيحة يصبح البُعد إلزامياً. مثال: doc.t_warehouse and "
+" الأصل. وعندما تكون نتيجته صحيحة يصبح البُعد إلزاميًا. مثال: doc.t_warehouse and "
 "doc.qty > 0"
 
 #. source: frappe
@@ -85293,7 +85293,7 @@ msgstr "الكمية "
 
 #. source: erpnext
 msgid "Qty (As per BOM)"
-msgstr "الكمية (وفقاً لقائمة المواد)"
+msgstr "الكمية (وفقًا لقائمة المواد)"
 
 #. source: erpnext
 msgid "Qty (Company)"
@@ -86787,7 +86787,7 @@ msgid ""
 "Readable by all logged-in users if no roles are set. Add the Guest role for "
 "public/anonymous access."
 msgstr ""
-"يقرؤها كل المستخدمين المسجّلين إذا لم تُحدَّد أدوار. أضف دور Guest ليكون الوصول عاماً"
+"يقرؤها كل المستخدمين المسجّلين إذا لم تُحدَّد أدوار. أضف دور Guest ليكون الوصول عامًا"
 " دون تسجيل دخول."
 
 #. source: erpnext
@@ -87356,7 +87356,7 @@ msgstr "الحجم المفضّل: 1200×630 بكسل"
 
 #. source: wiki
 msgid "Recommended: 150-160 characters"
-msgstr "يُفضّل: 150-160 حرفاً"
+msgstr "يُفضّل: 150-160 حرفًا"
 
 #. source: frappe
 msgid "Reconcile"
@@ -87994,7 +87994,7 @@ msgstr "المرجع يطابق المعاملة المحددة"
 
 #. source: erpnext
 msgid "Reference matches the selected transaction partially"
-msgstr "المرجع يطابق المعاملة المحددة جزئياً"
+msgstr "المرجع يطابق المعاملة المحددة جزئيًا"
 
 #. source: frappe
 msgid "Reference name"
@@ -89490,7 +89490,7 @@ msgid ""
 "Repository tree for {0} is too large (>100,000 entries) and was truncated by GitHub. "
 "Narrow the sync to a sub-directory via the 'Docs Subdirectory' field."
 msgstr ""
-"شجرة المستودع {0} كبيرة جداً (أكثر من 100,000 عنصر) واقتطعها GitHub. ضيّق المزامنة "
+"شجرة المستودع {0} كبيرة جدًا (أكثر من 100,000 عنصر) واقتطعها GitHub. ضيّق المزامنة "
 "إلى مجلد فرعي من حقل «المجلد الفرعي للتوثيق»."
 
 #. source: erpnext
@@ -91228,7 +91228,7 @@ msgid ""
 "Revenue received in advance (e.g. annual subscription) is held here and recognized "
 "gradually over time"
 msgstr ""
-"الإيرادات المستلمة مقدماً (مثل الاشتراك السنوي) تُحتفظ هنا ويُعترف بها تدريجياً بمرور"
+"الإيرادات المستلمة مقدمًا (مثل الاشتراك السنوي) تُحتفظ هنا ويُعترف بها تدريجيًا بمرور"
 " الوقت"
 
 #. source: erpnext
@@ -91957,7 +91957,7 @@ msgstr "توقيع المسار"
 
 #. source: wiki
 msgid "Route cannot be empty"
-msgstr "لا يمكن أن يكون المسار فارغاً"
+msgstr "لا يمكن أن يكون المسار فارغًا"
 
 #. source: wiki
 msgid "Route is required."
@@ -92115,7 +92115,7 @@ msgstr "الصف #{0}: '{1}' لا يطابق {2}."
 #. source: erpnext
 #, python-brace-format
 msgid "Row #{0}: '{1}' is not a valid field of {2}."
-msgstr "الصف #{0}: '{1}' ليس حقلاً صالحًا في {2}."
+msgstr "الصف #{0}: '{1}' ليس حقلًا صالحًا في {2}."
 
 #. source: erpnext
 #, python-brace-format
@@ -92324,7 +92324,7 @@ msgid ""
 "Row #{0}: Batch No(s) {1} is not a part of the linked Subcontracting Inward Order. "
 "Please select valid Batch No(s)."
 msgstr ""
-"الصف #{0}: رقم/أرقام الدفعة {1} ليست جزءاً من أمر التعاقد الوارد من الباطن المرتبط. "
+"الصف #{0}: رقم/أرقام الدفعة {1} ليست جزءًا من أمر التعاقد الوارد من الباطن المرتبط. "
 "يرجى اختيار أرقام دفعات صالحة."
 
 #. source: erpnext
@@ -92629,7 +92629,7 @@ msgstr ""
 #. source: erpnext
 #, python-brace-format
 msgid "Row #{0}: Customer Provided Item {1} is not a part of Subcontracting Inward Order {2}"
-msgstr "الصف #{0}: الصنف المقدم من الزبون {1} ليس جزءاً من أمر التعاقد من الباطن الوارد {2}."
+msgstr "الصف #{0}: الصنف المقدم من الزبون {1} ليس جزءًا من أمر التعاقد من الباطن الوارد {2}."
 
 #. source: erpnext
 #, python-brace-format
@@ -93029,7 +93029,7 @@ msgstr "الصف #{0}: الصنف {1} غير موجود في أمر التوري
 msgid ""
 "Row #{0}: Item {1} is not part of the source manufacture entry and cannot be added to"
 " this disassembly."
-msgstr "الصف #{0}: الصنف {1} ليس جزءاً من قيد التصنيع المصدر ولا يمكن إضافته إلى هذا التفكيك."
+msgstr "الصف #{0}: الصنف {1} ليس جزءًا من قيد التصنيع المصدر ولا يمكن إضافته إلى هذا التفكيك."
 
 #. source: erpnext
 #, python-brace-format
@@ -93052,7 +93052,7 @@ msgid ""
 "Row #{0}: Item {1} mismatch. Changing of item code is not permitted, add another row "
 "instead."
 msgstr ""
-"الصف #{0}: عدم تطابق في الصنف {1}. تغيير رمز الصنف غير مسموح به، أضف صفاً آخر بدلاً "
+"الصف #{0}: عدم تطابق في الصنف {1}. تغيير رمز الصنف غير مسموح به، أضف صفًا آخر بدلًا "
 "من ذلك."
 
 #. source: erpnext
@@ -93168,7 +93168,7 @@ msgstr "الصف #{0}: لا يمكن أن يكون تاريخ الاستحقاق
 #. source: erpnext
 #, python-brace-format
 msgid "Row #{0}: Not allowed to change Supplier as Purchase Order already exists"
-msgstr "الصف #{0}: غير مسموح تغيير المورد لأن أمر الشراء موجود مسبقاً"
+msgstr "الصف #{0}: غير مسموح تغيير المورد لأن أمر الشراء موجود مسبقًا"
 
 #. source: erpnext
 #, python-brace-format
@@ -93576,7 +93576,7 @@ msgstr "الصف #{0}: لا يمكن أن تكون كمية صنف الخردة 
 #. source: erpnext
 #, python-brace-format
 msgid "Row #{0}: Secondary Item Qty cannot be zero"
-msgstr "الصف #{0}: لا يمكن أن تكون كمية الصنف الثانوي صفراً"
+msgstr "الصف #{0}: لا يمكن أن تكون كمية الصنف الثانوي صفرًا"
 
 #. source: erpnext
 #, python-brace-format
@@ -93597,7 +93597,7 @@ msgid ""
 "\t\t\t\t\tthis validation."
 msgstr ""
 "الصف #{0}: سعر البيع للصنف {1} أقل من {2}.\n"
-"\t\t\t\t\tيجب ألا يقل سعر البيع {3} عن {4}.<br><br>بدلاً من ذلك،\n"
+"\t\t\t\t\tيجب ألا يقل سعر البيع {3} عن {4}.<br><br>بدلًا من ذلك،\n"
 "\t\t\t\t\tيمكنك تعطيل '{5}' في {6} لتجاوز\n"
 "\t\t\t\t\tهذا التحقق."
 
@@ -93647,7 +93647,7 @@ msgid ""
 "Row #{0}: Serial No(s) {1} are not a part of the linked Subcontracting Inward Order. "
 "Please select valid Serial No(s)."
 msgstr ""
-"الصف #{0}: الأرقام التسلسلية {1} ليست جزءاً من أمر التعاقد من الباطن الوارد المرتبط. "
+"الصف #{0}: الأرقام التسلسلية {1} ليست جزءًا من أمر التعاقد من الباطن الوارد المرتبط. "
 "يرجى اختيار أرقام تسلسلية صالحة."
 
 #. source: erpnext
@@ -94346,7 +94346,7 @@ msgstr "الصف #{0}: يجب ترحيل {1} {2}"
 #. source: erpnext
 #, python-brace-format
 msgid "Row #{0}:Quantity for Item {1} cannot be zero."
-msgstr "الصف #{0}: لا يمكن أن تكون كمية الصنف {1} صفراً."
+msgstr "الصف #{0}: لا يمكن أن تكون كمية الصنف {1} صفرًا."
 
 #. source: erpnext
 #, python-brace-format
@@ -95248,7 +95248,7 @@ msgid ""
 " previously selected serial/batch does not belong to this Work Order."
 msgstr ""
 "الصف {0}: تمت إعادة تعيين الرقم التسلسلي/الدفعة إلى القيم المرتبطة بأمر العمل {1} لأن"
-" الرقم التسلسلي/الدفعة المحدد سابقاً لا ينتمي إلى أمر العمل هذا."
+" الرقم التسلسلي/الدفعة المحدد سابقًا لا ينتمي إلى أمر العمل هذا."
 
 #. source: erpnext
 #, python-brace-format
@@ -95745,7 +95745,7 @@ msgstr "القواعد المطلوب مطابقتها مع وصف المعام�
 
 #. source: frappe
 msgid "Rules with higher priority number will be applied first."
-msgstr "سيتم تطبيق القواعد ذات رقم الأولوية الأعلى أولاً."
+msgstr "سيتم تطبيق القواعد ذات رقم الأولوية الأعلى أولًا."
 
 #. source: frappe
 msgid "Run"
@@ -95871,7 +95871,7 @@ msgstr "تشغيل فحص الجودة"
 
 #. source: erpnext
 msgid "Run rules automatically"
-msgstr "تشغيل القواعد تلقائياً"
+msgstr "تشغيل القواعد تلقائيًا"
 
 #. source: erpnext
 msgid "Run rules on unreconciled transactions that haven't been evaluated yet"
@@ -96162,7 +96162,7 @@ msgid ""
 "{{'COUNT': '*'}} instead."
 msgstr ""
 "وظائف SQL غير مسموح بها كنصوص في SELECT: {0}. استخدم بناء القاموس مثل {{'COUNT': "
-"'*'}} بدلاً من ذلك."
+"'*'}} بدلًا من ذلك."
 
 #. source: frappe
 msgid "SSL/TLS Mode"
@@ -96651,7 +96651,7 @@ msgstr "لم يتم إنشاء فاتورة المبيعات بواسطة الم
 
 #. source: erpnext
 msgid "Sales Invoice mode is activated in POS. Please create Sales Invoice instead."
-msgstr "تم تفعيل وضع فاتورة المبيعات في نقاط البيع. يرجى إنشاء فاتورة مبيعات بدلاً من ذلك."
+msgstr "تم تفعيل وضع فاتورة المبيعات في نقاط البيع. يرجى إنشاء فاتورة مبيعات بدلًا من ذلك."
 
 #. source: erpnext
 #, python-brace-format
@@ -97304,7 +97304,7 @@ msgstr "احفظ أمر العمل لعرض المستندات المرتبطة.
 
 #. source: erpnext
 msgid "Save the currently opened form"
-msgstr "حفظ النموذج المفتوح حالياً"
+msgstr "حفظ النموذج المفتوح حاليًا"
 
 #. source: erpnext
 msgid "Save the design before creating BOMs."
@@ -97726,11 +97726,11 @@ msgstr "مجدول في {0}"
 
 #. source: erpnext
 msgid "Scheduled job disabled. Transactions will not be auto classified."
-msgstr "تم تعطيل المهمة المجدولة. لن تُصنَّف المعاملات تلقائياً."
+msgstr "تم تعطيل المهمة المجدولة. لن تُصنَّف المعاملات تلقائيًا."
 
 #. source: erpnext
 msgid "Scheduled job enabled. Transactions will be auto classified."
-msgstr "تم تفعيل المهمة المجدولة. ستُصنَّف المعاملات تلقائياً."
+msgstr "تم تفعيل المهمة المجدولة. ستُصنَّف المعاملات تلقائيًا."
 
 #. source: frappe
 msgid "Scheduled to send"
@@ -98358,11 +98358,11 @@ msgstr "الأصناف الثانوية"
 
 #. source: erpnext
 msgid "Secondary Items (as per BOM)"
-msgstr "الأصناف الثانوية (وفقاً لقائمة المواد)"
+msgstr "الأصناف الثانوية (وفقًا لقائمة المواد)"
 
 #. source: erpnext
 msgid "Secondary Items (as per Manufacture Entries)"
-msgstr "الأصناف الثانوية (وفقاً لقيود التصنيع)"
+msgstr "الأصناف الثانوية (وفقًا لقيود التصنيع)"
 
 #. source: erpnext
 msgid "Secondary Items Cost"
@@ -98818,7 +98818,7 @@ msgstr "اختر التجميع حسب..."
 
 #. source: hrms
 msgid "Select Interview Round First"
-msgstr "حدد جولة المقابلة أولاً"
+msgstr "حدد جولة المقابلة أولًا"
 
 #. source: hrms
 msgid "Select Interview Type First"
@@ -98826,7 +98826,7 @@ msgstr "اختر نوع المقابلة أولًا"
 
 #. source: hrms
 msgid "Select Interview first"
-msgstr "حدد المقابلة أولاً"
+msgstr "حدد المقابلة أولًا"
 
 #. source: erpnext
 msgid "Select Items"
@@ -99056,7 +99056,7 @@ msgstr "اختر شركة لجلب تفاصيل هذا الطرف."
 
 #. source: erpnext
 msgid "Select a Customer"
-msgstr "حدد زبوناً"
+msgstr "حدد زبونًا"
 
 #. source: erpnext
 msgid "Select a Default Priority."
@@ -99114,7 +99114,7 @@ msgstr ""
 
 #. source: erpnext
 msgid "Select a bank account to reconcile"
-msgstr "اختر حساباً مصرفياً للتسوية"
+msgstr "اختر حسابًا مصرفيًا للتسوية"
 
 #. source: erpnext
 #, python-brace-format
@@ -99143,7 +99143,7 @@ msgstr "اختر حقلًا"
 
 #. source: frappe
 msgid "Select a field to edit its properties."
-msgstr "اختر حقلاً لتحرير خصائصه."
+msgstr "اختر حقلًا لتحرير خصائصه."
 
 #. source: frappe
 msgid "Select a file to preview it"
@@ -99160,7 +99160,7 @@ msgstr "حدد عقدة المجموعة أولا."
 #. source: frappe
 #, python-brace-format
 msgid "Select a group {0} first."
-msgstr "اختر المجموعة {0} أولاً."
+msgstr "اختر المجموعة {0} أولًا."
 
 #. source: frappe
 msgid "Select a link field"
@@ -99217,7 +99217,7 @@ msgstr "حدد مجموعة أصناف."
 
 #. source: wiki
 msgid "Select an account or organization"
-msgstr "اختر حساباً أو مؤسسة"
+msgstr "اختر حسابًا أو مؤسسة"
 
 #. source: erpnext
 msgid "Select an account to print in account currency"
@@ -99273,7 +99273,7 @@ msgstr "حدد قيمة واحدة على الأقل من كل من السمات
 
 #. source: frappe
 msgid "Select atleast 1 record for printing"
-msgstr "اختر سجلاً واحداً على الأقل للطباعة"
+msgstr "اختر سجلًا واحدًا على الأقل للطباعة"
 
 #. source: frappe
 msgid "Select atleast 2 actions"
@@ -99487,7 +99487,7 @@ msgstr "حدد تاريخ انتهاء طلب الإجازة الخاص بك."
 
 #. source: erpnext
 msgid "Select the group first to filter the applicable withholding categories below."
-msgstr "اختر المجموعة أولاً لتصفية فئات الاستقطاع المطبقة أدناه."
+msgstr "اختر المجموعة أولًا لتصفية فئات الاستقطاع المطبقة أدناه."
 
 #. source: frappe
 msgid "Select the label after which you want to insert new field."
@@ -100897,7 +100897,7 @@ msgstr "رابط الخادم"
 
 #. source: frappe
 msgid "Server error during upload. The file might be corrupted."
-msgstr "خطأ في الخادم أثناء الرفع. قد يكون الملف تالفاً."
+msgstr "خطأ في الخادم أثناء الرفع. قد يكون الملف تالفًا."
 
 #. source: frappe
 msgid ""
@@ -100928,7 +100928,7 @@ msgstr "أدوات الخادم ليس لها شيفرة هنا؛ يوفرها �
 
 #. source: frappe
 msgid "Server was too busy to process this request. Please try again."
-msgstr "كان الخادم مشغولاً للغاية لمعالجة هذا الطلب. يرجى المحاولة مرة أخرى."
+msgstr "كان الخادم مشغولًا للغاية لمعالجة هذا الطلب. يرجى المحاولة مرة أخرى."
 
 #. source: frappe
 msgid "Service"
@@ -101539,7 +101539,7 @@ msgstr "معين بواسطة المستخدم"
 
 #. source: erpnext
 msgid "Set closing balance as per bank statement"
-msgstr "تعيين الرصيد الختامي وفقاً لكشف الحساب المصرفي"
+msgstr "تعيين الرصيد الختامي وفقًا لكشف الحساب المصرفي"
 
 #. source: erpnext
 msgid "Set default inventory account for perpetual inventory"
@@ -101819,7 +101819,7 @@ msgstr "الإعداد يدويًا"
 msgid ""
 "Set up rules to automatically classify transactions. Drag and drop rules to reorder "
 "their priority."
-msgstr "أعدّ قواعد لتصنيف المعاملات تلقائياً. اسحب القواعد وأفلتها لإعادة ترتيب أولويتها."
+msgstr "أعدّ قواعد لتصنيف المعاملات تلقائيًا. اسحب القواعد وأفلتها لإعادة ترتيب أولويتها."
 
 #. source: hrms
 msgid "Set up what employees are measured on and run an appraisal cycle."
@@ -102923,7 +102923,7 @@ msgstr "إظهار النموذج الكامل؟"
 
 #. source: frappe
 msgid "Show Full Number"
-msgstr "إظهار الرقم كاملاً"
+msgstr "إظهار الرقم كاملًا"
 
 #. source: erpnext
 msgid "Show Future Payments"
@@ -103019,7 +103019,7 @@ msgstr "عرض القيم الصافية في حساب الطرف"
 
 #. source: erpnext
 msgid "Show Only Exact Amount"
-msgstr "إظهار المبلغ المطابق تماماً فقط"
+msgstr "إظهار المبلغ المطابق تمامًا فقط"
 
 #. source: frappe
 msgid "Show Only Failed Logs"
@@ -103263,7 +103263,7 @@ msgstr "إظهار جميع الملفات ({0})"
 
 #. source: wiki
 msgid "Show an auto-generated table of contents on wiki pages"
-msgstr "إظهار جدول محتويات يُنشأ تلقائياً في صفحات الويكي"
+msgstr "إظهار جدول محتويات يُنشأ تلقائيًا في صفحات الويكي"
 
 #. source: frappe
 msgid "Show as cc"
@@ -103728,7 +103728,7 @@ msgstr "إجازة مرضية"
 
 #. source: wiki
 msgid "Side by side"
-msgstr "جنباً إلى جنب"
+msgstr "جنبًا إلى جنب"
 
 #. source: frappe
 msgid "Sidebar"
@@ -104092,7 +104092,7 @@ msgid ""
 "an operation."
 msgstr ""
 "بما أنك قمت بتفعيل 'تتبع السلع شبه المصنعة'، يجب أن يكون لعملية واحدة على الأقل خيار "
-"'هل هو منتج نهائي' مفعلاً. لذلك عيّن صنف المنتج النهائي / شبه النهائي كـ {0} مقابل "
+"'هل هو منتج نهائي' مفعلًا. لذلك عيّن صنف المنتج النهائي / شبه النهائي كـ {0} مقابل "
 "العملية."
 
 #. source: hrms
@@ -105212,7 +105212,7 @@ msgstr "التقسيم عبر الصفحات"
 #. source: erpnext
 #, python-brace-format
 msgid "Split across {} accounts"
-msgstr "مقسّم على {} حساباً"
+msgstr "مقسّم على {} حسابًا"
 
 #. source: erpnext
 msgid "Split commission credit across multiple sales persons."
@@ -105526,7 +105526,7 @@ msgstr "يجب أن يكون سعر التقييم المعياري أكبر م�
 
 #. source: frappe
 msgid "Standard Web Forms can not be modified, duplicate the Web Form instead."
-msgstr "لا يمكن تعديل نماذج الويب القياسية، كرّر نموذج الويب بدلاً من ذلك."
+msgstr "لا يمكن تعديل نماذج الويب القياسية، كرّر نموذج الويب بدلًا من ذلك."
 
 #. source: hrms
 msgid "Standard Working Hours"
@@ -106337,7 +106337,7 @@ msgstr "قيد إقفال المخزون {0} موجود بالفعل لنطاق 
 msgid ""
 "Stock Closing Entry {0} belongs to a closed accounting period. Cancel the Period "
 "Closing Voucher {1} first."
-msgstr "قيد إقفال المخزون {0} يخص فترة محاسبية مقفلة. ألغِ سند إقفال الفترة {1} أولاً."
+msgstr "قيد إقفال المخزون {0} يخص فترة محاسبية مقفلة. ألغِ سند إقفال الفترة {1} أولًا."
 
 #. source: erpnext
 #, python-brace-format
@@ -106865,7 +106865,7 @@ msgid ""
 "closing balance will still match, but not for the specific account."
 msgstr ""
 "توجد قيود مخزون بالحساب القديم. قد يؤدي تغيير الحساب إلى عدم تطابق بين الرصيد الختامي"
-" للمستودع والرصيد الختامي للحساب. سيظل الرصيد الختامي الإجمالي متطابقاً، لكن ليس "
+" للمستودع والرصيد الختامي للحساب. سيظل الرصيد الختامي الإجمالي متطابقًا، لكن ليس "
 "للحساب المحدد."
 
 #. source: erpnext
@@ -106950,7 +106950,7 @@ msgid ""
 "Closing Voucher first."
 msgstr ""
 "الحركات المخزنية بتاريخ {0} أو قبله مجمّدة لأن الفترة مقفلة وتم إنشاء قيد إقفال "
-"المخزون {1}. لإجراء تغييرات، ألغِ سند إقفال الفترة أولاً."
+"المخزون {1}. لإجراء تغييرات، ألغِ سند إقفال الفترة أولًا."
 
 #. source: erpnext
 msgid "Stock transactions that are older than the mentioned days cannot be modified."
@@ -107101,7 +107101,7 @@ msgstr "متوقف"
 
 #. source: erpnext
 msgid "Stopped Work Order cannot be cancelled, Unstop it first to cancel"
-msgstr "لا يمكن إلغاء أمر العمل المتوقف، ألغِ إيقافه أولاً لإلغائه"
+msgstr "لا يمكن إلغاء أمر العمل المتوقف، ألغِ إيقافه أولًا لإلغائه"
 
 #. source: erpnext
 #, python-brace-format
@@ -107158,7 +107158,7 @@ msgstr "خزّن سر API بشكل آمن. لن يتم عرضه مرة أخرى.
 
 #. source: wiki
 msgid "Stored secrets are never shown. Leave a field blank to keep its current value."
-msgstr "لا تُعرض الأسرار المخزّنة أبداً. اترك الحقل فارغاً للإبقاء على قيمته الحالية."
+msgstr "لا تُعرض الأسرار المخزّنة أبدًا. اترك الحقل فارغًا للإبقاء على قيمته الحالية."
 
 #. source: erpnext
 msgid "Stores"
@@ -107516,7 +107516,7 @@ msgstr "المنتج النهائي للتعاقد من الباطن"
 
 #. source: erpnext
 msgid "Subcontracting Inward"
-msgstr "التعاقد من الباطن داخلياً"
+msgstr "التعاقد من الباطن داخليًا"
 
 #. source: erpnext
 msgid "Subcontracting Inward Order"
@@ -109553,7 +109553,7 @@ msgstr "متزامنة مع GitHub؟"
 
 #. source: wiki
 msgid "Synced spaces are read-only, so contributions are always off."
-msgstr "المساحات المتزامنة للقراءة فقط، لذلك المساهمات متوقفة دائماً."
+msgstr "المساحات المتزامنة للقراءة فقط، لذلك المساهمات متوقفة دائمًا."
 
 #. source: erpnext
 msgid "Synchronize all accounts every hour"
@@ -109706,7 +109706,7 @@ msgid ""
 " exchange rate of AED against USD."
 msgstr ""
 "سيقوم النظام بإجراء تحويل ضمني باستخدام العملة المربوطة. <br>\n"
-"مثال: بدلاً من درهم إماراتي -&gt; روبية هندية، سيقوم النظام بتحويل درهم إماراتي -&gt;"
+"مثال: بدلًا من درهم إماراتي -&gt; روبية هندية، سيقوم النظام بتحويل درهم إماراتي -&gt;"
 " دولار أمريكي -&gt; روبية هندية باستخدام سعر الصرف المربوط للدرهم الإماراتي مقابل "
 "الدولار الأمريكي."
 
@@ -109733,7 +109733,7 @@ msgstr ""
 "سيستخدم النظام آخر سعر صرف عملة محفوظ في تاريخ المعاملة أو قبله، مهما كان قديمًا. "
 "<br>\n"
 "ألغِ التحديد لتجاهل الأسعار الأقدم من أيام التقادم وجلب سعر جديد من مزود أسعار الصرف "
-"بدلاً من ذلك."
+"بدلًا من ذلك."
 
 #. source: frappe
 msgctxt "Number system"
@@ -111004,7 +111004,7 @@ msgstr "اتجاه النص"
 msgid ""
 "Text displayed on the financial statement (e.g., 'Total Revenue', 'Cash and Cash "
 "Equivalents')"
-msgstr "النص المعروض في القائمة المالية (مثلاً: 'إجمالي الإيرادات'، 'النقد وما في حكمه')"
+msgstr "النص المعروض في القائمة المالية (مثلًا: 'إجمالي الإيرادات'، 'النقد وما في حكمه')"
 
 #. source: frappe
 #, python-brace-format
@@ -111082,7 +111082,7 @@ msgstr "شكرًا"
 
 #. source: wiki
 msgid "Thanks!"
-msgstr "شكراً!"
+msgstr "شكرًا!"
 
 #. source: frappe
 msgid ""
@@ -111409,7 +111409,7 @@ msgid ""
 " goods and {4} process loss). Cancel or update its other manufacture entries first."
 msgstr ""
 "بطاقة العمل {0} لم يتبقَ لها سوى {1} للإنتاج، لكن هذا القيد يسجل {2} ({3} منتجات "
-"نهائية و{4} فاقد). ألغِ أو حدّث قيود التصنيع الأخرى الخاصة بها أولاً."
+"نهائية و{4} فاقد). ألغِ أو حدّث قيود التصنيع الأخرى الخاصة بها أولًا."
 
 #. source: hrms
 msgid ""
@@ -111567,7 +111567,7 @@ msgid ""
 "Transaction' should be 'Outward' instead of 'Inward' in Serial and Batch Bundle {0}"
 msgstr ""
 "حزمة الرقم التسلسلي والدفعة {0} غير صالحة لهذه المعاملة. يجب أن يكون 'نوع المعاملة' "
-"'صادر' بدلاً من 'وارد' في حزمة الرقم التسلسلي والدفعة {0}"
+"'صادر' بدلًا من 'وارد' في حزمة الرقم التسلسلي والدفعة {0}"
 
 #. source: erpnext
 #, python-brace-format
@@ -111597,7 +111597,7 @@ msgstr ""
 "يُعرف قيد المخزون من نوع \"التصنيع\" بالصرف التلقائي. واستهلاك المواد الخام لتصنيع "
 "المنتجات النهائية يُعرف بالصرف التلقائي للمواد.<br><br> عند إنشاء قيد التصنيع، تُصرف "
 "أصناف المواد الخام تلقائيًا استنادًا إلى قائمة مواد صنف الإنتاج. وإذا أردت صرفها "
-"استنادًا إلى قيد نقل المواد المسجل مقابل أمر العمل بدلاً من ذلك، فيمكنك تعيين ذلك في "
+"استنادًا إلى قيد نقل المواد المسجل مقابل أمر العمل بدلًا من ذلك، فيمكنك تعيين ذلك في "
 "هذا الحقل."
 
 #. source: erpnext
@@ -111845,7 +111845,7 @@ msgstr "الحساب المصرفي معطّل. يرجى تفعيله"
 
 #. source: erpnext
 msgid "The bank account is not a company account. Please select a company account"
-msgstr "الحساب المصرفي ليس حساباً للشركة. يرجى اختيار حساب للشركة"
+msgstr "الحساب المصرفي ليس حسابًا للشركة. يرجى اختيار حساب للشركة"
 
 #. source: erpnext
 msgid ""
@@ -112053,7 +112053,7 @@ msgid ""
 " for the operation {3} first."
 msgstr ""
 "الكمية المنجزة {0} للعملية {1} لا يمكن أن تكون أكبر من الكمية المصنّعة {2} لعملية "
-"سابقة {3}. رحّل قيد التصنيع للعملية {3} أولاً."
+"سابقة {3}. رحّل قيد التصنيع للعملية {3} أولًا."
 
 #. source: frappe
 msgid "The configured SMTP server does not support DSN (Delivery Status Notification)."
@@ -112403,7 +112403,7 @@ msgid ""
 "The fiscal year has been automatically created in a Disabled state to maintain "
 "consistency with the previous fiscal year's status."
 msgstr ""
-"تم إنشاء السنة المالية تلقائياً بحالة معطَّلة للحفاظ على الاتساق مع حالة السنة "
+"تم إنشاء السنة المالية تلقائيًا بحالة معطَّلة للحفاظ على الاتساق مع حالة السنة "
 "المالية السابقة."
 
 #. source: frappe
@@ -112540,7 +112540,7 @@ msgstr "الصفوف التالية مكررة:"
 #. source: erpnext
 #, python-brace-format
 msgid "The following rows are not valid fields of {0} and have to be removed: {1}"
-msgstr "الصفوف التالية ليست حقولاً صالحة في {0} ويجب إزالتها: {1}"
+msgstr "الصفوف التالية ليست حقولًا صالحة في {0} ويجب إزالتها: {1}"
 
 #. source: frappe
 #, python-brace-format
@@ -112590,8 +112590,8 @@ msgid ""
 "The frequency at which project progress and company transaction details will be "
 "updated. Set it to daily or monthly if you post a lot of transactions."
 msgstr ""
-"الوتيرة التي سيتم بها تحديث تقدّم المشروع وتفاصيل معاملات الشركة. عيّنها يومياً أو "
-"شهرياً إن كنت ترحّل عدداً كبيراً من المعاملات."
+"الوتيرة التي سيتم بها تحديث تقدّم المشروع وتفاصيل معاملات الشركة. عيّنها يوميًا أو "
+"شهريًا إن كنت ترحّل عددًا كبيرًا من المعاملات."
 
 #. source: erpnext
 msgid ""
@@ -112738,7 +112738,7 @@ msgstr "فشلت آخر إعادة احتساب لهذا الصنف والمست
 msgid ""
 "The last scanned warehouse has been cleared and won't be set in the subsequently "
 "scanned items"
-msgstr "تم مسح آخر مستودع ممسوح ضوئياً ولن يتم تعيينه في الأصناف الممسوحة لاحقاً."
+msgstr "تم مسح آخر مستودع ممسوح ضوئيًا ولن يتم تعيينه في الأصناف الممسوحة لاحقًا."
 
 #. source: frappe
 msgid "The latest changes could not be saved and will be lost if you leave."
@@ -112894,7 +112894,7 @@ msgid ""
 "the repo, shown as JSON. Empty when the structure is inferred."
 msgstr ""
 "آخر ملف إعداد للشريط الجانبي حُمّل من المستودع (‎.wiki.yml أو ‎.wiki.yaml أو "
-"‎.wiki.json)، معروضاً بصيغة JSON. فارغ عندما تُستنتج البنية."
+"‎.wiki.json)، معروضًا بصيغة JSON. فارغ عندما تُستنتج البنية."
 
 #. source: frappe
 msgid "The name that will appear in Google Calendar"
@@ -113233,7 +113233,7 @@ msgid ""
 "The rate at which this item was last purchased via a Purchase Invoice. Auto-updated "
 "by the system."
 msgstr ""
-"السعر الذي اشتُري به هذا الصنف آخر مرة عبر فاتورة شراء. يُحدَّث تلقائياً بواسطة "
+"السعر الذي اشتُري به هذا الصنف آخر مرة عبر فاتورة شراء. يُحدَّث تلقائيًا بواسطة "
 "النظام."
 
 #. source: erpnext
@@ -113687,7 +113687,7 @@ msgstr ""
 msgid ""
 "The system will attempt to automatically match a party to a bank transaction based on"
 " account number or IBAN."
-msgstr "سيحاول النظام مطابقة طرف بمعاملة مصرفية تلقائياً بناءً على رقم الحساب أو الآيبان."
+msgstr "سيحاول النظام مطابقة طرف بمعاملة مصرفية تلقائيًا بناءً على رقم الحساب أو الآيبان."
 
 #. source: erpnext
 msgid ""
@@ -113957,7 +113957,7 @@ msgid ""
 "please reduce the value length or change the {0} field Type to Long Text using "
 "customize form, and then try again."
 msgstr ""
-"قيمة الحقل {0} طويلة جداً في المستند {1}. لحل هذه المشكلة، يرجى تقليل طول القيمة أو "
+"قيمة الحقل {0} طويلة جدًا في المستند {1}. لحل هذه المشكلة، يرجى تقليل طول القيمة أو "
 "تغيير نوع الحقل {0} إلى نص طويل (Long Text) باستخدام تخصيص النموذج، ثم المحاولة مرة "
 "أخرى."
 
@@ -114328,10 +114328,10 @@ msgid ""
 "href='https://docs.frappe.io/erpnext/user/manual/en/calculation-of-valuation-rate-in-"
 "fifo-and-moving-average' target='_blank'>Item Valuation, FIFO and Moving Average.</a>"
 msgstr ""
-"يوجد خياران للحفاظ على تقييم المخزون: الوارد أولاً صادر أولاً (FIFO) والمتوسط "
+"يوجد خياران للحفاظ على تقييم المخزون: الوارد أولًا صادر أولًا (FIFO) والمتوسط "
 "المتحرك. لفهم هذا الموضوع بالتفصيل يرجى زيارة <a "
 "href='https://docs.frappe.io/erpnext/user/manual/en/calculation-of-valuation-rate-in-"
-"fifo-and-moving-average' target='_blank'>تقييم الصنف، الوارد أولاً صادر أولاً "
+"fifo-and-moving-average' target='_blank'>تقييم الصنف، الوارد أولًا صادر أولًا "
 "والمتوسط المتحرك.</a>"
 
 #. source: erpnext
@@ -114784,7 +114784,7 @@ msgstr "لا يمكن رفع ملف PDF هذا لأنه يحتوي على محت
 
 #. source: wiki
 msgid "This PDF could not be read. The file may be damaged."
-msgstr "تعذّرت قراءة ملف PDF هذا. قد يكون الملف تالفاً."
+msgstr "تعذّرت قراءة ملف PDF هذا. قد يكون الملف تالفًا."
 
 #. source: erpnext
 msgid ""
@@ -114804,7 +114804,7 @@ msgid ""
 "This Payment Entry is reconciled with {0}. Cancelling will automatically unreconcile "
 "it. Do you want to proceed?"
 msgstr ""
-"قيد الدفع هذا مسوّى مع {0}. سيؤدي الإلغاء إلى إلغاء تسويته تلقائياً. هل ترغب في "
+"قيد الدفع هذا مسوّى مع {0}. سيؤدي الإلغاء إلى إلغاء تسويته تلقائيًا. هل ترغب في "
 "المتابعة؟"
 
 #. source: erpnext
@@ -114848,7 +114848,7 @@ msgstr "ملخص هذا الأسبوع"
 
 #. source: wiki
 msgid "This Wiki Space has no root group. Migrate to Version 3 first."
-msgstr "مساحة الويكي هذه ليس لها مجموعة جذر. رحّلها إلى الإصدار 3 أولاً."
+msgstr "مساحة الويكي هذه ليس لها مجموعة جذر. رحّلها إلى الإصدار 3 أولًا."
 
 #. source: wiki
 msgid "This Wiki Space is not git-synced."
@@ -114919,14 +114919,14 @@ msgstr ""
 
 #. source: erpnext
 msgid "This can be enabled at specific Item level as well"
-msgstr "يمكن تفعيل هذا على مستوى الصنف المحدد أيضاً"
+msgstr "يمكن تفعيل هذا على مستوى الصنف المحدد أيضًا"
 
 #. source: erpnext
 msgid ""
 "This can contain \"CR\"/\"DR\" values or positive/negative values. You could also "
 "have a separate column for CR/DR."
 msgstr ""
-"يمكن أن يحتوي هذا على قيم \"CR\"/\"DR\" أو قيم موجبة/سالبة. يمكنك أيضاً استخدام عمود "
+"يمكن أن يحتوي هذا على قيم \"CR\"/\"DR\" أو قيم موجبة/سالبة. يمكنك أيضًا استخدام عمود "
 "منفصل لـ CR/DR."
 
 #. source: frappe
@@ -114944,7 +114944,7 @@ msgstr "لا يمكن التراجع عن هذا"
 
 #. source: wiki
 msgid "This cannot be undone. Deleting the space also removes:"
-msgstr "لا يمكن التراجع عن هذا. حذف المساحة يحذف أيضاً:"
+msgstr "لا يمكن التراجع عن هذا. حذف المساحة يحذف أيضًا:"
 
 #. source: frappe
 msgid "This card has not been built"
@@ -115053,7 +115053,7 @@ msgstr "لا توجد مراجعة سابقة لهذا التصميم."
 
 #. source: wiki
 msgid "This doc_key is already in use"
-msgstr "مفتاح المستند هذا مستخدم مسبقاً"
+msgstr "مفتاح المستند هذا مستخدم مسبقًا"
 
 #. source: frappe
 msgid "This doctype has no orphan fields to trim"
@@ -115543,7 +115543,7 @@ msgstr "هذا موقع مثال أُنشئ تلقائيًا من ERPNext"
 
 #. source: erpnext
 msgid "This is auto computed to balance the journal entry."
-msgstr "يُحتسب هذا تلقائياً لموازنة قيد اليومية."
+msgstr "يُحتسب هذا تلقائيًا لموازنة قيد اليومية."
 
 #. source: erpnext
 #, python-brace-format
@@ -115621,7 +115621,7 @@ msgstr "هذا هو صف الترويسة. اضغط لوضع علامة على �
 
 #. source: erpnext
 msgid "This is the last row. It will be auto populated based on the bank transaction."
-msgstr "هذا هو الصف الأخير. سيُعبَّأ تلقائياً بناءً على المعاملة المصرفية."
+msgstr "هذا هو الصف الأخير. سيُعبَّأ تلقائيًا بناءً على المعاملة المصرفية."
 
 #. source: frappe
 msgid "This is the name by which the note will be saved, you can change this later"
@@ -115635,7 +115635,7 @@ msgstr "هذا رقم آخر معاملة أُنشئت بهذه البادئة"
 msgid ""
 "This is the row for the bank account. It will be auto populated based on the bank "
 "transaction."
-msgstr "هذا هو صف الحساب المصرفي. سيُعبَّأ تلقائياً بناءً على المعاملة المصرفية."
+msgstr "هذا هو صف الحساب المصرفي. سيُعبَّأ تلقائيًا بناءً على المعاملة المصرفية."
 
 #. source: erpnext
 #, python-brace-format
@@ -115734,16 +115734,16 @@ msgid ""
 "This module is scheduled for deprecation and will be completely removed in version "
 "17, please use <a href=\"https://frappe.io/crm\">Frappe CRM</a> instead."
 msgstr ""
-"هذه الوحدة من المقرر إيقافها وسيتم إزالتها تماماً في الإصدار 17، يرجى استخدام <a "
-"href=\"https://frappe.io/crm\">Frappe CRM</a> بدلاً منها."
+"هذه الوحدة من المقرر إيقافها وسيتم إزالتها تمامًا في الإصدار 17، يرجى استخدام <a "
+"href=\"https://frappe.io/crm\">Frappe CRM</a> بدلًا منها."
 
 #. source: erpnext
 msgid ""
 "This module is scheduled for deprecation and will be completely removed in version "
 "17, please use <a href=\"https://frappe.io/helpdesk\">Frappe Helpdesk</a> instead."
 msgstr ""
-"هذه الوحدة من المقرر إيقافها وسيتم إزالتها تماماً في الإصدار 17، يرجى استخدام <a "
-"href=\"https://frappe.io/helpdesk\">Frappe Helpdesk</a> بدلاً منها."
+"هذه الوحدة من المقرر إيقافها وسيتم إزالتها تمامًا في الإصدار 17، يرجى استخدام <a "
+"href=\"https://frappe.io/helpdesk\">Frappe Helpdesk</a> بدلًا منها."
 
 #. source: frappe
 msgid ""
@@ -115805,7 +115805,7 @@ msgid ""
 "automatically when stock reached the re-order level defined in the Item form."
 msgstr ""
 "هذا الخيار مفيد إن كنت ترغب في ضمان إمداد مستمر بالمواد الخام/المنتجات وتجنب النقص. "
-"سيُنشأ طلب مواد تلقائياً عند وصول المخزون إلى مستوى إعادة الطلب المحدد في نموذج "
+"سيُنشأ طلب مواد تلقائيًا عند وصول المخزون إلى مستوى إعادة الطلب المحدد في نموذج "
 "الصنف."
 
 #. source: wiki
@@ -115853,7 +115853,7 @@ msgid ""
 "report instead."
 msgstr ""
 "يحتوي هذا التقرير على {0} صفًا وهو كبير جدًا للعرض في المتصفح، يمكنك {1} هذا التقرير "
-"بدلاً من ذلك."
+"بدلًا من ذلك."
 
 #. source: erpnext
 msgid ""
@@ -115902,7 +115902,7 @@ msgstr "ليس لهذا الدور وصول إلى أي مساحات عمل."
 
 #. source: wiki
 msgid "This route is already in use"
-msgstr "هذا المسار مستخدم مسبقاً"
+msgstr "هذا المسار مستخدم مسبقًا"
 
 #. source: frappe
 msgid ""
@@ -116118,7 +116118,7 @@ msgstr "لدى هذا المورد {0} من الدفعات والإشعارات 
 
 #. source: erpnext
 msgid "This supplier will be auto-selected in new purchase transactions"
-msgstr "سيُختار هذا المورّد تلقائياً في معاملات الشراء الجديدة"
+msgstr "سيُختار هذا المورّد تلقائيًا في معاملات الشراء الجديدة"
 
 #. source: erpnext
 msgid "This table is used to set details about the 'Item', 'Qty', 'Basic Rate', etc."
@@ -116168,7 +116168,7 @@ msgstr "رابط التحقق هذا غير صالح. يرجى حجز الموع
 
 #. source: wiki
 msgid "This version changed nothing on this page."
-msgstr "لم تغيّر هذه النسخة شيئاً في هذه الصفحة."
+msgstr "لم تغيّر هذه النسخة شيئًا في هذه الصفحة."
 
 #. source: frappe
 #, python-brace-format
@@ -116204,7 +116204,7 @@ msgid ""
 "This will automatically run transaction matching rules on unreconciled transactions "
 "every hour."
 msgstr ""
-"سيؤدي هذا إلى تشغيل قواعد مطابقة المعاملات تلقائياً على المعاملات غير المسوّاة كل "
+"سيؤدي هذا إلى تشغيل قواعد مطابقة المعاملات تلقائيًا على المعاملات غير المسوّاة كل "
 "ساعة."
 
 #. source: erpnext
@@ -116222,7 +116222,7 @@ msgstr "سيُطبَّق هذا إن لم يُهيَّأ تسلسل تسمية �
 
 #. source: erpnext
 msgid "This will be auto-populated if not set."
-msgstr "سيُعبَّأ هذا تلقائياً إن لم يُحدَّد."
+msgstr "سيُعبَّأ هذا تلقائيًا إن لم يُحدَّد."
 
 #. source: frappe
 msgid ""
@@ -116255,7 +116255,7 @@ msgstr ""
 
 #. source: erpnext
 msgid "This will just suggest creating a new entry, and will not automatically create it."
-msgstr "سيقترح هذا إنشاء قيد جديد فقط، ولن يُنشئه تلقائياً."
+msgstr "سيقترح هذا إنشاء قيد جديد فقط، ولن يُنشئه تلقائيًا."
 
 #. source: frappe
 #, python-brace-format
@@ -116299,7 +116299,7 @@ msgstr "سيحوّل هذا الشريط الجانبي إلى مستندات و
 
 #. source: frappe
 msgid "This will terminate the job immediately and might be dangerous, are you sure?"
-msgstr "سيؤدي هذا إلى إنهاء المهمة فوراً وقد يكون خطيراً، هل أنت متأكد؟"
+msgstr "سيؤدي هذا إلى إنهاء المهمة فورًا وقد يكون خطيرًا، هل أنت متأكد؟"
 
 #. source: frappe
 msgid "This will terminate the job immediately and might be dangerous, are you sure? "
@@ -117678,7 +117678,7 @@ msgstr "عمليات إعادة توجيه كثيرة جدًا أثناء جلب
 
 #. source: frappe
 msgid "Too many requests. Please try again later."
-msgstr "طلبات كثيرة جداً. يرجى المحاولة مرة أخرى لاحقاً."
+msgstr "طلبات كثيرة جدًا. يرجى المحاولة مرة أخرى لاحقًا."
 
 #. source: frappe
 msgid ""
@@ -119292,7 +119292,7 @@ msgstr "سجل حذف المعاملات {0} قيد التشغيل بالفعل.
 msgid ""
 "Transaction Deletion Record {0} is currently deleting {1}. Cannot save documents "
 "until deletion completes."
-msgstr "سجل حذف المعاملات {0} يقوم حالياً بحذف {1}. لا يمكن حفظ المستندات حتى يكتمل الحذف."
+msgstr "سجل حذف المعاملات {0} يقوم حاليًا بحذف {1}. لا يمكن حفظ المستندات حتى يكتمل الحذف."
 
 #. source: erpnext
 msgid "Transaction Details"
@@ -119425,7 +119425,7 @@ msgid ""
 "customer's overdue amount exceeds the Overdue Limit."
 msgstr ""
 "تُمنع المعاملات عندما يتجاوز الرصيد المستحق حد الائتمان. وعند تفعيل 'تقييد الفوترة "
-"الزائدة للزبون'، تُمنع أيضاً الفواتير الجديدة عندما يتجاوز المبلغ المتأخر على الزبون "
+"الزائدة للزبون'، تُمنع أيضًا الفواتير الجديدة عندما يتجاوز المبلغ المتأخر على الزبون "
 "حد التأخر في السداد."
 
 #. source: hrms
@@ -119562,7 +119562,7 @@ msgstr "تحويل"
 
 #. source: frappe
 msgid "Transgender"
-msgstr "متحول جنسياً"
+msgstr "متحول جنسيًا"
 
 #. source: erpnext
 msgid "Transit"
@@ -120766,7 +120766,7 @@ msgid ""
 "<b>Should remain same</b> across multiple versions or updates of the software."
 msgstr ""
 "معرف فريد يتم تعيينه بواسطة مطور العميل، يُستخدم لتحديد برمجيات العميل ليتم تسجيلها "
-"ديناميكياً.\n"
+"ديناميكيًا.\n"
 "<br>\n"
 "<b>يجب أن يظل كما هو</b> عبر الإصدارات المتعددة أو تحديثات البرنامج."
 
@@ -122323,7 +122323,7 @@ msgstr "استخدام سعر صرف تاريخ المعاملة"
 
 #. source: frappe
 msgid "Use a few uncommon words together."
-msgstr "استخدم بعض الكلمات غير الشائعة معاً."
+msgstr "استخدم بعض الكلمات غير الشائعة معًا."
 
 #. source: frappe
 msgid "Use a few words, avoid common phrases."
@@ -123285,7 +123285,7 @@ msgstr "التحقق من المخزون عند الحفظ"
 
 #. source: erpnext
 msgid "Validate consumed quantity (as per BOM)"
-msgstr "التحقق من الكمية المستهلكة (وفقاً لقائمة المواد)"
+msgstr "التحقق من الكمية المستهلكة (وفقًا لقائمة المواد)"
 
 #. source: erpnext
 msgid "Validate selling price for Item against purchase or valuation rate"
@@ -123528,7 +123528,7 @@ msgstr "القيمة المراد تعيينها"
 
 #. source: frappe
 msgid "Value Too Long"
-msgstr "القيمة طويلة جداً"
+msgstr "القيمة طويلة جدًا"
 
 #. source: erpnext
 msgid "Value Type"
@@ -123648,7 +123648,7 @@ msgid ""
 "Value of \"None\" implies a public client. In such a case Client Secret is not given "
 "to the client and token exchange makes use of PKCE."
 msgstr ""
-"قيمة \"None\" تعني عميلاً عاماً. في هذه الحالة، لا يُعطى سر العميل (Client Secret) "
+"قيمة \"None\" تعني عميلًا عامًا. في هذه الحالة، لا يُعطى سر العميل (Client Secret) "
 "للعميل ويستخدم تبادل التوكن تقنية PKCE."
 
 #. source: erpnext
@@ -123709,8 +123709,8 @@ msgid ""
 "Value to set when this workflow state is applied. Use plain text (e.g. Approved) or "
 "an expression if “Evaluate as Expression” is enabled."
 msgstr ""
-"القيمة التي يتم تعيينها عند تطبيق حالة سير العمل هذه. استخدم نصاً عادياً (مثلاً: "
-"Approved) أو تعبيراً إذا تم تفعيل “التقييم كتعبير”."
+"القيمة التي يتم تعيينها عند تطبيق حالة سير العمل هذه. استخدم نصًا عاديًا (مثلًا: "
+"Approved) أو تعبيرًا إذا تم تفعيل “التقييم كتعبير”."
 
 #. source: frappe
 msgid "Value too big"
@@ -123846,7 +123846,7 @@ msgstr "أُضيف إنشاء المتغيرات إلى قائمة الانتظ�
 #. source: erpnext
 #, python-brace-format
 msgid "Variant {0} and its template {1} cannot both be added to the same Pricing Rule"
-msgstr "لا يمكن إضافة المتغير {0} وقالبه {1} معاً في قاعدة التسعير نفسها"
+msgstr "لا يمكن إضافة المتغير {0} وقالبه {1} معًا في قاعدة التسعير نفسها"
 
 #. source: frappe
 msgid "Variants"
@@ -124500,7 +124500,7 @@ msgstr "يتطلب نوع المستند الافتراضي {} تجاوز طري
 
 #. source: frappe
 msgid "Virtual tables must be virtual fields"
-msgstr "يجب أن تكون الجداول الافتراضية حقولاً افتراضية"
+msgstr "يجب أن تكون الجداول الافتراضية حقولًا افتراضية"
 
 #. source: frappe
 msgid "Visibility"
@@ -125109,7 +125109,7 @@ msgstr ""
 #. source: erpnext
 #, python-brace-format
 msgid "Warning: Sales Order {0} already exists against Customer's Purchase Order {1}"
-msgstr "تحذير: أمر البيع {0} موجود مسبقاً مقابل أمر شراء الزبون {1}"
+msgstr "تحذير: أمر البيع {0} موجود مسبقًا مقابل أمر شراء الزبون {1}"
 
 #. source: erpnext
 msgid "Warning: This action cannot be undone!"
@@ -125403,7 +125403,7 @@ msgstr "نحن هنا للمساعدة!"
 
 #. source: erpnext
 msgid "We've auto-detected the details of the statement file."
-msgstr "اكتشفنا تلقائياً تفاصيل ملف كشف الحساب."
+msgstr "اكتشفنا تلقائيًا تفاصيل ملف كشف الحساب."
 
 #. source: erpnext
 msgid ""
@@ -126203,7 +126203,7 @@ msgid ""
 "When checked, the system will use the posting datetime of the document for naming the"
 " document instead of the creation datetime of the document."
 msgstr ""
-"عند التحديد، سيستخدم النظام تاريخ ووقت ترحيل المستند لتسمية المستند بدلاً من تاريخ "
+"عند التحديد، سيستخدم النظام تاريخ ووقت ترحيل المستند لتسمية المستند بدلًا من تاريخ "
 "ووقت إنشاء المستند."
 
 #. source: erpnext
@@ -126358,8 +126358,8 @@ msgid ""
 "checkbox 'Set Basic Rate Manually' in the respective finished good row."
 msgstr ""
 "عندما يكون هناك عدة منتجات نهائية ({0}) في قيد مخزون إعادة تعبئة، يجب تعيين المعدل "
-"الأساسي لجميع المنتجات النهائية يدوياً. لتعيين المعدل يدوياً، فعّل مربع الاختيار "
-"'تعيين المعدل الأساسي يدوياً' في صف المنتج النهائي المعني."
+"الأساسي لجميع المنتجات النهائية يدويًا. لتعيين المعدل يدويًا، فعّل مربع الاختيار "
+"'تعيين المعدل الأساسي يدويًا' في صف المنتج النهائي المعني."
 
 #. source: erpnext
 #, python-brace-format
@@ -126399,8 +126399,8 @@ msgid ""
 "When you pay for something upfront (like annual insurance), the cost is held here and"
 " recognized gradually over time"
 msgstr ""
-"عندما تدفع مقابل شيء مقدماً (مثل التأمين السنوي)، تُحتفظ التكلفة هنا ويُعترف بها "
-"تدريجياً بمرور الوقت"
+"عندما تدفع مقابل شيء مقدمًا (مثل التأمين السنوي)، تُحتفظ التكلفة هنا ويُعترف بها "
+"تدريجيًا بمرور الوقت"
 
 #. source: erpnext
 msgid ""
@@ -126497,7 +126497,7 @@ msgid ""
 "transaction date rather than inheriting it from Purchase Order. Only applies for "
 "Purchase Invoice."
 msgstr ""
-"أثناء إنشاء فاتورة شراء من أمر شراء، استخدم سعر الصرف في تاريخ معاملة الفاتورة بدلاً "
+"أثناء إنشاء فاتورة شراء من أمر شراء، استخدم سعر الصرف في تاريخ معاملة الفاتورة بدلًا "
 "من وراثته من أمر الشراء. ينطبق فقط على فاتورة الشراء."
 
 #. source: erpnext
@@ -126812,7 +126812,7 @@ msgstr "يُطبَّق أيضًا على المتغيرات ما لم يُستب
 
 #. source: erpnext
 msgid "Will be auto-populated"
-msgstr "سيُعبَّأ تلقائياً"
+msgstr "سيُعبَّأ تلقائيًا"
 
 #. source: wiki
 msgid "Will be deleted"
@@ -127288,7 +127288,7 @@ msgid ""
 "states and link them to create transitions. Also you can update their properties from"
 " the sidebar."
 msgstr ""
-"يتيح لك منشئ سير العمل إنشاء مسارات العمل بصرياً. يمكنك سحب وإسقاط الحالات وربطها "
+"يتيح لك منشئ سير العمل إنشاء مسارات العمل بصريًا. يمكنك سحب وإسقاط الحالات وربطها "
 "لإنشاء انتقالات. كما يمكنك تحديث خصائصها من الشريط الجانبي."
 
 #. source: frappe
@@ -128338,7 +128338,7 @@ msgid ""
 "You can also add credit or debit values to pre-fill - these support both static "
 "values (like 200) or formulas (like transaction_amount * 0.25)."
 msgstr ""
-"يمكنك أيضاً إضافة قيم دائنة أو مدينة للتعبئة المسبقة - وهي تدعم القيم الثابتة (مثل "
+"يمكنك أيضًا إضافة قيم دائنة أو مدينة للتعبئة المسبقة - وهي تدعم القيم الثابتة (مثل "
 "200) أو الصيغ (مثل transaction_amount * 0.25)."
 
 #. source: frappe
@@ -128347,7 +128347,7 @@ msgstr "يمكنك أيضًا نسخ ولصق الرابط التالي في م�
 
 #. source: frappe
 msgid "You can also copy-paste this"
-msgstr "يمكنك أيضاً نسخ ولصق هذا"
+msgstr "يمكنك أيضًا نسخ ولصق هذا"
 
 #. source: frappe
 msgid "You can also copy-paste this "
@@ -128427,7 +128427,7 @@ msgstr "يمكنك حذفها في أي وقت."
 #. source: frappe
 #, python-brace-format
 msgid "You can disable this {0} instead of deleting it."
-msgstr "يمكنك تعطيل هذا {0} بدلاً من حذفه."
+msgstr "يمكنك تعطيل هذا {0} بدلًا من حذفه."
 
 #. source: erpnext
 msgid ""
@@ -128611,7 +128611,7 @@ msgstr "يمكنك استخدام حرف البدل %"
 #. source: erpnext
 #, python-brace-format
 msgid "You can use {0} to reconcile against {1} later."
-msgstr "يمكنك استخدام {0} لإجراء التسوية مقابل {1} لاحقاً."
+msgstr "يمكنك استخدام {0} لإجراء التسوية مقابل {1} لاحقًا."
 
 #. source: frappe
 msgid "You can't link this Contact to a User."
@@ -128747,7 +128747,7 @@ msgstr "لا يمكنك تعديل العقدة الجذرية."
 #. source: erpnext
 #, python-brace-format
 msgid "You cannot enable both the settings '{0}' and '{1}'."
-msgstr "لا يمكنك تفعيل كل من الإعدادين '{0}' و '{1}' معاً."
+msgstr "لا يمكنك تفعيل كل من الإعدادين '{0}' و '{1}' معًا."
 
 #. source: frappe
 msgid "You cannot give review points to yourself"
@@ -129447,7 +129447,7 @@ msgstr "يجب عليك إضافة رابط واحد على الأقل."
 
 #. source: frappe
 msgid "You must be logged in to use this form."
-msgstr "يجب أن تكون مسجلاً الدخول لاستخدام هذا النموذج."
+msgstr "يجب أن تكون مسجلًا الدخول لاستخدام هذا النموذج."
 
 #. source: hrms
 #, python-brace-format
@@ -129601,11 +129601,11 @@ msgstr "يجب إلغاء فاتورة المبيعات {0} لتتمكن من إ
 
 #. source: frappe
 msgid "You need to create these first:"
-msgstr "تحتاج إلى إنشاء هذه أولاً:"
+msgstr "تحتاج إلى إنشاء هذه أولًا:"
 
 #. source: frappe
 msgid "You need to create these first: "
-msgstr "تحتاج إلى إنشاء هذه أولاً: "
+msgstr "تحتاج إلى إنشاء هذه أولًا: "
 
 #. source: frappe
 msgid "You need to enable JavaScript for your app to work."
@@ -129621,7 +129621,7 @@ msgstr "تحتاج إلى تثبيت pycups لاستخدام هذه الميزة
 
 #. source: frappe
 msgid "You need to select indexes you want to add first."
-msgstr "تحتاج إلى تحديد الفهارس التي تريد إضافتها أولاً."
+msgstr "تحتاج إلى تحديد الفهارس التي تريد إضافتها أولًا."
 
 #. source: frappe
 #, python-brace-format
@@ -129686,7 +129686,7 @@ msgid ""
 "You seem to have written your name instead of your email. Please enter a valid email "
 "address so that we can get back."
 msgstr ""
-"يبدو أنك كتبت اسمك بدلاً من بريدك الإلكتروني. يرجى إدخال عنوان بريد إلكتروني صالح حتى"
+"يبدو أنك كتبت اسمك بدلًا من بريدك الإلكتروني. يرجى إدخال عنوان بريد إلكتروني صالح حتى"
 " نتمكن من الرد."
 
 #. source: frappe
@@ -129755,7 +129755,7 @@ msgstr "لقد قمت بعرض هذا"
 msgid ""
 "You were only present for Half Day on {}. Cannot apply for a full day compensatory "
 "leave"
-msgstr "لقد كنت حاضراً فقط لنصف يوم في {}. لا يمكن تقديم طلب إجازة تعويضية ليوم كامل"
+msgstr "لقد كنت حاضرًا فقط لنصف يوم في {}. لا يمكن تقديم طلب إجازة تعويضية ليوم كامل"
 
 #. source: frappe
 msgid "You will be redirected to:"
@@ -129832,7 +129832,7 @@ msgid ""
 "ready. Additionally, you will get notified when the file is available for download."
 msgstr ""
 "جارٍ إنشاء ملف CSV الخاص بك وسيظهر في قسم المرفقات بمجرد جاهزيته. بالإضافة إلى ذلك، "
-"ستتلقى إشعاراً عندما يكون الملف متاحاً للتنزيل."
+"ستتلقى إشعارًا عندما يكون الملف متاحًا للتنزيل."
 
 #. source: frappe
 msgid "Your Country"
@@ -130156,7 +130156,7 @@ msgid ""
 "Your report is being generated in the background. You will receive an email on {0} "
 "with a download link once it is ready."
 msgstr ""
-"جارٍ إنشاء تقريرك في الخلفية. ستتلقى بريداً إلكترونياً على {0} يحتوي على رابط تنزيل "
+"جارٍ إنشاء تقريرك في الخلفية. ستتلقى بريدًا إلكترونيًا على {0} يحتوي على رابط تنزيل "
 "بمجرد جاهزيته."
 
 #. source: hrms
@@ -130489,7 +130489,7 @@ msgstr "موازنة"
 
 #. source: wiki
 msgid "base_version must be an integer"
-msgstr "يجب أن يكون base_version عدداً صحيحاً"
+msgstr "يجب أن يكون base_version عددًا صحيحًا"
 
 #. source: hrms
 msgid "based on"
@@ -130773,7 +130773,7 @@ msgstr "تم تطبيق الخصم"
 
 #. source: wiki
 msgid "doc_key must be 12 to 32 letters and digits"
-msgstr "يجب أن يتكون doc_key من 12 إلى 32 حرفاً ورقماً"
+msgstr "يجب أن يتكون doc_key من 12 إلى 32 حرفًا ورقمًا"
 
 #. source: erpnext
 msgid "doc_type"
@@ -131405,7 +131405,7 @@ msgstr "فقط."
 #. source: wiki
 #, python-brace-format
 msgid "op_id must be a string of at most {0} characters"
-msgstr "يجب أن يكون op_id نصاً من {0} حرفاً على الأكثر"
+msgstr "يجب أن يكون op_id نصًا من {0} حرفًا على الأكثر"
 
 #. source: wiki
 #, python-brace-format
@@ -131905,7 +131905,7 @@ msgstr "نص في نوع المستند"
 
 #. source: wiki
 msgid "that will also be deleted."
-msgstr "سيتم حذفها أيضاً."
+msgstr "سيتم حذفها أيضًا."
 
 #. source: frappe
 msgid "the app"
@@ -132716,7 +132716,7 @@ msgstr "{0} غائب"
 #. source: erpnext
 #, python-brace-format
 msgid "{0} account is not of company {1}"
-msgstr "الحساب {0} ليس تابعاً للشركة {1}"
+msgstr "الحساب {0} ليس تابعًا للشركة {1}"
 
 #. source: erpnext
 #, python-brace-format
@@ -133210,7 +133210,7 @@ msgstr "لا يمكن استخدام {0} كمركز تكلفة رئيسي لأن
 #. source: erpnext
 #, python-brace-format
 msgid "{0} cannot be used as an accounting dimension as it is not a standalone document type."
-msgstr "{0} لا يمكن استخدامه كبُعد محاسبي لأنه ليس نوع مستند مستقلاً."
+msgstr "{0} لا يمكن استخدامه كبُعد محاسبي لأنه ليس نوع مستند مستقلًا."
 
 #. source: erpnext
 #, python-brace-format
@@ -134086,7 +134086,7 @@ msgstr "{0} نوع مستند افتراضي ويجب أن ينفذ دالة del
 #. source: frappe
 #, python-brace-format
 msgid "{0} is a built-in Notification Type and cannot be deleted. Disable it instead."
-msgstr "{0} نوع إشعار مدمج ولا يمكن حذفه. عطّله بدلاً من ذلك."
+msgstr "{0} نوع إشعار مدمج ولا يمكن حذفه. عطّله بدلًا من ذلك."
 
 #. source: erpnext
 #, python-brace-format
@@ -134096,7 +134096,7 @@ msgstr "{0} شركة تابعة."
 #. source: erpnext
 #, python-brace-format
 msgid "{0} is a child table and will be deleted automatically with its parent"
-msgstr "{0} هو جدول فرعي وسيتم حذفه تلقائياً مع الجدول الأصلي الخاص به"
+msgstr "{0} هو جدول فرعي وسيتم حذفه تلقائيًا مع الجدول الأصلي الخاص به"
 
 #. source: frappe
 #, python-brace-format
@@ -134187,7 +134187,7 @@ msgstr "{0} بعد {1}"
 #. source: erpnext
 #, python-brace-format
 msgid "{0} is already a Reverse Journal Entry of {1}. Cancel it instead of reversing it."
-msgstr "{0} هو بالفعل قيد يومية عكسي لـ {1}. ألغِه بدلاً من عكسه."
+msgstr "{0} هو بالفعل قيد يومية عكسي لـ {1}. ألغِه بدلًا من عكسه."
 
 #. source: hrms
 #, python-brace-format
@@ -134528,7 +134528,7 @@ msgstr "{0} ليس نوع مستند تخصيص."
 #. source: frappe
 #, python-brace-format
 msgid "{0} is not a descendant of {1}"
-msgstr "{0} ليس سليلاً لـ {1}"
+msgstr "{0} ليس سليلًا لـ {1}"
 
 #. source: erpnext
 #, python-brace-format
@@ -134538,7 +134538,7 @@ msgstr "{0} ليس حقلًا في بطاقة العمل"
 #. source: frappe
 #, python-brace-format
 msgid "{0} is not a field of doctype {1}"
-msgstr "{0} ليس حقلاً من نوع المستند {1}"
+msgstr "{0} ليس حقلًا من نوع المستند {1}"
 
 #. source: erpnext
 #, python-brace-format
@@ -134553,7 +134553,7 @@ msgstr "{0} ليس رقمًا تسلسليًا / دفعة لمنتج نهائي 
 #. source: wiki
 #, python-brace-format
 msgid "{0} is not a folder."
-msgstr "{0} ليس مجلداً."
+msgstr "{0} ليس مجلدًا."
 
 #. source: erpnext
 #, python-brace-format
@@ -134643,7 +134643,7 @@ msgstr "{0} ليس ملفًا نصيًا."
 #. source: erpnext
 #, python-brace-format
 msgid "{0} is not a valid Accounting Dimension."
-msgstr "{0} ليس بُعداً محاسبياً صالحاً."
+msgstr "{0} ليس بُعدًا محاسبيًا صالحًا."
 
 #. source: frappe
 #, python-brace-format
@@ -134718,7 +134718,7 @@ msgstr "{0} ليس حقلًا صالحًا لـ {1}"
 #. source: frappe
 #, python-brace-format
 msgid "{0} is not a valid field of {1}"
-msgstr "{0} ليس حقلاً صالحاً في {1}"
+msgstr "{0} ليس حقلًا صالحًا في {1}"
 
 #. source: frappe
 #, python-brace-format
@@ -134753,7 +134753,7 @@ msgstr "{0} ليس {1} صالحًا"
 #. source: erpnext
 #, python-brace-format
 msgid "{0} is not a valid {1} fieldname."
-msgstr "{0} ليس اسم حقل {1} صالحاً."
+msgstr "{0} ليس اسم حقل {1} صالحًا."
 
 #. source: erpnext
 #, python-brace-format
@@ -134788,12 +134788,12 @@ msgstr "{0} ليس حساب إيرادات. يرجى اختيار حساب إي�
 #. source: frappe
 #, python-brace-format
 msgid "{0} is not an allowed role for {1}"
-msgstr "{0} ليس دوراً مسموحاً به لـ {1}"
+msgstr "{0} ليس دورًا مسموحًا به لـ {1}"
 
 #. source: frappe
 #, python-brace-format
 msgid "{0} is not an ancestor of {1}"
-msgstr "{0} ليس أصلاً لـ {1}"
+msgstr "{0} ليس أصلًا لـ {1}"
 
 #. source: frappe
 #, python-brace-format
@@ -134803,7 +134803,7 @@ msgstr "{0} ليس تطبيقًا في هذا الموقع."
 #. source: frappe
 #, python-brace-format
 msgid "{0} is not an enabled Print Format for a Report"
-msgstr "{0} ليس تنسيق طباعة مفعّلاً لتقرير"
+msgstr "{0} ليس تنسيق طباعة مفعّلًا لتقرير"
 
 #. source: frappe
 #, python-brace-format
@@ -135121,7 +135121,7 @@ msgstr ""
 #. source: erpnext
 #, python-brace-format
 msgid "{0} is the site's Demo Company and cannot be deleted directly. Use {1} instead."
-msgstr "{0} هي الشركة التجريبية للموقع ولا يمكن حذفها مباشرة. استخدم {1} بدلاً من ذلك."
+msgstr "{0} هي الشركة التجريبية للموقع ولا يمكن حذفها مباشرة. استخدم {1} بدلًا من ذلك."
 
 #. source: erpnext
 #, python-brace-format
@@ -135181,7 +135181,7 @@ msgstr "تم إنشاء {0} من الأصناف"
 #. source: erpnext
 #, python-brace-format
 msgid "{0} items disassembled"
-msgstr "تم تفكيك {0} صنفاً"
+msgstr "تم تفكيك {0} صنفًا"
 
 #. source: erpnext
 #, python-brace-format
@@ -135201,7 +135201,7 @@ msgstr "{0} أصناف منتجة"
 #. source: erpnext
 #, python-brace-format
 msgid "{0} items returned"
-msgstr "تم إرجاع {0} صنفاً"
+msgstr "تم إرجاع {0} صنفًا"
 
 #. source: frappe
 #, python-brace-format
@@ -135211,7 +135211,7 @@ msgstr "{0} عنصر محدد"
 #. source: erpnext
 #, python-brace-format
 msgid "{0} items to return"
-msgstr "{0} صنفاً للإرجاع"
+msgstr "{0} صنفًا للإرجاع"
 
 #. source: erpnext
 #, python-brace-format
@@ -136701,7 +136701,7 @@ msgstr "العرض {0} غير مدعوم حاليًا في التقرير الم
 #. source: erpnext
 #, python-brace-format
 msgid "{0} view is currently unsupported in Custom Financial Report."
-msgstr "عرض {0} غير مدعوم حالياً في التقرير المالي المخصص."
+msgstr "عرض {0} غير مدعوم حاليًا في التقرير المالي المخصص."
 
 #. source: frappe
 #, python-brace-format
@@ -136711,7 +136711,7 @@ msgstr "عرض {0} هذا"
 #. source: wiki
 #, python-brace-format
 msgid "{0} views in last 30 days"
-msgstr "{0} مشاهدة في آخر 30 يوماً"
+msgstr "{0} مشاهدة في آخر 30 يومًا"
 
 #. source: frappe
 #, python-brace-format
@@ -136783,7 +136783,7 @@ msgstr "سيُزال {0} في الإصدار 17. انتقل إلى Chrome."
 #. source: erpnext
 #, python-brace-format
 msgid "{0} will be set as the {1} in subsequently scanned items"
-msgstr "سيتم تعيين {0} كـ {1} في الأصناف الممسوحة ضوئياً لاحقاً"
+msgstr "سيتم تعيين {0} كـ {1} في الأصناف الممسوحة ضوئيًا لاحقًا"
 
 #. source: hrms
 #, python-brace-format
@@ -137363,7 +137363,7 @@ msgstr "{0} {1}: إما مبلغ دائن أو مدين مطلوب لـ {2}"
 #. source: frappe
 #, python-brace-format
 msgid "{0} {1}: Submitted Record cannot be deleted. You must {2} Cancel {3} it first."
-msgstr "{0} {1}: لا يمكن حذف السجل المرحّل. يجب عليك {2} إلغاء {3} أولاً."
+msgstr "{0} {1}: لا يمكن حذف السجل المرحّل. يجب عليك {2} إلغاء {3} أولًا."
 
 #. source: erpnext
 #, python-brace-format
@@ -137603,7 +137603,7 @@ msgstr "{0}: لا يمكن تعيين استيراد كما {1} غير قابل 
 #. source: erpnext
 #, python-brace-format
 msgid "{0}: Child table (auto-deleted with parent)"
-msgstr "{0}: جدول فرعي (يُحذف تلقائياً مع الأصل)"
+msgstr "{0}: جدول فرعي (يُحذف تلقائيًا مع الأصل)"
 
 #. source: erpnext
 #, python-brace-format

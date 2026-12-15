@@ -7,7 +7,8 @@ Checks
    frappe._() output goes straight into str.format()).
 3. No HTML-entity artifacts (&#39; etc.) in msgstr that aren't in msgid, and the
    msgstr keeps the msgid's HTML tags and class/style/href/target/src values.
-4. CSV bundles have no header row and no empty msgid/msgstr.
+4. Tanween fath sits on the letter before the alef (يومًا, not يوماً).
+5. CSV bundles have no header row and no empty msgid/msgstr.
 
 Read-only: it runs msgfmt and reads the catalogs, and never writes to them.
 """
@@ -22,6 +23,8 @@ from babel.messages.pofile import read_po
 
 BRACE = re.compile(r"\{[^{}]*\}")
 ENT = re.compile(r"&(#39|quot|amp|lt|gt|#x27);")
+# Alef followed by fathatan: the tanween belongs on the letter before the alef.
+ALEF_TANWEEN = "\u0627\u064b"
 ROOT = Path(__file__).resolve().parent.parent / "arabic_translations" / "locale"
 
 # Entries whose msgstr legitimately differs in braces (code samples etc.)
@@ -88,6 +91,8 @@ def check_po(path: Path):
 				fail(f"{path}: extra placeholder(s) {extra} in msgstr for: {sid[:80]!r}")
 			if ENT.search(st) and not ENT.search(sid):
 				fail(f"{path}: HTML entity artifact in msgstr for: {sid[:80]!r}")
+			if ALEF_TANWEEN in st:
+				fail(f"{path}: tanween on the alef (write \u064b\u0627, e.g. يومًا) in msgstr for: {sid[:80]!r}")
 			if TAG.search(sid):
 				problem = markup_problem(sid, st)
 				if problem:
