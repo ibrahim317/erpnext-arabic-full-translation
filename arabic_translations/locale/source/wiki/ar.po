@@ -60,7 +60,7 @@ msgstr "شيفرة HTML في <head>"
 
 #: wiki/wiki/doctype/wiki_settings/wiki_settings.json
 msgid "<p class=\"text-muted\">Configure a <a href=\"https://docs.github.com/en/apps/creating-github-apps\" target=\"_blank\">GitHub App</a> to let Wiki Spaces sync from GitHub repositories (including private ones). Installation access tokens are minted on demand from the App private key &mdash; no per-space secrets are stored.</p>"
-msgstr "<p class=\"text-muted\">اضبط <a href=\"https://docs.github.com/en/apps/creating-github-apps\" target=\"_blank\">تطبيق GitHub</a> لتتمكن مساحات الويكي من المزامنة مع مستودعات GitHub (بما فيها الخاصة). تُنشأ رموز الوصول عند الطلب من المفتاح الخاص للتطبيق &mdash; ولا تُخزَّن أي أسرار لكل مساحة.</p>"
+msgstr "<p class=\"text-muted\">اضبط <a href=\"https://docs.github.com/en/apps/creating-github-apps\" target=\"_blank\">تطبيق GitHub</a> لتتمكن مساحات المعرفة من المزامنة مع مستودعات GitHub (بما فيها الخاصة). تُنشأ رموز الوصول عند الطلب من المفتاح الخاص للتطبيق &mdash; ولا تُخزَّن أي أسرار لكل مساحة.</p>"
 
 #: wiki/wiki/workspace/wiki/wiki.json
 msgid "<span class=\"h4\"><b>Reports</b></span>"
@@ -68,7 +68,7 @@ msgstr "<span class=\"h4\"><b>التقارير</b></span>"
 
 #: wiki/wiki/workspace/wiki/wiki.json
 msgid "<span class=\"h4\">Wiki</span>"
-msgstr "<span class=\"h4\">الويكي</span>"
+msgstr "<span class=\"h4\">قاعدة المعرفة</span>"
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.json
 msgid "A lucide class name from the curated picker list, e.g. lucide-book-open-text."
@@ -300,7 +300,7 @@ msgstr "اسأل Claude عن هذه الصفحة"
 
 #: frontend/src/components/Analytics/TrackingNotice.vue
 msgid "Ask a Wiki Manager to turn on page view tracking."
-msgstr "اطلب من مدير الويكي تشغيل تتبّع مشاهدات الصفحات."
+msgstr "اطلب من مدير قاعدة المعرفة تشغيل تتبّع مشاهدات الصفحات."
 
 #: wiki/wiki/doctype/wiki_settings/wiki_settings.json
 msgid "Ask for contact details"
@@ -576,7 +576,7 @@ msgstr "استنساخ المساحة"
 #: frontend/src/components/SpaceSettings/GeneralPanel.vue
 #: wiki/wiki/doctype/wiki_space/wiki_space.js
 msgid "Clone Wiki Space"
-msgstr "استنساخ مساحة الويكي"
+msgstr "استنساخ مساحة المعرفة"
 
 #: frontend/src/components/SpaceSettings/GeneralPanel.vue
 msgid "Cloning started in background"
@@ -636,7 +636,7 @@ msgstr "تم حفظ الإعدادات"
 
 #: frontend/src/components/WikiSettings/GitHubAppPanel.vue
 msgid "Configure a GitHub App so Wiki Spaces can sync from GitHub repositories, including private ones. Access tokens are minted on demand from the App private key — no per-space secrets are stored."
-msgstr "اضبط تطبيق GitHub لتتمكن مساحات الويكي من المزامنة مع مستودعات GitHub، بما فيها الخاصة. تُنشأ رموز الوصول عند الطلب من المفتاح الخاص للتطبيق — ولا تُخزَّن أي أسرار لكل مساحة."
+msgstr "اضبط تطبيق GitHub لتتمكن مساحات المعرفة من المزامنة مع مستودعات GitHub، بما فيها الخاصة. تُنشأ رموز الوصول عند الطلب من المفتاح الخاص للتطبيق — ولا تُخزَّن أي أسرار لكل مساحة."
 
 #: frontend/src/components/WikiSettings/GitHubAppPanel.vue
 msgid "Configured"
@@ -801,7 +801,7 @@ msgstr "إنشاء صفحة جديدة"
 
 #: frontend/src/components/NewSpaceDialog.vue
 msgid "Create Wiki Space"
-msgstr "إنشاء مساحة ويكي"
+msgstr "إنشاء مساحة معرفة"
 
 #: frontend/src/components/SpaceSettings/GeneralPanel.vue
 msgid "Create a new space with the same structure"
@@ -817,11 +817,11 @@ msgstr "أنشئ صفحتك الأولى لتبدأ"
 
 #: frontend/src/pages/AllSpaces.vue
 msgid "Create your first wiki space from the sidebar to get started"
-msgstr "أنشئ أول مساحة ويكي من الشريط الجانبي لتبدأ"
+msgstr "أنشئ أول مساحة معرفة من الشريط الجانبي لتبدأ"
 
 #: frontend/src/pages/AllSpaces.vue
 msgid "Create your first wiki space to get started"
-msgstr "أنشئ أول مساحة ويكي لتبدأ"
+msgstr "أنشئ أول مساحة معرفة لتبدأ"
 
 #: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
 msgid "Created"
@@ -869,7 +869,7 @@ msgstr "رفض هذه المراجعة"
 
 #: wiki/wiki/doctype/wiki_settings/wiki_settings.json
 msgid "Default Wiki Space"
-msgstr "مساحة الويكي الافتراضية"
+msgstr "مساحة المعرفة الافتراضية"
 
 #: frontend/src/components/SpaceSettings/GeneralPanel.vue
 #: frontend/src/components/WikiDocumentList.vue
@@ -1372,7 +1372,7 @@ msgstr "وُجد {0}. أبقِ ملف إعداد شريط جانبي واحدً�
 
 #: frontend/src/components/LibrarySidebar.vue wiki/templates/wiki/layout.html
 msgid "Frappe Wiki"
-msgstr "Frappe Wiki"
+msgstr "قاعدة المعرفة"
 
 #: wiki/api/analytics.py
 msgid "From Date must be on or before To Date"
@@ -1446,7 +1446,7 @@ msgstr "تثبيت تطبيق GitHub الذي يمنح الوصول إلى ال�
 
 #: wiki/api/github.py
 msgid "GitHub App is not configured in Wiki Settings."
-msgstr "تطبيق GitHub غير مضبوط في إعدادات الويكي."
+msgstr "تطبيق GitHub غير مضبوط في إعدادات قاعدة المعرفة."
 
 #: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json
 #: wiki/wiki/doctype/wiki_space/wiki_space.json
@@ -1576,7 +1576,7 @@ msgstr "تضمين الروابط الداخلية؟"
 
 #: frontend/src/components/WikiSettings/CodePanel.vue
 msgid "Injected into the <head> of all public wiki pages"
-msgstr "تُضاف إلى <head> في كل صفحات الويكي العامة"
+msgstr "تُضاف إلى <head> في كل صفحات قاعدة المعرفة العامة"
 
 #: frontend/src/composables/useDiffView.js
 msgid "Inline"
@@ -1661,7 +1661,7 @@ msgstr "تبقى في مسودتك، مع علامة الحذف، حتى يُد�
 
 #: wiki/wiki/doctype/wiki_settings/wiki_settings.json
 msgid "It will show a feedback widget on every Wiki Page when enabled. It will collect the rating, email and related info about the Wiki Page."
-msgstr "عند التفعيل تظهر أداة ملاحظات في كل صفحة ويكي. تجمع التقييم والبريد الإلكتروني ومعلومات عن الصفحة."
+msgstr "عند التفعيل تظهر أداة ملاحظات في كل صفحة من قاعدة المعرفة. تجمع التقييم والبريد الإلكتروني ومعلومات عن الصفحة."
 
 #: wiki/wiki/doctype/wiki_settings/wiki_settings.json
 msgid "Javascript"
@@ -1763,7 +1763,7 @@ msgstr "يسار"
 
 #: frontend/src/components/SpaceSettings/AccessPanel.vue
 msgid "Let readers download wiki pages as PDF"
-msgstr "السماح للقرّاء بتنزيل صفحات الويكي بصيغة PDF"
+msgstr "السماح للقرّاء بتنزيل صفحات قاعدة المعرفة بصيغة PDF"
 
 #: frontend/src/components/SpaceSettings/AccessPanel.vue
 msgid "Let readers propose edits via change requests. Users with write access can always edit."
@@ -1842,7 +1842,7 @@ msgstr "أجرِ التعديلات المطلوبة، ثم أرسل للمرا�
 
 #: frontend/src/components/SpaceSettings/GeneralPanel.vue
 msgid "Make this wiki space publicly accessible"
-msgstr "جعل مساحة الويكي هذه متاحة للعموم"
+msgstr "جعل مساحة المعرفة هذه متاحة للعموم"
 
 #: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
 msgid "Manual"
@@ -1931,7 +1931,7 @@ msgstr "البيانات الوصفية"
 
 #: wiki/wiki/doctype/migrate_to_wiki/migrate_to_wiki.json
 msgid "Migrate To Wiki"
-msgstr "الترحيل إلى الويكي"
+msgstr "الترحيل إلى قاعدة المعرفة"
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.js
 msgid "Migrate to Version 3"
@@ -1965,7 +1965,7 @@ msgstr "طلبات التغيير الخاصة بي"
 
 #: frontend/src/components/NewSpaceDialog.vue
 msgid "My Wiki Space"
-msgstr "مساحة الويكي الخاصة بي"
+msgstr "مساحة المعرفة الخاصة بي"
 
 #: frontend/src/components/WikiDocumentList.vue
 msgid "Name"
@@ -2107,7 +2107,7 @@ msgstr "لا توجد مساحة"
 
 #: frontend/src/components/LibrarySidebar.vue frontend/src/pages/AllSpaces.vue
 msgid "No Wiki Spaces"
-msgstr "لا توجد مساحات ويكي"
+msgstr "لا توجد مساحات معرفة"
 
 #: frontend/src/components/PageSettingsPanel.vue
 #: frontend/src/components/WikiDocumentPanel.vue
@@ -2216,7 +2216,7 @@ msgstr "لا توجد مشاهدات في هذه الفترة"
 
 #: frontend/src/pages/AllSpaces.vue
 msgid "No wiki spaces available"
-msgstr "لا توجد مساحات ويكي متاحة"
+msgstr "لا توجد مساحات معرفة متاحة"
 
 #: frontend/src/components/SpaceSettings/SpaceSettings.vue
 msgid "Not connected to a repository"
@@ -2236,7 +2236,7 @@ msgstr "غير مسموح بضبط تطبيق GitHub."
 
 #: wiki/api/github.py
 msgid "Not permitted to read Wiki Settings."
-msgstr "غير مسموح بقراءة إعدادات الويكي."
+msgstr "غير مسموح بقراءة إعدادات قاعدة المعرفة."
 
 #: wiki/api/analytics.py
 msgid "Not permitted to read the page view tracking setting"
@@ -2248,7 +2248,7 @@ msgstr "غير مسموح بعرض إحصاءات هذه المساحة"
 
 #: wiki/api/analytics.py
 msgid "Not permitted to view wiki analytics"
-msgstr "غير مسموح بعرض إحصاءات الويكي"
+msgstr "غير مسموح بعرض إحصاءات قاعدة المعرفة"
 
 #: frontend/src/components/WikiSettings/GitHubAppPanel.vue
 msgid "Not set"
@@ -2474,7 +2474,7 @@ msgstr "النسخة الأصل"
 
 #: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
 msgid "Parent Wiki Document"
-msgstr "مستند الويكي الأصل"
+msgstr "مستند المعرفة الأصل"
 
 #: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
 #, python-brace-format
@@ -2941,7 +2941,7 @@ msgstr "مسار"
 #: wiki/wiki/doctype/wiki_space/wiki_space.py
 #, python-brace-format
 msgid "Route '{0}' is already used by another Wiki Space"
-msgstr "المسار '{0}' مستخدم في مساحة ويكي أخرى"
+msgstr "المسار '{0}' مستخدم في مساحة معرفة أخرى"
 
 #: frontend/src/components/SpaceSettings/GeneralPanel.vue
 msgid "Route Prefix"
@@ -3076,15 +3076,15 @@ msgstr "يجب أن تكون قائمة مفصولة بفواصل"
 
 #: frontend/src/components/WikiSettings/FeedbackPanel.vue
 msgid "Show a feedback widget on every wiki page to collect ratings and comments"
-msgstr "إظهار أداة ملاحظات في كل صفحة ويكي لجمع التقييمات والتعليقات"
+msgstr "إظهار أداة ملاحظات في كل صفحة من قاعدة المعرفة لجمع التقييمات والتعليقات"
 
 #: frontend/src/components/SpaceSettings/AccessPanel.vue
 msgid "Show a feedback widget on wiki pages to collect user reactions"
-msgstr "إظهار أداة ملاحظات في صفحات الويكي لجمع تفاعل المستخدمين"
+msgstr "إظهار أداة ملاحظات في صفحات قاعدة المعرفة لجمع تفاعل المستخدمين"
 
 #: frontend/src/components/WikiSettings/GeneralPanel.vue
 msgid "Show an auto-generated table of contents on wiki pages"
-msgstr "إظهار جدول محتويات يُنشأ تلقائيًا في صفحات الويكي"
+msgstr "إظهار جدول محتويات يُنشأ تلقائيًا في صفحات قاعدة المعرفة"
 
 #: frontend/src/components/VersionDiff.vue
 #: frontend/src/pages/ContributionReview.vue
@@ -3280,7 +3280,7 @@ msgstr "نجاح"
 #: wiki/templates/wiki/includes/header.html
 #: wiki/templates/wiki/includes/mobile_header.html
 msgid "Switch wiki space"
-msgstr "تبديل مساحة الويكي"
+msgstr "تبديل مساحة المعرفة"
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.json
 msgid "Switcher Order"
@@ -3370,7 +3370,7 @@ msgstr "تطبيق GitHub غير مثبّت على أي حساب بعد. ثبّ�
 
 #: frontend/src/components/NewSpaceDialog.vue
 msgid "The URL path for this wiki space (e.g., /my-wiki-space)"
-msgstr "مسار الرابط لمساحة الويكي هذه (مثل ‎/my-wiki-space)"
+msgstr "مسار الرابط لمساحة المعرفة هذه (مثل ‎/my-wiki-space)"
 
 #: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
 msgid "The commit a git sync applied"
@@ -3429,11 +3429,11 @@ msgstr "تعذّرت قراءة ملف PDF هذا. قد يكون الملف تا
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.py
 msgid "This Wiki Space has no root group. Migrate to Version 3 first."
-msgstr "مساحة الويكي هذه ليس لها مجموعة جذر. رحّلها إلى الإصدار 3 أولًا."
+msgstr "مساحة المعرفة هذه ليس لها مجموعة جذر. رحّلها إلى الإصدار 3 أولًا."
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.py
 msgid "This Wiki Space is not git-synced."
-msgstr "مساحة الويكي هذه غير متزامنة مع Git."
+msgstr "مساحة المعرفة هذه غير متزامنة مع Git."
 
 #: frontend/src/components/SpaceSettings/GeneralPanel.vue
 msgid "This cannot be undone. Deleting the space also removes:"
@@ -3515,19 +3515,19 @@ msgstr "هذا الأسبوع"
 
 #: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
 msgid "This wiki space is not accepting contributions."
-msgstr "مساحة الويكي هذه لا تقبل المساهمات."
+msgstr "مساحة المعرفة هذه لا تقبل المساهمات."
 
 #: wiki/permissions.py
 msgid "This wiki space is synced from GitHub and is read-only."
-msgstr "مساحة الويكي هذه متزامنة مع GitHub وللقراءة فقط."
+msgstr "مساحة المعرفة هذه متزامنة مع GitHub وللقراءة فقط."
 
 #: frontend/src/pages/ContributionReview.vue
 msgid "This will approve the change request and immediately merge it into the live wiki. This cannot be undone. Are you sure?"
-msgstr "سيوافق هذا على طلب التغيير ويدمجه فورًا في الويكي المنشور. لا يمكن التراجع عن ذلك. هل أنت متأكد؟"
+msgstr "سيوافق هذا على طلب التغيير ويدمجه فورًا في قاعدة المعرفة المنشورة. لا يمكن التراجع عن ذلك. هل أنت متأكد؟"
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.js
 msgid "This will sync the sidebar into tree-based Wiki Documents. Continue?"
-msgstr "سيحوّل هذا الشريط الجانبي إلى مستندات ويكي على شكل شجرة. هل تريد المتابعة؟"
+msgstr "سيحوّل هذا الشريط الجانبي إلى مستندات معرفة على شكل شجرة. هل تريد المتابعة؟"
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.json
 msgid "Tint behind the space icon: one of gray, blue, green, amber, red, violet."
@@ -3678,7 +3678,7 @@ msgstr "تحديث المسارات"
 #: frontend/src/components/SpaceSettings/GeneralPanel.vue
 #: wiki/wiki/doctype/wiki_space/wiki_space.js
 msgid "Update Wiki Space Routes"
-msgstr "تحديث مسارات مساحة الويكي"
+msgstr "تحديث مسارات مساحة المعرفة"
 
 #: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
 msgid "Updated"
@@ -3827,7 +3827,7 @@ msgstr "ماذا غيّرت؟"
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.json
 msgid "When enabled, this space is synced one-way from a GitHub repository and is read-only in the wiki. Immutable after creation."
-msgstr "عند التفعيل تتزامن هذه المساحة باتجاه واحد من مستودع على GitHub، وتكون للقراءة فقط في الويكي. لا يمكن تغيير ذلك بعد الإنشاء."
+msgstr "عند التفعيل تتزامن هذه المساحة باتجاه واحد من مستودع على GitHub، وتكون للقراءة فقط في قاعدة المعرفة. لا يمكن تغيير ذلك بعد الإنشاء."
 
 #: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json
 msgid "When the access token expires (blank = non-expiring)."
@@ -3838,11 +3838,11 @@ msgstr "متى تنتهي صلاحية رمز الوصول (فارغ = لا تن
 #: wiki/templates/wiki/includes/mobile_header.html
 #: wiki/wiki/workspace/wiki/wiki.json
 msgid "Wiki"
-msgstr "الويكي"
+msgstr "قاعدة المعرفة"
 
 #: wiki/wiki/doctype/wiki_app_switcher_list_table/wiki_app_switcher_list_table.json
 msgid "Wiki App Switcher List Table"
-msgstr "جدول قائمة مبدّل تطبيقات الويكي"
+msgstr "جدول قائمة مبدّل التطبيقات في قاعدة المعرفة"
 
 #: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
 #: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json
@@ -3854,50 +3854,50 @@ msgstr "جدول قائمة مبدّل تطبيقات الويكي"
 #: wiki/wiki/doctype/wiki_settings/wiki_settings.json
 #: wiki/wiki/doctype/wiki_space/wiki_space.json
 msgid "Wiki Approver"
-msgstr "المخول بالموافقة في الويكي"
+msgstr "المخول بالموافقة في قاعدة المعرفة"
 
 #: wiki/wiki/report/wiki_broken_links/wiki_broken_links.json
 msgid "Wiki Broken Links"
-msgstr "روابط الويكي المعطّلة"
+msgstr "روابط قاعدة المعرفة المعطّلة"
 
 #: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
 msgid "Wiki Change Request"
-msgstr "طلب تغيير في الويكي"
+msgstr "طلب تغيير في قاعدة المعرفة"
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.json
 msgid "Wiki Config"
-msgstr "إعداد الويكي"
+msgstr "إعداد قاعدة المعرفة"
 
 #: wiki/frappe_wiki/doctype/wiki_content_blob/wiki_content_blob.json
 msgid "Wiki Content Blob"
-msgstr "كتلة محتوى الويكي"
+msgstr "كتلة محتوى قاعدة المعرفة"
 
 #: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
 #: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json
 #: wiki/wiki/report/wiki_broken_links/wiki_broken_links.py
 msgid "Wiki Document"
-msgstr "مستند ويكي"
+msgstr "مستند معرفة"
 
 #: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json
 #: wiki/wiki/workspace/wiki/wiki.json
 msgid "Wiki Feedback"
-msgstr "ملاحظات الويكي"
+msgstr "ملاحظات قاعدة المعرفة"
 
 #: wiki/wiki/doctype/wiki_git_sync_log/wiki_git_sync_log.json
 msgid "Wiki Git Sync Log"
-msgstr "سجل مزامنة Git للويكي"
+msgstr "سجل مزامنة Git لقاعدة المعرفة"
 
 #: wiki/wiki/doctype/wiki_github_connection/wiki_github_connection.json
 msgid "Wiki GitHub Connection"
-msgstr "ربط الويكي بـ GitHub"
+msgstr "ربط قاعدة المعرفة بـ GitHub"
 
 #: wiki/wiki/doctype/wiki_github_webhook_log/wiki_github_webhook_log.json
 msgid "Wiki GitHub Webhook Log"
-msgstr "سجل Webhook من GitHub للويكي"
+msgstr "سجل Webhook من GitHub لقاعدة المعرفة"
 
 #: wiki/wiki/doctype/wiki_group_item/wiki_group_item.json
 msgid "Wiki Group Item"
-msgstr "عنصر مجموعة الويكي"
+msgstr "عنصر مجموعة في قاعدة المعرفة"
 
 #: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
 #: wiki/frappe_wiki/doctype/wiki_content_blob/wiki_content_blob.json
@@ -3908,11 +3908,11 @@ msgstr "عنصر مجموعة الويكي"
 #: wiki/wiki/doctype/wiki_settings/wiki_settings.json
 #: wiki/wiki/doctype/wiki_space/wiki_space.json
 msgid "Wiki Manager"
-msgstr "مدير الويكي"
+msgstr "مدير قاعدة المعرفة"
 
 #: wiki/frappe_wiki/doctype/wiki_merge_conflict/wiki_merge_conflict.json
 msgid "Wiki Merge Conflict"
-msgstr "تعارض دمج في الويكي"
+msgstr "تعارض دمج في قاعدة المعرفة"
 
 #: wiki/wiki/doctype/wiki_feedback/wiki_feedback.json
 #: wiki/wiki/doctype/wiki_group_item/wiki_group_item.json
@@ -3921,62 +3921,62 @@ msgstr "تعارض دمج في الويكي"
 #: wiki/wiki/doctype/wiki_page_revision_item/wiki_page_revision_item.json
 #: wiki/wiki/doctype/wiki_sidebar/wiki_sidebar.json
 msgid "Wiki Page"
-msgstr "صفحة ويكي"
+msgstr "صفحة معرفة"
 
 #: wiki/wiki/doctype/wiki_settings/wiki_settings.json
 msgid "Wiki Page Configurations"
-msgstr "إعدادات صفحة الويكي"
+msgstr "إعدادات صفحة المعرفة"
 
 #: wiki/wiki/doctype/wiki_page_patch/wiki_page_patch.json
 msgid "Wiki Page Patch"
-msgstr "تعديل صفحة ويكي"
+msgstr "تعديل صفحة معرفة"
 
 #: wiki/wiki/workspace/wiki/wiki.json
 msgid "Wiki Page Patches"
-msgstr "تعديلات صفحات الويكي"
+msgstr "تعديلات صفحات المعرفة"
 
 #: wiki/wiki/doctype/wiki_page_revision/wiki_page_revision.json
 msgid "Wiki Page Revision"
-msgstr "نسخة صفحة ويكي"
+msgstr "نسخة صفحة معرفة"
 
 #: wiki/wiki/doctype/wiki_page_revision_item/wiki_page_revision_item.json
 msgid "Wiki Page Revision Item"
-msgstr "عنصر نسخة صفحة ويكي"
+msgstr "عنصر نسخة صفحة معرفة"
 
 #: wiki/wiki/workspace/wiki/wiki.json
 msgid "Wiki Page Revisions"
-msgstr "نسخ صفحات الويكي"
+msgstr "نسخ صفحات المعرفة"
 
 #: wiki/wiki/doctype/wiki_page/wiki_page.py
 msgid "Wiki Page doctype is deprecated and will be deleted in a future release. Please migrate to Wiki Document (Version 3 structure)."
-msgstr "نوع المستند Wiki Page متوقف وسيُحذف في إصدار قادم. يرجى الترحيل إلى Wiki Document (بنية الإصدار 3)."
+msgstr "نوع المستند «صفحة معرفة» (Wiki Page) متوقف وسيُحذف في إصدار قادم. يرجى الترحيل إلى «مستند معرفة» (Wiki Document) ببنية الإصدار 3."
 
 #: wiki/wiki/doctype/wiki_page_revision/wiki_page_revision.json
 #: wiki/wiki/workspace/wiki/wiki.json
 msgid "Wiki Pages"
-msgstr "صفحات الويكي"
+msgstr "صفحات المعرفة"
 
 #: wiki/frappe_wiki/doctype/wiki_revision/wiki_revision.json
 msgid "Wiki Revision"
-msgstr "نسخة الويكي"
+msgstr "نسخة قاعدة المعرفة"
 
 #: wiki/frappe_wiki/doctype/wiki_revision_item/wiki_revision_item.json
 msgid "Wiki Revision Item"
-msgstr "عنصر نسخة الويكي"
+msgstr "عنصر نسخة قاعدة المعرفة"
 
 #: frontend/src/components/WikiSettings/WikiSettings.vue
 #: wiki/wiki/doctype/wiki_settings/wiki_settings.json
 #: wiki/wiki/workspace/wiki/wiki.json
 msgid "Wiki Settings"
-msgstr "إعدادات الويكي"
+msgstr "إعدادات قاعدة المعرفة"
 
 #: wiki/wiki/doctype/wiki_sidebar/wiki_sidebar.json
 msgid "Wiki Sidebar"
-msgstr "الشريط الجانبي للويكي"
+msgstr "الشريط الجانبي لقاعدة المعرفة"
 
 #: wiki/wiki/doctype/wiki_space/wiki_space.json
 msgid "Wiki Sidebars"
-msgstr "الأشرطة الجانبية للويكي"
+msgstr "الأشرطة الجانبية لقاعدة المعرفة"
 
 #: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
 #: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
@@ -3988,22 +3988,22 @@ msgstr "الأشرطة الجانبية للويكي"
 #: wiki/wiki/report/wiki_broken_links/wiki_broken_links.js
 #: wiki/wiki/workspace/wiki/wiki.json
 msgid "Wiki Space"
-msgstr "مساحة الويكي"
+msgstr "مساحة معرفة"
 
 #: frontend/src/components/NewSpaceDialog.vue
 #, python-brace-format
 msgid "Wiki Space \"{0}\" created successfully."
-msgstr "تم إنشاء مساحة الويكي \"{0}\" بنجاح."
+msgstr "تم إنشاء مساحة المعرفة \"{0}\" بنجاح."
 
 #: wiki/wiki/doctype/wiki_space_role/wiki_space_role.json
 msgid "Wiki Space Role"
-msgstr "دور مساحة الويكي"
+msgstr "دور مساحة المعرفة"
 
 #: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.json
 #: wiki/frappe_wiki/doctype/wiki_document/wiki_document.json
 #: wiki/wiki/doctype/wiki_space/wiki_space.json
 msgid "Wiki User"
-msgstr "مستخدم الويكي"
+msgstr "مستخدم قاعدة المعرفة"
 
 #: frontend/src/composables/useChangeTypeDisplay.js
 msgid "Will be deleted"
@@ -4011,7 +4011,7 @@ msgstr "سيُحذف"
 
 #: wiki/wiki/doctype/wiki_settings/wiki_settings.json
 msgid "Will be included in all public Wiki pages"
-msgstr "سيُضاف إلى كل صفحات الويكي العامة"
+msgstr "سيُضاف إلى كل صفحات قاعدة المعرفة العامة"
 
 #: frontend/src/pages/ContributionReview.vue
 msgid "Withdraw"
@@ -4036,7 +4036,7 @@ msgstr "غير مسموح لك بضبط تطبيق GitHub."
 #: wiki/api/history.py
 #: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
 msgid "You do not have access to this wiki space."
-msgstr "ليس لديك وصول إلى مساحة الويكي هذه."
+msgstr "ليس لديك وصول إلى مساحة المعرفة هذه."
 
 #: wiki/frappe_wiki/doctype/wiki_change_request/wiki_change_request.py
 msgid "You do not have permission to merge change requests in this space."
@@ -4064,7 +4064,7 @@ msgstr "ليست لديك صلاحية عرض تعارضات الدمج في ه�
 
 #: frontend/src/layouts/MainLayout.vue
 msgid "You don't have permission to access the Wiki."
-msgstr "ليست لديك صلاحية الوصول إلى الويكي."
+msgstr "ليست لديك صلاحية الوصول إلى قاعدة المعرفة."
 
 #: wiki/frappe_wiki/doctype/wiki_document/wiki_document.py
 #, python-brace-format
@@ -4081,7 +4081,7 @@ msgstr "ليست لديك صلاحية تعديل هذه الصفحة"
 
 #: frontend/src/pages/Contributions.vue
 msgid "You have not created any change requests yet. Edit a wiki page to get started."
-msgstr "لم تنشئ أي طلب تغيير بعد. عدّل صفحة ويكي لتبدأ."
+msgstr "لم تنشئ أي طلب تغيير بعد. عدّل صفحة في قاعدة المعرفة لتبدأ."
 
 #: frontend/src/components/NewSpaceDialog.vue
 msgid "Your browser blocked the GitHub window. Allow pop-ups for this site and try again."

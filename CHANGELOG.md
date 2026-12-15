@@ -5,9 +5,12 @@
 - **Frappe Wiki (v3.x) in Arabic.** A new source catalog,
   `locale/source/wiki/ar.po`, with 1,009 of the 1,019 strings of frappe/wiki
   v3.7.0 (its app, editor, reader, change requests, settings and messages);
-  185 of them reuse this package's existing wording. Overlay mode only, merged
+  203 of them are strings the core apps already have. Overlay mode only, merged
   first so it only fills gaps: Frappe, ERPNext and HRMS keep their wording of
   any shared string, on every site, with or without Wiki.
+  Wiki reads قاعدة المعرفة (knowledge base), clearer than ويكي for people
+  who are not technical: the desk app tile, the app header, Wiki Settings =
+  إعدادات قاعدة المعرفة, Wiki Space = مساحة معرفة, Wiki Page = صفحة معرفة.
   Terms: Space = مساحة, Change Request = طلب تغيير, Merge = دمج,
   Sync = مزامنة, Revision = نسخة, Approve = موافقة (اعتماد stays Submit),
   assigning a reviewer = إسناد. Meta image / Meta title read

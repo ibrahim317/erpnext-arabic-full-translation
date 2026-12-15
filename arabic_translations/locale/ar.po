@@ -3650,8 +3650,8 @@ msgid ""
 "on demand from the App private key &mdash; no per-space secrets are stored.</p>"
 msgstr ""
 "<p class=\"text-muted\">اضبط <a href=\"https://docs.github.com/en/apps/creating-"
-"github-apps\" target=\"_blank\">تطبيق GitHub</a> لتتمكن مساحات الويكي من المزامنة مع "
-"مستودعات GitHub (بما فيها الخاصة). تُنشأ رموز الوصول عند الطلب من المفتاح الخاص "
+"github-apps\" target=\"_blank\">تطبيق GitHub</a> لتتمكن مساحات المعرفة من المزامنة مع"
+" مستودعات GitHub (بما فيها الخاصة). تُنشأ رموز الوصول عند الطلب من المفتاح الخاص "
 "للتطبيق &mdash; ولا تُخزَّن أي أسرار لكل مساحة.</p>"
 
 #. source: frappe
@@ -4059,7 +4059,7 @@ msgstr "<span class=\"h4\"><b>اختصاراتك</b></span>"
 
 #. source: wiki
 msgid "<span class=\"h4\">Wiki</span>"
-msgstr "<span class=\"h4\">الويكي</span>"
+msgstr "<span class=\"h4\">قاعدة المعرفة</span>"
 
 #. source: frappe
 msgid ""
@@ -13270,7 +13270,7 @@ msgstr "اطلب من مدير المخزون إعادة الترحيل بدءً
 
 #. source: wiki
 msgid "Ask a Wiki Manager to turn on page view tracking."
-msgstr "اطلب من مدير الويكي تشغيل تتبّع مشاهدات الصفحات."
+msgstr "اطلب من مدير قاعدة المعرفة تشغيل تتبّع مشاهدات الصفحات."
 
 #. source: erpnext
 msgid "Ask a customer to pay, by email with a payment link."
@@ -23811,7 +23811,7 @@ msgstr "استنساخ المساحة"
 
 #. source: wiki
 msgid "Clone Wiki Space"
-msgstr "استنساخ مساحة الويكي"
+msgstr "استنساخ مساحة المعرفة"
 
 #. source: wiki
 msgid "Cloning started in background"
@@ -25537,7 +25537,7 @@ msgid ""
 "private ones. Access tokens are minted on demand from the App private key — no per-"
 "space secrets are stored."
 msgstr ""
-"اضبط تطبيق GitHub لتتمكن مساحات الويكي من المزامنة مع مستودعات GitHub، بما فيها "
+"اضبط تطبيق GitHub لتتمكن مساحات المعرفة من المزامنة مع مستودعات GitHub، بما فيها "
 "الخاصة. تُنشأ رموز الوصول عند الطلب من المفتاح الخاص للتطبيق — ولا تُخزَّن أي أسرار "
 "لكل مساحة."
 
@@ -28517,7 +28517,7 @@ msgstr "إنشاء مستودعات"
 
 #. source: wiki
 msgid "Create Wiki Space"
-msgstr "إنشاء مساحة ويكي"
+msgstr "إنشاء مساحة معرفة"
 
 #. source: erpnext
 msgid "Create Work Order"
@@ -28835,11 +28835,11 @@ msgstr "أنشئ صفحتك الأولى لتبدأ"
 
 #. source: wiki
 msgid "Create your first wiki space from the sidebar to get started"
-msgstr "أنشئ أول مساحة ويكي من الشريط الجانبي لتبدأ"
+msgstr "أنشئ أول مساحة معرفة من الشريط الجانبي لتبدأ"
 
 #. source: wiki
 msgid "Create your first wiki space to get started"
-msgstr "أنشئ أول مساحة ويكي لتبدأ"
+msgstr "أنشئ أول مساحة معرفة لتبدأ"
 
 #. source: frappe
 #, python-brace-format
@@ -31940,7 +31940,7 @@ msgstr "المستودع الافتراضي لمرتجعات المبيعات"
 
 #. source: wiki
 msgid "Default Wiki Space"
-msgstr "مساحة الويكي الافتراضية"
+msgstr "مساحة المعرفة الافتراضية"
 
 #. source: erpnext
 msgid "Default Work In Progress Warehouse"
@@ -45716,7 +45716,7 @@ msgstr "Frappe UI"
 
 #. source: wiki
 msgid "Frappe Wiki"
-msgstr "Frappe Wiki"
+msgstr "قاعدة المعرفة"
 
 #. source: frappe
 msgid ""
@@ -47222,7 +47222,7 @@ msgstr ""
 
 #. source: wiki
 msgid "GitHub App is not configured in Wiki Settings."
-msgstr "تطبيق GitHub غير مضبوط في إعدادات الويكي."
+msgstr "تطبيق GitHub غير مضبوط في إعدادات قاعدة المعرفة."
 
 #. source: wiki
 msgid "GitHub Installation ID"
@@ -52996,7 +52996,7 @@ msgstr "تم البدء"
 
 #. source: wiki
 msgid "Injected into the <head> of all public wiki pages"
-msgstr "تُضاف إلى <head> في كل صفحات الويكي العامة"
+msgstr "تُضاف إلى <head> في كل صفحات قاعدة المعرفة العامة"
 
 #. source: wiki
 msgid "Inline"
@@ -56555,8 +56555,8 @@ msgid ""
 "It will show a feedback widget on every Wiki Page when enabled. It will collect the "
 "rating, email and related info about the Wiki Page."
 msgstr ""
-"عند التفعيل تظهر أداة ملاحظات في كل صفحة ويكي. تجمع التقييم والبريد الإلكتروني "
-"ومعلومات عن الصفحة."
+"عند التفعيل تظهر أداة ملاحظات في كل صفحة من قاعدة المعرفة. تجمع التقييم والبريد "
+"الإلكتروني ومعلومات عن الصفحة."
 
 #. source: erpnext
 msgid "It's all good!"
@@ -60426,7 +60426,7 @@ msgstr ""
 
 #. source: wiki
 msgid "Let readers download wiki pages as PDF"
-msgstr "السماح للقرّاء بتنزيل صفحات الويكي بصيغة PDF"
+msgstr "السماح للقرّاء بتنزيل صفحات قاعدة المعرفة بصيغة PDF"
 
 #. source: wiki
 msgid ""
@@ -62433,7 +62433,7 @@ msgstr "أجرِ التعديلات المطلوبة، ثم أرسل للمرا�
 
 #. source: wiki
 msgid "Make this wiki space publicly accessible"
-msgstr "جعل مساحة الويكي هذه متاحة للعموم"
+msgstr "جعل مساحة المعرفة هذه متاحة للعموم"
 
 #. source: frappe
 msgid "Make use of longer keyboard patterns"
@@ -64415,7 +64415,7 @@ msgstr "ترحيل تنسيقات مصمم الطباعة"
 
 #. source: wiki
 msgid "Migrate To Wiki"
-msgstr "الترحيل إلى الويكي"
+msgstr "الترحيل إلى قاعدة المعرفة"
 
 #. source: wiki
 msgid "Migrate to Version 3"
@@ -65814,7 +65814,7 @@ msgstr "مساحتي"
 
 #. source: wiki
 msgid "My Wiki Space"
-msgstr "مساحة الويكي الخاصة بي"
+msgstr "مساحة المعرفة الخاصة بي"
 
 #. source: frappe
 msgid "My Workspaces"
@@ -67814,7 +67814,7 @@ msgstr "لا توجد أحداث قادمة"
 
 #. source: wiki
 msgid "No Wiki Spaces"
-msgstr "لا توجد مساحات ويكي"
+msgstr "لا توجد مساحات معرفة"
 
 #. source: erpnext
 msgid "No Work Orders were created"
@@ -69567,7 +69567,7 @@ msgstr "لم يُعثر على تحذيرات أو مشكلات ربط. يمكن
 
 #. source: wiki
 msgid "No wiki spaces available"
-msgstr "لا توجد مساحات ويكي متاحة"
+msgstr "لا توجد مساحات معرفة متاحة"
 
 #. source: erpnext
 msgid "No work orders here."
@@ -70280,7 +70280,7 @@ msgstr "غير مسموح بقراءة بطاقة العمل"
 
 #. source: wiki
 msgid "Not permitted to read Wiki Settings."
-msgstr "غير مسموح بقراءة إعدادات الويكي."
+msgstr "غير مسموح بقراءة إعدادات قاعدة المعرفة."
 
 #. source: erpnext
 #, python-brace-format
@@ -70319,7 +70319,7 @@ msgstr "غير مسموح بعرض إحصاءات هذه المساحة"
 
 #. source: wiki
 msgid "Not permitted to view wiki analytics"
-msgstr "غير مسموح بعرض إحصاءات الويكي"
+msgstr "غير مسموح بعرض إحصاءات قاعدة المعرفة"
 
 #. source: frappe
 #, python-brace-format
@@ -76274,7 +76274,7 @@ msgstr "يجب أن يكون المستودع الأصل {0} مستودعًا ت
 
 #. source: wiki
 msgid "Parent Wiki Document"
-msgstr "مستند الويكي الأصل"
+msgstr "مستند المعرفة الأصل"
 
 #. source: erpnext
 msgid "Parent document is required to search child rows"
@@ -91929,7 +91929,7 @@ msgstr "مسار"
 #. source: wiki
 #, python-brace-format
 msgid "Route '{0}' is already used by another Wiki Space"
-msgstr "المسار '{0}' مستخدم في مساحة ويكي أخرى"
+msgstr "المسار '{0}' مستخدم في مساحة معرفة أخرى"
 
 #. source: frappe
 msgid "Route History"
@@ -103207,11 +103207,11 @@ msgstr "إظهار نقطتين بعد تسميات الحقول (مثل \"ال�
 
 #. source: wiki
 msgid "Show a feedback widget on every wiki page to collect ratings and comments"
-msgstr "إظهار أداة ملاحظات في كل صفحة ويكي لجمع التقييمات والتعليقات"
+msgstr "إظهار أداة ملاحظات في كل صفحة من قاعدة المعرفة لجمع التقييمات والتعليقات"
 
 #. source: wiki
 msgid "Show a feedback widget on wiki pages to collect user reactions"
-msgstr "إظهار أداة ملاحظات في صفحات الويكي لجمع تفاعل المستخدمين"
+msgstr "إظهار أداة ملاحظات في صفحات قاعدة المعرفة لجمع تفاعل المستخدمين"
 
 #. source: frappe
 msgid ""
@@ -103263,7 +103263,7 @@ msgstr "إظهار جميع الملفات ({0})"
 
 #. source: wiki
 msgid "Show an auto-generated table of contents on wiki pages"
-msgstr "إظهار جدول محتويات يُنشأ تلقائيًا في صفحات الويكي"
+msgstr "إظهار جدول محتويات يُنشأ تلقائيًا في صفحات قاعدة المعرفة"
 
 #. source: frappe
 msgid "Show as cc"
@@ -109408,7 +109408,7 @@ msgstr "التبديل إلى {0}؟ لم تُحفظ تغييراتك على هذ
 
 #. source: wiki
 msgid "Switch wiki space"
-msgstr "تبديل مساحة الويكي"
+msgstr "تبديل مساحة المعرفة"
 
 #. source: frappe
 #, python-brace-format
@@ -111640,7 +111640,7 @@ msgstr "لا يستطيع محرك عرض Typst تضمين هذه الصورة: 
 
 #. source: wiki
 msgid "The URL path for this wiki space (e.g., /my-wiki-space)"
-msgstr "مسار الرابط لمساحة الويكي هذه (مثل ‎/my-wiki-space)"
+msgstr "مسار الرابط لمساحة المعرفة هذه (مثل ‎/my-wiki-space)"
 
 #. source: frappe
 msgid "The URL redirects; enter the address it leads to."
@@ -114848,11 +114848,11 @@ msgstr "ملخص هذا الأسبوع"
 
 #. source: wiki
 msgid "This Wiki Space has no root group. Migrate to Version 3 first."
-msgstr "مساحة الويكي هذه ليس لها مجموعة جذر. رحّلها إلى الإصدار 3 أولًا."
+msgstr "مساحة المعرفة هذه ليس لها مجموعة جذر. رحّلها إلى الإصدار 3 أولًا."
 
 #. source: wiki
 msgid "This Wiki Space is not git-synced."
-msgstr "مساحة الويكي هذه غير متزامنة مع Git."
+msgstr "مساحة المعرفة هذه غير متزامنة مع Git."
 
 #. source: frappe
 msgid "This Year"
@@ -116185,19 +116185,19 @@ msgstr "هذا الأسبوع"
 
 #. source: wiki
 msgid "This wiki space is not accepting contributions."
-msgstr "مساحة الويكي هذه لا تقبل المساهمات."
+msgstr "مساحة المعرفة هذه لا تقبل المساهمات."
 
 #. source: wiki
 msgid "This wiki space is synced from GitHub and is read-only."
-msgstr "مساحة الويكي هذه متزامنة مع GitHub وللقراءة فقط."
+msgstr "مساحة المعرفة هذه متزامنة مع GitHub وللقراءة فقط."
 
 #. source: wiki
 msgid ""
 "This will approve the change request and immediately merge it into the live wiki. "
 "This cannot be undone. Are you sure?"
 msgstr ""
-"سيوافق هذا على طلب التغيير ويدمجه فورًا في الويكي المنشور. لا يمكن التراجع عن ذلك. هل"
-" أنت متأكد؟"
+"سيوافق هذا على طلب التغيير ويدمجه فورًا في قاعدة المعرفة المنشورة. لا يمكن التراجع عن"
+" ذلك. هل أنت متأكد؟"
 
 #. source: erpnext
 msgid ""
@@ -116295,7 +116295,7 @@ msgstr "سيؤدي هذا إلى اعتماد قسائم الرواتب وإنش
 
 #. source: wiki
 msgid "This will sync the sidebar into tree-based Wiki Documents. Continue?"
-msgstr "سيحوّل هذا الشريط الجانبي إلى مستندات ويكي على شكل شجرة. هل تريد المتابعة؟"
+msgstr "سيحوّل هذا الشريط الجانبي إلى مستندات معرفة على شكل شجرة. هل تريد المتابعة؟"
 
 #. source: frappe
 msgid "This will terminate the job immediately and might be dangerous, are you sure?"
@@ -121725,7 +121725,7 @@ msgstr "تحديث القيمة"
 
 #. source: wiki
 msgid "Update Wiki Space Routes"
-msgstr "تحديث مسارات مساحة الويكي"
+msgstr "تحديث مسارات مساحة المعرفة"
 
 #. source: erpnext
 msgid "Update existing Price List Rate"
@@ -126239,7 +126239,7 @@ msgid ""
 "in the wiki. Immutable after creation."
 msgstr ""
 "عند التفعيل تتزامن هذه المساحة باتجاه واحد من مستودع على GitHub، وتكون للقراءة فقط في"
-" الويكي. لا يمكن تغيير ذلك بعد الإنشاء."
+" قاعدة المعرفة. لا يمكن تغيير ذلك بعد الإنشاء."
 
 #. source: erpnext
 msgid ""
@@ -126655,140 +126655,140 @@ msgstr "يمكن تعيين العروض بالبكسل أو %."
 
 #. source: wiki
 msgid "Wiki"
-msgstr "الويكي"
+msgstr "قاعدة المعرفة"
 
 #. source: wiki
 msgid "Wiki App Switcher List Table"
-msgstr "جدول قائمة مبدّل تطبيقات الويكي"
+msgstr "جدول قائمة مبدّل التطبيقات في قاعدة المعرفة"
 
 #. source: wiki
 msgid "Wiki Approver"
-msgstr "المخول بالموافقة في الويكي"
+msgstr "المخول بالموافقة في قاعدة المعرفة"
 
 #. source: wiki
 msgid "Wiki Broken Links"
-msgstr "روابط الويكي المعطّلة"
+msgstr "روابط قاعدة المعرفة المعطّلة"
 
 #. source: wiki
 msgid "Wiki Change Request"
-msgstr "طلب تغيير في الويكي"
+msgstr "طلب تغيير في قاعدة المعرفة"
 
 #. source: wiki
 msgid "Wiki Config"
-msgstr "إعداد الويكي"
+msgstr "إعداد قاعدة المعرفة"
 
 #. source: wiki
 msgid "Wiki Content Blob"
-msgstr "كتلة محتوى الويكي"
+msgstr "كتلة محتوى قاعدة المعرفة"
 
 #. source: wiki
 msgid "Wiki Document"
-msgstr "مستند ويكي"
+msgstr "مستند معرفة"
 
 #. source: wiki
 msgid "Wiki Feedback"
-msgstr "ملاحظات الويكي"
+msgstr "ملاحظات قاعدة المعرفة"
 
 #. source: wiki
 msgid "Wiki Git Sync Log"
-msgstr "سجل مزامنة Git للويكي"
+msgstr "سجل مزامنة Git لقاعدة المعرفة"
 
 #. source: wiki
 msgid "Wiki GitHub Connection"
-msgstr "ربط الويكي بـ GitHub"
+msgstr "ربط قاعدة المعرفة بـ GitHub"
 
 #. source: wiki
 msgid "Wiki GitHub Webhook Log"
-msgstr "سجل Webhook من GitHub للويكي"
+msgstr "سجل Webhook من GitHub لقاعدة المعرفة"
 
 #. source: wiki
 msgid "Wiki Group Item"
-msgstr "عنصر مجموعة الويكي"
+msgstr "عنصر مجموعة في قاعدة المعرفة"
 
 #. source: wiki
 msgid "Wiki Manager"
-msgstr "مدير الويكي"
+msgstr "مدير قاعدة المعرفة"
 
 #. source: wiki
 msgid "Wiki Merge Conflict"
-msgstr "تعارض دمج في الويكي"
+msgstr "تعارض دمج في قاعدة المعرفة"
 
 #. source: wiki
 msgid "Wiki Page"
-msgstr "صفحة ويكي"
+msgstr "صفحة معرفة"
 
 #. source: wiki
 msgid "Wiki Page Configurations"
-msgstr "إعدادات صفحة الويكي"
+msgstr "إعدادات صفحة المعرفة"
 
 #. source: wiki
 msgid "Wiki Page Patch"
-msgstr "تعديل صفحة ويكي"
+msgstr "تعديل صفحة معرفة"
 
 #. source: wiki
 msgid "Wiki Page Patches"
-msgstr "تعديلات صفحات الويكي"
+msgstr "تعديلات صفحات المعرفة"
 
 #. source: wiki
 msgid "Wiki Page Revision"
-msgstr "نسخة صفحة ويكي"
+msgstr "نسخة صفحة معرفة"
 
 #. source: wiki
 msgid "Wiki Page Revision Item"
-msgstr "عنصر نسخة صفحة ويكي"
+msgstr "عنصر نسخة صفحة معرفة"
 
 #. source: wiki
 msgid "Wiki Page Revisions"
-msgstr "نسخ صفحات الويكي"
+msgstr "نسخ صفحات المعرفة"
 
 #. source: wiki
 msgid ""
 "Wiki Page doctype is deprecated and will be deleted in a future release. Please "
 "migrate to Wiki Document (Version 3 structure)."
 msgstr ""
-"نوع المستند Wiki Page متوقف وسيُحذف في إصدار قادم. يرجى الترحيل إلى Wiki Document "
-"(بنية الإصدار 3)."
+"نوع المستند «صفحة معرفة» (Wiki Page) متوقف وسيُحذف في إصدار قادم. يرجى الترحيل إلى "
+"«مستند معرفة» (Wiki Document) ببنية الإصدار 3."
 
 #. source: wiki
 msgid "Wiki Pages"
-msgstr "صفحات الويكي"
+msgstr "صفحات المعرفة"
 
 #. source: wiki
 msgid "Wiki Revision"
-msgstr "نسخة الويكي"
+msgstr "نسخة قاعدة المعرفة"
 
 #. source: wiki
 msgid "Wiki Revision Item"
-msgstr "عنصر نسخة الويكي"
+msgstr "عنصر نسخة قاعدة المعرفة"
 
 #. source: wiki
 msgid "Wiki Settings"
-msgstr "إعدادات الويكي"
+msgstr "إعدادات قاعدة المعرفة"
 
 #. source: wiki
 msgid "Wiki Sidebar"
-msgstr "الشريط الجانبي للويكي"
+msgstr "الشريط الجانبي لقاعدة المعرفة"
 
 #. source: wiki
 msgid "Wiki Sidebars"
-msgstr "الأشرطة الجانبية للويكي"
+msgstr "الأشرطة الجانبية لقاعدة المعرفة"
 
 #. source: wiki
 msgid "Wiki Space"
-msgstr "مساحة الويكي"
+msgstr "مساحة معرفة"
 
 #. source: wiki
 #, python-brace-format
 msgid "Wiki Space \"{0}\" created successfully."
-msgstr "تم إنشاء مساحة الويكي \"{0}\" بنجاح."
+msgstr "تم إنشاء مساحة المعرفة \"{0}\" بنجاح."
 
 #. source: wiki
 msgid "Wiki Space Role"
-msgstr "دور مساحة الويكي"
+msgstr "دور مساحة المعرفة"
 
 #. source: wiki
 msgid "Wiki User"
-msgstr "مستخدم الويكي"
+msgstr "مستخدم قاعدة المعرفة"
 
 #. source: frappe
 msgid "Wildcard Filter"
@@ -126820,7 +126820,7 @@ msgstr "سيُحذف"
 
 #. source: wiki
 msgid "Will be included in all public Wiki pages"
-msgstr "سيُضاف إلى كل صفحات الويكي العامة"
+msgstr "سيُضاف إلى كل صفحات قاعدة المعرفة العامة"
 
 #. source: frappe
 msgid "Will be used in url (usually first name)."
@@ -128960,7 +128960,7 @@ msgstr "ليست لديك صلاحية الوصول إلى هذا الملف ا�
 
 #. source: wiki
 msgid "You do not have access to this wiki space."
-msgstr "ليس لديك وصول إلى مساحة الويكي هذه."
+msgstr "ليس لديك وصول إلى مساحة المعرفة هذه."
 
 #. source: frappe
 msgid "You do not have access to this workspace."
@@ -129137,7 +129137,7 @@ msgstr "ليس لديك نقاط كافية للاستبدال."
 
 #. source: wiki
 msgid "You don't have permission to access the Wiki."
-msgstr "ليست لديك صلاحية الوصول إلى الويكي."
+msgstr "ليست لديك صلاحية الوصول إلى قاعدة المعرفة."
 
 #. source: frappe
 #, python-brace-format
@@ -129354,7 +129354,7 @@ msgstr "لم تضف أي حسابات مصرفية إلى شركتك."
 
 #. source: wiki
 msgid "You have not created any change requests yet. Edit a wiki page to get started."
-msgstr "لم تنشئ أي طلب تغيير بعد. عدّل صفحة ويكي لتبدأ."
+msgstr "لم تنشئ أي طلب تغيير بعد. عدّل صفحة في قاعدة المعرفة لتبدأ."
 
 #. source: frappe
 msgid "You have not entered a value. The field will be set to empty."
