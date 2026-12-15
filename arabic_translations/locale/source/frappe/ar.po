@@ -4871,7 +4871,7 @@ msgstr "السماح بالوصول إلى Google Drive"
 #. Label of the allow_guest (Check) field in DocType 'Server Script'
 #: frappe/core/doctype/server_script/server_script.json
 msgid "Allow Guest"
-msgstr "السماح للضيف"
+msgstr "السماح للزوار"
 
 #. Label of the allow_guest_to_view (Check) field in DocType 'DocType'
 #: frappe/core/doctype/doctype/doctype.json
@@ -8819,7 +8819,7 @@ msgstr "المحتوى (HTML)"
 #. Label of the content_md (Markdown Editor) field in DocType 'Blog Post'
 #: frappe/website/doctype/blog_post/blog_post.json
 msgid "Content (Markdown)"
-msgstr "المحتوى (Markdown)"
+msgstr "المحتوى (ماركداون)"
 
 #. Label of the content_hash (Data) field in DocType 'File'
 #: frappe/core/doctype/file/file.json
@@ -18746,7 +18746,7 @@ msgstr "القسم الرئيسي (HTML)"
 #. Label of the main_section_md (Markdown Editor) field in DocType 'Web Page'
 #: frappe/website/doctype/web_page/web_page.json
 msgid "Main Section (Markdown)"
-msgstr "القسم الرئيسي (Markdown)"
+msgstr "القسم الرئيسي (ماركداون)"
 
 #. Name of a role
 #: frappe/contacts/doctype/contact/contact.json
@@ -18957,7 +18957,7 @@ msgstr "تحديد كغير مقروء"
 #: frappe/website/doctype/web_page/web_page.js:92
 #: frappe/website/doctype/web_page/web_page.json
 msgid "Markdown"
-msgstr "Markdown"
+msgstr "ماركداون"
 
 #. Option for the 'Type' (Select) field in DocType 'DocField'
 #. Option for the 'Field Type' (Select) field in DocType 'Custom Field'
@@ -18968,7 +18968,7 @@ msgstr "Markdown"
 #: frappe/custom/doctype/customize_form_field/customize_form_field.json
 #: frappe/website/doctype/web_template_field/web_template_field.json
 msgid "Markdown Editor"
-msgstr "محرر Markdown"
+msgstr "محرر ماركداون"
 
 #. Option for the 'Delivery Status' (Select) field in DocType 'Communication'
 #: frappe/core/doctype/communication/communication.json
@@ -19173,7 +19173,7 @@ msgstr "الرسالة (HTML)"
 #. Label of the message_md (Markdown Editor) field in DocType 'Newsletter'
 #: frappe/email/doctype/newsletter/newsletter.json
 msgid "Message (Markdown)"
-msgstr "الرسالة (Markdown)"
+msgstr "الرسالة (ماركداون)"
 
 #. Label of the message_examples (HTML) field in DocType 'Notification'
 #: frappe/email/doctype/notification/notification.json
@@ -47687,7 +47687,7 @@ msgid "Mark every notification as read?"
 msgstr "تحديد كل الإشعارات كمقروءة؟"
 
 msgid "Markdown instructions the agent receives when it loads this skill."
-msgstr "تعليمات Markdown التي يتلقاها الوكيل عند تحميل هذه المهارة."
+msgstr "تعليمات ماركداون التي يتلقاها الوكيل عند تحميل هذه المهارة."
 
 msgid "Max"
 msgstr "الحد الأقصى"

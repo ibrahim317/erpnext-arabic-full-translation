@@ -184,7 +184,7 @@ msgstr "كل المساحات"
 
 #: wiki/wiki/doctype/wiki_page/wiki_page.json
 msgid "Allow Guest"
-msgstr "السماح للضيف"
+msgstr "السماح للزوار"
 
 #: frontend/src/components/SpaceSettings/AccessPanel.vue
 msgid "Allow PDF Download"
@@ -731,7 +731,7 @@ msgstr "نسخ الرابط"
 
 #: wiki/templates/wiki/document.html
 msgid "Copy page as Markdown"
-msgstr "نسخ الصفحة بصيغة Markdown"
+msgstr "نسخ الصفحة بصيغة ماركداون"
 
 #: frontend/src/components/SpaceSettings/GitSyncPanel.vue
 msgid "Copy webhook URL"
@@ -1850,7 +1850,7 @@ msgstr "يدوي"
 
 #: frontend/src/composables/useDiffView.js
 msgid "Markdown"
-msgstr "Markdown"
+msgstr "ماركداون"
 
 #: frontend/src/components/MobileAppMenu.vue
 #: wiki/templates/wiki/includes/mobile_header.html

@@ -12,6 +12,8 @@
   Sync = مزامنة, Revision = نسخة, Approve = موافقة (اعتماد stays Submit),
   assigning a reviewer = إسناد. Meta image / Meta title read
   الصورة / العنوان التعريفي (Meta) in Frappe too, like Meta Image and Meta Title.
+  Markdown is ماركداون everywhere (it was Latin in 9 strings and Arabic in
+  2), and Allow Guest is السماح للزوار, matching Guest = زائر.
 - **Tanween on the letter before the alef**: يومًا, أولًا, تلقائيًا, not
   يوماً (354 strings across Frappe, ERPNext, HRMS and Wiki).
   `check_catalogs.py` now fails on the old form.

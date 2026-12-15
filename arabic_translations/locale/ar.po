@@ -10048,7 +10048,7 @@ msgstr "السماح بالوصول إلى Google Drive"
 
 #. source: wiki
 msgid "Allow Guest"
-msgstr "السماح للضيف"
+msgstr "السماح للزوار"
 
 #. source: frappe
 msgid "Allow Guest Access"
@@ -26286,7 +26286,7 @@ msgstr "المحتوى (HTML)"
 
 #. source: frappe
 msgid "Content (Markdown)"
-msgstr "المحتوى (Markdown)"
+msgstr "المحتوى (ماركداون)"
 
 #. source: wiki
 msgid "Content Blob"
@@ -26782,7 +26782,7 @@ msgstr "نسخة من الدعوة / الإعلان"
 
 #. source: wiki
 msgid "Copy page as Markdown"
-msgstr "نسخ الصفحة بصيغة Markdown"
+msgstr "نسخ الصفحة بصيغة ماركداون"
 
 #. source: frappe
 msgid "Copy response"
@@ -62151,7 +62151,7 @@ msgstr "القسم الرئيسي (HTML)"
 
 #. source: frappe
 msgid "Main Section (Markdown)"
-msgstr "القسم الرئيسي (Markdown)"
+msgstr "القسم الرئيسي (ماركداون)"
 
 #. source: frappe
 msgid "Main action with more ways to do it"
@@ -63081,15 +63081,15 @@ msgstr "هل تريد تحديد {0} {1} كـ {2}؟"
 
 #. source: wiki
 msgid "Markdown"
-msgstr "Markdown"
+msgstr "ماركداون"
 
 #. source: frappe
 msgid "Markdown Editor"
-msgstr "محرر Markdown"
+msgstr "محرر ماركداون"
 
 #. source: frappe
 msgid "Markdown instructions the agent receives when it loads this skill."
-msgstr "تعليمات Markdown التي يتلقاها الوكيل عند تحميل هذه المهارة."
+msgstr "تعليمات ماركداون التي يتلقاها الوكيل عند تحميل هذه المهارة."
 
 #. source: frappe
 msgid "Marked As Spam"
@@ -64136,7 +64136,7 @@ msgstr "الرسالة (HTML)"
 
 #. source: frappe
 msgid "Message (Markdown)"
-msgstr "الرسالة (Markdown)"
+msgstr "الرسالة (ماركداون)"
 
 #. source: frappe
 msgid "Message (default, no icon)"
