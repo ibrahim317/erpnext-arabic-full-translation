@@ -22782,7 +22782,7 @@ msgstr "يفحص صنفًا وفق معايير جودته."
 
 #. source: erpnext
 msgid "Checks and Deposits incorrectly cleared"
-msgstr "تمت تسوية الشيكات والإيداعات بشكل غير صحيح"
+msgstr "الشيكات والإيداعات التي تمت مقاصتها بشكل غير صحيح"
 
 #. source: frappe
 msgid "Checksum Version"
@@ -22846,7 +22846,7 @@ msgstr "الشيكات مطلوبة"
 
 #. source: erpnext
 msgid "Cheques and Deposits Incorrectly cleared"
-msgstr "الشيكات والإيداعات التي تم تسويتها بشكل غير صحيح"
+msgstr "الشيكات والإيداعات التي تمت مقاصتها بشكل غير صحيح"
 
 #. source: erpnext
 msgid "Cheques and Deposits incorrectly cleared"
@@ -23450,7 +23450,7 @@ msgstr "لم يُذكر تاريخ المقاصة"
 
 #. source: erpnext
 msgid "Clearance Date updated"
-msgstr "تم تحديث تاريخ التخليص"
+msgstr "تم تحديث تاريخ المقاصة"
 
 #. source: erpnext
 msgid "Clearance Summary"
@@ -23463,9 +23463,19 @@ msgstr "تم تغيير تاريخ المقاصة من {0} إلى {1} عبر أ�
 
 #. source: erpnext
 msgid "Clearance date updated"
-msgstr "تم تحديث تاريخ التسوية"
+msgstr "تم تحديث تاريخ المقاصة"
+
+#. source: erpnext
+msgid "Cleared"
+msgstr "تمت المقاصة"
 
 #. source: hrms
+msgctxt "Interview"
+msgid "Cleared"
+msgstr "تم الاجتياز"
+
+#. source: hrms
+msgctxt "Interview Feedback"
 msgid "Cleared"
 msgstr "تم الاجتياز"
 
@@ -39854,7 +39864,7 @@ msgstr "القيود المضافة أو الملغاة بتاريخ سابق غ
 #. source: erpnext
 #, python-brace-format
 msgid "Entries below have a posting date after {0} but the clearance date is before {1}."
-msgstr "القيود أدناه لها تاريخ ترحيل بعد {0} لكن تاريخ التسوية قبل {1}."
+msgstr "القيود أدناه لها تاريخ ترحيل بعد {0} لكن تاريخ المقاصة قبل {1}."
 
 #. source: erpnext
 msgid "Entries with an earlier date were added later, but this rate did not change"
@@ -52816,11 +52826,11 @@ msgstr "مقاصة غير صحيحة"
 
 #. source: erpnext
 msgid "Incorrectly Cleared Entries"
-msgstr "قيود مسوّاة بشكل غير صحيح"
+msgstr "قيود تمت مقاصتها بشكل غير صحيح"
 
 #. source: erpnext
 msgid "Incorrectly cleared entries as per the report."
-msgstr "القيود المسوّاة بشكل غير صحيح وفقًا للتقرير."
+msgstr "القيود التي تمت مقاصتها بشكل غير صحيح وفقًا للتقرير."
 
 #. source: erpnext
 msgid "Incoterm"
@@ -69859,7 +69869,7 @@ msgstr "غير مفوتر"
 
 #. source: erpnext
 msgid "Not Cleared"
-msgstr "لم تتم التسوية"
+msgstr "لم تتم المقاصة"
 
 #. source: erpnext
 msgid "Not Delivered"
@@ -78209,7 +78219,7 @@ msgstr "العنوان الدائم"
 #. source: frappe
 #, python-brace-format
 msgid "Permanently Cancel {0}?"
-msgstr "إلغاء دائم {0}؟"
+msgstr "إلغاء {0} نهائيًا؟"
 
 #. source: frappe
 #, python-brace-format
@@ -78219,7 +78229,7 @@ msgstr "هل تريد تجاهل {0} بشكل دائم؟"
 #. source: frappe
 #, python-brace-format
 msgid "Permanently Submit {0}?"
-msgstr "ترحيل دائم {0}؟"
+msgstr "ترحيل {0} نهائيًا؟"
 
 #. source: hrms
 #, python-brace-format
@@ -80890,7 +80900,7 @@ msgstr "يرجى تحديد أمر عمل أولًا."
 
 #. source: erpnext
 msgid "Please select a bank account to view the bank clearance summary."
-msgstr "يرجى اختيار حساب مصرفي لعرض ملخص التسوية المصرفية."
+msgstr "يرجى اختيار حساب مصرفي لعرض ملخص المقاصة المصرفية."
 
 #. source: erpnext
 msgid "Please select a bank account to view the bank reconciliation statement."
@@ -81106,7 +81116,7 @@ msgstr "يرجى تحديد التاريخ"
 
 #. source: erpnext
 msgid "Please select dates to view the bank clearance summary."
-msgstr "يرجى اختيار التواريخ لعرض ملخص التسوية المصرفية."
+msgstr "يرجى اختيار التواريخ لعرض ملخص المقاصة المصرفية."
 
 #. source: erpnext
 msgid "Please select dates to view the bank reconciliation statement."
@@ -82272,7 +82282,12 @@ msgstr "الرمز البريدي"
 msgid "Postal Expenses"
 msgstr "المصروفات البريدية"
 
+#. source: erpnext
+msgid "Posted On"
+msgstr "تاريخ الترحيل"
+
 #. source: hrms
+msgctxt "Job Opening"
 msgid "Posted On"
 msgstr "تاريخ النشر"
 
@@ -91518,7 +91533,7 @@ msgstr "يمين"
 #. source: frappe
 msgctxt "alignment"
 msgid "Right"
-msgstr "حق"
+msgstr "يمين"
 
 #. source: frappe
 msgid "Right Bottom"
@@ -101664,7 +101679,7 @@ msgstr "عيّن الوزن لكل وحدة لـ {1}، أو أضف {0} إلى و
 
 #. source: erpnext
 msgid "Set the clearance date for this voucher without reconciling with a bank transaction."
-msgstr "تعيين تاريخ التسوية لهذا السند دون تسويته مع معاملة مصرفية."
+msgstr "تعيين تاريخ المقاصة لهذا السند دون تسويته مع معاملة مصرفية."
 
 #. source: hrms
 #, python-brace-format
@@ -114265,7 +114280,7 @@ msgstr "لا توجد فروقات لمعالجتها."
 msgid ""
 "There are no entries in the system where the clearance date is before the posting "
 "date."
-msgstr "لا توجد قيود في النظام يكون فيها تاريخ التسوية قبل تاريخ الترحيل."
+msgstr "لا توجد قيود في النظام يكون فيها تاريخ المقاصة قبل تاريخ الترحيل."
 
 #. source: erpnext
 msgid "There are no item variants for the selected filters"
@@ -115860,7 +115875,7 @@ msgid ""
 "This report shows all entries in the system where the <strong>clearance date is "
 "before the posting date</strong> which is incorrect."
 msgstr ""
-"يعرض هذا التقرير جميع القيود في النظام التي يكون فيها <strong>تاريخ التسوية قبل تاريخ"
+"يعرض هذا التقرير جميع القيود في النظام التي يكون فيها <strong>تاريخ المقاصة قبل تاريخ"
 " الترحيل</strong> وهو أمر غير صحيح."
 
 #. source: frappe

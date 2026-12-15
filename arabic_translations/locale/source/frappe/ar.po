@@ -22504,7 +22504,7 @@ msgstr "دائم"
 #: frappe/public/js/frappe/form/form.js:1028
 #, python-brace-format
 msgid "Permanently Cancel {0}?"
-msgstr "إلغاء دائم {0}؟"
+msgstr "إلغاء {0} نهائيًا؟"
 
 #: frappe/public/js/frappe/form/form.js:1074
 #, python-brace-format
@@ -22514,7 +22514,7 @@ msgstr "هل تريد تجاهل {0} بشكل دائم؟"
 #: frappe/public/js/frappe/form/form.js:861
 #, python-brace-format
 msgid "Permanently Submit {0}?"
-msgstr "ترحيل دائم {0}؟"
+msgstr "ترحيل {0} نهائيًا؟"
 
 #: frappe/public/js/frappe/model/model.js:733
 #, python-brace-format
@@ -25587,7 +25587,7 @@ msgstr "يمين"
 #: frappe/public/js/print_format_builder/PrintFormatControls.vue:156
 msgctxt "alignment"
 msgid "Right"
-msgstr "حق"
+msgstr "يمين"
 
 #. Option for the 'Position' (Select) field in DocType 'Form Tour Step'
 #: frappe/desk/doctype/form_tour_step/form_tour_step.json

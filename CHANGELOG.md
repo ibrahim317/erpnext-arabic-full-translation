@@ -2,6 +2,32 @@
 
 ## Unreleased
 
+- **Source catalogs can no longer lose entries silently.** Step 1 of
+  `scripts/README_locale.md` ran `msgmerge -U` on the source catalogs. That
+  turns every entry the POT lacks (the per-DocType contexts, the fixture
+  labels) into an obsolete `#~` entry, and `build_overlay.py` skips obsolete
+  entries. The step now uses `extract_todo.py`, which merges into a temporary
+  file, and `check_catalogs.py` fails on obsolete entries in `locale/source/`.
+  The 612 obsolete entries already in the ERPNext source are removed: 469 are
+  live in the Frappe or HRMS source, and 143 are strings ERPNext v16 no longer
+  has (96 of them are still in v15; they did not ship there either, since
+  obsolete entries are skipped). One of them, Lead Type "Client", still reached the v16 ERPNext bundle
+  because msgmerge reuses obsolete translations, so it becomes a live entry
+  instead (the v15 ERPNext CSV gains it too). Apart from that, nothing that
+  ships changes.
+- **Bank screens no longer use HR wording.** Cleared and Posted On carried
+  the HRMS meanings (تم الاجتياز, تاريخ النشر) everywhere, so v16's bank
+  clearance and Match and Reconcile screens read "passed" and "publication
+  date". The plain msgids now use the banking terms (تمت المقاصة, تاريخ
+  الترحيل, matching Clearance Date and Posting Date), and Interview, Interview
+  Feedback and Job Opening keep the HR wording through DocType context. Until
+  HRMS passes a context, the Interview status badge, its form header and the
+  Submit Feedback dialog show تمت المقاصة. Bank
+  clearance now reads مقاصة everywhere, as Clearance Date and Bank Clearance
+  already did: 13 strings said تسوية (reconciliation, which keeps that word)
+  and one said تخليص (customs clearance). Also: the print-format alignment
+  option Right is يمين instead of حق, and the confirmations read
+  «ترحيل {0} نهائيًا؟» / «إلغاء {0} نهائيًا؟».
 - **Frappe Wiki (v3.x) in Arabic.** A new source catalog,
   `locale/source/wiki/ar.po`, with 1,009 of the 1,019 strings of frappe/wiki
   v3.7.0 (its app, editor, reader, change requests, settings and messages);

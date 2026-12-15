@@ -14,14 +14,29 @@ pip install babel
 
 ```bash
 APP=erpnext   # or frappe / hrms
+# current upstream POT:
+# https://raw.githubusercontent.com/frappe/$APP/version-16/$APP/locale/main.pot
+python scripts/extract_todo.py $APP /tmp/pots/$APP-version-16.pot > todo.json
+```
+
+`extract_todo.py` merges the source catalog with the POT in a temporary
+directory and lists everything still open (untranslated and fuzzy). Translate
+it with the [batch workflow](#batch-translation-workflow) below.
+
+> **Never run `msgmerge -U` on a catalog in `locale/source/`.** The sources
+> hold entries that no POT defines: the per-DocType contexts (`msgctxt
+> "Expense Claim"` on Submitted, `msgctxt "Employee"` on Left, …) and the
+> fixture labels described below. An in-place merge turns them into obsolete
+> `#~` entries, and `build_overlay.py` skips obsolete entries, so they vanish
+> from `locale/ar.po` without an error. `check_catalogs.py` fails if a source
+> catalog contains obsolete entries.
+
+To translate a PO file by hand instead, merge into a scratch copy:
+
+```bash
 SRC=arabic_translations/locale/source/$APP/ar.po
-
-# Sync against the current upstream POT first (download from
-# https://raw.githubusercontent.com/frappe/$APP/version-16/$APP/locale/main.pot)
-msgmerge -U --no-fuzzy-matching "$SRC" main.pot
-
-# Extract untranslated entries
-msgattrib --no-obsolete --untranslated "$SRC" -o to_translate.po
+msgmerge -q --no-fuzzy-matching -o /tmp/$APP.merged.po "$SRC" /tmp/pots/$APP-version-16.pot
+msgattrib --no-obsolete --untranslated /tmp/$APP.merged.po -o to_translate.po
 ```
 
 Translate the `msgstr` fields in `to_translate.po`, save as `translated.po`.
@@ -118,3 +133,4 @@ Putting them under `translations_workbench/` keeps them gitignored for you.
    Frappe runs `str.format()` on translated strings; extras raise `IndexError`.
 3. No HTML entities (`&#39;`…) unless present in the `msgid`.
 4. Keep leading/trailing whitespace identical to the `msgid` (gettext requires it).
+5. No obsolete (`#~`) entries in `locale/source/` (see the `msgmerge -U` warning above).

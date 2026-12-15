@@ -9,6 +9,9 @@ Checks
    msgstr keeps the msgid's HTML tags and class/style/href/target/src values.
 4. Tanween fath sits on the letter before the alef (يومًا, not يوماً).
 5. CSV bundles have no header row and no empty msgid/msgstr.
+6. Source catalogs (locale/source/) contain no obsolete (#~) entries.
+   build_overlay.py skips them, so an in-place `msgmerge -U` against a POT
+   would silently drop every per-DocType context and fixture label.
 
 Read-only: it runs msgfmt and reads the catalogs, and never writes to them.
 """
@@ -26,6 +29,7 @@ ENT = re.compile(r"&(#39|quot|amp|lt|gt|#x27);")
 # Alef followed by fathatan: the tanween belongs on the letter before the alef.
 ALEF_TANWEEN = "\u0627\u064b"
 ROOT = Path(__file__).resolve().parent.parent / "arabic_translations" / "locale"
+SOURCE = ROOT / "source"
 
 # Entries whose msgstr legitimately differs in braces (code samples etc.)
 PLACEHOLDER_WHITELIST = {
@@ -77,6 +81,13 @@ def check_po(path: Path):
 
 	with path.open(encoding="utf-8") as fh:
 		cat = read_po(fh)
+	if SOURCE in path.parents and cat.obsolete:
+		fail(
+			f"{path}: {len(cat.obsolete)} obsolete (#~) entries. build_overlay.py skips them, so they "
+			"never ship. This usually means `msgmerge -U` ran on the source, which also obsoletes the "
+			"per-DocType contexts and fixture labels. Restore the file from git and use "
+			"scripts/extract_todo.py instead (see scripts/README_locale.md)."
+		)
 	for m in cat:
 		if not m.id or not m.string:
 			continue
