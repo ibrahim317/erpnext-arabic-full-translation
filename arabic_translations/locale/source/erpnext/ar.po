@@ -79902,7 +79902,7 @@ msgstr "اختر الصنف الممسوح"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 msgid "Record"
-msgstr "تسجيل"
+msgstr "السجل"
 
 #. site-only: not in any POT, resolved by msgid at runtime
 #, python-brace-format
@@ -84076,4 +84076,84 @@ msgstr "درجة الحرارة"
 #. Name of a UOM Category
 msgid "Volume"
 msgstr "الحجم"
+
+msgid "Commitment Version"
+msgstr "إصدار الالتزامات"
+
+msgid "Complete Work Order Based On"
+msgstr "إكمال أمر العمل بناءً على"
+
+msgid "Manufactured Qty + Process Loss Qty"
+msgstr "الكمية المصنعة + كمية فاقد العملية"
+
+#, python-brace-format
+msgid ""
+"No exchange rate found for {0} to {1} on {2}. Create a Currency Exchange record, or "
+"enable live rates in Currency Exchange Settings."
+msgstr ""
+"لم يُعثر على سعر صرف من {0} إلى {1} بتاريخ {2}. أنشئ سجل سعر صرف عملة، أو فعّل "
+"الأسعار المباشرة في إعدادات صرف العملات."
+
+msgid "Non stock item"
+msgstr "صنف غير مخزني"
+
+msgid "Only a POS Closing Entry that is Failed, or Queued with no running job, can be retried"
+msgstr ""
+"لا يمكن إعادة المحاولة إلا لقيد إقفال نقطة بيع حالته «فشل»، أو «في قائمة الانتظار» "
+"دون مهمة قيد التشغيل"
+
+msgid "Open Frappe CRM"
+msgstr "فتح Frappe CRM"
+
+msgid "Open Frappe Helpdesk"
+msgstr "فتح Frappe Helpdesk"
+
+msgid "Please select an Account"
+msgstr "يرجى اختيار حساب"
+
+#, python-brace-format
+msgid "Row {0}: Timesheet {1} belongs to Customer {2}"
+msgstr "الصف {0}: سجل الدوام {1} يخص الزبون {2}"
+
+#, python-brace-format
+msgid ""
+"Row {0}: {1} is a {2} account and cannot be used as {3} Account. Please select a "
+"different account."
+msgstr "الصف {0}: {1} حساب {2} ولا يمكن استخدامه كحساب {3}. يرجى اختيار حساب آخر."
+
+msgid "Sales without complexity, lock-in and per-user costs. Try it for free!"
+msgstr "مبيعات بلا تعقيد أو تقييد أو تكاليف لكل مستخدم. جرّبه مجانًا!"
+
+msgid "Select a BOM to see every level of it"
+msgstr "اختر قائمة مواد لرؤية جميع مستوياتها"
+
+msgid "Support without complexity, lock-in and per-user costs. Try it for free!"
+msgstr "دعم فني بلا تعقيد أو تقييد أو تكاليف لكل مستخدم. جرّبه مجانًا!"
+
+msgid "Switch to CRM"
+msgstr "التبديل إلى CRM"
+
+msgid "Switch to Frappe CRM"
+msgstr "التبديل إلى Frappe CRM"
+
+msgid "Switch to Helpdesk"
+msgstr "التبديل إلى Helpdesk"
+
+msgid ""
+"The background process for this POS Closing Entry stopped before it finished. You can"
+" retry the process again."
+msgstr ""
+"توقفت العملية في الخلفية الخاصة بقيد إقفال نقطة البيع هذا قبل اكتمالها. يمكنك إعادة "
+"محاولة العملية."
+
+msgid "These cannot be reposted and are left out:"
+msgstr "لا يمكن إعادة ترحيل هذه، لذا تم استبعادها:"
+
+#, python-brace-format
+msgid "You do not have permission to select Mode of Payment {0}"
+msgstr "ليس لديك إذن لاختيار طريقة الدفع {0}"
+
+#, python-brace-format
+msgid "{0} Account Not Allowed"
+msgstr "حساب {0} غير مسموح به"
 

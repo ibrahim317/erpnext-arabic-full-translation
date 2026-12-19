@@ -24545,6 +24545,10 @@ msgstr "معرّف الإيداع (SHA)"
 msgid "Commit or roll back the open transaction before starting a read-only one."
 msgstr "نفّذ المعاملة المفتوحة أو تراجع عنها قبل بدء معاملة للقراءة فقط."
 
+#. source: erpnext
+msgid "Commitment Version"
+msgstr "إصدار الالتزامات"
+
 #. source: frappe
 msgid "Committed"
 msgstr "منفّذ"
@@ -25060,6 +25064,10 @@ msgstr "إكمال التسجيل"
 msgctxt "Finish the setup wizard"
 msgid "Complete Setup"
 msgstr "إكمال الإعداد"
+
+#. source: erpnext
+msgid "Complete Work Order Based On"
+msgstr "إكمال أمر العمل بناءً على"
 
 #. source: erpnext
 msgid "Complete in Job Card"
@@ -60428,6 +60436,16 @@ msgstr "أقل من أو يساوي"
 msgid ""
 "Let people who are not signed in chat with this agent through Flow's guest API. Its "
 "tools run as Guest and without asking for approval, as in a trigger's chat, so give "
+"it only tools that are safe for anyone to use. Global skills and memory are left out."
+msgstr ""
+"يتيح لمن لم يسجّل الدخول الدردشة مع هذا الوكيل عبر واجهة API للزوار في Flow. تعمل "
+"أدواته بصفة زائر ودون طلب موافقة، كما في دردشة المشغّل، لذا لا تمنحه إلا أدوات آمنة "
+"لأي شخص. تُستبعد المهارات والذاكرة العامة."
+
+#. source: frappe
+msgid ""
+"Let people who are not signed in chat with this agent through Flow's guest API. Its "
+"tools run as Guest and without asking for approval, as in a trigger's chat, so give "
 "it only tools that are safe for anyone to use. Global skills are left out."
 msgstr ""
 "اسمح لمن لم يسجلوا الدخول بالتحدث مع هذا الوكيل عبر واجهة الضيوف في Flow. تعمل أدواته"
@@ -62741,6 +62759,10 @@ msgid ""
 msgstr ""
 "لا يمكن أن تكون الكمية المصنّعة ({0}) أقل من الكمية المفككة ({1}) لأمر العمل {2}. "
 "ألغِ عملية التفكيك أولًا."
+
+#. source: erpnext
+msgid "Manufactured Qty + Process Loss Qty"
+msgstr "الكمية المصنعة + كمية فاقد العملية"
 
 #. source: erpnext
 msgid "Manufacturer"
@@ -68467,6 +68489,15 @@ msgstr "لا توجد تكلفة تقديرية"
 #. source: erpnext
 #, python-brace-format
 msgid ""
+"No exchange rate found for {0} to {1} on {2}. Create a Currency Exchange record, or "
+"enable live rates in Currency Exchange Settings."
+msgstr ""
+"لم يُعثر على سعر صرف من {0} إلى {1} بتاريخ {2}. أنشئ سجل سعر صرف عملة، أو فعّل "
+"الأسعار المباشرة في إعدادات صرف العملات."
+
+#. source: erpnext
+#, python-brace-format
+msgid ""
 "No exchange rate was found for {0} to {1} on {2}. Please set the Exchange Rate, or "
 "create a Currency Exchange record for a rate of 1."
 msgstr ""
@@ -69726,6 +69757,10 @@ msgid "Non Taxable Earnings"
 msgstr "المستحقات غير الخاضعة للضريبة"
 
 #. source: erpnext
+msgid "Non stock item"
+msgstr "صنف غير مخزني"
+
+#. source: erpnext
 msgid "Non stock items"
 msgstr "أصناف غير مخزنية"
 
@@ -70270,6 +70305,11 @@ msgstr "غير مسموح بضبط تطبيق GitHub."
 #, python-brace-format
 msgid "Not permitted to create {0}"
 msgstr "غير مسموح بإنشاء {0}"
+
+#. source: frappe
+#, python-brace-format
+msgid "Not permitted to filter by {0}"
+msgstr "غير مسموح بالتصفية حسب {0}"
 
 #. source: erpnext
 msgid "Not permitted to make Purchase Orders"
@@ -72099,6 +72139,12 @@ msgstr "يمكن لمدير مساحة العمل فقط تعديل مساحات
 #. source: frappe
 msgid "Only Workspace Manager can sort or edit this page"
 msgstr "لا يمكن إلا لمدير مساحة العمل فرز هذه الصفحة أو تعديلها"
+
+#. source: erpnext
+msgid "Only a POS Closing Entry that is Failed, or Queued with no running job, can be retried"
+msgstr ""
+"لا يمكن إعادة المحاولة إلا لقيد إقفال نقطة بيع حالته «فشل»، أو «في قائمة الانتظار» "
+"دون مهمة قيد التشغيل"
 
 #. source: erpnext
 msgid "Only a POS Closing Entry with status Failed can be retried"
@@ -81025,6 +81071,10 @@ msgstr "يرجى اختيار قيمة لـ {0} في quotation_to {1}"
 msgid "Please select a warehouse first."
 msgstr "يرجى تحديد مستودع أولًا."
 
+#. source: erpnext
+msgid "Please select an Account"
+msgstr "يرجى اختيار حساب"
+
 #. source: hrms
 msgid "Please select an Applicant"
 msgstr "يرجى تحديد متقدم"
@@ -87497,9 +87547,9 @@ msgstr "أعد ربطه في المكتب."
 msgid "Reconnected {0}"
 msgstr "تمت إعادة ربط {0}"
 
-#. source: erpnext
+#. source: frappe
 msgid "Record"
-msgstr "تسجيل"
+msgstr "السجل"
 
 #. source: erpnext
 msgid "Record Output"
@@ -95342,6 +95392,11 @@ msgstr "الصف {0}: حساب {3} {1} لا ينتمي إلى الشركة {2}"
 
 #. source: erpnext
 #, python-brace-format
+msgid "Row {0}: Timesheet {1} belongs to Customer {2}"
+msgstr "الصف {0}: سجل الدوام {1} يخص الزبون {2}"
+
+#. source: erpnext
+#, python-brace-format
 msgid "Row {0}: Timesheet {1} has no unbilled billable time logs"
 msgstr "الصف {0}: لا توجد في سجل الدوام {1} سجلات وقت قابلة للفوترة غير مفوترة"
 
@@ -95495,6 +95550,13 @@ msgstr ""
 #, python-brace-format
 msgid "Row {0}: {1} is a group account. Select a ledger account."
 msgstr "الصف {0}: {1} حساب مجموعة. اختر حساب دفتر أستاذ."
+
+#. source: erpnext
+#, python-brace-format
+msgid ""
+"Row {0}: {1} is a {2} account and cannot be used as {3} Account. Please select a "
+"different account."
+msgstr "الصف {0}: {1} حساب {2} ولا يمكن استخدامه كحساب {3}. يرجى اختيار حساب آخر."
 
 #. source: erpnext
 #, python-brace-format
@@ -99047,6 +99109,10 @@ msgstr "اختر مساحة العمل"
 #. source: frappe
 msgid "Select Workspaces"
 msgstr "اختر مساحات العمل"
+
+#. source: erpnext
+msgid "Select a BOM to see every level of it"
+msgstr "اختر قائمة مواد لرؤية جميع مستوياتها"
 
 #. source: frappe
 msgid "Select a Brand Image first."
@@ -103459,6 +103525,10 @@ msgid "Show on"
 msgstr "الإظهار في"
 
 #. source: frappe
+msgid "Show on Desktop"
+msgstr "الإظهار على سطح المكتب"
+
+#. source: frappe
 msgid "Show on Timeline"
 msgstr "إظهار على الخط الزمني"
 
@@ -103534,6 +103604,10 @@ msgstr "إظهار فريق {0}"
 #. source: wiki
 msgid "Show the whole space"
 msgstr "إظهار المساحة كاملة"
+
+#. source: frappe
+msgid "Show this app on the desktop and in the app switcher"
+msgstr "إظهار هذا التطبيق على سطح المكتب وفي مبدّل التطبيقات"
 
 #. source: erpnext
 msgid "Show this help"
@@ -111851,6 +111925,14 @@ msgstr ""
 "التقارير هذا المتوسط، لكن المخزون لا يخرج به أبدًا."
 
 #. source: erpnext
+msgid ""
+"The background process for this POS Closing Entry stopped before it finished. You can"
+" retry the process again."
+msgstr ""
+"توقفت العملية في الخلفية الخاصة بقيد إقفال نقطة البيع هذا قبل اكتمالها. يمكنك إعادة "
+"محاولة العملية."
+
+#. source: erpnext
 msgid "The balance item"
 msgstr "صنف الموازنة"
 
@@ -114610,6 +114692,10 @@ msgstr "هذه التطبيقات غير مثبتة: {0}"
 #. source: erpnext
 msgid "These batches are not valued batch by batch, so they share one value per unit."
 msgstr "هذه الدفعات لا تُقيَّم دفعةً بدفعة، لذا تشترك في قيمة واحدة لكل وحدة."
+
+#. source: erpnext
+msgid "These cannot be reposted and are left out:"
+msgstr "لا يمكن إعادة ترحيل هذه، لذا تم استبعادها:"
 
 #. source: erpnext
 msgid "These cannot be settled by an Adjustment Entry and need a repost:"
@@ -120785,7 +120871,7 @@ msgstr ""
 "<br>\n"
 "<b>يجب أن يظل كما هو</b> عبر الإصدارات المتعددة أو تحديثات البرنامج."
 
-#. source: erpnext
+#. source: frappe
 msgid "Unit"
 msgstr "وحدة"
 
@@ -128259,6 +128345,14 @@ msgstr "غير مسموح لك بربط المستخدم {0} أو تحديثه"
 msgid "You are not permitted to print one of the selected documents"
 msgstr "غير مسموح لك بطباعة أحد المستندات المحددة"
 
+#. source: frappe
+msgid "You are not permitted to read the latitude and longitude fields"
+msgstr "غير مسموح لك بقراءة حقلي خط العرض وخط الطول"
+
+#. source: frappe
+msgid "You are not permitted to read the location field"
+msgstr "غير مسموح لك بقراءة حقل الموقع"
+
 #. source: erpnext
 #, python-brace-format
 msgid "You are not permitted to receive into Company {0}"
@@ -129100,6 +129194,11 @@ msgstr "لا تملك صلاحية استعادة هذا المستند."
 #. source: wiki
 msgid "You do not have permission to review change requests in this space."
 msgstr "ليست لديك صلاحية مراجعة طلبات التغيير في هذه المساحة."
+
+#. source: erpnext
+#, python-brace-format
+msgid "You do not have permission to select Mode of Payment {0}"
+msgstr "ليس لديك إذن لاختيار طريقة الدفع {0}"
 
 #. source: wiki
 msgid "You do not have permission to view merge conflicts in this space."
@@ -131984,7 +132083,7 @@ msgstr "هذا القالب"
 msgid "timesheets"
 msgstr "سجلات الدوام"
 
-#. source: erpnext
+#. source: frappe
 msgid "title"
 msgstr "عنوان"
 
@@ -132430,6 +132529,11 @@ msgstr "{0} = {1}"
 #, python-brace-format
 msgid "{0} API key"
 msgstr "مفتاح API لـ {0}"
+
+#. source: erpnext
+#, python-brace-format
+msgid "{0} Account Not Allowed"
+msgstr "حساب {0} غير مسموح به"
 
 #. source: erpnext
 #, python-brace-format
