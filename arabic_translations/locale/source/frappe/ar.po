@@ -55327,3 +55327,37 @@ msgstr "تراجع {0} عن {1}"
 msgid "{} Active"
 msgstr "{} نشط"
 
+msgid ""
+"Let people who are not signed in chat with this agent through Flow's guest API. Its "
+"tools run as Guest and without asking for approval, as in a trigger's chat, so give "
+"it only tools that are safe for anyone to use. Global skills and memory are left out."
+msgstr ""
+"يتيح لمن لم يسجّل الدخول الدردشة مع هذا الوكيل عبر واجهة API للزوار في Flow. تعمل "
+"أدواته بصفة زائر ودون طلب موافقة، كما في دردشة المشغّل، لذا لا تمنحه إلا أدوات آمنة "
+"لأي شخص. تُستبعد المهارات والذاكرة العامة."
+
+msgid "Record"
+msgstr "السجل"
+
+msgid "Show on Desktop"
+msgstr "الإظهار على سطح المكتب"
+
+msgid "Show this app on the desktop and in the app switcher"
+msgstr "إظهار هذا التطبيق على سطح المكتب وفي مبدّل التطبيقات"
+
+msgid "Unit"
+msgstr "وحدة"
+
+msgid "title"
+msgstr "عنوان"
+
+#, python-brace-format
+msgid "Not permitted to filter by {0}"
+msgstr "غير مسموح بالتصفية حسب {0}"
+
+msgid "You are not permitted to read the latitude and longitude fields"
+msgstr "غير مسموح لك بقراءة حقلي خط العرض وخط الطول"
+
+msgid "You are not permitted to read the location field"
+msgstr "غير مسموح لك بقراءة حقل الموقع"
+

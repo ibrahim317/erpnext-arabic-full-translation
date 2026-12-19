@@ -1,5 +1,19 @@
 # Changelog
 
+## Unreleased
+
+- **Strings added upstream since 0.4.0.** 21 in ERPNext v16 (budget commitments,
+  completing a work order, POS closing retries, exchange rates in bank
+  reconciliation, account-type checks, the BOM browser, the CRM and Helpdesk
+  sidebar banners), 6 in Frappe v16 (Flow agents, Studio apps, the automation
+  editor) and 3 permission messages in Frappe v15. The sidebar banners moved
+  from Frappe to ERPNext and keep Frappe's wording. Record, the automation
+  step's target, was pre-translated from develop as تسجيل and now reads السجل.
+  Left untranslated on purpose: `<step key>` and `deal`, placeholders for
+  identifiers the user types, and `setup_wizard_text`, which the extractor
+  picks up from a dictionary key. ERPNext and HRMS v16 have nothing left to
+  translate; Frappe v15's remaining 134 are icon names.
+
 ## 0.4.0
 
 - **Source catalogs can no longer lose entries silently.** Step 1 of
